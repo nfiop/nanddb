@@ -1,6 +1,6 @@
 # **NAND Flash Database – Usage License**
 
-Copyright (c) 2026 Liav A, \`nfiop\` \- \`nanddb\`
+Copyright (c) 2026 Liav A, `nfiop` - `nanddb`
 
 Also known as `nfiop` NAND Flash IC Database.
 
