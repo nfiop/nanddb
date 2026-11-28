@@ -23,7 +23,8 @@ vendor folders (the previous file is copied to `backups/` first).
    Spansion). Others list only the base part number for several packages (GigaDevice,
    ISSI). Rows are not expanded or merged across these two styles.
 3. **Only stated values are filled in.** If a source doesn't give a value, the column
-   stays empty, to be filled later from the datasheet. Nothing is assumed from part
+   stays empty, to be filled later from the datasheet (begun: see **Filling empty columns
+   from datasheets**). Nothing is assumed from part
    numbering rules or typical values.
 4. **Calculated values are only exact ones:**
    - `total_size_b`: the stated density converted to bytes (1 Gb = 2^30 bits =
@@ -74,20 +75,20 @@ vendor folders (the previous file is copied to `backups/` first).
      `F59L8G81KSA(2R)`.
    - **Etron Technology (2):** `EM73C044VCD-H` and `EM73D044VCG-H`.
    - **Dosilicon (36):** `DS35M12C-IB`, `DS35M4GM-IB`, `DS35M4GM-JB`, `DS35M4GE-IB`,
-     `DSND6G08S3Q-ID`, `DS35Q2GD-IB`, `FMND1G08S3D-IE`, and 29 more marked "X" in `TODO/last_datasheets_found.txt` (listed in
+     `DSND6G08S3Q-ID`, `DS35Q2GD-IB`, `FMND1G08S3D-IE`, and 29 more marked "X" in `TODO/stage1/last_datasheets_found.txt` (listed in
      the Dosilicon section).
    - **Hynix (5):** `HY27UU088G5M`, `HY27UU08AG5M`, `HY27UH084G2M`, `HY27UT084G2M` and
      `HY27UW08BGFM`, all from the support list.
    - **Winbond (12):** all W25N02MW, W25N04MW and W25N08MW parts.
    - **XTX (1):** `PN27G02ABGG`.
-   - **Bulk review of `TODO/check_unsure.csv` (176):** Winbond 106, Micron 31, Numonyx 23,
+   - **Bulk review of `TODO/stage1/check_unsure.csv` (176):** Winbond 106, Micron 31, Numonyx 23,
      Toshiba 14 and Macronix 2. Their candidate datasheet doesn't cover them (see "Bulk
      review" in the Datasheets section). They were removed for now at the user's request
      and may be added back if a datasheet turns up; each is in `DROPPED` with its
      candidate datasheet named in the reason.
    - **Set aside (21):** Winbond 16 (all W35N01JW parts) and Micron 5
      (MT29F1G08ABAEA…`:E`). Whether their candidate datasheet covers them can't be
-     decided; the rows are kept in `TODO/check_unsure_later.csv`.
+     decided; the rows are kept in `TODO/stage1/check_unsure_later.csv`.
 
    Each part is named in its vendor's section below.
 
@@ -225,7 +226,7 @@ vendor folders (the previous file is copied to `backups/` first).
     numbers, which carry temperature and package suffixes (-IB, -A2E, -JD …), so the
     automatic matching can't link them. Each part was instead decoded with the
     datasheet's own part-numbering system, and confirmed by hand in
-    `TODO/check_unsure.csv`. In each case the package code agrees with the package in
+    `TODO/stage1/check_unsure.csv`. In each case the package code agrees with the package in
     the dosilicon.com list.
 
     | Datasheet | Parts confirmed |
@@ -236,10 +237,10 @@ vendor folders (the previous file is copied to `backups/` first).
     | FMND1GXXX3D, Rev.06 (Oct 23, 2020) (`1692081930715871.pdf`) | `FMND1G08U3D-JA` (temperature J, package A = TSOP1 48) |
     | DS35X2GBSXXX, Rev.02 (Feb. 14, 2025) (`DS35X2GBSXXX_rev02.pdf`, uploaded later) | `DS35M2GBS-` and `DS35Q2GBS-` `A1B/A1E/A2B/A2E/IB` (10 parts; temperature I / A1 = Automotive Grade 1 −40~125 °C / A2 = Grade 2; package B = WSON 6x8, E = BGA24 5x5). Its product list names only DS35M2GBS and DS35Q2GBS. |
     | DSND8GXXX3Q, Rev.03 (Jul.09.2026) (`DSND8GXXX3Q_rev03.pdf`, uploaded later) | `DSND8G08S3Q-IA/-ID/-JD`, `DSND8G08U3Q-IA/-ID` (temperature I / J, package A = TSOP1 48, D = 63 FBGA 9x11). The datasheet's product list names only DSND8G08S3Q and DSND8G08U3Q, so it adds no devices. |
-    | DSND4GXXX3D, Rev.05 (Jun.30.2026) (`DSND4GXXX3D_rev05.pdf`, uploaded later) | `DSND4G08S3D-A2D/-IA/-ID`, `DSND4G08U3D-A2D/-IA/-ID` (temperature I / A2, package A = TSOP1 48, D = 63 FBGA 9x11). Its product list names only DSND4G08S3D (1.65–1.95 V) and DSND4G08U3D, so it adds no devices. The user's list (`TODO/last_datasheets_found.txt`) marked the three S3D parts "X" (no datasheet), but this datasheet covers them, so they were linked rather than removed. |
+    | DSND4GXXX3D, Rev.05 (Jun.30.2026) (`DSND4GXXX3D_rev05.pdf`, uploaded later) | `DSND4G08S3D-A2D/-IA/-ID`, `DSND4G08U3D-A2D/-IA/-ID` (temperature I / A2, package A = TSOP1 48, D = 63 FBGA 9x11). Its product list names only DSND4G08S3D (1.65–1.95 V) and DSND4G08U3D, so it adds no devices. The user's list (`TODO/stage1/last_datasheets_found.txt`) marked the three S3D parts "X" (no datasheet), but this datasheet covers them, so they were linked rather than removed. |
     | DSND8GXXX3M, Rev.07 (Sep 16, 2026) (`DSND8GXXX3M_rev07.pdf`, uploaded later) | `DSND8G08S3M-ID/-JD` (temperature I / J, package D = 63 FBGA 9x11). Its product list also names **DSND8G08U3M** (x8, 2.7–3.6 V, VFBGA, TSOP), which is not on dosilicon.com; it was added as a base part number, like the DSND8GXXX3N devices. |
 
-    - **Rejected** ("no" in `TODO/check_unsure.csv`; they stayed on the find-online list, now the find-later list):
+    - **Rejected** ("no" in `TODO/stage1/check_unsure.csv`; they stayed on the find-online list, now the find-later list):
       - `DS35Q2GA-A1B`: "A1" isn't a temperature code in the DS35X2GA numbering (C, E, I,
         J, A2).
       - `FMND1G08S3D-IE`: package "E" isn't in the FMND1GXXX3D numbering (A, B, C, D, F).
@@ -279,7 +280,7 @@ vendor folders (the previous file is copied to `backups/` first).
 
     No datasheet for these families was found.
   - **Removed, second batch** (29 parts marked "X" — no datasheet found — in the user's
-    `TODO/last_datasheets_found.txt`):
+    `TODO/stage1/last_datasheets_found.txt`):
     - SPI, 1.8 V: `DS35M12C-ID`, `DS35M1GD-IB`, `DS35M2GD-IB`, `DS35M4GB-A1B/-A1E/-A2B/-A2E/-IB/-JB`,
       `DS35M4GD-IB`, `DS35M8GM-A2G/-IG`;
     - SPI, 3.3 V: `DS35Q12C-IB/-ID`, `DS35Q1GD-IB`, `DS35Q2GA-A1B`,
@@ -416,7 +417,7 @@ vendor folders (the previous file is copied to `backups/` first).
       - `F35SQA512M-WWT/-VWT`, `F35UQA512M-WWR`;
       - `F35SQA001G-WWT`, `F35UQA001G-WWR`;
       - `F35SQA002G-WWT`, `F35SQB004G-WWT`.
-    - **Confirmed by hand** from the device's own chart (`TODO/check_unsure.csv`):
+    - **Confirmed by hand** from the device's own chart (`TODO/stage1/check_unsure.csv`):
       - `F35UQA001G-W2R`: W, temp 2, R are all in its chart;
       - `F35UQA512M-VWR`: V, W, R are all in its chart.
     - **Rejected** (code not in that device's chart):
@@ -573,7 +574,7 @@ vendor folders (the previous file is copied to `backups/` first).
     - **N48R die, linked by hand:** the datasheet's ordering table gives product
       MT29F1T08GBLCE, die database N48R, form 3W, testing C1 and features -M. Joined,
       that is the catalog die part `MT29F1T08GBLCEN48R3WC1-M`. It is confirmed by hand
-      in `TODO/check_unsure.csv`.
+      in `TODO/stage1/check_unsure.csv`.
       - `MT29F1T08GBLCEN48R3WC1-R` was first marked "no", because the table lists only
         -M. It was later removed (no datasheet found).
     - **Removed** (no datasheet found): `MT29F2T08EELCHD4-R:C` and
@@ -1464,6 +1465,117 @@ vendor folders (the previous file is copied to `backups/` first).
       a Dosilicon-branded FMND2GXXX3D datasheet (Rev.06, Jul 10, 2020). Its six parts
       already have a datasheet, so it adds nothing.
 
+## Filling empty columns from datasheets (`filled_from_datasheets.csv`)
+
+Started at the user's request, once every part in the database had a datasheet. The build
+runs `lib/fill_from_datasheets.py` after the datasheet matching. It reads each part's
+datasheet (the one in `device_to_datasheet.csv`) and fills **empty cells only**. A value
+from the part's own source is never replaced.
+
+- **One value or none.** A column is filled only when the datasheet states exactly one
+  distinct value for it. A datasheet whose devices differ (e.g. two page sizes, or 1.8 V
+  and 3.3 V parts together) is skipped for that column, to be handled per device later.
+- **Tested against what's already known.** Each pattern was first run on the parts that
+  already had the value from another source. It was kept only if it reproduced all of
+  them: 0 disagreements in 96 page/spare sizes, 154 pages-per-block values and 182 cell
+  types.
+  - **Vcc** first failed this test: multi-voltage datasheets gave 56 disagreements. It was
+    then read per device (below), and now reproduces 645 known values. The only exceptions
+    are the 15 XTX parts noted under Vcc.
+- **Several densities in one datasheet.** 24 datasheets that cover several densities were
+  checked by hand, and each states the filled value for all of its devices ("Page size x8:
+  …", "Block size: 64 pages").
+- **Record.** Every filled cell is listed in `filled_from_datasheets.csv` (vendor, part,
+  column, value, datasheet, and the words it was read from). The file is rewritten on
+  every build.
+- **Columns so far:**
+  - `cell_type`: an explicit "SLC NAND", "Single-level cell (SLC)" or similar, in the
+    title and features (first pages).
+  - `page_size_b`, `oob_size_b`: "Page size: (2048 + 64) bytes", "Page size x8: 2112
+    bytes (2048 + 64 bytes)", "Page Program: (2K + 64)Byte", "Data Register: (2K + 64) x
+    8bit".
+    - Byte figures only. An x16 part gets the x8 byte figure, the database's convention for
+      x16 pages (1K+32 words = 2048+64 bytes).
+    - `oob_size_b` is added to an existing `page_size_b` only when the page sizes agree.
+  - `pages_per_block`: "Block size: 64 pages", "1 Block = 64 Pages".
+  - `vcc_min_v`, `vcc_max_v`:
+    - **What counts:** every supply-like range in the datasheet ("2.7V ~ 3.6V", "1.7 –
+      1.95 Volt", "VCC: 1.7–1.95"). The low end is 1.6–3.0 V, the high end 1.85–3.7 V, and
+      the width 0.2–1.0 V. Ranges in "Test Condition" wording are ignored.
+    - **One range:** if the datasheet states one range, and its first pages don't name
+      both a 1.8 V and a 3 V device, that range is used.
+    - **Several ranges:** otherwise, the range written after the part's own name is used,
+      as in a product-list row ("DSND8G08S3N X8 1.7 – 1.95 Volt"). The name is the part's
+      longest prefix in the text, at least 8 characters. The range must come within 70
+      characters, with no other part number, "FLASH MEMORY", "PRODUCT LIST" or
+      test-condition wording in between. Every such statement must agree.
+    - **Independent check:** for vendors whose part numbers carry a voltage code (Winbond
+      V/W, ESMT F59L/F59D, Samsung U/Q/R, Micron A/B, XTX G/Q, Dosilicon U/S and Q/M,
+      GigaDevice U/R, ISSI ML/MW, Numonyx W/R, FORESEE S/U), all 163 filled ranges match
+      the code. The codes are only used for this check, never to fill a value.
+    - **XTX:** for 15 XTX 1.8 V parts, the xtxtech.com list gives 1.7–1.9 V, while their
+      datasheets state 1.7–1.95 V. The source value is kept, as for every column.
+    - **ESMT datasheet error:** the F59D8G81XA (2Y) datasheet states "VCC: 1.7–1.95" in
+      its features, but its AC test condition reads "VCC = 2.7V~3.6V", apparently copied
+      from the 3.3 V datasheet. The features value is used.
+    - **Names:** a match of the part's name must be the part itself or a prefix of it,
+      never a sibling. Before this fix, `HY27UH088GDM` was read from the row of
+      `HY27UH088G2M`. It cost 13 Vcc fills that came from sibling rows (now 208).
+  - `block_count`:
+    - **Rule:** density ÷ (page size × pages per block), filled only when the datasheet
+      states that number as a count of blocks ("Device size: 2Gb: 2048 blocks", "Total
+      1024 blocks"). Counts per plane, die, LUN or CE don't count.
+    - **Why:** without this, "1024 Blocks per Plane" and per-die counts were taken.
+    - **Tested:** the rule reproduces all 176 known counts that it can check.
+  - `id_bytes`: only from two clear forms.
+    - **ID-table row:** a run of space-separated hex bytes starting with the vendor's
+      JEDEC maker code (EC Samsung, 2C Micron, EF Winbond, C8 GigaDevice/ESMT/ISSI, 20
+      ST/Numonyx …) right after the part's own name, e.g. "W29N04GV EFh DCh 90h 95h 54h".
+    - **SPI JEDEC instruction row:** "JEDEC ID 9Fh Dummy EFh AAh 21h", in a datasheet for
+      one density.
+    - **Written as:** all the bytes the row gives.
+    - **Excluded:** comma-separated runs. They are parameter-page fields: Micron's "2Ch,
+      00h" is a capacitance value, not an ID.
+    - **Tested:** 22 of 22 known values reproduced.
+  - **Timings:** only labelled feature lines that say which value they are, matching the
+    database's conventions.
+    - **Forms:** `t_r_us` "READ PAGE / Random Read / Page read: 25µs (MAX)"; `t_prog_us`
+      "Page Program time: 200µs (Typ.)"; `t_bers_ms` "Block Erase time: 2ms (typ.)" (µs
+      converted); `t_rc_ns` "Serial Access / Sequential access / Read Cycle: 25ns (Min.)".
+    - **Skipped** for datasheets that state more than one supply range, name both a 1.8 V
+      and a 3 V device, or cover several densities. Their feature list gives one device's
+      figures, while the AC tables have a column per device.
+    - **Tested:** 0 disagreements with known values (tR 16, tPROG 10, tBERS 16, tRC 48).
+    - **Not read yet:** `t_wc_ns`.
+  - `spi_max_clock_mhz`: never filled automatically. Datasheets give several clocks (per
+    read mode), and some differ from the vendors' websites (e.g. 120 against 100 MHz).
+    Candidates go to stage 2.
+  - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
+    are all known.
+- **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
+  column where the datasheet gives candidate values, but the rules above didn't settle
+  one.
+  - **Contents:** `candidates`, `stated_as` (where they were read) and `reason`.
+  - **Answering:** a value written in `value` is applied on the next build, recorded in
+    `filled_from_datasheets.csv` as "confirmed by hand (TODO/stage2/check_values.csv)",
+    and kept from build to build.
+  - **Formats:** `vcc` as `min-max`, and `page_size_b+oob_size_b` as `page+spare`.
+- **Third run (block count, ID bytes, timings):** 2,677 cells filled in all, and 1,821
+  rows left in stage 2.
+  - **New fills:** block count 376, ID bytes 103, tPROG 256, tBERS 248, tR 73, tRC 62.
+  - **Check:** still only one geometry mismatch, the B47T die (below).
+- **TODO layout.** At the user's request, `TODO/` has two stages, both described in
+  `TODO/README.md`, which the build writes:
+  - `stage1/`: the datasheet matching;
+  - `stage2/`: this list.
+- **Second run (Vcc added):** 442 more cells: Vcc for 221 parts. `vcc_min_v` went from
+  375 empty to 154.
+- **First run:** 1,143 cells filled.
+  - **By column:** pages per block 396, page size 204, spare size 204, total size with
+    spare 206, cell type 133.
+  - **Check:** after the run, exactly one part has blocks × pages × page size ≠ density:
+    `MT29F512G08EBLKEB47T3WC1-M`, a 3D TLC die whose datasheet states 2112 pages per block.
+
 ## Datasheets (`datasheets/`, `device_to_datasheet.csv`)
 
 - **Where they came from:** the PDFs in `datasheets/` were collected separately and added
@@ -1561,15 +1673,15 @@ vendor folders (the previous file is copied to `backups/` first).
   - **missing parts to find on the Internet**, per vendor;
   - unreadable PDFs, with the parts their file names suggest;
   - files that aren't datasheets, identical copies, and datasheets that match no part.
-- **Bulk review of `TODO/check_unsure.csv` (249 open rows; 52 yes, 176 no, 21 left
+- **Bulk review of `TODO/stage1/check_unsure.csv` (249 open rows; 52 yes, 176 no, 21 left
   open).** Done at the user's request ("only if possible"). The user then had the 176
   "no" parts **removed** for now (`DROPPED` in `build_database.py`, reason naming the
   datasheet ruled out). They may be added later; their `check_unsure.csv` rows were
   deleted with them. The 21 open rows (16 W35N01JW parts, 5 MT29F1G08ABAEA…`:E` parts)
-  were then **set aside**: moved to `TODO/check_unsure_later.csv` (not regenerated by the
+  were then **set aside**: moved to `TODO/stage1/check_unsure_later.csv` (not regenerated by the
   build) and their parts removed from the database for now (`DROPPED`, reason "set aside
   …"). To bring one back, delete its `DROPPED` line and put its row, answered, back into
-  `TODO/check_unsure.csv`. Each part was decoded against
+  `TODO/stage1/check_unsure.csv`. Each part was decoded against
   the **ordering / part-numbering chart of its own candidate datasheet**. "yes" means every
   code of the suffix is in that chart; "no" means at least one code isn't, or the
   datasheet names only other orderable numbers and has no chart. Where the extracted text
@@ -1619,11 +1731,11 @@ vendor folders (the previous file is copied to `backups/` first).
     - **no:**
       - packages "DI", "D0" and "E0", which no table has;
       - product version D in NAND512-A2C and NAND128-A, whose tables list only A–C.
-- **`TODO/`** (also regenerated on every build) turns the report into work lists; its
-  `README.md` explains the order. `TODO/check_unsure.csv` has a `confirm` column: a row
+- **`TODO/stage1/`** (also regenerated on every build) turns the report into work lists;
+  `TODO/README.md` explains the order. `TODO/stage1/check_unsure.csv` has a `confirm` column: a row
   marked `yes` is added to `device_to_datasheet.csv` on the next build, with `how_matched`
-  = "confirmed by hand (TODO/check_unsure.csv)". A row marked `no` puts the part back on
-  `TODO/3_find_later.csv`, noting which datasheet was ruled out. (This list and
+  = "confirmed by hand (TODO/stage1/check_unsure.csv)". A row marked `no` puts the part back on
+  `TODO/stage1/3_find_later.csv`, noting which datasheet was ruled out. (This list and
   `3_find_later_list.txt` were called `3_find_online…` until the user renamed them to
   "find later".) A datasheet confirmed by
   hand also wins
@@ -1663,4 +1775,4 @@ vendor folders (the previous file is copied to `backups/` first).
           Care, A = first version.
       - This is the same reasoning as for `NAND01GW3B2A` above. Here it rests on the
         datasheet alone, not on an outside source.
-      - **Record:** confirmed by hand in `TODO/check_unsure.csv`.
+      - **Record:** confirmed by hand in `TODO/stage1/check_unsure.csv`.
