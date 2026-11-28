@@ -1,0 +1,34 @@
+# Vendor folders (source listings, catalogs, vendor datasheets)
+/Cypress/
+/Dosilicon/
+/Eon/
+/ESMT/
+/Etron/
+/Fidelix/
+/GigaDevice/
+/ISSI/
+/Lexar/
+/Micron/
+/MXIC/
+/Numonyx/
+/Samsung/
+/SkyHigh/
+/Spansion/
+/ST/
+/Toshiba Kioxia/
+/Winbond/
+/XTX/
+/vendors/
+
+# Datasheets, and text extracted from them
+/datasheets/
+/text_cache/
+*.pdf
+*.PDF
+
+# Archives
+*.tar
+
+# Local backups and Python cache
+/backups/
+__pycache__/
