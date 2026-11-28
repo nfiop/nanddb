@@ -80,6 +80,14 @@ vendor folders (the previous file is copied to `backups/` first).
      `HY27UW08BGFM`, all from the support list.
    - **Winbond (12):** all W25N02MW, W25N04MW and W25N08MW parts.
    - **XTX (1):** `PN27G02ABGG`.
+   - **Bulk review of `TODO/check_unsure.csv` (176):** Winbond 106, Micron 31, Numonyx 23,
+     Toshiba 14 and Macronix 2. Their candidate datasheet doesn't cover them (see "Bulk
+     review" in the Datasheets section). They were removed for now at the user's request
+     and may be added back if a datasheet turns up; each is in `DROPPED` with its
+     candidate datasheet named in the reason.
+   - **Set aside (21):** Winbond 16 (all W35N01JW parts) and Micron 5
+     (MT29F1G08ABAEA…`:E`). Whether their candidate datasheet covers them can't be
+     decided; the rows are kept in `TODO/check_unsure_later.csv`.
 
    Each part is named in its vendor's section below.
 
@@ -107,15 +115,15 @@ vendor folders (the previous file is copied to `backups/` first).
 | GigaDevice | `GigaDevice/*.xlsx` | gigadevice.com product selector, exported as Excel (parallel NAND; SPI NAND WLCSP) | 26 |
 | ISSI | `ISSI/copied-from-website.txt` | issi.com NAND tables (SPI, automotive SPI, parallel, automotive parallel), copied as text | 52 |
 | Longsys | `Lexar/*.html` | **longsys.com** storage products page, saved as HTML. Longsys owns the FORESEE and Lexar brands; the listed parts are FORESEE SPI NAND. | 24 (9 from longsys.com, 5 removed; 15 from FORESEE datasheets) |
-| Macronix | `MXIC/*.html` | mxic.com.tw "SLC NAND Flash" and "Serial NAND Flash" product pages, saved as HTML (15 pages) | 43 |
-| Micron | `Micron/*-nand_full-catalog.csv` | micron.com part catalog, exported as CSV (SLC, MLC, TLC, QLC) | 104 (+54 from datasheets found through Google and DuckDuckGo searches: Mouser/DigiKey copies, alldatasheet.com listings and an octopart.com copy; +5 from the NAND Flash Support List; 50 removed) |
-| Numonyx | `Numonyx/NAND01G-B2B, NAND02G-B2C.pdf`, `Numonyx/parts_from_datasheet.txt`, `Numonyx/NAND02GW3B2DN6E.PDF` | **Both PDFs were found through a Google search.** The NAND01G-B2B/NAND02G-B2C datasheet is hosted by DigiKey; the part list in the text file was copied from its device summary. `NAND02GW3B2DN6E.PDF` is a Numonyx NAND product line card (2009) that came up in a Google search. | 51 (49 from Numonyx documents; +2 from a Numonyx datasheet on alldatasheet.com: `NAND08GW3C2A`, moved from ST, and `NAND16GW3C4A`) |
+| Macronix | `MXIC/*.html` | mxic.com.tw "SLC NAND Flash" and "Serial NAND Flash" product pages, saved as HTML (15 pages) | 41 (43; 2 removed in the check_unsure review) |
+| Micron | `Micron/*-nand_full-catalog.csv` | micron.com part catalog, exported as CSV (SLC, MLC, TLC, QLC) | 104 (+54 from datasheets found through Google and DuckDuckGo searches: Mouser/DigiKey copies, alldatasheet.com listings and an octopart.com copy; +5 from the NAND Flash Support List; 50 removed; 31 more removed in the check_unsure review, 5 set aside; now 127) |
+| Numonyx | `Numonyx/NAND01G-B2B, NAND02G-B2C.pdf`, `Numonyx/parts_from_datasheet.txt`, `Numonyx/NAND02GW3B2DN6E.PDF` | **Both PDFs were found through a Google search.** The NAND01G-B2B/NAND02G-B2C datasheet is hosted by DigiKey; the part list in the text file was copied from its device summary. `NAND02GW3B2DN6E.PDF` is a Numonyx NAND product line card (2009) that came up in a Google search. | 51 (49 from Numonyx documents; +2 from a Numonyx datasheet on alldatasheet.com: `NAND08GW3C2A`, moved from ST, and `NAND16GW3C4A`; 23 removed in the check_unsure review; now 28) |
 | SkyHigh | `SkyHigh/*.html` | skyhighmemory.com series pages, saved as HTML: ONFI SLC NAND ML-1, ML-2, ML-3, MS-1, MS-2, SL, and the SPI NAND overview | 25 |
 | STMicroelectronics | `ST/NAND128 256 512 01G.pdf`, `ST/from_NAND_datasheet.txt` | **A datasheet found through a Google search, which led to a DigiKey-provided copy of the datasheet.** The part list in the text file was copied from the datasheet's product list. | 16 (+1 from an uploaded datasheet, `NAND04GA3C2A`; +7 from the NAND Flash Support List; `NAND08GW3C2A` moved to Numonyx) |
 | Spansion | `Spansion/Spansion-from-Mouser` | **Mouser catalog page** (PDF). Spansion is defunct, so there is no vendor website to look into. Only the "SPANSION SLC NAND FLASH" table is used; the NOR tables are skipped. | 19 |
-| Winbond | `Winbond/*Online Purchasing Guide.csv` | winbond.com online purchasing guides, exported as CSV (QSPI, octal, parallel ONFI) | 422 |
+| Winbond | `Winbond/*Online Purchasing Guide.csv` | winbond.com online purchasing guides, exported as CSV (QSPI, octal, parallel ONFI) | 300 (422; 106 removed in the check_unsure review, 16 set aside) |
 | XTX | `XTX/SPI NAND.xlsx`, `XTX/parallel NAND.xlsx` | XTX product lists (SPI NAND, parallel NAND), as Excel files | 48 |
-| Toshiba, Kioxia | `Toshiba Kioxia/*.PDF` | **Found by searching Google for the TC58NV series, and on alldatasheet.com.** Every file is an alldatasheet.com copy. Some files are not datasheets but product listings (a catalog, a brochure, a product list). | 87 + 4 (+1 Toshiba from the NAND Flash Support List; +1 Toshiba from a datasheet found through a Google search; 38 Toshiba parts removed, see below) |
+| Toshiba, Kioxia | `Toshiba Kioxia/*.PDF` | **Found by searching Google for the TC58NV series, and on alldatasheet.com.** Every file is an alldatasheet.com copy. Some files are not datasheets but product listings (a catalog, a brochure, a product list). | 87 + 4 (+1 Toshiba from the NAND Flash Support List; +1 Toshiba from a datasheet found through a Google search; 38 Toshiba parts removed, see below; 14 more removed in the check_unsure review; now 79 in all) |
 | Samsung | `Samsung/*.pdf`, `Samsung/sources.txt` | **A Google search for "Samsung NAND pdf"**, which led to two Samsung datasheets and a third-party NAND support list, hosted on the sites listed in `sources.txt` | 145 (7 from datasheets in `Samsung/`, 28 from datasheets on alldatasheet.com and 80 from multi-device datasheets, both found through a Google search, 30 from the support list) |
 | Hynix | `Samsung/ourdev_600104JXGI2K.pdf`, `datasheets/HY27*.PDF` | **The third-party NAND Flash Support List** (see below), plus four Hynix datasheets found while searching for parts of that list | 22 (15 from the support list, 7 from datasheets; 5 removed) |
 | Fidelix | `Fidelix/FMND2GxxU3J_5F00_Rev00.pdf`, `Fidelix/models.txt`, `Fidelix/sources.txt` | **A Google search for "Kingston SLC NAND pdf"**, which led to a Fidelix datasheet hosted on e2e.ti.com (URL in `sources.txt`) | 10 (6 from `Fidelix/`, 4 from a Fidelix datasheet in `datasheets/`) |
@@ -231,7 +239,7 @@ vendor folders (the previous file is copied to `backups/` first).
     | DSND4GXXX3D, Rev.05 (Jun.30.2026) (`DSND4GXXX3D_rev05.pdf`, uploaded later) | `DSND4G08S3D-A2D/-IA/-ID`, `DSND4G08U3D-A2D/-IA/-ID` (temperature I / A2, package A = TSOP1 48, D = 63 FBGA 9x11). Its product list names only DSND4G08S3D (1.65–1.95 V) and DSND4G08U3D, so it adds no devices. The user's list (`TODO/last_datasheets_found.txt`) marked the three S3D parts "X" (no datasheet), but this datasheet covers them, so they were linked rather than removed. |
     | DSND8GXXX3M, Rev.07 (Sep 16, 2026) (`DSND8GXXX3M_rev07.pdf`, uploaded later) | `DSND8G08S3M-ID/-JD` (temperature I / J, package D = 63 FBGA 9x11). Its product list also names **DSND8G08U3M** (x8, 2.7–3.6 V, VFBGA, TSOP), which is not on dosilicon.com; it was added as a base part number, like the DSND8GXXX3N devices. |
 
-    - **Rejected** ("no" in `TODO/check_unsure.csv`; they stay on the find-online list):
+    - **Rejected** ("no" in `TODO/check_unsure.csv`; they stayed on the find-online list, now the find-later list):
       - `DS35Q2GA-A1B`: "A1" isn't a temperature code in the DS35X2GA numbering (C, E, I,
         J, A2).
       - `FMND1G08S3D-IE`: package "E" isn't in the FMND1GXXX3D numbering (A, B, C, D, F).
@@ -1515,7 +1523,7 @@ vendor folders (the previous file is copied to `backups/` first).
       - **Rule:** a Winbond part of 13 characters ending in "G" takes the datasheet and
         revision of its 12-character base part, if the base part has one and the part has
         no datasheet of its own. `how_matched` then says "datasheet of <base>: …".
-      - If the base part has no datasheet, the "G" part stays on the find-online list
+      - If the base part has no datasheet, the "G" part stays on the find-later list
         with it.
   - **Same vendor family only:** the file's vendor prefix must belong to the part's vendor
     family: Toshiba/Kioxia; Spansion/Cypress/Infineon/SkyHigh; ST/Numonyx/Micron;
@@ -1554,7 +1562,14 @@ vendor folders (the previous file is copied to `backups/` first).
   - unreadable PDFs, with the parts their file names suggest;
   - files that aren't datasheets, identical copies, and datasheets that match no part.
 - **Bulk review of `TODO/check_unsure.csv` (249 open rows; 52 yes, 176 no, 21 left
-  open).** Done at the user's request ("only if possible"). Each part was decoded against
+  open).** Done at the user's request ("only if possible"). The user then had the 176
+  "no" parts **removed** for now (`DROPPED` in `build_database.py`, reason naming the
+  datasheet ruled out). They may be added later; their `check_unsure.csv` rows were
+  deleted with them. The 21 open rows (16 W35N01JW parts, 5 MT29F1G08ABAEA…`:E` parts)
+  were then **set aside**: moved to `TODO/check_unsure_later.csv` (not regenerated by the
+  build) and their parts removed from the database for now (`DROPPED`, reason "set aside
+  …"). To bring one back, delete its `DROPPED` line and put its row, answered, back into
+  `TODO/check_unsure.csv`. Each part was decoded against
   the **ordering / part-numbering chart of its own candidate datasheet**. "yes" means every
   code of the suffix is in that chart; "no" means at least one code isn't, or the
   datasheet names only other orderable numbers and has no chart. Where the extracted text
@@ -1608,7 +1623,9 @@ vendor folders (the previous file is copied to `backups/` first).
   `README.md` explains the order. `TODO/check_unsure.csv` has a `confirm` column: a row
   marked `yes` is added to `device_to_datasheet.csv` on the next build, with `how_matched`
   = "confirmed by hand (TODO/check_unsure.csv)". A row marked `no` puts the part back on
-  `TODO/3_find_online.csv`, noting which datasheet was ruled out. A datasheet confirmed by
+  `TODO/3_find_later.csv`, noting which datasheet was ruled out. (This list and
+  `3_find_later_list.txt` were called `3_find_online…` until the user renamed them to
+  "find later".) A datasheet confirmed by
   hand also wins
   over an automatic match. That matters because the automatic ranking doesn't know document
   dates. For example, an older 2014 Spansion copy of the S34MS…G2 datasheet would otherwise
