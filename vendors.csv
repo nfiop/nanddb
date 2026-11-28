@@ -1,0 +1,22 @@
+vendor,database_vendor,folder,found,source,how_found,parts_in_database
+Alliance Memory,Alliance Memory,vendors/Alliance Memory,yes,official website,alliancememory.com,27
+Cypress,Cypress,Cypress,yes,third party,generic Google search for Cypress NAND flash devices; DigiKey-hosted datasheet PDFs,4
+Dosilicon,Dosilicon,Dosilicon,yes,official website,"dosilicon.com; 9 parts from datasheets (8 found through a Google search for ""Dosilicon DSND8G08S3N"", hosted on onewaytech.com; 1 from DSND8GXXX3M, uploaded later) (datasheets/)",82
+Eon,Eon,Eon,yes,third party,alldatasheet.com,3
+ESMT,ESMT,ESMT,yes,official website,"esmt.com.tw; 4 more devices from ESMT datasheets (datasheets/), some found by Google searches for other models",36
+Etron Technology,Etron Technology,Etron,yes,official website,etron.com,24
+Fidelix,Fidelix,Fidelix,yes,third party,"Google search for ""Kingston SLC NAND pdf"", which led to a Fidelix datasheet on e2e.ti.com (URL in Fidelix/sources.txt); a second, Fidelix-branded FMND1GXXX3D datasheet (datasheets/Fidelix FMND1G08S3D.pdf), 4 parts added from it",10
+GigaDevice,GigaDevice,GigaDevice,yes,official website,gigadevice.com,26
+Hynix,Hynix,Samsung,yes,third party,"NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf); four Hynix datasheets found while searching for parts of that list (HY27UU088G5M, HY27UU08AG5M, HY27UW08BGFM, HY27UH088G2M): datasheets/HY27UG088G5M.PDF, datasheets/HY27UH08AG5M.PDF, datasheets/HY27UK08BGFM.PDF, datasheets/HY27UH088G2M.pdf",22
+ISSI,ISSI,ISSI,yes,official website,issi.com,52
+Longsys,Longsys,Lexar,yes,official website,"longsys.com, including FORESEE and Lexar; 15 more FORESEE parts from the Product List tables of FORESEE datasheets (datasheets/)",24
+Macronix,Macronix,MXIC,yes,official website,mxic.com.tw,43
+Micron,Micron,Micron,yes,official website,"micron.com; 54 parts from Micron datasheets found through Google and DuckDuckGo searches (Mouser/DigiKey copies, alldatasheet.com listings and an octopart.com copy; datasheets/); also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",163
+Numonyx,Numonyx,Numonyx,yes,third party,"Google search; DigiKey-hosted datasheet PDF, and a product line card; a Numonyx datasheet on alldatasheet.com (datasheets/NAND08GW3C2A.PDF): NAND08GW3C2A moved here from ST, NAND16GW3C4A added",51
+Samsung,Samsung,Samsung,yes,third party,"Google search for ""Samsung NAND pdf""; two Samsung datasheets and a third-party NAND support list (URLs in Samsung/sources.txt); four more Samsung datasheets from alldatasheet.com found through a Google search (datasheets/), 28 parts added from them; twenty-one multi-device Samsung datasheets found through a Google search (datasheets/), 80 parts added from them, most of them other devices found in a datasheet looked up for another device",145
+SkyHigh,SkyHigh,SkyHigh,yes,official website,skyhighmemory.com,25
+Spansion,Spansion,Spansion,yes,third party,defunct; Mouser catalog (305.pdf),19
+ST,STMicroelectronics,ST,yes,third party,"Google search; DigiKey-hosted datasheet PDF; one part (NAND04GA3C2A) from an uploaded datasheet (datasheets/NAND04GA3C2A.PDF); also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",24
+Toshiba/Kioxia,Toshiba; Kioxia,Toshiba Kioxia,yes,third party,"Google search for the TC58NV series, and alldatasheet.com; one part from a datasheet found through a Google search (datasheets/TC58DVM92A3TA00.pdf); also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",93
+Winbond,Winbond,Winbond,yes,official website,winbond.com,422
+XTX,XTX,XTX,yes,,Excel files (official website),48
