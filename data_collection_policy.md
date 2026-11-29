@@ -40,7 +40,14 @@ vendor files together.
    ISSI). Rows are not expanded or merged across these two styles.
 3. **Only stated values are filled in.** If a source doesn't give a value, the column
    stays empty, to be filled later from the datasheet (begun: see **Filling empty columns
-   from datasheets**). Nothing is assumed from part
+   from datasheets**).
+   - **The datasheet wins** (user's rule). Where a vendor source (website, catalog,
+     support list) and the part's datasheet state different values, the datasheet's
+     value is used. The replaced value is kept in `filled_from_datasheets.csv`
+     (`replaced` column).
+   - **Exception, `package`:** it is never replaced, because sources and product lists
+     name the same package differently ("WSON 8x6mm" / "8-WSON (8x6mm)"). It is only
+     filled when empty. Nothing is assumed from part
    numbering rules or typical values.
 4. **Calculated values are only exact ones:**
    - `total_size_b`: the stated density converted to bytes (1 Gb = 2^30 bits =
@@ -1485,8 +1492,23 @@ vendor files together.
 
 Started at the user's request, once every part in the database had a datasheet. The build
 runs `lib/fill_from_datasheets.py` after the datasheet matching. It reads each part's
-datasheet (the one in `device_to_datasheet.csv`) and fills **empty cells only**. A value
-from the part's own source is never replaced.
+datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
+
+- **Datasheet over source.** Where the part's vendor source gave a different value, the
+  datasheet's value replaces it (principle 3; at first, source values were kept).
+- **Only the vendor's value can be replaced.** A value filled by one datasheet rule is
+  never changed by another in the same build.
+- **What "different" means:** numbers are compared as numbers, so "3.60" equals "3.6".
+- **ID bytes:** a two-byte ID from a support list counts as replaced when the datasheet
+  gives the full run ("AD F1" → "AD F1 80 1D").
+- **First run with the rule:** 35 values replaced, each listed with the replaced value
+  in `filled_from_datasheets.csv`:
+  - XTX Vcc 1.9 → 1.95 V (15 parts);
+  - 8 ID bytes extended (Hynix, ST);
+  - 7 SPI clocks (ISSI 104 → 133 MHz, MX35LF2GE4AD 133 → 104 MHz);
+  - `K9NBG08U5M-P` tRC 50 → 25 ns;
+  - W25N02LVCEJG / …G spare 64 → 128 bytes ("Page size: 2,176 Bytes (2048+128)"), and
+    their size with spare recalculated.
 
 - **One value or none.** A column is filled only when the datasheet states exactly one
   distinct value for it. A datasheet whose devices differ (e.g. two page sizes, or 1.8 V
@@ -1530,7 +1552,8 @@ from the part's own source is never replaced.
       GigaDevice U/R, ISSI ML/MW, Numonyx W/R, FORESEE S/U), all 163 filled ranges match
       the code. The codes are only used for this check, never to fill a value.
     - **XTX:** for 15 XTX 1.8 V parts, the xtxtech.com list gives 1.7–1.9 V, while their
-      datasheets state 1.7–1.95 V. The source value is kept, as for every column.
+      datasheets state 1.7–1.95 V. The source value was kept at first. Under the
+      datasheet-wins rule, it is now 1.95 V.
     - **ESMT datasheet error:** the F59D8G81XA (2Y) datasheet states "VCC: 1.7–1.95" in
       its features, but its AC test condition reads "VCC = 2.7V~3.6V", apparently copied
       from the 3.3 V datasheet. The features value is used.
@@ -1593,9 +1616,106 @@ from the part's own source is never replaced.
       figures, while the AC tables have a column per device.
     - **Tested:** 0 disagreements with known values (tR 16, tPROG 10, tBERS 16, tRC 48).
     - **Not read yet:** `t_wc_ns`.
-  - `spi_max_clock_mhz`: never filled automatically. Datasheets give several clocks (per
-    read mode), and some differ from the vendors' websites (e.g. 120 against 100 MHz).
-    Candidates go to stage 2.
+  - **ONFI parameter page.** Many datasheets print the ONFI parameter page as a table of
+    byte offsets and values. The offsets are fixed by the ONFI standard, so a row's
+    offset says what its value means. Values are little-endian.
+    - **What counts:** a row is read when it has the offsets, a description with the
+      expected words (e.g. "data bytes per page" for 80–83) and no device name, then
+      exactly the field's number of hex bytes. Rows given per voltage ("3.3V: 46h") and
+      rows described as "Reserved" are skipped.
+    - **Fields:**
+      - 4–5 revision → `onfi_version`, the highest ONFI revision bit set (e.g. 02h = 1.0,
+        0Eh = 2.1). A revision of 00h (SPI NAND pages) leaves it empty.
+      - 80–83 / 84–85 → `page_size_b` / `oob_size_b`.
+      - 92–95 → `pages_per_block`.
+      - 102 bits per cell → `cell_type` (1 = SLC, 2 = MLC, 3 = TLC, 4 = QLC).
+      - 100 → `luns_per_ce`; 113 interleaved address bits *n* → `planes_per_lun` = 2^n.
+      - 129–130 timing mode support → `onfi_timing_mode`, recorded as the **highest
+        supported mode** (1Fh = modes 0–4 → `4`).
+    - **Per-device fields:** LUNs, planes and timing mode can differ between the devices
+      of one datasheet. They are filled only from a datasheet for one density; otherwise
+      they go to stage 2.
+    - **tR maximum (137–138):** never filled. Some datasheets give a different maximum in
+      the feature list, e.g. ESMT "Page read: 30µs (MAX)" against 80 µs on the parameter
+      page, with or without internal ECC. It goes to stage 2.
+    - **Plausibility:** if any value a datasheet's parameter page gives is implausible
+      (page outside 512–32,768 bytes, spare outside 8–4,096, and so on), none of that
+      page is used. A GigaDevice table that extracts its bytes out of order showed this
+      is needed.
+    - **Tested:**
+      - Known values: 1,099 reproduced, none differing (page and spare sizes, pages per
+        block, cell types, LUNs).
+      - Geometry: for every single-density datasheet, blocks per LUN × LUNs × pages ×
+        page size fits the part's density exactly, as 1 CE (298 parts) or 2 CEs (4). The
+        exceptions are the N48R and B47T 3D TLC dies, whose geometry isn't a power of two.
+      - The 2-LUN results are known two-die packages (S34ML08G1/G2, W29N08GZ, W25N04/08,
+        MX60…8G).
+    - **First run:** 2,187 cells newly filled, including `onfi_version` 301,
+      `luns_per_ce` 483, `planes_per_lun` 265 and `onfi_timing_mode` 88. The new page
+      geometry also let 196 more block counts be checked and filled (572 in all).
+  - **Timings in datasheets covering several voltages or densities** (second pass). Two
+    rules on top of the single-value one:
+    - **Labelled values.** A value is used when every feature statement for that timing
+      in the datasheet carries a label, and exactly one value's label fits the part. Label
+      forms:
+      - a voltage in the qualifier: "PROGRAM PAGE: 220µs (TYP, 3.3V) – 300µs (TYP,
+        1.8V)", matched to the part's voltage class;
+      - part names after the value: "Random access: 30 µs (Max) (S34ML02G2, S34ML04G2)";
+      - a density before the value: "1Gb : Block erase time: 3 ms", "(1-Gb density) –
+        Block Erase time: 2.0 ms", matched to the part's density.
+    - **Unlabelled values backed by the timing table.** A single unlabelled feature value
+      is used for every device only if the datasheet's own timing table agrees. Every row
+      of that symbol (tPROG, tBERS, tR, tRC) must hold the same numbers: the value alone,
+      or, for typical values, the value and one larger maximum.
+      - **Why:** Samsung tables have a column per device ("tRC 50 30 ns", "tR 20 20 µs"
+        against a feature-list 25 µs). Those fail, which is what this rule is for.
+    - **Tested:** against values from other sources, labelled values had no
+      disagreement. Table-backed values had one: `K9NBG08U5M-P`, where the support list
+      gives tRC 50 ns but its datasheet (K9WAG08U1M) has one tRC column, 25 ns, for all
+      devices. The source value was kept at first; under the datasheet-wins rule, it is
+      now 25 ns.
+    - **Result:** 24 labelled and 378 table-backed timings added.
+  - `bus_width`: from the memory organization, tied to the part.
+    - **Product-list row:** the ORGANIZATION column right after the part's name
+      ("DSND4G08S3D X8 1.65 – 1.95 Volt", "DS35M1GA X1/X2/X4 …").
+    - **Otherwise, for parallel parts:** the widths the datasheet's organization states
+      ("(128M x 8)", "1G x 8 Bit", "Bus: x8, x16"). Used only when there is exactly one.
+    - **Convention:** parallel parts get `x8` / `x16`; quad-SPI parts get `x1/x2/x4`.
+      A width that doesn't fit the part's interface is not used.
+    - **Tested:** 191 known widths reproduced, none differing. A first pattern read
+      Macronix's "Bus: x8, x16" as x8 only. The list now counts both widths, so such a
+      datasheet gives no single answer.
+    - **Result:** 123 filled (90 parallel, 33 SPI). Now that widths are known, 7 more ID
+      bytes came from width-specific rows of ID tables.
+  - `package`: from the datasheet's product list (user's choice), read from the layout
+    text by column position, because these tables use merged cells.
+    - **The table:** a header with PART NUMBER and PACKAGE / PKG. For each row, the
+      package cell is the text chunk reaching into the package column, package names
+      only, kept as the datasheet writes it ("48TSOP1 / 52-ULGA").
+    - **Merged cell:** a table with one package cell for all its rows gives it to every
+      part it names (Hynix centres one cell across four parts).
+    - **Base parts:** a base number collects the cells of its suffixed rows,
+      `K9F1G08U0A` from "-Y,P TSOP1" and "-V,F WSOP1" → "TSOP1 / WSOP1". Hynix's
+      "HY27US0812(1/2)B" names both HY27US08121B and HY27US08122B.
+    - **Missing cell:** if one of a part's rows has no cell of its own, nothing is filled.
+    - **Result:** 30 of the 81 parts without a package (Hynix, Samsung, ST/Numonyx),
+      each checked against its table.
+  - `spi_max_clock_mhz`: the **highest clock the datasheet states** (user's choice).
+    - **Sources:** an fC table row ("Clock frequency fC – 83 MHz"), a feature line
+      ("83 MHz clock frequency"), or "SPI clock frequencies of up to 104 MHz".
+    - **Not clocks:** equivalent or effective dual/quad rates ("equivalent clock rates of
+      208MHz (104MHz x 2)") and MT/s data rates.
+    - **Several voltages:** for a datasheet covering several voltages, the highest clock
+      may be another device's, so it goes to stage 2.
+    - **Tested:** 202 known clocks reproduced. Two fixes were needed first:
+      - Winbond's 208/266/332 MHz "equivalent" rates were being taken as clocks;
+      - ESMT's "83 MHz clock frequency" (number first) and "fC – 83 MHz" (a dash in the
+        row) were missed, leaving only the per-command 74 MHz.
+    - **Source differences:** 4 parts where the website and the datasheet differ. ISSI
+      IS37/38SML…8B: issi.com 104 MHz, datasheet fC 133 MHz. MX35LF2GE4AD:
+      macronix.com 133 MHz, datasheet (MX35LF4GE4AD) 104 MHz. The datasheet wins (user's
+      rule), so these are now 133 MHz and 104 MHz.
+    - **Result:** 67 parts filled.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
 - **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
@@ -1610,6 +1730,11 @@ from the part's own source is never replaced.
   rows left in stage 2.
   - **New fills:** block count 376, ID bytes 103, tPROG 256, tBERS 248, tR 73, tRC 62.
   - **Check:** still only one geometry mismatch, the B47T die (below).
+- **Source paths.** After the user moved the vendor folders into `vendors/`,
+  `build_database.py` reads them from there. Two files had gained extensions
+  (`slc-parallel.html`, `Spansion-from-Mouser.pdf`). The Micron and Winbond readers skip
+  the `devices.csv` they now share a folder with. The rebuild reproduced the committed
+  vendor files byte for byte before anything new was filled.
 - **TODO layout.** At the user's request, `TODO/` has two stages, both described in
   `TODO/README.md`, which the build writes:
   - `stage1/`: the datasheet matching;
