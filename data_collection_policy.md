@@ -17,11 +17,20 @@ vendor files together.
      is kept apart, in `device_to_datasheet.csv`, keyed by vendor and device name.
    - **Who writes them:** both are written by `build_database.py`, which needs the local
      sources (vendor folders, `datasheets/`) that aren't in the repository.
-   - **The merged file:** `build.py` needs only the repository. It merges the vendor
-     files into `build/database.csv` and checks that every file has the same header,
-     every row sits in its own vendor's folder, and no part appears twice. The GitHub
-     workflow `.github/workflows/build-database.yml` runs it on every push and publishes
-     the result as a release asset.
+   - **The merged files:** `build.py` needs only the repository. It merges the vendor
+     files into `build/database.csv`, `build/database.json` and `build/database.cborbin`.
+     - **JSON:** an array of objects, one field per column.
+     - **CBOR:** the same array, encoded as CBOR (RFC 8949).
+     - **Types:** in both, number columns are numbers, empty cells are `null`, and the
+       other columns are strings (`onfi_version` stays a label such as "1.0").
+     - **Checks:** `build.py` stops if the files' headers differ, a row is outside its
+       own vendor's folder, a part appears twice, or a number column holds a non-number.
+     - **Generated, not edited:** all three are generated files, never committed
+       (`build/` is in `.gitignore`). The GitHub workflow
+       `.github/workflows/build-database.yml` builds them on every push and publishes
+       them as release assets.
+     - **Verified:** at the first run, the JSON matched the CSV cell for cell, and the
+       CBOR decoded back to exactly the JSON.
    - **Former single file:** the parts used to be one `database.csv`, until the user had
      it split by vendor. The split was checked: merging the vendor files gives back the
      same header, rows and order.

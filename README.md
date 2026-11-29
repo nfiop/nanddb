@@ -6,22 +6,29 @@ timings and more. Every part is backed by a datasheet.
 
 ## Get it
 
-Download `database.csv` from the latest release:
-<https://github.com/nfiop/nanddb/releases/latest/download/database.csv>
+Download it from the latest release, in the format you need:
 
-A GitHub workflow rebuilds it on every change to the data.
+- CSV: <https://github.com/nfiop/nanddb/releases/latest/download/database.csv>
+- JSON (an array of objects, one field per column):
+  <https://github.com/nfiop/nanddb/releases/latest/download/database.json>
+- CBOR (the same array as the JSON):
+  <https://github.com/nfiop/nanddb/releases/latest/download/database.cborbin>
+
+In JSON and CBOR, number columns are numbers and empty cells are `null`. A GitHub
+workflow rebuilds all three on every change to the data.
 
 ## Build it yourself
 
 Needs only Python 3:
 
 ```sh
-python3 build.py        # writes build/database.csv
+python3 build.py        # writes build/database.csv, .json and .cborbin
 ```
 
-`build.py` merges the per-vendor files `vendors/<vendor>/devices.csv` into one CSV,
-and stops if the files disagree on columns, a row is in the wrong vendor's folder, or a
-part is listed twice.
+`build.py` merges the per-vendor files `vendors/<vendor>/devices.csv`. It stops if the
+files disagree on columns, a row is in the wrong vendor's folder, a part is listed
+twice, or a number column holds something else. Everything in `build/` is generated.
+Don't edit it or commit it.
 
 ## How it was made
 
@@ -52,7 +59,7 @@ column. The main rules:
 | Path | What |
 |---|---|
 | `vendors/<vendor>/devices.csv` | The parts, one file per vendor |
-| `build.py` | Merges them into `build/database.csv` |
+| `build.py` | Merges them into `build/database.csv`, `.json` and `.cborbin` |
 | `data_collection_policy.md` | Sources, rules and decisions |
 | `device_to_datasheet.csv` | The datasheet of each part |
 | `vendors.csv` | Part counts and sources per vendor |
