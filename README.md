@@ -29,9 +29,10 @@ part is listed twice.
    named third-party source when the vendor has none.
 2. **Datasheets:** each part was matched to a datasheet. Parts with no datasheet to be
    found were removed, and each removal is listed with its reason.
-3. **Empty columns** were filled from each part's datasheet: only values the datasheet
-   states, only into empty cells, and only by rules that first reproduced the values
-   already known. Values that weren't certain are left for a person to check.
+3. **Columns** were filled from each part's datasheet: only values the datasheet
+   states, and only by rules that first reproduced the values already known. Where a
+   vendor's website and the datasheet disagree, the datasheet wins. Values that weren't
+   certain are left for a person to check.
 4. **One file per vendor:** the parts are kept in `vendors/<vendor>/devices.csv`,
    merged by `build.py`.
 
@@ -55,6 +56,15 @@ column. The main rules:
 | `data_collection_policy.md` | Sources, rules and decisions |
 | `device_to_datasheet.csv` | The datasheet of each part |
 | `vendors.csv` | Part counts and sources per vendor |
+
+## Use of Claude Code
+
+This repository is an exception in the nfiop project: it is built with the help of
+[Claude Code](https://claude.com/claude-code). Building a parts database is not a
+particularly interesting task, and done without automation it could take weeks to
+months. Claude Code does the repetitive work: reading listings and datasheets,
+matching parts to datasheets and filling columns. Every value still follows the
+policy above, and anything uncertain is left for a person to check.
 
 ## License
 
