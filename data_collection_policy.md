@@ -1716,6 +1716,54 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       macronix.com 133 MHz, datasheet (MX35LF4GE4AD) 104 MHz. The datasheet wins (user's
       rule), so these are now 133 MHz and 104 MHz.
     - **Result:** 67 parts filled.
+  - **Vcc from the datasheet's numbering chart.** For a datasheet covering several
+    voltages, the part's own voltage code is decoded with that datasheet's chart.
+    - **Where the code sits:** Micron, after level and classification (MT29F4G08AB**A**…);
+      ST/Numonyx, after the density (NAND02G**W**3…); GigaDevice, GD9F**U**… and
+      GD5F1GM7**U**E.
+    - **Which charts count:** only charts that state the range with the code: "A = 3.3V
+      (2.7–3.6V)", "W = VDD = 2.7 to 3.6 V", "U 2.7v ~ 3.6v" (columns VCCQ, VCC),
+      "U:3.3V(2.7~3.6V)". The lookup is confined to the numbering / ordering-scheme
+      section.
+    - **Nominal-only charts:** Etron, ISSI and Dosilicon charts give only a nominal
+      voltage ("3 = 3.3V", "L = 3.3V"), which isn't a range (principle 6). Those parts
+      stay in stage 2.
+    - **VccQ:** a Micron code whose chart line gives VCC and VCCQ ("C = VCC: 3.3V
+      (2.7–3.6V); VCCQ: 1.8V (1.7–1.95V)") would also fill `vccq_*`. No part in the
+      database has such a code yet.
+    - **Tested:** 33 known ranges reproduced, none differing. 97 parts filled.
+  - **tRC and tWC from the AC table** (parallel parts). The minimum is filled when every
+    row of the symbol in the datasheet gives the same single number ("Write Cycle Time
+    tWC 25 - ns").
+    - **Rejected rows:** a row with several numbers, i.e. a column per device or per
+      ONFI timing mode.
+    - **Tested:** 164 known values reproduced. The only differences were source errors,
+      now replaced (the datasheet wins):
+      - F59D2G81XA tRC 45 → 30 ns ("tRC/tWC: 30ns minimum");
+      - IS34/35MW01G084/164 tRC 25 → 45 ns ("Read Cycle Time tRC 45 ns");
+      - K9NBG08U5M-P tWC 45 → 25 ns.
+    - **Result:** 204 tWC and 133 more tRC filled.
+  - **More page geometry.** New wordings for pages per block:
+    - "1,024 Blocks X 64 Pages" and "Page address (64 Pages)" (Winbond SPI);
+    - "(2K + 64) bytes x 64 pages x 1024 blocks" (Dosilicon / Fidelix; this form also
+      gives page and spare);
+    - "1block = 64pages";
+    - "composed by 64 pages", "each block contains 64 pages".
+
+    Etron's product rows give page, spare and pages per block for each part named ("EM73C044VCH-H 1Gbits 3.3V 8bit
+    2048+128 Bytes 64 Pages 1024 Blocks").
+    - **Tested:** 645 known pages-per-block and 475 page/spare values reproduced. The
+      one difference was a source error: TH58NVG4S0FTA20 spare 256 → 232 bytes ("(4096
+      + 232) bytes × 64 pages × 8192 blocks").
+    - **Result:** 230 pages per block, 71 page sizes, 74 spare sizes; the new geometry
+      let 159 more block counts be checked and filled.
+  - **CE count and LUNs from the numbering chart.**
+    - **Micron:** a "Classification" table gives die, CE# and R/B# per code ("D 2 1 1
+      1", "F 4 2 2 Common"). The code follows the width, after the level letter in
+      charts that have a Level field; older charts (M29B) have none.
+    - **GigaDevice:** "NAND Type: E: SLC, 2Die, 1CE#".
+    - **Result:** `ce_count` = CE#, `luns_per_ce` = dies ÷ CE#. 126 known values
+      reproduced, none differing; 89 CE counts and 47 LUN counts filled.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
 - **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
