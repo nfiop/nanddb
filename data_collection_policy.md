@@ -1773,6 +1773,76 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **GigaDevice:** "NAND Type: E: SLC, 2Die, 1CE#".
     - **Result:** `ce_count` = CE#, `luns_per_ce` = dies ÷ CE#. 126 known values
       reproduced, none differing; 89 CE counts and 47 LUN counts filled.
+  - **Overnight pass (user away; uncertain cases left in stage 2).**
+    - **Parameter pages with columns:** a row followed by more value bytes ("00h 04h 00h
+      00h 00h 08h 00h 00h") may hold a column per device, so it is read only when every
+      further column repeats the value ("01h 01h 01h": the same for all devices). A
+      following comma-separated run ("01h 28h, 00h (Block=2048)") is the next row's
+      field and doesn't count. No earlier parameter-page fill was lost by this.
+    - **Parameter pages in datasheets covering several densities:** a page may describe
+      one density only (S34ML01G1 has 1 plane, 02G1 has 2). LUNs, planes and timing mode
+      are taken for a part only if the page's own geometry (blocks per LUN × LUNs ×
+      pages per block × page size), times the part's CE count (1 if not known), is
+      exactly the part's density. A page of the 2 Gb device thus never "fits" a 4 Gb
+      part twice over. 45 planes, 22 timing modes and 15 LUN counts were added.
+    - **Pages per block, ranked:** block-size statements come first. Address-map counts
+      ("Page Address (64 Pages)") are read only when nothing else is stated, because
+      W25N01GV also shows an unrelated map ("64KB Block … Page Address (256 Pages)").
+    - **Page size:** "(2k + 64) Byte" with a lowercase k (FORESEE).
+    - **Cell type:**
+      - Dosilicon / Fidelix charts define the classification digit after the voltage
+        letter ("1 : SLC S/B 2 : MLC S/B 3 : SLC L/B 4 : MLC L/B"; DSND8G08U**3**N →
+        SLC).
+      - ISSI titles read "1Gb SLC-4b ECC".
+      - Tested: 333 known cell types reproduced, none differing; 68 filled.
+      - Not done: the 100 old Samsung parts. Their datasheets state no cell type in a
+        form read here, so they stay empty.
+    - **Bus width:**
+      - the part's name with "(×8)" / "(×16)" (SkyHigh parameter-page rows);
+      - a voltage then the width ("HY27UG084G2M 3.3V x8").
+
+      177 known widths reproduced, none differing; 13 filled (SkyHigh S34ML…04 is x16, as
+      its rows state).
+    - **Result:** 320 cells added, none changed or emptied. Stage 2 is down to 1,086
+      rows. Still waiting for a decision: the tR maximum from parameter pages (259), and
+      the timings of mixed-voltage or mixed-density datasheets (329).
+  - **Second overnight pass.**
+    - **Vcc via the nominal voltage.** Two statements of the same datasheet are
+      chained: its chart gives the nominal of the part's code (Etron "Supply Voltage 8 =
+      1.8V 3 = 3.3V", Alliance "1 = 1.8V , 3 = 3.3V", ISSI "VDD W = 1.8V L = 3.3V",
+      Dosilicon "U : 3.3V"), and the datasheet gives the range of that nominal ("VCC:
+      3.3V (3.0V to 3.6V)", "3.3V Device : Vcc = 2.7V ~ 3.6V"). The chain is used only
+      when the chart gives one nominal for the code and the datasheet one range for it.
+      32 known ranges reproduced, none differing; 43 Etron and Alliance parts filled.
+      ISSI and Dosilicon don't state a range together with the nominal, so they stay in
+      stage 2.
+    - **Page size labelled by density:** "1Gb/2Gb: page size: (2048+64) byte", "4Gb:
+      page size: (4096+128) byte" (Macronix). The label must include the part's density.
+    - **A comparison bug fixed.** Spare sizes are added only where the page size agrees
+      with the source's. Some vendor readers give the page size as a number (2048),
+      while the datasheet value was compared as text ("2048"), so the two never matched.
+      With the fix, 42 Macronix spare sizes were filled.
+    - **Error found in the pushed data, and removed.** Some parameter pages give a field
+      per device, with a device label before each value:
+      - "84–85 Number of spare bytes per page S34ML02G2: 80h, 00h";
+      - "01G3-64 spare: 40h, 00h";
+      - "S35ML01G3 (128B spare): 80h, 00h";
+      - "100 # of logical units W29N08GVxIAD 01h".
+
+      Such a row was read as if it held one value for all devices. That gave spare sizes
+      to the S34ML…G2/G3, S34SL…G2 and S35ML…G3 parts from another device's label (e.g.
+      S34ML01G2 got 128, though its label row is for the S34ML02G2), and LUN counts to
+      the W29N08GV…AA parts from the …AD variant's row. Rows whose description carries
+      such a label are now skipped. The 12 spare sizes (and their sizes with spare) and
+      the 4 LUN counts they gave were emptied: these are cells this stage had filled, not
+      source values.
+      - **The SkyHigh parts:** their candidate page sizes (2048+64 / 2048+128) are in
+        stage 2.
+      - **Not done:** reading the labelled rows per part was tried and abandoned. In the
+        flattened text the rows don't separate reliably, which gave nonsense such as
+        "LUNs 34".
+    - **Result of both passes:** 469 cells added since the last commit; 28 wrong cells
+      emptied, none changed. Stage 2: 1,045 rows.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
 - **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
