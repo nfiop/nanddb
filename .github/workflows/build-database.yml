@@ -1,0 +1,52 @@
+# Builds the merged database (build/database.csv) from vendors/*/devices.csv and
+# publishes it as the asset of the "database-latest" release, replaced on every run.
+name: Build database
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "vendors/*/devices.csv"
+      - "build.py"
+      - ".github/workflows/build-database.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write    # to create the release and upload its asset
+
+concurrency:
+  group: build-database
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Merge the vendor files
+        run: python3 build.py
+
+      - name: Keep a copy with the workflow run
+        uses: actions/upload-artifact@v4
+        with:
+          name: database
+          path: build/database.csv
+
+      - name: Publish as the "database-latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          parts=$(( $(wc -l < build/database.csv) - 1 ))
+          notes="NAND flash parts database: ${parts} parts, built from commit ${GITHUB_SHA::7} on $(date -u +%Y-%m-%d).
+          Columns and sources: see README.md and data_collection_policy.md."
+          gh release delete database-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create database-latest build/database.csv \
+            --target "$GITHUB_SHA" \
+            --title "NAND database (latest)" \
+            --notes "$notes" \
+            --latest

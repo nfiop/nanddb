@@ -1,14 +1,30 @@
 # Data collection policy
 
-How the parts in `database.csv` were collected and how each source was turned into rows.
-`build_database.py` does the conversion; rerunning it rebuilds `database.csv` from the
-vendor folders (the previous file is copied to `backups/` first).
+How the parts in the database were collected and how each source was turned into rows.
+`build_database.py` does the conversion. Rerunning it rebuilds the per-vendor part lists,
+`vendors/<vendor>/devices.csv`, from the vendor folders and datasheets (the previous files
+are copied to `backups/` first). `build.py` merges them into one `build/database.csv`.
+Where this document says `database.csv`, it means that merged file, i.e. all the
+vendor files together.
 
 ## Principles
 
-0. **Files.** `database.csv` holds the parts. Which datasheet a part came from
-   (`datasheet_file`, `datasheet_rev`) is kept apart, in `device_to_datasheet.csv`,
-   keyed by vendor and device name. Both are written by `build_database.py`.
+0. **Files.**
+   - **The parts:** one file per vendor, `vendors/<vendor>/devices.csv`. The folder is
+     named exactly as the `vendor` column (`Etron Technology`, `Longsys` …); it sits next
+     to that vendor's source folder when their names differ.
+   - **Datasheets:** which datasheet a part came from (`datasheet_file`, `datasheet_rev`)
+     is kept apart, in `device_to_datasheet.csv`, keyed by vendor and device name.
+   - **Who writes them:** both are written by `build_database.py`, which needs the local
+     sources (vendor folders, `datasheets/`) that aren't in the repository.
+   - **The merged file:** `build.py` needs only the repository. It merges the vendor
+     files into `build/database.csv` and checks that every file has the same header,
+     every row sits in its own vendor's folder, and no part appears twice. The GitHub
+     workflow `.github/workflows/build-database.yml` runs it on every push and publishes
+     the result as a release asset.
+   - **Former single file:** the parts used to be one `database.csv`, until the user had
+     it split by vendor. The split was checked: merging the vendor files gives back the
+     same header, rows and order.
 1. **Vendor sources first.** Part lists come from each vendor's own website: product
    pages, selector tools, or exported catalogs. A third-party source is used only when the
    vendor no longer exists or has no listing, and it is named below. For ST, Numonyx
@@ -1537,6 +1553,36 @@ from the part's own source is never replaced.
     - **Excluded:** comma-separated runs. They are parameter-page fields: Micron's "2Ch,
       00h" is a capacitance value, not an ID.
     - **Tested:** 22 of 22 known values reproduced.
+    - **Extended (second pass):**
+      - **Every name form:** an ID row may use the base name ("W29N04GV EFh DCh 90h 95h
+        54h") while the ordering table names the full part (`W29N04GVBIAA`). Every
+        prefix of the part's number is tried, at least 8 characters, never a sibling's.
+        ISSI's "IS34/35ML01G084(X8)" counts as a name of both IS34ML01G084 and
+        IS35ML01G084, and a trailing "(X8)" is ignored.
+      - **Nested runs:** when the datasheet's runs only extend one another (an ESMT table
+        with "C8h 71h 80h 55h 42h", another adding "7Fh"), the shared run is taken.
+      - **Tables keyed by density, width and voltage** ("2 Gb ×8 … 01h DAh 90h 95h 44h",
+        Dosilicon "X8 1.8V E5h A3h …"): read from the layout text, in the 30 lines after
+        a Read ID / ID Definition heading.
+        - **Matching:** a row is used when its density (on the row, or the table's only
+          density), width and voltage fit the part, and every attribute the table
+          distinguishes is stated.
+        - **Strict cases:** a row stating a width or voltage never matches a part whose
+          width or voltage differs or is unknown. A 2.5–3.6 V ("L") part matches neither
+          a 1.8 V nor a 3 V row.
+        - **Single row:** a table with one row (ESMT "(Maker Code) (Device Code) C8h DAh
+          …", Winbond SPI "Mfr. ID … EFh AAh 22h") is used only in a datasheet for one
+          density and one voltage.
+        - **Excluded:** x16 rows written as 16-bit words ("00E5h") are not read, so those
+          x16 parts stay in stage 2.
+      - **Tested:** 28 of 28 checkable known values reproduced.
+      - **Reviewed:** every new fill was read against its row.
+        - Two errors were caught this way and fixed before the build: x16 parts given an x8
+          row, and an "L" part given the 3 V row.
+        - The same ID on parts of different densities is expected for multi-die packages
+          (Read ID returns the first die's ID), as Micron's tables list per device.
+      - **Result:** `id_bytes` filled for 328 parts (was 103). 627 are still empty, and
+        the stage-2 ID rows went from 292 to 67.
   - **Timings:** only labelled feature lines that say which value they are, matching the
     database's conventions.
     - **Forms:** `t_r_us` "READ PAGE / Random Read / Page read: 25µs (MAX)"; `t_prog_us`

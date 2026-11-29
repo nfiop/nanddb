@@ -1,0 +1,61 @@
+# NAND Flash Database
+
+A table of NAND flash parts (parallel and SPI) from 22 vendors, one row per part number:
+interface, bus width, voltages, geometry (page, spare, block sizes), ID bytes,
+timings and more. Every part is backed by a datasheet.
+
+## Get it
+
+Download `database.csv` from the latest release:
+<https://github.com/nfiop/nanddb/releases/latest/download/database.csv>
+
+A GitHub workflow rebuilds it on every change to the data.
+
+## Build it yourself
+
+Needs only Python 3:
+
+```sh
+python3 build.py        # writes build/database.csv
+```
+
+`build.py` merges the per-vendor files `vendors/<vendor>/devices.csv` into one CSV,
+and stops if the files disagree on columns, a row is in the wrong vendor's folder, or a
+part is listed twice.
+
+## How it was made
+
+1. **Parts** come from each vendor's own website (product pages, catalogs), or from a
+   named third-party source when the vendor has none.
+2. **Datasheets:** each part was matched to a datasheet. Parts with no datasheet to be
+   found were removed, and each removal is listed with its reason.
+3. **Empty columns** were filled from each part's datasheet: only values the datasheet
+   states, only into empty cells, and only by rules that first reproduced the values
+   already known. Values that weren't certain are left for a person to check.
+4. **One file per vendor:** the parts are kept in `vendors/<vendor>/devices.csv`,
+   merged by `build.py`.
+
+## Governed by a policy
+
+[`data_collection_policy.md`](data_collection_policy.md) is the rulebook. It records
+every source, every search, every removed part and why, and every rule used to fill a
+column. The main rules:
+
+- **Stated values only:** nothing is guessed from part-numbering rules or typical
+  values.
+- **Vendor sources first.**
+- **Every part is traceable:** `device_to_datasheet.csv` names each part's datasheet.
+
+## Files
+
+| Path | What |
+|---|---|
+| `vendors/<vendor>/devices.csv` | The parts, one file per vendor |
+| `build.py` | Merges them into `build/database.csv` |
+| `data_collection_policy.md` | Sources, rules and decisions |
+| `device_to_datasheet.csv` | The datasheet of each part |
+| `vendors.csv` | Part counts and sources per vendor |
+
+## License
+
+See [LICENSE.md](LICENSE.md).

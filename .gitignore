@@ -1,24 +1,16 @@
 # Vendor folders (source listings, catalogs, vendor datasheets)
-/Cypress/
-/Dosilicon/
-/Eon/
-/ESMT/
-/Etron/
-/Fidelix/
-/GigaDevice/
-/ISSI/
-/Lexar/
-/Micron/
-/MXIC/
-/Numonyx/
-/Samsung/
-/SkyHigh/
-/Spansion/
-/ST/
-/Toshiba Kioxia/
-/Winbond/
-/XTX/
-/vendors/
+*.js
+*.css
+*.html
+*.gif
+*.jpg
+*.png
+*.svg
+*.webp
+*.xlsx
+/vendors/**/*.csv
+!/vendors/*/devices.csv
+/vendors/**/*.txt
 
 # Datasheets, and text extracted from them
 /datasheets/
@@ -32,3 +24,13 @@
 # Local backups and Python cache
 /backups/
 __pycache__/
+
+# Output of build.py
+/build/
+
+# Internal scripts and documents
+/build_database.py
+/lib/
+/TODO/
+/datasheet_report.md
+/filled_from_datasheets.csv
