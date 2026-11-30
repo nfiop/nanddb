@@ -2099,7 +2099,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     family: Toshiba/Kioxia; Spansion/Cypress/Infineon/SkyHigh; ST/Numonyx/Micron;
     Longsys/Lexar; Dosilicon/Fidelix (Dosilicon took over Fidelix's NAND line); otherwise
     the vendor itself.
-  - **Weaker evidence stays out of the CSV.** It is listed in `datasheet_report.md` as
+  - **Weaker evidence stays out of the CSV.** It is listed in `docs/datasheet_report.md` as
     *unsure*:
     - a family pattern such as `W29N01HVxxNA`;
     - only a shorter base number of the part;
@@ -2125,7 +2125,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     Fidelix) are kept as they were, with `how_matched` = "source datasheet (vendor folder)".
 - **`datasheet_rev`** is empty for files from `datasheets/`. Their revision isn't read from
   the document, and the file names aren't a reliable source for it.
-- **`datasheet_report.md`** is regenerated on every build. It lists:
+- **`docs/datasheet_report.md`** is regenerated on every build. It lists:
   - the unsure candidates, grouped by datasheet;
   - parts named in more than one datasheet;
   - **missing parts to find on the Internet**, per vendor;

@@ -48,7 +48,7 @@ jobs:
           parts=$(( $(wc -l < build/database.csv) - 1 ))
           notes="NAND flash parts database: ${parts} parts, built from commit ${GITHUB_SHA::7} on $(date -u +%Y-%m-%d).
           The same data as CSV, JSON (an array of objects, one field per column) and CBOR (database.cborbin).
-          Columns and sources: see README.md and data_collection_policy.md."
+          Columns and sources: see README.md and docs/data_collection_policy.md."
           gh release delete database-latest --yes --cleanup-tag 2>/dev/null || true
           gh release create database-latest \
             build/database.csv build/database.json build/database.cborbin \

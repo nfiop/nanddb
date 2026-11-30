@@ -74,7 +74,7 @@ library and prints a few columns of each part. It has its own MIT License; build
 
 ## Governed by a policy
 
-[`data_collection_policy.md`](data_collection_policy.md) is the rulebook. It records
+[`docs/data_collection_policy.md`](docs/data_collection_policy.md) is the rulebook. It records
 every source, every search, every removed part and why, and every rule used to fill a
 column. The main rules:
 
@@ -93,7 +93,7 @@ column. The main rules:
 |---|---|
 | `vendors/<vendor>/devices.csv` | The parts, one file per vendor |
 | `build.py` | Merges them into `build/database.csv`, `.json` and `.cborbin` |
-| `data_collection_policy.md` | Sources, rules and decisions |
+| `docs/data_collection_policy.md` | Sources, rules and decisions |
 | `device_to_datasheet.csv` | The datasheet of each part |
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
