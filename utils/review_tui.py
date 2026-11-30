@@ -167,9 +167,40 @@ class App:
         write_csv(MANUAL, self.mfields, self.manual)
 
     # ------------------------------------------------ drawing
+    KEYS = [("→/n", "next"), ("←/p", "back"), ("1-9", "take candidate"), ("e", "edit"),
+            ("d", "clear"), ("f", "set any field"), ("o", "open PDF"), ("v", "text around"),
+            ("u", "unanswered only"), ("/", "find"), ("g", "go to row"), ("?", "help"), ("q", "quit")]
+    PAGER_KEYS = [("↑/↓", "scroll"), ("PgUp/PgDn", "page"), ("q/Esc", "close")]
+
+    def keybar(self, y, keys, pinned=(("?", "help"), ("q", "quit"))):
+        """A line of key hints: each key highlighted, then what it does. The pinned keys
+        (help, quit) always show at the right end; the others fill the line from the left
+        as far as they fit."""
+        w = self.scr.getmaxyx()[1]
+        self.put(y, 0, " " * (w - 1), curses.A_REVERSE)
+        size = lambda k: len(k[0]) + len(k[1]) + 3
+        right = w - 1 - sum(size(k) for k in pinned)
+
+        def draw(x, key, what):
+            self.put(y, x, key, curses.A_REVERSE | curses.A_BOLD)
+            self.put(y, x + len(key) + 1, what, curses.A_REVERSE)
+
+        x = 1
+        for key, what in keys:
+            if (key, what) in pinned:
+                continue
+            if x + size((key, what)) > right:
+                break
+            draw(x, key, what)
+            x += size((key, what))
+        x = max(x, right)
+        for key, what in pinned:
+            draw(x, key, what)
+            x += size((key, what))
+
     def put(self, y, x, text, attr=0):
         h, w = self.scr.getmaxyx()
-        if 0 <= y < h - 1 and x < w:
+        if 0 <= y < h and x < w:
             self.scr.addnstr(y, x, text, max(0, w - x - 1), attr)
 
     def wrap(self, y, label, text, attr=0, maxlines=4):
@@ -226,10 +257,11 @@ class App:
             v = manual.get(c, part.get(c, ""))
             mark = "*" if c in manual else (" " if v else "·")
             yy, xx = y + k // ncol, 1 + (k % ncol) * cw
-            if yy >= h - 2:
+            if yy >= h - 3:
                 break
             self.put(yy, xx, f"{mark}{c[:17]:17} {v[:cw - 20]}", 0 if v else curses.A_DIM)
-        self.put(h - 1, 0, (" " + self.msg)[:w - 1].ljust(w - 1), curses.A_REVERSE)
+        self.keybar(h - 2, self.KEYS)
+        self.put(h - 1, 0, (" " + self.msg)[:w - 1].ljust(w - 1))
         s.refresh()
 
     # ------------------------------------------------ input
@@ -284,9 +316,10 @@ class App:
             for para in text.split("\n"):
                 lines += textwrap.wrap(para, w - 4) or [""]
             s.erase()
-            self.put(0, 0, f" {title}  (↑/↓ PgUp/PgDn scroll, q close)".ljust(w - 1), curses.A_REVERSE)
-            for k, ln in enumerate(lines[top:top + h - 2]):
+            self.put(0, 0, f" {title}".ljust(w - 1), curses.A_REVERSE)
+            for k, ln in enumerate(lines[top:top + h - 3]):
                 self.put(k + 1, 2, ln)
+            self.keybar(h - 2, self.PAGER_KEYS, pinned=())
             s.refresh()
             c = s.get_wch()
             if c in ("q", "\x1b"):
