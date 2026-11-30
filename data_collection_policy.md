@@ -1909,6 +1909,17 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Winbond parallel bus width corrected from the ordering chart.** Winbond's purchasing
+  guide gives `16bit` in its I/O column for almost every W29N part. But each datasheet's
+  ordering chart gives the letter after the version as voltage and bus width (V and Z:
+  x8, W: x16).
+  - **Rule:** the part's own letter is decoded with its datasheet's chart.
+  - **Check:** for all 120 W29N parts with a 4th ID byte, the chart's width matches that
+    byte's bus-width bit (bit 6: 95h = x8, D5h = x16).
+  - **Change:** 108 parts go from x16 to x8, since the datasheet wins (principle 3).
+    The 8 x16 parts (W29N…W) and the 8 already x8 stay as they were.
+  - **How it was found:** the nandsim utility below would have given these parts
+    `bus_width=16`.
 - **One-device tables need a one-device datasheet, judged by every part it names.**
   Three rules use a table that belongs to one device, trusting it only in a datasheet
   for a single density: ID tables with a single row or with address/value pairs, and

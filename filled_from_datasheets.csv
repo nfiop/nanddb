@@ -6268,6 +6268,7 @@ Winbond,W25N512GWEITG,id_bytes,EF BA 20,,datasheets/Winbond__W25N512GW_Rev_F_060
 Winbond,W25N512GWEITG,t_prog_us,250,,datasheets/Winbond__W25N512GW_Rev_F_060121__0bab7a.pdf,,66,timing table: page program time (typical)
 Winbond,W25N512GWEITG,t_bers_ms,2,,datasheets/Winbond__W25N512GW_Rev_F_060121__0bab7a.pdf,,66,timing table: block erase time (typical)
 Winbond,W29N01HVBINA,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBINA,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBINA,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBINA,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBINA,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6279,6 +6280,7 @@ Winbond,W29N01HVBINA,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.
 Winbond,W29N01HVBINA,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBINA,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVBINAG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBINAG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6290,6 +6292,7 @@ Winbond,W29N01HVBINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b
 Winbond,W29N01HVBINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVBINF,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBINF,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBINF,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBINF,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBINF,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6301,6 +6304,7 @@ Winbond,W29N01HVBINF,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.
 Winbond,W29N01HVBINF,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBINF,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVBINFG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBINFG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6312,6 +6316,7 @@ Winbond,W29N01HVBINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691
 Winbond,W29N01HVBINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVBJNF,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBJNF,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBJNF,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBJNF,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBJNF,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6323,6 +6328,7 @@ Winbond,W29N01HVBJNF,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.
 Winbond,W29N01HVBJNF,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBJNF,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVBJNFG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVBJNFG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVBJNFG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVBJNFG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVBJNFG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6334,6 +6340,7 @@ Winbond,W29N01HVBJNFG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691
 Winbond,W29N01HVBJNFG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVBJNFG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVDINA,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVDINA,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVDINA,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVDINA,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVDINA,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6345,6 +6352,7 @@ Winbond,W29N01HVDINA,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.
 Winbond,W29N01HVDINA,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVDINA,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVDINAG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVDINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVDINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVDINAG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVDINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6356,6 +6364,7 @@ Winbond,W29N01HVDINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b
 Winbond,W29N01HVDINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVDINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVDINF,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVDINF,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVDINF,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVDINF,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVDINF,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6367,6 +6376,7 @@ Winbond,W29N01HVDINF,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.
 Winbond,W29N01HVDINF,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVDINF,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVDINFG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVDINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVDINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVDINFG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVDINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6378,6 +6388,7 @@ Winbond,W29N01HVDINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691
 Winbond,W29N01HVDINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVDINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSINA,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSINA,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSINA,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSINA,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSINA,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6389,6 +6400,7 @@ Winbond,W29N01HVSINA,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.
 Winbond,W29N01HVSINA,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVSINA,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSINAG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSINAG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6400,6 +6412,7 @@ Winbond,W29N01HVSINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b
 Winbond,W29N01HVSINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVSINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNA_RevD__7ec73b.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSINF,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSINF,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSINF,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSINF,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSINF,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6411,6 +6424,7 @@ Winbond,W29N01HVSINF,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.
 Winbond,W29N01HVSINF,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVSINF,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSINFG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSINFG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6422,6 +6436,7 @@ Winbond,W29N01HVSINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691
 Winbond,W29N01HVSINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVSINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSJNF,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSJNF,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSJNF,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSJNF,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSJNF,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6433,6 +6448,7 @@ Winbond,W29N01HVSJNF,t_bers_ms,2,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.
 Winbond,W29N01HVSJNF,t_rc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,35,AC table: read cycle time (min)
 Winbond,W29N01HVSJNF,t_wc_ns,25,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,34,AC table: write cycle time (min)
 Winbond,W29N01HVSJNFG,pages_per_block,64,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,13,features / organization: block size in pages
+Winbond,W29N01HVSJNFG,bus_width,x8,x16,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HVSJNFG,onfi_version,1.0,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HVSJNFG,cell_type,SLC,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HVSJNFG,luns_per_ce,1,,datasheets/Winbond__W29N01HVxxNF_RevE__92a691.pdf,,19,"ONFI parameter page, byte 100 (LUNs)"
@@ -6488,6 +6504,7 @@ Winbond,W29N01HWDINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HWDINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HWDINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZBINA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZBINA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBINA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBINA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBINA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6499,6 +6516,7 @@ Winbond,W29N01HZBINA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZBINA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZBINA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZBINAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZBINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBINAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6510,6 +6528,7 @@ Winbond,W29N01HZBINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HZBINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZBINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZBINF,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZBINF,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBINF,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBINF,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBINF,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6521,6 +6540,7 @@ Winbond,W29N01HZBINF,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843
 Winbond,W29N01HZBINF,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZBINF,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZBINFG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZBINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBINFG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6532,6 +6552,7 @@ Winbond,W29N01HZBINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda84
 Winbond,W29N01HZBINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZBINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZBJNA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZBJNA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBJNA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBJNA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBJNA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6543,6 +6564,7 @@ Winbond,W29N01HZBJNA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZBJNA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZBJNA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZBJNAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZBJNAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBJNAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBJNAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBJNAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6554,6 +6576,7 @@ Winbond,W29N01HZBJNAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HZBJNAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZBJNAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZBJNF,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZBJNF,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBJNF,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBJNF,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBJNF,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6565,6 +6588,7 @@ Winbond,W29N01HZBJNF,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843
 Winbond,W29N01HZBJNF,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZBJNF,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZBJNFG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZBJNFG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZBJNFG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZBJNFG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZBJNFG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6576,6 +6600,7 @@ Winbond,W29N01HZBJNFG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda84
 Winbond,W29N01HZBJNFG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZBJNFG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZDINA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZDINA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZDINA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZDINA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZDINA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6587,6 +6612,7 @@ Winbond,W29N01HZDINA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZDINA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZDINA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZDINAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZDINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZDINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZDINAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZDINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6598,6 +6624,7 @@ Winbond,W29N01HZDINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HZDINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZDINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZDINF,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZDINF,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZDINF,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZDINF,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZDINF,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6609,6 +6636,7 @@ Winbond,W29N01HZDINF,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843
 Winbond,W29N01HZDINF,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZDINF,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZDINFG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZDINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZDINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZDINFG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZDINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6620,6 +6648,7 @@ Winbond,W29N01HZDINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda84
 Winbond,W29N01HZDINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZDINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZSINA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZSINA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSINA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSINA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSINA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6631,6 +6660,7 @@ Winbond,W29N01HZSINA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZSINA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZSINA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZSINAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZSINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSINAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6642,6 +6672,7 @@ Winbond,W29N01HZSINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HZSINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZSINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZSINF,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZSINF,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSINF,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSINF,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSINF,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6653,6 +6684,7 @@ Winbond,W29N01HZSINF,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843
 Winbond,W29N01HZSINF,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZSINF,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZSINFG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZSINFG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSINFG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSINFG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSINFG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6664,6 +6696,7 @@ Winbond,W29N01HZSINFG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda84
 Winbond,W29N01HZSINFG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZSINFG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZSJNA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZSJNA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSJNA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSJNA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSJNA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6675,6 +6708,7 @@ Winbond,W29N01HZSJNA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZSJNA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZSJNA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZSJNAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZSJNAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSJNAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSJNAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSJNAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6686,6 +6720,7 @@ Winbond,W29N01HZSJNAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8
 Winbond,W29N01HZSJNAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZSJNAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZSJNF,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZSJNF,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSJNF,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSJNF,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSJNF,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6697,6 +6732,7 @@ Winbond,W29N01HZSJNF,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843
 Winbond,W29N01HZSJNF,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZSJNF,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZSJNFG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,15,features / organization: block size in pages
+Winbond,W29N01HZSJNFG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZSJNFG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZSJNFG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZSJNFG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -6708,6 +6744,7 @@ Winbond,W29N01HZSJNFG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda84
 Winbond,W29N01HZSJNFG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,38,AC table: read cycle time (min)
 Winbond,W29N01HZSJNFG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,,37,AC table: write cycle time (min)
 Winbond,W29N01HZYINA,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZYINA,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZYINA,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZYINA,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZYINA,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6719,6 +6756,7 @@ Winbond,W29N01HZYINA,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d
 Winbond,W29N01HZYINA,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZYINA,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
 Winbond,W29N01HZYINAG,pages_per_block,64,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,17,features / organization: block size in pages
+Winbond,W29N01HZYINAG,bus_width,x8,x16,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N01HZYINAG,onfi_version,1.0,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N01HZYINAG,cell_type,SLC,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W29N01HZYINAG,luns_per_ce,1,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,24,"ONFI parameter page, byte 100 (LUNs)"
@@ -6729,6 +6767,7 @@ Winbond,W29N01HZYINAG,t_prog_us,250,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49
 Winbond,W29N01HZYINAG,t_bers_ms,2,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,6,features: block erase time (typical)
 Winbond,W29N01HZYINAG,t_rc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,40,AC table: read cycle time (min)
 Winbond,W29N01HZYINAG,t_wc_ns,25,,datasheets/Winbond__W29N01HZWxxNA_RevG__b49e8d.pdf,,39,AC table: write cycle time (min)
+Winbond,W29N02GVBIAA,bus_width,x8,x16,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVBIAA,onfi_version,1.0,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVBIAA,pages_per_block,64,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVBIAA,cell_type,SLC,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6741,6 +6780,7 @@ Winbond,W29N02GVBIAA,t_prog_us,250,,datasheets/Winbond__w29n02gvxiaa_revc__a62f7
 Winbond,W29N02GVBIAA,t_bers_ms,2,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVBIAA,t_rc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVBIAA,t_wc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVBIAAG,bus_width,x8,x16,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVBIAAG,onfi_version,1.0,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVBIAAG,pages_per_block,64,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVBIAAG,cell_type,SLC,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6753,6 +6793,7 @@ Winbond,W29N02GVBIAAG,t_prog_us,250,,datasheets/Winbond__w29n02gvxiaa_revc__a62f
 Winbond,W29N02GVBIAAG,t_bers_ms,2,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVBIAAG,t_rc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVBIAAG,t_wc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVBJAF,bus_width,x8,x16,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVBJAF,onfi_version,1.0,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVBJAF,pages_per_block,64,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVBJAF,cell_type,SLC,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6765,6 +6806,7 @@ Winbond,W29N02GVBJAF,t_prog_us,250,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23
 Winbond,W29N02GVBJAF,t_bers_ms,2,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVBJAF,t_rc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVBJAF,t_wc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVBJAFG,bus_width,x8,x16,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVBJAFG,onfi_version,1.0,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVBJAFG,pages_per_block,64,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVBJAFG,cell_type,SLC,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6777,6 +6819,7 @@ Winbond,W29N02GVBJAFG,t_prog_us,250,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa2
 Winbond,W29N02GVBJAFG,t_bers_ms,2,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVBJAFG,t_rc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVBJAFG,t_wc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVSIAA,bus_width,x8,x16,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVSIAA,onfi_version,1.0,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVSIAA,pages_per_block,64,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVSIAA,cell_type,SLC,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6789,6 +6832,7 @@ Winbond,W29N02GVSIAA,t_prog_us,250,,datasheets/Winbond__w29n02gvxiaa_revc__a62f7
 Winbond,W29N02GVSIAA,t_bers_ms,2,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVSIAA,t_rc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVSIAA,t_wc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVSIAAG,bus_width,x8,x16,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVSIAAG,onfi_version,1.0,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVSIAAG,pages_per_block,64,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVSIAAG,cell_type,SLC,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6801,6 +6845,7 @@ Winbond,W29N02GVSIAAG,t_prog_us,250,,datasheets/Winbond__w29n02gvxiaa_revc__a62f
 Winbond,W29N02GVSIAAG,t_bers_ms,2,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVSIAAG,t_rc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVSIAAG,t_wc_ns,25,,datasheets/Winbond__w29n02gvxiaa_revc__a62f77.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVSIAF,bus_width,x8,x16,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVSIAF,onfi_version,1.0,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVSIAF,pages_per_block,64,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVSIAF,cell_type,SLC,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6813,6 +6858,7 @@ Winbond,W29N02GVSIAF,t_prog_us,250,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23
 Winbond,W29N02GVSIAF,t_bers_ms,2,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVSIAF,t_rc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVSIAF,t_wc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GVSIAFG,bus_width,x8,x16,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GVSIAFG,onfi_version,1.0,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GVSIAFG,pages_per_block,64,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GVSIAFG,cell_type,SLC,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6825,6 +6871,7 @@ Winbond,W29N02GVSIAFG,t_prog_us,250,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa2
 Winbond,W29N02GVSIAFG,t_bers_ms,2,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GVSIAFG,t_rc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N02GVSIAFG,t_wc_ns,25,,datasheets/Winbond__W29N02GVxxAF_RevD__dfa23c.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N02GZBJBF,bus_width,x8,x16,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GZBJBF,onfi_version,1.0,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GZBJBF,pages_per_block,64,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GZBJBF,cell_type,SLC,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6837,6 +6884,7 @@ Winbond,W29N02GZBJBF,t_prog_us,250,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf
 Winbond,W29N02GZBJBF,t_bers_ms,2,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GZBJBF,t_rc_ns,35,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,52,AC table: read cycle time (min)
 Winbond,W29N02GZBJBF,t_wc_ns,35,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,51,AC table: write cycle time (min)
+Winbond,W29N02GZBJBFG,bus_width,x8,x16,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02GZBJBFG,onfi_version,1.0,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02GZBJBFG,pages_per_block,64,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02GZBJBFG,cell_type,SLC,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6849,6 +6897,7 @@ Winbond,W29N02GZBJBFG,t_prog_us,250,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pd
 Winbond,W29N02GZBJBFG,t_bers_ms,2,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02GZBJBFG,t_rc_ns,35,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,52,AC table: read cycle time (min)
 Winbond,W29N02GZBJBFG,t_wc_ns,35,,datasheets/Winbond__W29N02GZBIBF__d0e80c.pdf,,51,AC table: write cycle time (min)
+Winbond,W29N02KVBIAE,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVBIAE,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVBIAE,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVBIAE,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6861,6 +6910,7 @@ Winbond,W29N02KVBIAE,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e1
 Winbond,W29N02KVBIAE,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVBIAE,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVBIAE,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVBIAEG,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVBIAEG,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVBIAEG,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVBIAEG,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6873,6 +6923,7 @@ Winbond,W29N02KVBIAEG,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e
 Winbond,W29N02KVBIAEG,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVBIAEG,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVBIAEG,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVBIAF,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVBIAF,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVBIAF,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVBIAF,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6885,6 +6936,7 @@ Winbond,W29N02KVBIAF,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8d
 Winbond,W29N02KVBIAF,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVBIAF,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVBIAF,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVBIAFG,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVBIAFG,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVBIAFG,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVBIAFG,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6897,6 +6949,7 @@ Winbond,W29N02KVBIAFG,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8
 Winbond,W29N02KVBIAFG,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVBIAFG,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVBIAFG,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVSIAE,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVSIAE,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVSIAE,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVSIAE,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6909,6 +6962,7 @@ Winbond,W29N02KVSIAE,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e1
 Winbond,W29N02KVSIAE,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVSIAE,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVSIAE,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVSIAEG,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVSIAEG,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVSIAEG,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVSIAEG,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6921,6 +6975,7 @@ Winbond,W29N02KVSIAEG,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e
 Winbond,W29N02KVSIAEG,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVSIAEG,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVSIAEG,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAE_RevB__bb6e16.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVSIAF,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVSIAF,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVSIAF,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVSIAF,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6933,6 +6988,7 @@ Winbond,W29N02KVSIAF,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8d
 Winbond,W29N02KVSIAF,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVSIAF,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVSIAF,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KVSIAFG,bus_width,x8,x16,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KVSIAFG,onfi_version,1.0,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KVSIAFG,pages_per_block,64,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KVSIAFG,cell_type,SLC,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,22,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6945,6 +7001,7 @@ Winbond,W29N02KVSIAFG,t_prog_us,250,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8
 Winbond,W29N02KVSIAFG,t_bers_ms,2,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KVSIAFG,t_rc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N02KVSIAFG,t_wc_ns,25,,datasheets/Winbond__W29N02KVxxAF_RevC__eaf8da.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N02KZBIBE,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBIBE,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBIBE,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBIBE,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6957,6 +7014,7 @@ Winbond,W29N02KZBIBE,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20
 Winbond,W29N02KZBIBE,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBIBE,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBIBE,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZBIBEG,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBIBEG,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBIBEG,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBIBEG,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6969,6 +7027,7 @@ Winbond,W29N02KZBIBEG,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-2
 Winbond,W29N02KZBIBEG,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBIBEG,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBIBEG,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZBIBF,bus_width,x8,x16,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBIBF,onfi_version,1.0,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBIBF,pages_per_block,64,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBIBF,cell_type,SLC,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6981,6 +7040,7 @@ Winbond,W29N02KZBIBF,t_prog_us,250,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f
 Winbond,W29N02KZBIBF,t_bers_ms,2,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBIBF,t_rc_ns,35,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBIBF,t_wc_ns,25,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZBIBFG,bus_width,x8,x16,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBIBFG,onfi_version,1.0,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBIBFG,pages_per_block,64,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBIBFG,cell_type,SLC,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -6993,6 +7053,7 @@ Winbond,W29N02KZBIBFG,t_prog_us,250,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05
 Winbond,W29N02KZBIBFG,t_bers_ms,2,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBIBFG,t_rc_ns,35,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBIBFG,t_wc_ns,25,,datasheets/Winbond__W29N02KWZxxBF_RevB__a05f27.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZBJBE,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBJBE,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBJBE,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBJBE,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7005,6 +7066,7 @@ Winbond,W29N02KZBJBE,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20
 Winbond,W29N02KZBJBE,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBJBE,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBJBE,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZBJBEG,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZBJBEG,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZBJBEG,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZBJBEG,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7017,6 +7079,7 @@ Winbond,W29N02KZBJBEG,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-2
 Winbond,W29N02KZBJBEG,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZBJBEG,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZBJBEG,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZDIBE,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZDIBE,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZDIBE,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZDIBE,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7029,6 +7092,7 @@ Winbond,W29N02KZDIBE,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20
 Winbond,W29N02KZDIBE,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZDIBE,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZDIBE,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZDIBEG,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZDIBEG,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZDIBEG,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZDIBEG,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7041,6 +7105,7 @@ Winbond,W29N02KZDIBEG,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-2
 Winbond,W29N02KZDIBEG,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZDIBEG,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZDIBEG,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZSIBE,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZSIBE,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZSIBE,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZSIBE,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7053,6 +7118,7 @@ Winbond,W29N02KZSIBE,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20
 Winbond,W29N02KZSIBE,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZSIBE,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZSIBE,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N02KZSIBEG,bus_width,x8,x16,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N02KZSIBEG,onfi_version,1.0,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N02KZSIBEG,pages_per_block,64,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N02KZSIBEG,cell_type,SLC,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,26,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7065,6 +7131,7 @@ Winbond,W29N02KZSIBEG,t_prog_us,250,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-2
 Winbond,W29N02KZSIBEG,t_bers_ms,2,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,7,features: block erase time (typical)
 Winbond,W29N02KZSIBEG,t_rc_ns,35,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,57,AC table: read cycle time (min)
 Winbond,W29N02KZSIBEG,t_wc_ns,25,,datasheets/Winbond__W29N02KW_ZxxBE_RevC_8-20-21__97a82c.pdf,,56,AC table: write cycle time (min)
+Winbond,W29N04GVBIAA,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBIAA,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBIAA,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBIAA,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7077,6 +7144,7 @@ Winbond,W29N04GVBIAA,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-1
 Winbond,W29N04GVBIAA,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBIAA,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBIAA,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBIAAG,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBIAAG,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBIAAG,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBIAAG,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7089,6 +7157,7 @@ Winbond,W29N04GVBIAAG,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-
 Winbond,W29N04GVBIAAG,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBIAAG,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBIAAG,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBIAF,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBIAF,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBIAF,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBIAF,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7101,6 +7170,7 @@ Winbond,W29N04GVBIAF,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac90
 Winbond,W29N04GVBIAF,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBIAF,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBIAF,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBIAFG,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBIAFG,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBIAFG,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBIAFG,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7113,6 +7183,7 @@ Winbond,W29N04GVBIAFG,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac9
 Winbond,W29N04GVBIAFG,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBIAFG,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBIAFG,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBJAA,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBJAA,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBJAA,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBJAA,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7125,6 +7196,7 @@ Winbond,W29N04GVBJAA,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-1
 Winbond,W29N04GVBJAA,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBJAA,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBJAA,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBJAAG,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBJAAG,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBJAAG,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBJAAG,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7137,6 +7209,7 @@ Winbond,W29N04GVBJAAG,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-
 Winbond,W29N04GVBJAAG,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBJAAG,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBJAAG,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBJAF,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBJAF,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBJAF,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBJAF,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7149,6 +7222,7 @@ Winbond,W29N04GVBJAF,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac90
 Winbond,W29N04GVBJAF,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBJAF,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBJAF,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVBJAFG,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVBJAFG,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVBJAFG,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVBJAFG,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7161,6 +7235,7 @@ Winbond,W29N04GVBJAFG,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac9
 Winbond,W29N04GVBJAFG,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVBJAFG,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVBJAFG,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSIAA,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSIAA,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSIAA,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSIAA,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7173,6 +7248,7 @@ Winbond,W29N04GVSIAA,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-1
 Winbond,W29N04GVSIAA,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSIAA,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSIAA,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSIAAG,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSIAAG,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSIAAG,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSIAAG,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7185,6 +7261,7 @@ Winbond,W29N04GVSIAAG,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-
 Winbond,W29N04GVSIAAG,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSIAAG,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSIAAG,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSIAF,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSIAF,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSIAF,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSIAF,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7197,6 +7274,7 @@ Winbond,W29N04GVSIAF,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac90
 Winbond,W29N04GVSIAF,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSIAF,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSIAF,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSIAFG,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSIAFG,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSIAFG,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSIAFG,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7209,6 +7287,7 @@ Winbond,W29N04GVSIAFG,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac9
 Winbond,W29N04GVSIAFG,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSIAFG,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSIAFG,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSJAA,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSJAA,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSJAA,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSJAA,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7221,6 +7300,7 @@ Winbond,W29N04GVSJAA,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-1
 Winbond,W29N04GVSJAA,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSJAA,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSJAA,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSJAAG,bus_width,x8,x16,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSJAAG,onfi_version,1.0,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSJAAG,pages_per_block,64,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSJAAG,cell_type,SLC,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7233,6 +7313,7 @@ Winbond,W29N04GVSJAAG,t_prog_us,250,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-
 Winbond,W29N04GVSJAAG,t_bers_ms,2,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSJAAG,t_rc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSJAAG,t_wc_ns,25,,datasheets/Winbond__W29N04GVxxAA_RevD_10-2-18__c92410.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSJAF,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSJAF,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSJAF,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSJAF,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7245,6 +7326,7 @@ Winbond,W29N04GVSJAF,t_prog_us,250,,datasheets/Winbond__w29n04gvxxaf_revd__cac90
 Winbond,W29N04GVSJAF,t_bers_ms,2,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GVSJAF,t_rc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,60,AC table: read cycle time (min)
 Winbond,W29N04GVSJAF,t_wc_ns,25,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,59,AC table: write cycle time (min)
+Winbond,W29N04GVSJAFG,bus_width,x8,x16,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GVSJAFG,onfi_version,1.0,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GVSJAFG,pages_per_block,64,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GVSJAFG,cell_type,SLC,,datasheets/Winbond__w29n04gvxxaf_revd__cac90b.pdf,,27,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7305,6 +7387,7 @@ Winbond,W29N04GWBIBFG,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8
 Winbond,W29N04GWBIBFG,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GWBIBFG,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GWBIBFG,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBIBA,bus_width,x8,x16,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBIBA,onfi_version,1.0,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBIBA,pages_per_block,64,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBIBA,cell_type,SLC,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7317,6 +7400,7 @@ Winbond,W29N04GZBIBA,t_prog_us,250,,datasheets/Winbond__w29n04gwzxiba_reva__4838
 Winbond,W29N04GZBIBA,t_bers_ms,2,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBIBA,t_rc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBIBA,t_wc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBIBAG,bus_width,x8,x16,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBIBAG,onfi_version,1.0,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBIBAG,pages_per_block,64,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBIBAG,cell_type,SLC,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7329,6 +7413,7 @@ Winbond,W29N04GZBIBAG,t_prog_us,250,,datasheets/Winbond__w29n04gwzxiba_reva__483
 Winbond,W29N04GZBIBAG,t_bers_ms,2,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBIBAG,t_rc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBIBAG,t_wc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBIBF,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBIBF,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBIBF,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBIBF,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7341,6 +7426,7 @@ Winbond,W29N04GZBIBF,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b
 Winbond,W29N04GZBIBF,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBIBF,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBIBF,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBIBFG,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBIBFG,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBIBFG,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBIBFG,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7353,6 +7439,7 @@ Winbond,W29N04GZBIBFG,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8
 Winbond,W29N04GZBIBFG,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBIBFG,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBIBFG,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBJBF,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBJBF,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBJBF,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBJBF,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7365,6 +7452,7 @@ Winbond,W29N04GZBJBF,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b
 Winbond,W29N04GZBJBF,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBJBF,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBJBF,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZBJBFG,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZBJBFG,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZBJBFG,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZBJBFG,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7377,6 +7465,7 @@ Winbond,W29N04GZBJBFG,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8
 Winbond,W29N04GZBJBFG,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZBJBFG,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZBJBFG,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZSIBA,bus_width,x8,x16,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZSIBA,onfi_version,1.0,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZSIBA,pages_per_block,64,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZSIBA,cell_type,SLC,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7389,6 +7478,7 @@ Winbond,W29N04GZSIBA,t_prog_us,250,,datasheets/Winbond__w29n04gwzxiba_reva__4838
 Winbond,W29N04GZSIBA,t_bers_ms,2,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZSIBA,t_rc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZSIBA,t_wc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZSIBAG,bus_width,x8,x16,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZSIBAG,onfi_version,1.0,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZSIBAG,pages_per_block,64,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZSIBAG,cell_type,SLC,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7401,6 +7491,7 @@ Winbond,W29N04GZSIBAG,t_prog_us,250,,datasheets/Winbond__w29n04gwzxiba_reva__483
 Winbond,W29N04GZSIBAG,t_bers_ms,2,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZSIBAG,t_rc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZSIBAG,t_wc_ns,35,,datasheets/Winbond__w29n04gwzxiba_reva__48389f.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZSIBF,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZSIBF,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZSIBF,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZSIBF,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7413,6 +7504,7 @@ Winbond,W29N04GZSIBF,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b
 Winbond,W29N04GZSIBF,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZSIBF,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZSIBF,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04GZSIBFG,bus_width,x8,x16,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04GZSIBFG,onfi_version,1.0,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04GZSIBFG,pages_per_block,64,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04GZSIBFG,cell_type,SLC,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7425,6 +7517,7 @@ Winbond,W29N04GZSIBFG,t_prog_us,250,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8
 Winbond,W29N04GZSIBFG,t_bers_ms,2,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,7,features: block erase time (typical)
 Winbond,W29N04GZSIBFG,t_rc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N04GZSIBFG,t_wc_ns,35,,datasheets/Winbond__W29N04GWZxxBF_RevC__6b8b3e.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N04KZBIBF,bus_width,x8,x16,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04KZBIBF,onfi_version,1.0,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04KZBIBF,pages_per_block,64,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04KZBIBF,cell_type,SLC,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7437,6 +7530,7 @@ Winbond,W29N04KZBIBF,t_prog_us,250,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11
 Winbond,W29N04KZBIBF,t_bers_ms,2,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,7,features: block erase time (typical)
 Winbond,W29N04KZBIBF,t_rc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,52,AC table: read cycle time (min)
 Winbond,W29N04KZBIBF,t_wc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,51,AC table: write cycle time (min)
+Winbond,W29N04KZBIBFG,bus_width,x8,x16,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04KZBIBFG,onfi_version,1.0,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04KZBIBFG,pages_per_block,64,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04KZBIBFG,cell_type,SLC,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7449,6 +7543,7 @@ Winbond,W29N04KZBIBFG,t_prog_us,250,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-1
 Winbond,W29N04KZBIBFG,t_bers_ms,2,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,7,features: block erase time (typical)
 Winbond,W29N04KZBIBFG,t_rc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,52,AC table: read cycle time (min)
 Winbond,W29N04KZBIBFG,t_wc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBF_RevB_5-11-22__671720.pdf,,51,AC table: write cycle time (min)
+Winbond,W29N04KZBIBG,bus_width,x8,x16,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04KZBIBG,onfi_version,1.0,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04KZBIBG,pages_per_block,64,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04KZBIBG,cell_type,SLC,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7461,6 +7556,7 @@ Winbond,W29N04KZBIBG,t_prog_us,250,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11
 Winbond,W29N04KZBIBG,t_bers_ms,2,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,7,features: block erase time (typical)
 Winbond,W29N04KZBIBG,t_rc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,43,AC table: read cycle time (min)
 Winbond,W29N04KZBIBG,t_wc_ns,35,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,42,AC table: write cycle time (min)
+Winbond,W29N04KZBIBGG,bus_width,x8,x16,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N04KZBIBGG,onfi_version,1.0,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N04KZBIBGG,pages_per_block,64,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N04KZBIBGG,cell_type,SLC,,datasheets/Winbond__W29N04KW_ZxxBG_RevB_5-11-22__c8be3c.pdf,,21,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7509,6 +7605,7 @@ Winbond,W29N04LZBJBGG,t_prog_us,400,,datasheets/Winbond__W29N04_08LWZxxxG__d22d4
 Winbond,W29N04LZBJBGG,t_bers_ms,3,,datasheets/Winbond__W29N04_08LWZxxxG__d22d46.pdf,,7,"features: block erase time (typical), confirmed by the timing table"
 Winbond,W29N04LZBJBGG,t_rc_ns,25,,datasheets/Winbond__W29N04_08LWZxxxG__d22d46.pdf,,45,AC table: read cycle time (min)
 Winbond,W29N04LZBJBGG,t_wc_ns,25,,datasheets/Winbond__W29N04_08LWZxxxG__d22d46.pdf,,44,AC table: write cycle time (min)
+Winbond,W29N08GVBIAA,bus_width,x8,x16,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GVBIAA,onfi_version,1.0,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GVBIAA,pages_per_block,64,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GVBIAA,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7519,6 +7616,7 @@ Winbond,W29N08GVBIAA,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe4
 Winbond,W29N08GVBIAA,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVBIAA,t_rc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,AC table: read cycle time (min)
 Winbond,W29N08GVBIAA,t_wc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,61,AC table: write cycle time (min)
+Winbond,W29N08GVBIAAG,bus_width,x8,x16,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GVBIAAG,onfi_version,1.0,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GVBIAAG,pages_per_block,64,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GVBIAAG,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7529,6 +7627,7 @@ Winbond,W29N08GVBIAAG,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe
 Winbond,W29N08GVBIAAG,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVBIAAG,t_rc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,AC table: read cycle time (min)
 Winbond,W29N08GVBIAAG,t_wc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,61,AC table: write cycle time (min)
+Winbond,W29N08GVSIAA,bus_width,x8,x16,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GVSIAA,onfi_version,1.0,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GVSIAA,pages_per_block,64,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GVSIAA,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7539,6 +7638,7 @@ Winbond,W29N08GVSIAA,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe4
 Winbond,W29N08GVSIAA,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVSIAA,t_rc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,AC table: read cycle time (min)
 Winbond,W29N08GVSIAA,t_wc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,61,AC table: write cycle time (min)
+Winbond,W29N08GVSIAAG,bus_width,x8,x16,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GVSIAAG,onfi_version,1.0,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GVSIAAG,pages_per_block,64,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GVSIAAG,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7549,6 +7649,7 @@ Winbond,W29N08GVSIAAG,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe
 Winbond,W29N08GVSIAAG,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVSIAAG,t_rc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,AC table: read cycle time (min)
 Winbond,W29N08GVSIAAG,t_wc_ns,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,61,AC table: write cycle time (min)
+Winbond,W29N08GZBIBA,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBIBA,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBIBA,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBIBA,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7561,6 +7662,7 @@ Winbond,W29N08GZBIBA,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-1
 Winbond,W29N08GZBIBA,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBIBA,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBIBA,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZBIBAG,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBIBAG,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBIBAG,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBIBAG,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7573,6 +7675,7 @@ Winbond,W29N08GZBIBAG,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-
 Winbond,W29N08GZBIBAG,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBIBAG,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBIBAG,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZBIBF,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBIBF,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBIBF,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBIBF,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7585,6 +7688,7 @@ Winbond,W29N08GZBIBF,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-1
 Winbond,W29N08GZBIBF,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBIBF,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBIBF,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZBIBFG,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBIBFG,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBIBFG,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBIBFG,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7597,6 +7701,7 @@ Winbond,W29N08GZBIBFG,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-
 Winbond,W29N08GZBIBFG,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBIBFG,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBIBFG,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZBJBF,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBJBF,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBJBF,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBJBF,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7609,6 +7714,7 @@ Winbond,W29N08GZBJBF,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-1
 Winbond,W29N08GZBJBF,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBJBF,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBJBF,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZBJBFG,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZBJBFG,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZBJBFG,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZBJBFG,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7621,6 +7727,7 @@ Winbond,W29N08GZBJBFG,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-
 Winbond,W29N08GZBJBFG,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZBJBFG,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZBJBFG,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBF_RevE_12-17-19__b2f98a.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZSIBA,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZSIBA,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZSIBA,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZSIBA,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
@@ -7633,6 +7740,7 @@ Winbond,W29N08GZSIBA,t_prog_us,250,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-1
 Winbond,W29N08GZSIBA,t_bers_ms,2,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GZSIBA,t_rc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,53,AC table: read cycle time (min)
 Winbond,W29N08GZSIBA,t_wc_ns,35,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,52,AC table: write cycle time (min)
+Winbond,W29N08GZSIBAG,bus_width,x8,x16,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,,ordering chart: voltage / bus-width code of the part
 Winbond,W29N08GZSIBAG,onfi_version,1.0,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,22,"ONFI parameter page, bytes 4-5 (revision)"
 Winbond,W29N08GZSIBAG,pages_per_block,64,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, bytes 92-95 (pages per block)"
 Winbond,W29N08GZSIBAG,cell_type,SLC,,datasheets/Winbond__W29N08GW_ZxxBA_RevE_12-17-19__5bc745.pdf,,23,"ONFI parameter page, byte 102 (bits per cell)"
