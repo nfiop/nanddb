@@ -52,7 +52,11 @@ column. The main rules:
 - **Stated values only:** nothing is guessed from part-numbering rules or typical
   values.
 - **Vendor sources first.**
-- **Every part is traceable:** `device_to_datasheet.csv` names each part's datasheet.
+- **Every value is traceable:** `device_to_datasheet.csv` names each part's datasheet,
+  and `filled_from_datasheets.csv` gives, for each value read from a datasheet, the page
+  and the place on the page.
+- **No quotes from datasheets:** their text is the vendors' copyrighted work, so this
+  repository holds only values and locators, not the datasheets or their wording.
 
 ## Files
 
@@ -62,7 +66,9 @@ column. The main rules:
 | `build.py` | Merges them into `build/database.csv`, `.json` and `.cborbin` |
 | `data_collection_policy.md` | Sources, rules and decisions |
 | `device_to_datasheet.csv` | The datasheet of each part |
+| `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
+| `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of, and to set any field by hand |
 
 ## Use of Claude Code
 

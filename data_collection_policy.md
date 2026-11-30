@@ -55,7 +55,7 @@ vendor files together.
      value is used. The replaced value is kept in `filled_from_datasheets.csv`
      (`replaced` column).
    - **Exception, `package`:** it is never replaced, because sources and product lists
-     name the same package differently ("WSON 8x6mm" / "8-WSON (8x6mm)"). It is only
+     name the same package differently (`WSON 8x6mm` / `8-WSON (8x6mm)`). It is only
      filled when empty. Nothing is assumed from part
    numbering rules or typical values.
 4. **Calculated values are only exact ones:**
@@ -74,7 +74,23 @@ vendor files together.
    own source lists it. This happens for the S34ML…G1 line, which moved from Spansion to
    Cypress to SkyHigh: `S34ML02G1`, `S34ML04G1` and `S34ML08G1` are under both Cypress
    (from its datasheets) and SkyHigh (from its website).
-8. **Parts left out when no datasheet can be found.** A few listed parts were removed
+8. **No quotes from datasheets in published files (copyright).** Datasheet text,
+   wording and layout are the vendors' copyrighted work, so the published files don't
+   quote it. They hold only facts (values) and locators.
+   - **What is published:** the values in `vendors/*/devices.csv`; the datasheet of each
+     part in `device_to_datasheet.csv`; and, for every value filled from a datasheet,
+     `filled_from_datasheets.csv`. That file gives the datasheet, its revision where
+     known, the page, and the place on the page in our own words, e.g. "ONFI parameter
+     page, bytes 80-83 (page size)" or "timing table: page program time (typical)".
+   - **What stays local:** the words each value was read from. They are kept, for
+     checking, in `TODO/local/filled_quotes.csv`, and the review list
+     (`TODO/stage2/check_values.csv`, `stated_as`) also stays local. `TODO/` isn't
+     committed.
+   - **Not redistributed:** the datasheet PDFs themselves (`datasheets/`), and the text
+     extracted from them (`text_cache/`).
+   - **This document:** it uses short phrases from datasheets only to name the wording a
+     rule recognises.
+9. **Parts left out when no datasheet can be found.** A few listed parts were removed
    because no datasheet could be found for them. They're kept in one list, `DROPPED`
    in `build_database.py`, each with its reason. Every rebuild prints them, and deleting
    an entry brings the part back. Currently:
@@ -141,19 +157,19 @@ vendor files together.
 |---|---|---|---|
 | Alliance Memory | `vendors/Alliance Memory/serial.txt`, `eol-serial.txt`, `slc-parallel` | alliancememory.com: SPI NAND tables, current and end-of-life (copied as text), and the AS9F parallel SLC page (saved as HTML; the `slc-parallel.txt` next to it is empty) | 27 |
 | Cypress | `Cypress/S34ML01_02_04G1_RevV_3-20-18.pdf`, `Cypress/S34ML08G1.pdf` | **Two datasheets found by a generic Google search for Cypress NAND flash devices. Both are hosted by DigiKey.** | 4 |
-| Dosilicon | `Dosilicon/*.html`, `datasheets/` | dosilicon.com (Dongxin Semiconductor) "PPI NAND Flash" and "SPI NAND Flash" product lists, saved as HTML; plus datasheets found through a Google search for "Dosilicon DSND8G08S3N", hosted on onewaytech.com | 82 (73 from the product lists, 9 from datasheets; 36 removed) |
+| Dosilicon | `Dosilicon/*.html`, `datasheets/` | dosilicon.com (Dongxin Semiconductor) `PPI NAND Flash` and `SPI NAND Flash` product lists, saved as HTML; plus datasheets found through a Google search for "Dosilicon DSND8G08S3N", hosted on onewaytech.com | 82 (73 from the product lists, 9 from datasheets; 36 removed) |
 | Eon | `Eon/devices.txt` | **alldatasheet.com** (Eon is gone and has no listing of its own) | 3 |
-| ESMT | `ESMT/*.html` | esmt.com.tw "Parallel NAND" and "Serial NAND" product lists, saved as HTML, one file per page of the list (5 + 4 pages) | 36 (34 from the lists, 4 removed; +4 from datasheets) |
-| Etron Technology | `Etron/*.html` | etron.com "SPI NAND Flash" page, saved as HTML | 24 (2 removed) |
+| ESMT | `ESMT/*.html` | esmt.com.tw `Parallel NAND` and `Serial NAND` product lists, saved as HTML, one file per page of the list (5 + 4 pages) | 36 (34 from the lists, 4 removed; +4 from datasheets) |
+| Etron Technology | `Etron/*.html` | etron.com `SPI NAND Flash` page, saved as HTML | 24 (2 removed) |
 | GigaDevice | `GigaDevice/*.xlsx` | gigadevice.com product selector, exported as Excel (parallel NAND; SPI NAND WLCSP) | 26 |
 | ISSI | `ISSI/copied-from-website.txt` | issi.com NAND tables (SPI, automotive SPI, parallel, automotive parallel), copied as text | 52 |
 | Longsys | `Lexar/*.html` | **longsys.com** storage products page, saved as HTML. Longsys owns the FORESEE and Lexar brands; the listed parts are FORESEE SPI NAND. | 24 (9 from longsys.com, 5 removed; 15 from FORESEE datasheets) |
-| Macronix | `MXIC/*.html` | mxic.com.tw "SLC NAND Flash" and "Serial NAND Flash" product pages, saved as HTML (15 pages) | 41 (43; 2 removed in the check_unsure review) |
+| Macronix | `MXIC/*.html` | mxic.com.tw `SLC NAND Flash` and `Serial NAND Flash` product pages, saved as HTML (15 pages) | 41 (43; 2 removed in the check_unsure review) |
 | Micron | `Micron/*-nand_full-catalog.csv` | micron.com part catalog, exported as CSV (SLC, MLC, TLC, QLC) | 104 (+54 from datasheets found through Google and DuckDuckGo searches: Mouser/DigiKey copies, alldatasheet.com listings and an octopart.com copy; +5 from the NAND Flash Support List; 50 removed; 31 more removed in the check_unsure review, 5 set aside; now 127) |
 | Numonyx | `Numonyx/NAND01G-B2B, NAND02G-B2C.pdf`, `Numonyx/parts_from_datasheet.txt`, `Numonyx/NAND02GW3B2DN6E.PDF` | **Both PDFs were found through a Google search.** The NAND01G-B2B/NAND02G-B2C datasheet is hosted by DigiKey; the part list in the text file was copied from its device summary. `NAND02GW3B2DN6E.PDF` is a Numonyx NAND product line card (2009) that came up in a Google search. | 51 (49 from Numonyx documents; +2 from a Numonyx datasheet on alldatasheet.com: `NAND08GW3C2A`, moved from ST, and `NAND16GW3C4A`; 23 removed in the check_unsure review; now 28) |
 | SkyHigh | `SkyHigh/*.html` | skyhighmemory.com series pages, saved as HTML: ONFI SLC NAND ML-1, ML-2, ML-3, MS-1, MS-2, SL, and the SPI NAND overview | 25 |
 | STMicroelectronics | `ST/NAND128 256 512 01G.pdf`, `ST/from_NAND_datasheet.txt` | **A datasheet found through a Google search, which led to a DigiKey-provided copy of the datasheet.** The part list in the text file was copied from the datasheet's product list. | 16 (+1 from an uploaded datasheet, `NAND04GA3C2A`; +7 from the NAND Flash Support List; `NAND08GW3C2A` moved to Numonyx) |
-| Spansion | `Spansion/Spansion-from-Mouser` | **Mouser catalog page** (PDF). Spansion is defunct, so there is no vendor website to look into. Only the "SPANSION SLC NAND FLASH" table is used; the NOR tables are skipped. | 19 |
+| Spansion | `Spansion/Spansion-from-Mouser` | **Mouser catalog page** (PDF). Spansion is defunct, so there is no vendor website to look into. Only the `SPANSION SLC NAND FLASH` table is used; the NOR tables are skipped. | 19 |
 | Winbond | `Winbond/*Online Purchasing Guide.csv` | winbond.com online purchasing guides, exported as CSV (QSPI, octal, parallel ONFI) | 300 (422; 106 removed in the check_unsure review, 16 set aside) |
 | XTX | `XTX/SPI NAND.xlsx`, `XTX/parallel NAND.xlsx` | XTX product lists (SPI NAND, parallel NAND), as Excel files | 48 |
 | Toshiba, Kioxia | `Toshiba Kioxia/*.PDF` | **Found by searching Google for the TC58NV series, and on alldatasheet.com.** Every file is an alldatasheet.com copy. Some files are not datasheets but product listings (a catalog, a brochure, a product list). | 87 + 4 (+1 Toshiba from the NAND Flash Support List; +1 Toshiba from a datasheet found through a Google search; 38 Toshiba parts removed, see below; 14 more removed in the check_unsure review; now 79 in all) |
@@ -169,20 +185,20 @@ vendor files together.
     spare, pages per block, block count). The script checks that the geometry adds up
     to the density. The end-of-life list gives only density and part number.
   - Parallel (AS9F) page: the product table gives density, bus width, package and speed
-    (→ `t_rc_ns`). Its "Remarks" column gives page and spare size (`2K page, 128B
+    (→ `t_rc_ns`). Its `Remarks` column gives page and spare size (`2K page, 128B
     Spare`). The page's second table, a part-numbering guide, isn't used.
 - **Cypress:**
   - Sources: two Cypress datasheets, found by a generic Google search for Cypress NAND
     flash devices. Both copies are hosted by DigiKey. No listing from a Cypress website
     was used.
-    - "S34ML01G1, S34ML02G1, S34ML04G1: 1 Gb/2 Gb/4 Gb, 3 V, SLC NAND Flash for
-      Embedded", document 002-00676 Rev \*V, revised March 20, 2018.
-    - "S34ML08G1: 8 Gb, 1-bit ECC, x8 I/O, 3 V, VCC NAND Flash Memory for Embedded",
-      document 002-00483 Rev \*H, revised January 12, 2016. S34ML08G1 is a dual-die stack
+    - the S34ML01G1/02G1/04G1 datasheet (1, 2 and 4 Gb, 3 V SLC), document 002-00676
+      Rev \*V, revised March 20, 2018.
+    - the S34ML08G1 datasheet (8 Gb, x8, 3 V), document 002-00483 Rev \*H, revised
+      January 12, 2016. S34ML08G1 is a dual-die stack
       of two S34ML04G1 dies.
   - **One row per device, by base part number** (`S34ML04G1`), as the datasheets name
     them. The datasheets don't list orderable part numbers one by one, only an ordering
-    code scheme with "valid combinations", and those aren't expanded into rows.
+    code scheme with a table of valid combinations, and those aren't expanded into rows.
   - **Same part numbers as SkyHigh:** `S34ML02G1`, `S34ML04G1` and `S34ML08G1` are also
     in the database under SkyHigh. These are the same products under a later owner. Both
     rows are kept, each with its own source's data (see principle 7).
@@ -211,11 +227,10 @@ vendor files together.
 - **Dosilicon:**
   - Both pages have a product list table: type, part number, density, voltage (nominal),
     speed, temperature, package. The first row under the header is the site's filter
-    row ("Screening"), not a part, and is skipped.
+    row (`Screening`), not a part, and is skipped.
   - **eMMC is excluded:** the parallel page also lists 5 eMMC parts (DS55B…, 64GB/128GB).
     These are managed NAND, not raw NAND.
-  - The saved part numbers have the site's copy-button text stuck to them ("Click on
-    the Copy Parameter" or "点击复制参数"). It is removed. Spaces around the dash are
+  - The saved part numbers have the site's copy-button text stuck to them (`Click on the Copy Parameter` or `点击复制参数`). It is removed. Spaces around the dash are
     removed too (`DS35M1GA - IB` → `DS35M1GA-IB`).
   - One part is written on the site with the letter O instead of a zero:
     `DSND8GO8S3N-JD`. It is recorded as `DSND8G08S3N-JD`, matching its `-ID` sibling.
@@ -237,10 +252,10 @@ vendor files together.
     - **Values:**
       - Each row is a product-list entry: base part number, organization (→
         `bus_width`), Vcc range (S = 1.7–1.95 V, L = 2.5–3.0 V, U = 2.7–3.6 V, as
-        listed) and package. The package is given as "VFBGA, TSOP" for every row, and
+        listed) and package. The package is given as `VFBGA, TSOP` for every row, and
         is recorded that way.
       - Density comes from the title, and `cell_type` SLC from the part-numbering
-        legend ("3 : SLC L/B").
+        legend (classification digit 3 = SLC, large block).
       - The product list has no orderable suffix (-IA, -ID …), so these rows are base
         numbers.
       - A device is skipped when a part from the dosilicon.com lists already starts
@@ -254,7 +269,7 @@ vendor files together.
     - **Read by** `dosilicon_from_datasheets()` in `build_database.py`.
   - **Orderable parts matched through the family datasheets' wildcards** (32 parts).
     The onewaytech.com datasheets are written for a whole family, named with wildcards
-    ("DS35X2GAXXX", "DSND8GXXX3N", "FMND1GXXX3D"). They don't list the orderable
+    (`DS35X2GAXXX`, `DSND8GXXX3N`, `FMND1GXXX3D`). They don't list the orderable
     numbers, which carry temperature and package suffixes (-IB, -A2E, -JD …), so the
     automatic matching can't link them. Each part was instead decoded with the
     datasheet's own part-numbering system, and confirmed by hand in
@@ -342,8 +357,7 @@ vendor files together.
     clock is given as two values (`83/104MHz`), the higher one is used.
   - **More datasheets** (8 files uploaded to `datasheets/`): F50D2G41XA, F50D4G41XB,
     F50L1G41LB, F50L2G41XA, F59D2G81KA, F59D4G81KA, F59D4G81XB and F59D8G81XA (2Y).
-    - **Matching:** each names its device with ESMT's code in parentheses, e.g. "F50D4G41XB
-      (2X)". They were matched automatically to `F50D4G41XB(2X)`, `F50L1G41LB(2M)`,
+    - **Matching:** each names its device with ESMT's code in parentheses, e.g. `F50D4G41XB (2X)`. They were matched automatically to `F50D4G41XB(2X)`, `F50L1G41LB(2M)`,
       `F50L2G41XA(2B)`, `F59D2G81KA(2N)`, `F59D4G81KA(2R)`, `F59D4G81XB(2X)` and
       `F59D8G81XA(2Y)`. `F50D2G41XA.pdf` is a byte-identical copy of the F50D2G41XA
       datasheet already used.
@@ -376,7 +390,7 @@ vendor files together.
     the ESMT parts still without a datasheet. Six parts were matched automatically, each
     to its own datasheet:
     - `F50D2G41XA(2BE)`, `F50D4G41XB(2XE)` and `F50L2G41XA(2BE)`: each "E" version has its
-      own datasheet, titled with the "E" code, e.g. "F50D2G41XA (2BE)".
+      own datasheet, titled with the "E" code, e.g. `F50D2G41XA (2BE)`.
       - Each lists one orderable part, in an 8-contact LGA 8x6mm package:
         `F50D2G41XA-83RAG2BE`, `F50D4G41XB-83RAIG2XE` and `F50L2G41XA-104RAG2BE`.
       - None of them says what "E" stands for. On the esmt.com.tw list, the (2BE) parts
@@ -422,10 +436,10 @@ vendor files together.
   - density, bus width, package list, and SPI clock;
   - page size: parallel parts also give the spare size (`2K+128B`); SPI parts give the
     page size only (`2KB`);
-  - "Sequential access time" goes into `t_rc_ns`.
+  - `Sequential access time` goes into `t_rc_ns`.
 - **ISSI:**
   - density, bus width, package list, and SPI clock;
-  - "Sequential read speed (ns)" goes into `t_rc_ns`;
+  - `Sequential read speed (ns)` goes into `t_rc_ns`;
   - an entry like `IS34ML04G088/168` names two parts, the x8 `IS34ML04G088` and the
     x16 `IS34ML04G168`, so it becomes two rows.
 - **Longsys:**
@@ -437,8 +451,8 @@ vendor files together.
     `F35SQA512M-WWT`.
   - **FORESEE datasheets** (7 files in `datasheets/`; FORESEE is a Longsys brand). There
     is one datasheet per device: F35SQA512M, F35UQA512M, F35SQA001G, F35UQA001G, F35SQA002G,
-    F35UQA002G and F35SQB004G (Rev 1.0–1.3). Each has a "Product List" table of orderable
-    parts and a "Marketing Part Numbering Chart":
+    F35UQA002G and F35SQB004G (Rev 1.0–1.3). Each has a `Product List` table of orderable
+    parts and a `Marketing Part Numbering Chart`:
     - package W = 8-WSON (8x6), V = 8-WSON (6x5);
     - temperature W = −40~85 °C, A = −40~105 °C, 3 / 2 = AEC-Q100 Grade 3 / 2;
     - packing T = Tray, R = Tape & Reel.
@@ -463,7 +477,7 @@ vendor files together.
       - `F35SQB004G-WAT`.
 
       Values from the table row: density, Vcc range, package (W → WSON 8x6mm, V →
-      WSON 6x5mm, as the table writes it), SPI, SLC ("Serial SLC NAND"). Read by
+      WSON 6x5mm, as the table writes it), SPI, SLC (the title says serial SLC NAND). Read by
       `longsys_from_datasheets()` in `build_database.py`.
     - **F35UQB004G** (`-WWT`, `-W2R`): no datasheet. It is named only in a 2-page FORESEE
       product brief (`Lexar__F35UQB004G-WWT__9e3140.pdf`). Both were removed.
@@ -475,12 +489,12 @@ vendor files together.
     3V1Gb`), but each page holds the whole family: one table per density tab, for both
     3V and 1.8V. So the pages overlap. All of them are read, each part is kept once, and
     the script checks that a part listed on several pages has the same values on each.
-  - Some pages were saved with "Not Recommended Products" expanded, which adds those
+  - Some pages were saved with `Not Recommended Products` expanded, which adds those
     parts to the tables. Those parts are included, so the result is the union of all
     pages: 24 parallel SLC parts (MX30LF, MX30UF, MX60LF, MX60UF) and 19 serial (SPI)
     parts (MX35LF, MX35UF).
   - The tables have no density column. The density comes from the tab the table sits under
-    ("3V SLC NAND Flash | 8Gb | 4Gb | 2Gb | 1Gb", tables in the same order). The script
+    (`3V SLC NAND Flash | 8Gb | 4Gb | 2Gb | 1Gb`, tables in the same order). The script
     checks it against the density in each part's datasheet file name
     (e.g. `MX30LF4G28AD, 3V, 4Gb, v1.3.pdf`). Every part with a datasheet link matches.
   - Used: part number, Vcc range → `vcc_min_v`/`vcc_max_v`, cell type, page size
@@ -494,7 +508,7 @@ vendor files together.
 - **Micron:**
   - capacity, bus width, cell type (SLC/MLC/TLC/QLC), and package (pin count, package
     type and dimensions; `die` for bare-die parts).
-  - Micron's "I/O voltage" is a nominal value, so it isn't recorded.
+  - Micron's `I/O voltage` is a nominal value, so it isn't recorded.
   - One TLC part (`MT29F512G08EBHAFJ4-3ITF:A`) is listed as `64GB`. That was read as
     gigabytes (= 512 Gb), which matches the part number. The part was later removed (no
     datasheet found; see below).
@@ -533,15 +547,12 @@ vendor files together.
       - density;
       - bus width (x8; SPI x1, as in the catalog);
       - cell type (level A = SLC, C = MLC);
-      - package (package-code table, written as the chart gives it, e.g. "100-ball
-        TBGA 12mm x 18mm x 1.2mm");
+      - package (package-code table, written as the chart gives it, e.g. `100-ball TBGA 12mm x 18mm x 1.2mm`);
       - Vcc and VccQ (voltage code A = 3.3 V core and I/O; C = 3.3 V core, 1.8 V I/O;
         SPI: A = 3.3 V, B = 1.8 V);
       - for parallel parts, `ce_count` and `luns_per_ce`, from the classification
         table (dies and CE#; e.g. K = 4 dies, 2 CE#).
-    - **Package wording for code SF:** the 3.3 V and 1.8 V SPI datasheets say "16-pin
-      SOP (300 mils)", while the automotive one says "16-ball SOIC (10.3mm x 10.3mm x
-      2.65mm)". Each part takes the wording of the datasheet it was added from.
+    - **Package wording for code SF:** the 3.3 V and 1.8 V SPI datasheets say `16-pin SOP (300 mils)`, while the automotive one says `16-ball SOIC (10.3mm x 10.3mm x 2.65mm)`. Each part takes the wording of the datasheet it was added from.
     - **Read by** `micron_from_datasheets()` in `build_database.py`. In
       `device_to_datasheet.csv` these parts show "source datasheet (the part was added
       from it)".
@@ -570,8 +581,7 @@ vendor files together.
         in its revision history, which says the part was later removed. So it isn't
         covered and wasn't added.
     - **Not added from M60A:**
-      - `MT29F4G08ABBDAWP` and `MT29F4G16ABBDAWP`: the revision history says "Removed
-        part numbers".
+      - `MT29F4G08ABBDAWP` and `MT29F4G16ABBDAWP`: the revision history says `Removed part numbers`.
       - The eight "…DA3W" names in the ONFI parameter-page table (e.g.
         `MT29F4G08ABBDA3W`): "3W" isn't in the datasheet's package-code list (WP, H4,
         HC), so their package can't be decoded. Their devices are covered by the
@@ -583,10 +593,10 @@ vendor files together.
     - **Values:** decoded with each datasheet's part-numbering chart, as above:
       - density;
       - bus width;
-      - Vcc (A = 3.3 V, B = 1.8 V; for M59A the ID table also gives "2Gb, x8, 1.8V");
+      - Vcc (A = 3.3 V, B = 1.8 V; for M59A the ID table also gives the density, width and voltage);
       - `ce_count` and `luns_per_ce` from the classification (e.g. M40A: B = 2 dies /
         1 CE#, D = 2 / 2, F = 4 / 2);
-      - SLC ("Single-level cell (SLC) technology").
+      - SLC (stated in the features).
     - **Covered parts aren't added:** a model is skipped when a catalog part or a
       support-list part already starts with its number. For example,
       `MT29F4G08AAA` keeps its support-list row.
@@ -622,8 +632,7 @@ vendor files together.
   - **Search for MT29F4T08EULEEM4-T:E, after its removal** (1 part added):
     - **The search:** a Google search for MT29F4T08EULEEM4-T:E led to a Mouser page.
       Searching DuckDuckGo for the datasheet named there found
-      `datasheets/b47t-media-die-512gb-addendum.pdf`: "NAND Flash Die – Media Addendum,
-      B47T 512Gb 300mm TLC", Rev. C (01/14/2022).
+      `datasheets/b47t-media-die-512gb-addendum.pdf`: `NAND Flash Die – Media Addendum, B47T 512Gb 300mm TLC`, Rev. C (01/14/2022).
     - **It doesn't cover MT29F4T08EULEEM4**, which stays removed.
     - **Added:** the die part in its ordering table, given as separate fields (product
       MT29F512G08EBLKE, die database B47T, form 3W wafer, testing C1, features -M).
@@ -675,8 +684,7 @@ vendor files together.
       Rev. N used above. It adds no models. Its only unfamiliar names are the same as
       before: the "…3W" parameter-page names, and the two parts its revision history
       lists as removed.
-    - **`MT29F4G08ABADAWP-AATX_D.pdf`:** despite its name, this is Micron's older M29B "2,
-      4, 8Gb: x8/x16 Multiplexed NAND Flash Memory", Rev. I 1/06. It is the same edition
+    - **`MT29F4G08ABADAWP-AATX_D.pdf`:** despite its name, this is Micron's older M29B `2, 4, 8Gb: x8/x16 Multiplexed NAND Flash Memory`, Rev. I 1/06. It is the same edition
       as `Micron__NAND_Flash_Memory__95a187.pdf`.
       - It ends with a Mouser page listing dozens of current Micron orderable numbers;
         that page is skipped (see Distributor pages).
@@ -756,8 +764,7 @@ vendor files together.
     - **M62B, added:** found through a Google search for "m73a-die-32gb-nand.pdf",
       looking for the M73A die datasheet. The results linked to the M62B datasheet,
       hosted on octopart.com. It is
-      `M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf`, "16Gb, 32Gb, 64Gb, 128Gb
-      Asynchronous/Synchronous NAND" (SLC), Rev. E 3/10, a family that wasn't in the
+      `M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf`, `16Gb, 32Gb, 64Gb, 128Gb Asynchronous/Synchronous NAND` (SLC), Rev. E 3/10, a family that wasn't in the
       database. Its 11 package-level models, all in no other source:
       - `MT29F16G08ABABAWP`, `MT29F16G08ABCBBH1`;
       - `MT29F32G08AFABAWP`, `MT29F32G08AECBBH1`;
@@ -799,8 +806,7 @@ vendor files together.
       All three parts it names (`MT29F2G08ABAGAWP-IT:G`, `MT29F2G08ABAGAH4-IT:G`,
       `MT29F2G08ABBGAH4-IT:G`) are already in Micron's catalog, so it adds none.
 - **Numonyx:**
-  - Source: the datasheet "NAND01G-B2B, NAND02G-B2C: 1-Gbit, 2-Gbit, 2112-byte/1056-word
-    page, 1.8 V/3 V, NAND flash memory", Rev 5 of 14-Apr-2008. It was found through a
+  - Source: the datasheet `NAND01G-B2B, NAND02G-B2C: 1-Gbit, 2-Gbit, 2112-byte/1056-word page, 1.8 V/3 V, NAND flash memory`, Rev 5 of 14-Apr-2008. It was found through a
     Google search, which led to a copy of the datasheet hosted by DigiKey. No listing
     from a Numonyx website was used (Numonyx no longer exists).
   - As with ST, this is a full datasheet, and `datasheet_file` and `datasheet_rev` are
@@ -808,8 +814,7 @@ vendor files together.
   - **Parts:** the 8 part numbers in `parts_from_datasheet.txt`, copied from the
     datasheet's Table 1 (device summary). The family references `NAND01G-B2B` and
     `NAND02G-B2C` aren't parts.
-  - **x16 parts:** the datasheet says the x16 organization is "only available for MCP
-    products". The four x16 parts are included, because the datasheet lists them, but
+  - **x16 parts:** the datasheet says the x16 organization is offered only in MCP products. The four x16 parts are included, because the datasheet lists them, but
     their `package` is empty: no standalone package is given for them.
   - **Geometry:** from the features list: pages of 2048+64 bytes (x16: 1024+32 words,
     recorded in bytes as 2048+64), blocks of 128K+4K bytes, so 64 pages per block.
@@ -826,24 +831,24 @@ vendor files together.
     - Byte 4 was decoded with Table 16 as a check. Page size, spare size, block size,
       bus width and read cycle time all agree with the other tables.
   - **Cell type:** SLC. The datasheet doesn't use the word, but ID byte 3 (`80h`)
-    decodes, using Table 15, to "2-level cell".
+    decodes, using Table 15, to a 2-level (SLC) cell.
   - **Packages** (x8, from Table 29): TSOP48 12x20mm for both; VFBGA63 9x11x1mm for
     1 Gbit and VFBGA63 9.5x12x1mm for 2 Gbit, as the table's footnotes say.
   - **Product line card** (`NAND02GW3B2DN6E.PDF`, 41 parts):
-    - A two-page Numonyx flyer ("product line card, Numonyx® NAND flash memory",
-      © 2009, document 108104-004) that came up in a Google search. It isn't a
+    - A two-page Numonyx product line card for its NAND flash (2009, document
+      108104-004) that came up in a Google search. It isn't a
       datasheet, so `datasheet_file` and `datasheet_rev` stay empty for its parts.
     - It is one table of orderable part numbers, from 128 Mb to 32 Gb: density, NAND
       family, voltage (nominal, not recorded), bus width, package type and dimension.
       Known Good Die and Bare Die parts are included; their package is recorded as
-      "Known Good Die" or "Bare Die".
+      `Known Good Die` or `Bare Die`.
     - **OneNAND is excluded:** 6 parts (e.g. `NAND02GR4E0AZA6E`) are OneNAND™, NAND with
       a built-in controller and buffer behind a NOR-like interface. Like eMMC, it isn't
       raw NAND.
     - Some rows are repeated (e.g. `NAND01GR3B2CDI6`, and two OneNAND parts). Repeats
       are kept once; the script checks they're identical.
-    - Cell type is SLC for all, from the family column ("SLC SP", "SLC LP", "SLC VLP").
-      Page size is filled only where the card states it: 4096 for "SLC VLP (4KB)".
+    - Cell type is SLC for all, from the family column (`SLC SP`, `SLC LP`, `SLC VLP`).
+      Page size is filled only where the card states it: 4096 for `SLC VLP (4KB)`.
       "SP" and "LP" (small and large page) give no size.
     - `NAND512R4A2DDI6` is listed as 3.0 V, x8. In Numonyx part numbers R means 1.8 V
       and 4 means x16 (see the ordering scheme of the datasheet above), so the row
@@ -853,21 +858,17 @@ vendor files together.
   - **NAND08GW3C2A moved from ST to Numonyx, and NAND16GW3C4A added** (from
     `datasheets/NAND08GW3C2A.PDF`).
     - **Why it moved:** `NAND08GW3C2A` came from the NAND Flash Support List, whose maker
-      column says ST. The user found its datasheet ("NAND08GW3C2A NUMONYX |
-      Alldatasheet", an alldatasheet.com copy), and it is Numonyx-branded: "NAND08GW3C2A,
-      NAND16GW3C4A, 8/16 Gbit, 2112 byte page, 3 V supply, multilevel, multiplane, NAND
-      Flash memory", Rev 2 (January 2008); its revision history says "Applied Numonyx
-      branding". So the part is recorded under Numonyx. The correction is in
+      column says ST. The user found its datasheet (`NAND08GW3C2A NUMONYX | Alldatasheet`, an alldatasheet.com copy), and it is Numonyx-branded: `NAND08GW3C2A, NAND16GW3C4A, 8/16 Gbit, 2112 byte page, 3 V supply, multilevel, multiplane, NAND Flash memory`, Rev 2 (January 2008); its revision history says `Applied Numonyx branding`. So the part is recorded under Numonyx. The correction is in
       `SUPPORT_LIST_VENDOR_FIX` in `build_database.py`, and the datasheet row replaces the
       list's.
     - **Device summary (Table 1):** two devices, `NAND08GW3C2A` (8 Gb) and
       `NAND16GW3C4A` (16 Gb, two 8 Gb dice). `NAND16GW3C4A` was added (in no other source).
-      - The datasheet also says "NAND16GW3C2A" in page headers and one footnote. Its
+      - The datasheet also says `NAND16GW3C2A` in page headers and one footnote. Its
         revision history says that name was changed to NAND16GW3C4A, so it isn't a
         separate device and isn't added.
-      - "NAND16GZ3C4A" in the revision history is a typo and isn't added either.
+      - `NAND16GZ3C4A` in the revision history is a typo and isn't added either.
     - **Values:**
-      - x8; MLC ("multilevel cell"; ID byte 3 14h = 4-level cell);
+      - x8; MLC (the datasheet calls it multilevel cell; ID byte 3 14h = 4-level cell);
       - 2048 + 64-byte page, 128 pages per block; block count = valid-blocks maximum
         (4,096 / 8,192);
       - VDD 2.7–3.6 V; random access 60 µs max, sequential access 25 ns min, page
@@ -880,7 +881,7 @@ vendor files together.
 - **SkyHigh:**
   - Each series page has a product datasheet table: part number, status, density,
     access time (→ `t_rc_ns`), packaging. The ML-3 and SPI pages also give page size.
-    Rows that are an expanded list of datasheet files ("File Title …") are skipped,
+    Rows that are an expanded list of datasheet files are skipped,
     as are the other tables (application notes, software, design models).
   - The part numbers are SkyHigh's base part numbers (`S34ML08G2`), without package or
     temperature codes.
@@ -890,15 +891,12 @@ vendor files together.
     from the Mouser catalog (`S34ML01G100TFI000`). Both are kept, each under its own
     vendor.
 - **STMicroelectronics:**
-  - Source: the datasheet "NAND128-A, NAND256-A, NAND512-A, NAND01G-A: 128 Mbit,
-    256 Mbit, 512 Mbit, 1 Gbit (x8/x16) 528 Byte/264 Word Page, 1.8V/3V, NAND Flash
-    Memories", revision 7.0 of 02-Jul-2004, marked "Preliminary Data". It was found
+  - Source: the datasheet `NAND128-A, NAND256-A, NAND512-A, NAND01G-A: 128 Mbit, 256 Mbit, 512 Mbit, 1 Gbit (x8/x16) 528 Byte/264 Word Page, 1.8V/3V, NAND Flash Memories`, revision 7.0 of 02-Jul-2004, marked `Preliminary Data`. It was found
     through a Google search, which led to a copy of the datasheet provided by DigiKey.
     No listing from ST's own website was used.
   - The datasheet link for `NAND01GW3B2A` (to NAND01G-B) comes from alldatasheet.com.
-    See "Linked through an outside source" under Datasheets.
-  - **A newer edition of the source datasheet:** `datasheets/NAND128-A.PDF`, "NAND128-A,
-    NAND256-A, NAND512-A, NAND01G-A", Rev 11.0 (25-Feb-2005), an alldatasheet.com copy.
+    See `Linked through an outside source` under Datasheets.
+  - **A newer edition of the source datasheet:** `datasheets/NAND128-A.PDF`, `NAND128-A, NAND256-A, NAND512-A, NAND01G-A`, Rev 11.0 (25-Feb-2005), an alldatasheet.com copy.
     - **How it was found:** it turned up in a Google search for
       "b16e-media-die-256gb-nand.pdf", while looking for a datasheet for the Micron die
       `MT29F256G08EBCCGB16E3WC1-M`. It has nothing to do with that die.
@@ -907,21 +905,20 @@ vendor files together.
       the `ST/` copy, their source, as their datasheet.
   - **Part added from a datasheet** (1 part): `NAND04GA3C2A`.
     - **How:** the user uploaded the datasheet for `NAND04GW3C2A`
-      (`datasheets/NAND04GA3C2A.PDF`, "NAND04GA3C2A, NAND04GW3C2A: 4Gbit, 2112 Byte
-      Page, 3V, Multi-level NAND Flash Memory", Rev 2, November 2006). It covers a
+      (`datasheets/NAND04GA3C2A.PDF`, `NAND04GA3C2A, NAND04GW3C2A: 4Gbit, 2112 Byte Page, 3V, Multi-level NAND Flash Memory`, Rev 2, November 2006). It covers a
       second device, `NAND04GA3C2A`, which is in no listing, so it was added from this
       datasheet. `NAND04GW3C2A` itself was already in the database, from the NAND
       Flash Support List.
     - **The difference:** the two devices differ only in I/O voltage. NAND04GA3C2A has
       VDDQ 1.7–1.95 V; NAND04GW3C2A has VDDQ 2.7–3.6 V. This comes from the ordering
-      scheme ("A = VDDQ = 1.7V to 1.95V") and Table 2.
+      scheme (code A = VDDQ 1.7–1.95 V) and Table 2.
     - **Read** by `st_from_datasheets()` in `build_database.py`, each value stated
       exactly once:
       - density, from the product list;
       - page + spare (2048 + 64), pages per block (128) and block count (2048, the
         valid-blocks maximum), checked against the density;
       - VDD 2.7–3.6 V and VDDQ 1.7–1.95 V;
-      - bus width x8, cell type MLC ("Multi-level NAND Flash Memory") and package
+      - bus width x8, cell type MLC (stated in the title) and package
         TSOP48 12x20mm;
       - ID `20 DC 84 25`, from Table 10. Byte 4 (25h) is printed once for both devices.
       - timings, as for the other ST parts: random access 60 µs max (→ `t_r_us`),
@@ -953,12 +950,11 @@ vendor files together.
 - **Spansion:**
   - Spansion is defunct (its flash business went to Cypress, now Infineon), so there
     is no Spansion website to collect a listing from. A distributor catalog is the source instead.
-  - The file is a one-page Mouser catalog PDF, "SPANSION Flash Memory" (Mouser
+  - The file is a one-page Mouser catalog PDF, `SPANSION Flash Memory` (Mouser
     Electronics, September 2014). It's read with `pdftotext -layout`.
-  - **NOR flash is excluded.** The page has four tables: "SPANSION SLC NAND FLASH",
-    "MIRRORBIT® ECLIPSE FLASH NON-VOLATILE MEMORY", "FLOATING GATE NOR FLASH MEMORY
-    PRODUCTS" and "PAGE-MODE INTERFACE FLASH MEMORY". Only the first table is read: from
-    its heading up to the MirrorBit heading. The NOR tables (S25FL, S25FS, S29GL...) are
+  - **NOR flash is excluded.** The page has four tables: SLC NAND, MirrorBit Eclipse,
+    floating-gate NOR, and page-mode NOR. Only the first table is read: from its heading
+    up to the MirrorBit heading. The NOR tables (S25FL, S25FS, S29GL...) are
     never parsed. Within the NAND table, only rows whose Spansion part number starts with
     `S34` are taken. All 19 rows are taken, and no `S34` part appears in the NOR tables.
   - Each row gives the Mouser stock number, Spansion part number, package, memory size
@@ -966,9 +962,9 @@ vendor files together.
     and prices. Used: part number → `device_name`; package → `package`; memory size →
     `datasheet_capacity` and `total_size_b`; supply voltage range → `vcc_min_v` and
     `vcc_max_v`. Every part is SLC (from the table heading) and parallel. Not used: the
-    Mouser stock number, current, timing type ("Asynchronous" for all) and prices.
+    Mouser stock number, current, timing type (`Asynchronous` for all) and prices.
   - Mouser lists both x8 and x16 organizations for most parts, so `bus_width` is left
-    empty. Mouser's "access time" is left out for the same reason (unclear meaning).
+    empty. Mouser's access-time column is left out for the same reason (unclear meaning).
 - **Winbond:**
   - density, Vcc range, package and dimensions, bus width, page and spare size, and
     max SPI clock (single data rate);
@@ -983,14 +979,14 @@ vendor files together.
       datasheet for the base there is none for the partner;
     - this leaves Winbond with 422 parts, and no W25N02MW, W25N04MW or W25N08MW
       part remains;
-    - the W25N02LW datasheet mentions "W25N02MWxxxG/T/R" in a register table, but
+    - the W25N02LW datasheet mentions `W25N02MWxxxG/T/R` in a register table, but
       that is a copy-paste slip in it, not a W25N02MW datasheet.
 - **XTX:**
   - Two sheets: parallel NAND (11 parts, 10 kept) and SPI NAND (38 parts). The parallel sheet's
     headers are in English, the SPI sheet's in Chinese (产品型号 part number, 容量
     capacity, 电压 voltage, 温度范围 temperature range); both have the same columns.
   - Used: part number, capacity, Vcc range (`2.7 to 3.6V`, `1.7~1.9V`) and package.
-    Temperature and status are left out. The "Data Sheet" column isn't recorded.
+    Temperature and status are left out. The `Data Sheet` column isn't recorded.
   - Two parallel parts are written in lowercase in the sheet (`XT27Q04ABSiga`,
     `XT27Q08ABSiga`). They are recorded in uppercase (`XT27Q04ABSIGA`), like the rest.
   - The sheet lists the PN27G parallel parts in a BGA24 6x8mm package. That is
@@ -1003,31 +999,28 @@ vendor files together.
 - **Toshiba and Kioxia** (`Toshiba Kioxia/`):
   - **How they were found:** by searching Google for datasheets of the TC58NV series,
     and on alldatasheet.com. Every file in the folder is an alldatasheet.com copy (the
-    PDFs say "Provided By ALLDATASHEET.COM").
+    PDFs say `Provided By ALLDATASHEET.COM`).
   - **Not all files are datasheets.** Some are product listings that came up under a
     part number's name:
-    - `TC58NVG2S0FTA00*.PDF` is a Toshiba web page, "Product list of NAND Flash Memory
-      SLC Middle Capacity", saved as PDF in August 2012 (34 parts).
+    - `TC58NVG2S0FTA00*.PDF` is a Toshiba web page, `Product list of NAND Flash Memory SLC Middle Capacity`, saved as PDF in August 2012 (34 parts).
       - **Removed parts:** `TC58DVG02D5BAI6`, `TC58DVG02D5TAI0`, `TC58DYG02D5BAI4`,
         `TC58DYG02D5BAI6` (1 Gbit each), `TC58NYM9S3EBAI4` and `TC58NYM9S3EBAI6` (512 Mbit
         each), and `TC58NYG1S3EBAI4` (2 Gbit). No datasheet could be found for any of them. Apart from this page, they appear only in
-        Kioxia's "NAND Flash Memory SLC Middle Capacity" web listing
+        Kioxia's `NAND Flash Memory SLC Middle Capacity` web listing
         (`datasheets/Kioxia__NAND_Flash_Memory_SLC_Middle_Capacity__Web__cc2d41.pdf`),
         which is not a datasheet. They are left out of the database for now.
-    - `THGAF4G8N2LBAIR*.PDF` is the Toshiba "Semiconductor Catalog Mar. 2016, Flash
-      Memory" (67 raw NAND parts read). The file is named after THGAF4G8N2LBAIR, a part
-      number that doesn't appear in the catalog text. The catalog's "NAND Flash Memories
-      with an Integrated Controller" (e-MMC, UFS) section isn't read: that's managed
+    - `THGAF4G8N2LBAIR*.PDF` is the Toshiba `Semiconductor Catalog Mar. 2016, Flash Memory` (67 raw NAND parts read). The file is named after THGAF4G8N2LBAIR, a part
+      number that doesn't appear in the catalog text. The catalog's `NAND Flash Memories with an Integrated Controller` (e-MMC, UFS) section isn't read: that's managed
       NAND, not raw NAND.
       - **Removed parts.** No datasheet could be found for 18 parts from this catalog,
         so they are left out of the database for now. Each also appears in one or more
         listings, none of them a datasheet:
-        - **A:** the 2016 "SLC NAND & BENAND" brochure (`TC58NVG0S3HTA00*.PDF`);
-        - **B:** Kioxia's "Embedded Flash Memory" listing
+        - **A:** the 2016 `SLC NAND & BENAND` brochure (`TC58NVG0S3HTA00*.PDF`);
+        - **B:** Kioxia's `Embedded Flash Memory` listing
           (`datasheets/Kioxia__Embedded-Flash-Memory__ea5b93.pdf`);
         - **C:** Kioxia's memory product list
           (`datasheets/Kioxia__Memory_Prod_List__74f5df.pdf`);
-        - **D:** Kioxia's "NAND Flash Memory SLC Large Capacity" web listing
+        - **D:** Kioxia's `NAND Flash Memory SLC Large Capacity` web listing
           (`datasheets/Kioxia__NAND_Flash_Memory_SLC_Large_Capacity__Web__823095.pdf`).
 
         | Part | Package, density | Also listed in |
@@ -1054,16 +1047,14 @@ vendor files together.
         **Restored:** `TC58CYG0S3HQAIE` (16-pin SOP, 1 Gbit, serial) was removed for having
         no datasheet. It was put back when the TC58CYG0S3HxAIx family datasheet
         (`datasheets/Toshiba Memory America Inc_10242017_TC58CYG0S3HxAIx.pdf`, 2016-11-08)
-        turned up: it names "TC58CYG0S3HQAIE (SOP16)". Whenever a new datasheet arrives,
+        turned up: it names `TC58CYG0S3HQAIE (SOP16)`. Whenever a new datasheet arrives,
         the removed parts are checked against it.
-    - `TC58NVG0S3HTA00.PDF` (and copies -1, -3, -4) is a 2-page Toshiba brochure, "SLC
-      NAND & BENAND" (August 2016), with SLC NAND and BENAND product lists (66 parts).
+    - `TC58NVG0S3HTA00.PDF` (and copies -1, -3, -4) is a 2-page Toshiba brochure, `SLC NAND & BENAND` (August 2016), with SLC NAND and BENAND product lists (66 parts).
       Only `TC58NVG0S3HTA00-2.PDF` is that part's datasheet.
       - **Removed parts.** No datasheet could be found for 7 parts from this brochure,
         so they are left out of the database for now. Apart from the brochure, they
-        appear only in listings, none of them a datasheet: Kioxia's "Embedded Flash
-        Memory" listing (B) and memory product list (C) (see the catalog's removed parts
-        above), and an earlier edition of this brochure, "FAB_BENAND_1405"
+        appear only in listings, none of them a datasheet: Kioxia's `Embedded Flash Memory` listing (B) and memory product list (C) (see the catalog's removed parts
+        above), and an earlier edition of this brochure, `FAB_BENAND_1405`
         (`datasheets/Kioxia__SLC_NAND_BENAND__864fda.pdf`) (E). The brochure gives no
         density, so none is recorded.
 
@@ -1084,40 +1075,40 @@ vendor files together.
     TC58NVG2S3ETA00, TC58NYG1S3EBAI5, TH58BVG3S0HBAI4, TH58BVG3S0HBAI6, TH58BVG3S0HTAI0,
     TH58BYG3S0HBAI4.
     - Read: bus width and density (title), page + spare, pages per block and block
-      count ("organized as …"; checked against the density and against the valid-blocks
+      count (from the organization sentence; checked against the density and the valid-blocks
       maximum), Vcc range (DC operating conditions), `t_rc_ns` and `t_wc_ns` (min),
       `t_r_us` (max), `t_prog_us` and `t_bers_ms` (typical), and package.
     - For BENAND parts (TH58B…), `t_prog_us` and `t_r_us` are the single-page values
       (340 µs typical; 220 µs max).
     - `id_bytes`: the leading bytes of the ID code table that have one stated value.
-      Older datasheets give later bytes as "See table" or "15h or 95h" (they vary with
+      Older datasheets refer to a table for the later bytes, or give two alternatives (they vary with
       options), so only maker and device code are recorded for those (e.g. `98 D1`).
       For the x16 TC58NVG1S8BFT00, no ID is recorded (the table doesn't separate x8/x16).
-    - `cell_type` SLC from ID byte 3 (bits I/O4–I/O3 = 00, "2 level cell") where that
+    - `cell_type` SLC from ID byte 3 (bits I/O4–I/O3 = 00, a 2-level cell) where that
       byte is stated; otherwise from a listing that calls the part SLC.
     - `datasheet_rev` is the date printed in the datasheet's page footers, with its
       revision letter (e.g. `2019-10-01C`).
   - **Parts added from a datasheet found online** (1 part). `TC58DVM92A3TA00` is in no
     listing in this folder. Its datasheet was found online through a Google search
-    and saved as `datasheets/TC58DVM92A3TA00.pdf` (Toshiba, "TENTATIVE", 2008-12-10),
+    and saved as `datasheets/TC58DVM92A3TA00.pdf` (Toshiba, `TENTATIVE`, 2008-12-10),
     and the part was added from it.
     - It is read by `toshiba_from_datasheets()` in `build_database.py`, because its
       layout differs from the datasheets above: an older small-page device with
-      528-byte pages, two ID bytes and no "Code table".
+      528-byte pages, two ID bytes and no ID code table.
     - Read, each stated exactly once: density (512 Mbit, from the title), page size
-      and spare (528 bytes per page, of which a "16-byte redundancy area", so 512 + 16),
-      pages per block and block count ("organized as 528 bytes × 32 pages × 4096
-      blocks"), Vcc range, package, ID (maker and device code `98 76`), and the same
+      and spare (528 bytes per page, of which 16 are a redundancy area, so 512 + 16),
+      pages per block and block count (528 bytes × 32 pages × 4096 blocks, from the
+      organization sentence), Vcc range, package, ID (maker and device code `98 76`), and the same
       timings as above.
     - Checks: the total bits stated in the description (553,648,128, with spare) and
       the valid-blocks maximum.
     - `cell_type` stays empty: the datasheet doesn't state it, and there is no ID byte 3
       to read it from.
   - **Toshiba or Kioxia** (best effort): a part is **Kioxia** when it is covered by a
-    Kioxia-branded datasheet ("© … KIOXIA Corporation"). These are the four
+    Kioxia-branded datasheet (Kioxia copyright notice). These are the four
     TC58NVG0S3H… datasheets of 2019: TC58NVG0S3HBAI4, TC58NVG0S3HBAI6, TC58NVG0S3HTA00
     and TC58NVG0S3HTAI0. Every other part is **Toshiba**: all the other documents carry
-    Toshiba branding. The 2018 BENAND datasheets say "Toshiba Memory Corporation", the
+    Toshiba branding. The 2018 BENAND datasheets carry the Toshiba Memory Corporation name, the
     company's name before it became Kioxia, and count as Toshiba. Each part is recorded
     once, under one of the two names.
   - **BENAND is included.** BENAND is SLC NAND with built-in ECC, and the documents
@@ -1155,9 +1146,9 @@ vendor files together.
 
     | File | Downloaded from | What it is |
     |---|---|---|
-    | `uqyp38toqsd0y0lgr232q3iohad9qz56.pdf` | https://lightcom.su/upload/iblock/599/uqyp38toqsd0y0lgr232q3iohad9qz56.pdf | Samsung datasheet "128M x 8 Bit / 256M x 8 Bit NAND Flash Memory" for K9F1G08R0A, K9F1G08U0A and K9K2G08U1A, last revision 1.0 (Jan. 27, 2006). The PDF is a ChipFind.net copy. |
-    | `k9f1g08u0d.pdf` | https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/imx-processors/39739/1/k9f1g08u0d.pdf | Samsung datasheet "K9F1G08U0D, 1Gb NAND Flash, Single-Level-Cell (1bit/cell)", Rev. 1.1, Nov. 2010. The PDF is a DataSheet4U copy. |
-    | `ourdev_600104JXGI2K.pdf` | https://d1.amobbs.com/bbs_upload782111/files_35/ourdev_600104JXGI2K.pdf | **Not a Samsung document:** a third party's "NAND Flash Support List", Revision V2.07, updated 2007-10-26. It lists NAND parts of several makers; see **NAND Flash Support List** below for how it is used. |
+    | `uqyp38toqsd0y0lgr232q3iohad9qz56.pdf` | https://lightcom.su/upload/iblock/599/uqyp38toqsd0y0lgr232q3iohad9qz56.pdf | Samsung datasheet (128M x 8 / 256M x 8) for K9F1G08R0A, K9F1G08U0A and K9K2G08U1A, last revision 1.0 (Jan. 27, 2006). The PDF is a ChipFind.net copy. |
+    | `k9f1g08u0d.pdf` | https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/imx-processors/39739/1/k9f1g08u0d.pdf | Samsung datasheet (K9F1G08U0D, 1 Gb SLC)", Rev. 1.1, Nov. 2010. The PDF is a DataSheet4U copy. |
+    | `ourdev_600104JXGI2K.pdf` | https://d1.amobbs.com/bbs_upload782111/files_35/ourdev_600104JXGI2K.pdf | **Not a Samsung document:** a third party's `NAND Flash Support List`, Revision V2.07, updated 2007-10-26. It lists NAND parts of several makers; see **NAND Flash Support List** below for how it is used. |
 
   - **Datasheet parts** (7): the orderable part numbers in each datasheet's product
     list, including the package suffix: `K9F1G08U0D-S` (TSOP1) and `K9F1G08U0D-B`
@@ -1170,10 +1161,10 @@ vendor files together.
       3.3 V parts. Each part gets its own column: tRC 50 / 30 ns, tWC 45 / 30 ns.
     - K9K2G08U1A is a two-die part (2 Gb, 2048 valid blocks).
     - `id_bytes`: K9F1G08U0D: `EC F1 00 95 40` (all five bytes). In the 2006 datasheet
-      the 3rd ID byte is "Don't care", so only maker and device code are recorded
+      the 3rd ID byte is marked as not significant, so only maker and device code are recorded
       (`EC A1` for K9F1G08R0A, `EC F1` for K9F1G08U0A). For K9K2G08U1A the datasheet says
-      the ID is "Same as each K9F1G08U0A in it", so `EC F1` is recorded.
-    - `cell_type` SLC for K9F1G08U0D (datasheet title, "Single-Level-Cell"). The 2006
+      the ID is the same as that of each K9F1G08U0A die in it, so `EC F1` is recorded.
+    - `cell_type` SLC for K9F1G08U0D (stated in the datasheet title). The 2006
       datasheet doesn't state the cell type, so it's empty for its parts.
   - The other 30 Samsung parts come from the support list (see **NAND Flash Support
     List** below). Those are base part numbers without a package suffix, so a chip can
@@ -1189,11 +1180,11 @@ vendor files together.
     | File | Datasheet (last revision) | Parts added |
     |---|---|---|
     | `K9F1208U0A.pdf` | K9F12XXX0A, 512 Mb (64M x 8 / 32M x 16), Rev 1.2, Oct. 14th 2003 | 14: `K9F1208Q0A-D/-H` (TBGA), `K9F1208D0A-Y/-P`, `K9F1216D0A-Y/-P` (x16), `K9F1208U0A-Y/-P` (TSOP1), `K9F1208U0A-V/-F` (WSOP1), `K9F1216U0A-Y/-P` (x16) |
-    | `K9F1208Q0B.PDF` | K9F1208X0B, 512 Mb, Rev 0.0, Apr. 24th 2004 ("Advance") | 12: `K9F1208Q0B-D/-H`, `K9F1208D0B-Y/-P`, `K9F1208D0B-D/-H`, `K9F1208U0B-Y/-P`, `K9F1208U0B-D/-H` (FBGA), `K9F1208U0B-V/-F` |
+    | `K9F1208Q0B.PDF` | K9F1208X0B, 512 Mb, Rev 0.0, Apr. 24th 2004 (`Advance`) | 12: `K9F1208Q0B-D/-H`, `K9F1208D0B-Y/-P`, `K9F1208D0B-D/-H`, `K9F1208U0B-Y/-P`, `K9F1208U0B-D/-H` (FBGA), `K9F1208U0B-V/-F` |
     | `K9F1208U0M-.PDF` | K9F1208U0M-YCB0, K9F1208U0M-YIB0, 64M x 8, Rev 0.9, Apr. 20th 2002 | 2: `K9F1208U0M-YCB0`, `K9F1208U0M-YIB0` (TSOP1; no product list, the parts are in the title) |
     | `K9F1G08Q0A.PDF` | K9F1G08Q0A, K9F1G08U0A, 1 Gb, Rev 0.3, May 19, 2004 | 2: `K9F1G08U0A-Y` (TSOP1), `K9F1G08U0A-V` (WSOP1) |
 
-    - **One row per package letter:** "K9F1208U0A-Y,P" in a product list gives
+    - **One row per package letter:** `K9F1208U0A-Y,P` in a product list gives
       `K9F1208U0A-Y` and `K9F1208U0A-P`, matching the existing Samsung rows (e.g.
       `K9F1G08U0A-P`).
     - **Package:** from the product list's PKG Type and the datasheet's package list:
@@ -1206,11 +1197,11 @@ vendor files together.
       2048 + 64 for K9F1G08U0A), pages per block, block count (the valid-blocks
       maximum), `t_prog_us` and `t_bers_ms` (typical).
     - **`id_bytes`:** maker and device code (e.g. `EC 76`, `EC 36`, `EC F1`). For the
-      x16 parts (`K9F1216…`) the table gives the device code as "XX56h", a 16-bit word
+      x16 parts (`K9F1216…`) the table gives the device code as `XX56h`, a 16-bit word
       with an unspecified upper byte, so no ID is recorded.
     - **`cell_type`:** stays empty; these datasheets don't state it.
     - **Not added:**
-      - `K9F1G08Q0A`, which its product list marks "Only available in MCP" (not sold
+      - `K9F1G08Q0A`, which its product list says is only available in an MCP (not sold
         on its own).
       - `K9F1216Q0A`, which is mentioned only in the revision history.
     - **Already in the database:** `K9F1G08U0A-P` and `-F` come from the 2006 datasheet
@@ -1244,15 +1235,15 @@ vendor files together.
     as base numbers from the NAND Flash Support List, and the datasheets add their
     orderable numbers.
     - **Product lists:** one row per package letter ("-Y,P" gives -Y and -P). In
-      `K9W8G08U1M.pdf` the 3.3 V x8 row is written as the pattern "K9XXG08UXM-Y". It is
+      `K9W8G08U1M.pdf` the 3.3 V x8 row is written as the pattern `K9XXG08UXM-Y`. It is
       read as `K9K4G08U0M-Y` and `K9W8G08U1M-Y`, the two 3.3 V x8 devices the
-      datasheet names; the package list names them "K9K4GXXU0M-YCB0/YIB0" and
-      "K9W8G08U1M-YCB0/YIB0".
+      datasheet names; the package list names them `K9K4GXXU0M-YCB0/YIB0` and
+      `K9W8G08U1M-YCB0/YIB0`.
     - **Packages:**
       - TSOP1 = 48-pin TSOP I 12x20mm;
       - WSOP1 = 48-pin WSOP I 12x17x0.7mm;
       - 52ULGA / 52TLGA = 52-pin ULGA / TLGA 12x17mm;
-      - TSOP1-DSP = two TSOP I packages stacked ("48-pin TSOP I DSP 12x20mm").
+      - TSOP1-DSP = two TSOP I packages stacked (`48-pin TSOP I DSP 12x20mm`).
     - **Two-column timing tables** (K9LAG08U0M, K9WAG08U1A, K9WAG08U1M): the column
       headers stack several device names, so the text extraction can't tell which
       column is which. The rendered pages show that the first column is the
@@ -1265,15 +1256,15 @@ vendor files together.
         have their own row, e.g. K9WAG08U1A 16,384.
       - `total_size_b` and `datasheet_capacity` are calculated from it (blocks ×
         pages × page size). For single-die devices this was checked against the
-        stated density ("the K9F4G08U0A is a 4G-bit …").
+        density stated in the description (4 Gbit for K9F4G08U0A).
     - **`id_bytes`:** from the ID table, which lists only the single-die device. All
       bytes given are recorded (e.g. `EC DC 10 95 54`).
       - In `K9W8G08U1M.pdf` the table gives the 2nd and 4th cycles but not the 3rd,
         so only maker and device code are recorded (e.g. `EC DC`).
       - Stacked devices aren't in the ID table, so their ID stays empty.
       - x16 parts (K9K4G16…) have no ID recorded, as for the other x16 parts.
-    - **`cell_type`:** MLC for the K9LAG08U0M family ("Memory Cell : 2bit / Memory
-      Cell"); empty for the others, whose datasheets don't state it.
+    - **`cell_type`:** MLC for the K9LAG08U0M family (2 bits per memory cell, as its
+      features state); empty for the others, whose datasheets don't state it.
     - **`t_prog_us` and `t_bers_ms`:** typical values. K9LAG08U0M gives tPROG in ms
       (0.8 ms = 800 µs).
     - **Read by** `samsung_multi_device_datasheets()` in `build_database.py`; each
@@ -1295,7 +1286,7 @@ vendor files together.
     | `K9K1208U0C.pdf` (K9K1208U0C) | Rev 0.2, Jan. 17th 2001 (Final) | **K9K1208U0A**: the file is named K9K1208U0C but is the K9K1208U0A-YCB0/YIB0 datasheet, an earlier version of the device | `K9K1208U0A-YCB0`, `K9K1208U0A-YIB0` |
     | `K9K1G08U0B.pdf` (K9K1G08U0B) | Rev 0.1, Oct. 11th 2004 (Advance) | **K9K1G08R0B**, **K9K1G08B0B** | `K9K1G08R0B-G/-J`, `K9K1G08B0B-G/-J`, `K9K1G08U0B-G/-J` |
     | `K9K1208Q0C.PDF` (K9K1208U0C, the last Samsung part without a datasheet) | Rev 3.0, Oct. 25th 2004 | **K9K1208Q0C**, **K9K1208D0C**, **K9K1216Q0C**, **K9K1216D0C**, **K9K1216U0C** (x8/x16 at 1.8 / 2.65 / 3.3 V) | `K9K12{08,16}{Q,D,U}0C-G/-J` (12 parts, 63-ball FBGA 9x11mm) |
-    | `K9K2G08U0A.pdf` (K9K2G08U0A) | Rev 1.0, Feb. 1 2006 | **K9K2G08R0A** (listed as "K9K2G08X0A-J, 1.65 ~ 1.95V") | `K9K2G08U0A-F`, `K9K2G08R0A-J` |
+    | `K9K2G08U0A.pdf` (K9K2G08U0A) | Rev 1.0, Feb. 1 2006 | **K9K2G08R0A** (listed as `K9K2G08X0A-J`, 1.65–1.95 V) | `K9K2G08U0A-F`, `K9K2G08R0A-J` |
 
     Devices in **bold** were in no other source.
     - **No parts added from two of the files:**
@@ -1304,8 +1295,8 @@ vendor files together.
       - `K9K2G08U1A.pdf` (Rev 0.7, May 2005) is an earlier edition of the
         K9F1G08/K9K2G08U1A datasheet in `Samsung/`, and all its parts are already
         in the database.
-    - **Not added:** `K9F1G08R0A` ("Only available in MCP") and `K9G4G08B0A`
-      ("MCP(TBD)"), which aren't sold on their own.
+    - **Not added:** `K9F1G08R0A` (listed as MCP-only) and `K9G4G08B0A` (listed as
+      MCP, to be determined), which aren't sold on their own.
     - **Overlap:** `K9F2G08Q0M.PDF` (May 2004) and `K9K4G08U1M.PDF` (Feb. 2005) both
       list the 3.3 V K9F2G08U0M / K9F2G16U0M. Those parts are taken from the newer
       file, and only the 1.8 V parts from the older one.
@@ -1320,15 +1311,15 @@ vendor files together.
         parts; column 2 holds only the 1.8 V x16 K9K1216Q0C (tWC / tRC 60 ns).
     - **`K9K4G08U1M-I`:** the datasheet gives no valid-block figure of its own (its one
       figure, 2,048, is for the single-die K9F2G… devices), so `block_count` stays
-      empty. The density, 4 Gb, comes from the stated organization "512M x 8 Bit".
+      empty. The density, 4 Gb, comes from the stated organization (512M x 8 bit).
     - **`id_bytes`:** all cycles where the ID table gives them (e.g. `EC F1 00 95 40`);
       only maker and device code where the table gives just the 2nd and 4th cycles
       (`K9F2G08Q0M`, `K9K4G08U1M`, `K9K2G08U0A`). There is no ID for x16 or stacked
       parts.
-    - **`cell_type`:** MLC for the K9G4G08 / K9L8G08 / K9HAG / K9MBG parts ("2bit /
-      Memory Cell"); empty for the others.
+    - **`cell_type`:** MLC for the K9G4G08 / K9L8G08 / K9HAG / K9MBG parts (2 bits per
+      memory cell); empty for the others.
     - **Package without dimensions:** K9K1G08…B's FBGA dimensions aren't in the
-      datasheet text, so its package is "63-ball FBGA".
+      datasheet text, so its package is recorded as 63-ball FBGA.
     - **Read by** `samsung_more_datasheets()` in `build_database.py`.
 - **Hynix:**
   - **Main source:** the third-party NAND Flash Support List (see below); there is no
@@ -1339,10 +1330,10 @@ vendor files together.
 
     | Searched for | Datasheet found | Result |
     |---|---|---|
-    | `HY27UU088G5M` | `HY27UG088G5M.PDF`: "HY27UG088G(5/D)M Series, 8Gbit (1Gx8bit) NAND Flash", Rev 0.6, Dec. 2006 | Its two devices, `HY27UG088G5M` (48-pin TSOP1) and `HY27UG088GDM` (52-ULGA), were already in the database from the support list. Their rows now come from this datasheet. `HY27UU088G5M` itself was removed (no datasheet). |
-    | `HY27UU08AG5M` | `HY27UH08AG5M.PDF`: "HY27UH08AG(5/D)M Series, 16Gbit (2Gx8bit) NAND Flash", Rev 0.6, Dec. 2006 | Its two devices, `HY27UH08AG5M` (48-pin TSOP1) and `HY27UH08AGDM` (52-TLGA 12 x 17 x 1.0 mm), were already in the database from the support list. Their rows now come from this datasheet. `HY27UU08AG5M` itself was removed (no datasheet). |
-    | `HY27UH088G2M` | `HY27UH088G2M.pdf`: "HY27UH088G(2/D)M Series, 8Gbit (1Gx8bit) NAND Flash", Rev 0.5, Oct. 2005 (Preliminary), a DataSheet4U copy | `HY27UH088G2M` (48-pin TSOP1, already in the database) now comes from this datasheet, and `HY27UH088GDM` (52-TLGA 12 x 17 x 1.0 mm) was added (in no other source). |
-    | `HY27UW08BGFM` | `HY27UK08BGFM.PDF`: "HY27UK08BGFM Series, 32Gbit (4Gx8bit) NAND Flash", Rev 0.0, Feb. 2007 (Preliminary) | `HY27UK08BGFM` was added (in no other source). `HY27UW08BGFM` itself was removed (no datasheet). |
+    | `HY27UU088G5M` | `HY27UG088G5M.PDF`: the HY27UG088G(5/D)M series datasheet (8 Gbit, x8), Rev 0.6, Dec. 2006 | Its two devices, `HY27UG088G5M` (48-pin TSOP1) and `HY27UG088GDM` (52-ULGA), were already in the database from the support list. Their rows now come from this datasheet. `HY27UU088G5M` itself was removed (no datasheet). |
+    | `HY27UU08AG5M` | `HY27UH08AG5M.PDF`: the HY27UH08AG(5/D)M series datasheet (16 Gbit, x8), Rev 0.6, Dec. 2006 | Its two devices, `HY27UH08AG5M` (48-pin TSOP1) and `HY27UH08AGDM` (52-TLGA 12 x 17 x 1.0 mm), were already in the database from the support list. Their rows now come from this datasheet. `HY27UU08AG5M` itself was removed (no datasheet). |
+    | `HY27UH088G2M` | `HY27UH088G2M.pdf`: the HY27UH088G(2/D)M series datasheet (8 Gbit, x8), Rev 0.5, Oct. 2005 (Preliminary), a DataSheet4U copy | `HY27UH088G2M` (48-pin TSOP1, already in the database) now comes from this datasheet, and `HY27UH088GDM` (52-TLGA 12 x 17 x 1.0 mm) was added (in no other source). |
+    | `HY27UW08BGFM` | `HY27UK08BGFM.PDF`: the HY27UK08BGFM series datasheet (32 Gbit, x8), Rev 0.0, Feb. 2007 (Preliminary) | `HY27UK08BGFM` was added (in no other source). `HY27UW08BGFM` itself was removed (no datasheet). |
 
   - **Datasheet rows win:** the datasheets are read before the support list, so for
     `HY27UG088G5M`, `HY27UG088GDM`, `HY27UH08AG5M` and `HY27UH08AGDM` the datasheet
@@ -1356,15 +1347,15 @@ vendor files together.
     - full ID from the device-identifier table (e.g. `AD DC 80 95`);
     - `t_wc_ns`, `t_rc_ns` (min), `t_r_us` (max), `t_prog_us` and `t_bers_ms`
       (typical).
-    - `cell_type` SLC comes from ID byte 3: bits IO3–IO2 = 00, "2 Level Cell" in the
+    - `cell_type` SLC comes from ID byte 3: bits IO3–IO2 = 00, a 2-level cell in the
       datasheet's 3rd-byte table.
   - **HY27UH088G(2/D)M** (`HY27UH088G2M.pdf`):
-    - The product list gives both devices in one row ("HY27UH088G(2/D)M … 48TSOP1 /
-      52-TLGA"). The package list names them: `HY27UH088G2M-T(P)` 48-pin TSOP1 and
+    - The product list gives both devices in one row (`HY27UH088G(2/D)M`, with both
+      packages, 48TSOP1 and 52-TLGA). The package list names them: `HY27UH088G2M-T(P)` 48-pin TSOP1 and
       `HY27UH088GDM-MP` 52-TLGA.
-    - The features list also says "HY27UH088GDH-MP" once, under the 52-TLGA package.
+    - The features list also names `HY27UH088GDH-MP` once, under the 52-TLGA package.
       That is a typo for `HY27UH088GDM-MP`, not another device.
-    - The ID table gives the 3rd byte as "don't care", so only maker and device code are
+    - The ID table marks the 3rd byte as not significant, so only maker and device code are
       recorded. For the same reason `cell_type` stays empty: the datasheet doesn't
       state it.
     - Device codes are as stated: `AD D3` for HY27UH088G2M and `AD DC` for HY27UH088GDM.
@@ -1374,9 +1365,9 @@ vendor files together.
       agree), 8 Gb, tWC / tRC 50 ns, tR 30 µs, tPROG 200 µs, tBERS 2 ms.
   - **HY27UK08BGFM:**
     - It is four chips stacked in a 48-pin TSOP DSP (12 x 20 x 2.3 mm), with four
-      chip enables ("x8 Device (4CE)"), so `ce_count` = 4.
-    - Its features page says "(2K + 64) Bytes x 64 Pages x 16,384 Blocks", which would
-      be 16 Gbit. The title (32 Gbit, 4G x 8bit) and the valid-blocks maximum (32,768)
+      chip enables (the x8 device is listed with 4 CE#), so `ce_count` = 4.
+    - Its features page gives (2K + 64) bytes × 64 pages × 16,384 blocks, which would be
+      16 Gbit. The title (32 Gbit, 4G x 8bit) and the valid-blocks maximum (32,768)
       agree with each other, so 32,768 blocks and 32 Gb are recorded.
     - The support list's `HY27UW08BGFM` is a 32 Gb **MLC** part, while HY27UK08BGFM is
       SLC by its ID, so the two aren't the same device.
@@ -1384,7 +1375,7 @@ vendor files together.
     `HY27UU08AG5M`, `HY27UH084G2M`, `HY27UT084G2M` and `HY27UW08BGFM`.
   - **Read by** `hynix_from_datasheets()` in `build_database.py`.
 - **NAND Flash Support List** (`Samsung/ourdev_600104JXGI2K.pdf`):
-  - **What it is:** a third party's compatibility list, "NAND Flash Support List",
+  - **What it is:** a third party's compatibility list, `NAND Flash Support List`,
     Revision V2.07, updated 2007-10-26. It is 3 pages long, and its notes are in
     Chinese. It names no company, so whose list it is (presumably a controller or
     device maker listing the NAND chips its product supports) is not known. **It is not
@@ -1394,7 +1385,7 @@ vendor files together.
     is hosted on amobbs.com, a forum's file upload area:
     https://d1.amobbs.com/bbs_upload782111/files_35/ourdev_600104JXGI2K.pdf
   - **What it lists:** 90 rows in four tables: SLC small block, SLC large block, MLC
-    large block, and "Others". Each row gives manufacturer, part number, density,
+    large block, and `Others`. Each row gives manufacturer, part number, density,
     organization, SLC/MLC, block type, block size, page size, maker code, device code,
     operating voltage, application status and comments.
   - **What is used:** the rows of named NAND makers, under their vendor names in this
@@ -1411,11 +1402,11 @@ vendor files together.
   - **Toshiba, not Kioxia:** the list's Toshiba parts are recorded under Toshiba, as
     the list names them (2007, before Kioxia existed).
   - **Not used:**
-    - The "Others" table: 10 rows with no manufacturer named, and 3 StarRam rows. Most
+    - The `Others` table: 10 rows with no manufacturer named, and 3 StarRam rows. Most
       of these rows have a comment saying their ID is the same as a Micron or Hynix part
-      (e.g. "ID同MT29F4G08AAA", "ID same as MT29F4G08AAA").
-    - The "Organization" (e.g. `128MBx2` for two-chip parts), "Application Status"
-      (`D/A`) and "Comments" columns. The colour coding the notes describe (grey = EOL,
+      (e.g. that a part's ID is the same as `MT29F4G08AAA`'s).
+    - The `Organization` (e.g. `128MBx2` for two-chip parts), `Application Status`
+      (`D/A`) and `Comments` columns. The colour coding the notes describe (grey = EOL,
       red = two chips, blue = four chips) is lost in the text and isn't used either.
   - **Read from each row:** density, cell type (SLC/MLC), page + spare size, block size
     (→ pages per block), maker and device code (→ `id_bytes`, two bytes, e.g. `EC DA`),
@@ -1449,8 +1440,7 @@ vendor files together.
     `Fidelix/sources.txt`):
     https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/791/FMND2GxxU3J_5F00_Rev00.pdf
     The datasheet doesn't mention Kingston; it is a Fidelix document.
-  - **Source:** the datasheet "SLC NAND FLASH (FMND2GxxU3J), 2Gbit (256M x 8bit /
-    128M x 16bit) NAND Flash Memory", Rev. 0.0, Dec. 2017, marked "Confidential"
+  - **Source:** the datasheet `SLC NAND FLASH (FMND2GxxU3J), 2Gbit (256M x 8bit / 128M x 16bit) NAND Flash Memory`, Rev. 0.0, Dec. 2017, marked `Confidential`
     (a PowerPoint-made PDF).
   - **Parts:** the 6 part numbers in `models.txt`: FMND2G08U3J-IA/-ID/-IF (x8) and
     FMND2G16U3J-IA/-ID/-IF (x16).
@@ -1460,7 +1450,7 @@ vendor files together.
     - Every part is checked against Table 1, and they all match.
   - **Read from the datasheet:**
     - bus width, Vcc 2.7–3.6 V and package (Table 1);
-    - cell type SLC ("Single-level Cell (SLC) Technology") and ONFI 1.0 (feature
+    - cell type SLC (stated in the features) and ONFI 1.0 (feature
       summary);
     - page 2K+128 bytes for x8 and 1K+64 words for x16, both recorded as 2048+128 bytes;
       128K-byte blocks → 64 pages per block;
@@ -1473,7 +1463,7 @@ vendor files together.
   - **Packages:** 48-pin TSOP 12x20mm (the datasheet states the TSOP size). The 63- and
     67-ball FBGA dimensions are only in the package drawings, which don't extract as
     text, so they are recorded without dimensions.
-  - The block size line also says "(128K+8K) bytes or (128K+4K) bytes". The page-size
+  - The block size line also gives two block sizes, 128K+8K and 128K+4K bytes. The page-size
     table gives 128 spare bytes per page for both bus widths, so 128 is recorded.
   - The datasheet's maker code is ADh, which is the code also used by Hynix parts.
     It is recorded as the datasheet gives it.
@@ -1481,7 +1471,7 @@ vendor files together.
     - **How it was found:** it was uploaded as `datasheets/Fidelix FMND1G08S3D.pdf`
       while checking whether some Dosilicon chips are originally Fidelix ones (Dosilicon
       took over Fidelix's NAND line).
-    - **The datasheet:** "FMND1GXXX3D, 3V/1.8V, x8/x16 1G-BIT NAND FLASH", Rev.09
+    - **The datasheet:** FMND1GXXX3D (3 V / 1.8 V, x8 / x16, 1 Gbit), Rev.09
       (Sep. 8. 2016), Fidelix-branded.
     - **Its product list:** six devices. `FMND1G08S3D` and `FMND1G08U3D` are already in
       the dosilicon.com list (Dosilicon's own 2020 FMND1GXXX3D datasheet lists only those
@@ -1490,8 +1480,8 @@ vendor files together.
       `FMND1G16U3D` (2.7–3.6 V). All four were found in a datasheet looked up for another
       device.
     - **Values:** from the product list (base number, organization, Vcc range,
-      package as listed: "FBGA" or "FBGA, TSOP"); density from the title; SLC from the
-      part-numbering legend ("3 : SLC L/B").
+      package as listed: "FBGA" or `FBGA, TSOP`); density from the title; SLC from the
+      part-numbering legend (classification digit 3 = SLC, large block).
     - **Read by** `fidelix_from_datasheets()` in `build_database.py`.
     - **`Fidelix FMND2G08S3D-ID.pdf`, uploaded at the same time,** is despite its name
       a Dosilicon-branded FMND2GXXX3D datasheet (Rev.06, Jul 10, 2020). Its six parts
@@ -1516,7 +1506,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
   - 8 ID bytes extended (Hynix, ST);
   - 7 SPI clocks (ISSI 104 → 133 MHz, MX35LF2GE4AD 133 → 104 MHz);
   - `K9NBG08U5M-P` tRC 50 → 25 ns;
-  - W25N02LVCEJG / …G spare 64 → 128 bytes ("Page size: 2,176 Bytes (2048+128)"), and
+  - W25N02LVCEJG / …G spare 64 → 128 bytes (page size 2,176 = 2048 + 128 bytes), and
     their size with spare recalculated.
 
 - **One value or none.** A column is filled only when the datasheet states exactly one
@@ -1530,31 +1520,40 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     then read per device (below), and now reproduces 645 known values. The only exceptions
     are the 15 XTX parts noted under Vcc.
 - **Several densities in one datasheet.** 24 datasheets that cover several densities were
-  checked by hand, and each states the filled value for all of its devices ("Page size x8:
-  …", "Block size: 64 pages").
-- **Record.** Every filled cell is listed in `filled_from_datasheets.csv` (vendor, part,
-  column, value, datasheet, and the words it was read from). The file is rewritten on
-  every build.
+  checked by hand, and each states the filled value for all of its devices (in one
+  page-size or block-size line for all of them).
+- **Record.** Every filled or replaced cell is listed in `filled_from_datasheets.csv`.
+  - **Columns:** vendor, part, column, value, the replaced source value if any,
+    datasheet, revision (where known), page, and `rule`, the place on the page in our
+    own words.
+  - **No quotes (principle 8):** the words the value was read from are kept locally, in
+    `TODO/local/filled_quotes.csv`.
+  - **Page:** found by locating the quoted words in the datasheet's text, page by page.
+    Of the first 8,262 rows, 7,780 have a page and 455 are calculated. The other 27
+    were read from two places at once (a name and a row elsewhere), so no single page
+    applies.
+  - **Rewritten** on every build.
 - **Columns so far:**
-  - `cell_type`: an explicit "SLC NAND", "Single-level cell (SLC)" or similar, in the
+  - `cell_type`: an explicit statement that the device is SLC (or MLC …), in the
     title and features (first pages).
-  - `page_size_b`, `oob_size_b`: "Page size: (2048 + 64) bytes", "Page size x8: 2112
-    bytes (2048 + 64 bytes)", "Page Program: (2K + 64)Byte", "Data Register: (2K + 64) x
-    8bit".
+  - `page_size_b`, `oob_size_b`: a statement giving the page as main + spare bytes: the
+    page-size line (for x8 where the datasheet gives both widths), or Samsung's
+    page-program or data-register line.
     - Byte figures only. An x16 part gets the x8 byte figure, the database's convention for
       x16 pages (1K+32 words = 2048+64 bytes).
     - `oob_size_b` is added to an existing `page_size_b` only when the page sizes agree.
-  - `pages_per_block`: "Block size: 64 pages", "1 Block = 64 Pages".
+  - `pages_per_block`: a block-size statement in pages.
   - `vcc_min_v`, `vcc_max_v`:
-    - **What counts:** every supply-like range in the datasheet ("2.7V ~ 3.6V", "1.7 –
-      1.95 Volt", "VCC: 1.7–1.95"). The low end is 1.6–3.0 V, the high end 1.85–3.7 V, and
-      the width 0.2–1.0 V. Ranges in "Test Condition" wording are ignored.
+    - **What counts:** every supply-like range in the datasheet, in its various written
+      forms (with a tilde, a dash or "to"; with or without a V after each end). The low end
+      is 1.6–3.0 V, the high end 1.85–3.7 V, and the width 0.2–1.0 V. Ranges inside
+      test-condition wording are ignored.
     - **One range:** if the datasheet states one range, and its first pages don't name
       both a 1.8 V and a 3 V device, that range is used.
     - **Several ranges:** otherwise, the range written after the part's own name is used,
-      as in a product-list row ("DSND8G08S3N X8 1.7 – 1.95 Volt"). The name is the part's
+      as in a product-list row (part, width, supply range). The name is the part's
       longest prefix in the text, at least 8 characters. The range must come within 70
-      characters, with no other part number, "FLASH MEMORY", "PRODUCT LIST" or
+      characters, with no other part number, page header, table heading or
       test-condition wording in between. Every such statement must agree.
     - **Independent check:** for vendors whose part numbers carry a voltage code (Winbond
       V/W, ESMT F59L/F59D, Samsung U/Q/R, Micron A/B, XTX G/Q, Dosilicon U/S and Q/M,
@@ -1563,38 +1562,38 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **XTX:** for 15 XTX 1.8 V parts, the xtxtech.com list gives 1.7–1.9 V, while their
       datasheets state 1.7–1.95 V. The source value was kept at first. Under the
       datasheet-wins rule, it is now 1.95 V.
-    - **ESMT datasheet error:** the F59D8G81XA (2Y) datasheet states "VCC: 1.7–1.95" in
-      its features, but its AC test condition reads "VCC = 2.7V~3.6V", apparently copied
+    - **ESMT datasheet error:** the F59D8G81XA (2Y) datasheet gives VCC 1.7–1.95 V in its
+      features, but 2.7–3.6 V in its AC test condition, apparently copied
       from the 3.3 V datasheet. The features value is used.
     - **Names:** a match of the part's name must be the part itself or a prefix of it,
       never a sibling. Before this fix, `HY27UH088GDM` was read from the row of
       `HY27UH088G2M`. It cost 13 Vcc fills that came from sibling rows (now 208).
   - `block_count`:
     - **Rule:** density ÷ (page size × pages per block), filled only when the datasheet
-      states that number as a count of blocks ("Device size: 2Gb: 2048 blocks", "Total
-      1024 blocks"). Counts per plane, die, LUN or CE don't count.
-    - **Why:** without this, "1024 Blocks per Plane" and per-die counts were taken.
+      states that number as a count of blocks (e.g. in the device-size line). Counts per
+      plane, die, LUN or CE don't count.
+    - **Why:** without this, counts per plane and per die were taken.
     - **Tested:** the rule reproduces all 176 known counts that it can check.
   - `id_bytes`: only from two clear forms.
     - **ID-table row:** a run of space-separated hex bytes starting with the vendor's
       JEDEC maker code (EC Samsung, 2C Micron, EF Winbond, C8 GigaDevice/ESMT/ISSI, 20
-      ST/Numonyx …) right after the part's own name, e.g. "W29N04GV EFh DCh 90h 95h 54h".
-    - **SPI JEDEC instruction row:** "JEDEC ID 9Fh Dummy EFh AAh 21h", in a datasheet for
+      ST/Numonyx …) right after the part's own name in an ID-table row.
+    - **SPI JEDEC instruction row:** the Read JEDEC ID (9Fh) output in the instruction table, in a datasheet for
       one density.
     - **Written as:** all the bytes the row gives.
-    - **Excluded:** comma-separated runs. They are parameter-page fields: Micron's "2Ch,
-      00h" is a capacitance value, not an ID.
+    - **Excluded:** comma-separated runs. They are parameter-page fields: a Micron run starting
+      with 2Ch is a capacitance value, not an ID.
     - **Tested:** 22 of 22 known values reproduced.
     - **Extended (second pass):**
-      - **Every name form:** an ID row may use the base name ("W29N04GV EFh DCh 90h 95h
-        54h") while the ordering table names the full part (`W29N04GVBIAA`). Every
+      - **Every name form:** an ID row may use the base name (`W29N04GV`) while the
+        ordering table names the full part (`W29N04GVBIAA`). Every
         prefix of the part's number is tried, at least 8 characters, never a sibling's.
-        ISSI's "IS34/35ML01G084(X8)" counts as a name of both IS34ML01G084 and
+        ISSI's `IS34/35ML01G084(X8)` counts as a name of both IS34ML01G084 and
         IS35ML01G084, and a trailing "(X8)" is ignored.
       - **Nested runs:** when the datasheet's runs only extend one another (an ESMT table
-        with "C8h 71h 80h 55h 42h", another adding "7Fh"), the shared run is taken.
-      - **Tables keyed by density, width and voltage** ("2 Gb ×8 … 01h DAh 90h 95h 44h",
-        Dosilicon "X8 1.8V E5h A3h …"): read from the layout text, in the 30 lines after
+        with five bytes, another adding a sixth), the shared run is taken.
+      - **Tables keyed by density, width and voltage** (Cypress/SkyHigh, Dosilicon): read
+        from the layout text, in the 30 lines after
         a Read ID / ID Definition heading.
         - **Matching:** a row is used when its density (on the row, or the table's only
           density), width and voltage fit the part, and every attribute the table
@@ -1602,10 +1601,10 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         - **Strict cases:** a row stating a width or voltage never matches a part whose
           width or voltage differs or is unknown. A 2.5–3.6 V ("L") part matches neither
           a 1.8 V nor a 3 V row.
-        - **Single row:** a table with one row (ESMT "(Maker Code) (Device Code) C8h DAh
-          …", Winbond SPI "Mfr. ID … EFh AAh 22h") is used only in a datasheet for one
+        - **Single row:** a table with one row (ESMT's maker / device code table,
+          Winbond SPI's manufacturer and device ID figure) is used only in a datasheet for one
           density and one voltage.
-        - **Excluded:** x16 rows written as 16-bit words ("00E5h") are not read, so those
+        - **Excluded:** x16 rows written as 16-bit words (`00E5h`) are not read, so those
           x16 parts stay in stage 2.
       - **Tested:** 28 of 28 checkable known values reproduced.
       - **Reviewed:** every new fill was read against its row.
@@ -1617,9 +1616,9 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         the stage-2 ID rows went from 292 to 67.
   - **Timings:** only labelled feature lines that say which value they are, matching the
     database's conventions.
-    - **Forms:** `t_r_us` "READ PAGE / Random Read / Page read: 25µs (MAX)"; `t_prog_us`
-      "Page Program time: 200µs (Typ.)"; `t_bers_ms` "Block Erase time: 2ms (typ.)" (µs
-      converted); `t_rc_ns` "Serial Access / Sequential access / Read Cycle: 25ns (Min.)".
+    - **Forms:** `t_r_us` a page-read / random-read time marked as maximum; `t_prog_us` a
+      page-program time marked as typical; `t_bers_ms` a block-erase time marked as typical
+      (µs converted); `t_rc_ns` a serial-access / read-cycle time marked as minimum.
     - **Skipped** for datasheets that state more than one supply range, name both a 1.8 V
       and a 3 V device, or cover several densities. Their feature list gives one device's
       figures, while the AC tables have a column per device.
@@ -1629,9 +1628,9 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     byte offsets and values. The offsets are fixed by the ONFI standard, so a row's
     offset says what its value means. Values are little-endian.
     - **What counts:** a row is read when it has the offsets, a description with the
-      expected words (e.g. "data bytes per page" for 80–83) and no device name, then
-      exactly the field's number of hex bytes. Rows given per voltage ("3.3V: 46h") and
-      rows described as "Reserved" are skipped.
+      expected words (e.g. data bytes per page for 80–83) and no device name, then
+      exactly the field's number of hex bytes. Rows given per voltage, and rows the
+      datasheet marks as reserved, are skipped.
     - **Fields:**
       - 4–5 revision → `onfi_version`, the highest ONFI revision bit set (e.g. 02h = 1.0,
         0Eh = 2.1). A revision of 00h (SPI NAND pages) leaves it empty.
@@ -1645,7 +1644,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       of one datasheet. They are filled only from a datasheet for one density; otherwise
       they go to stage 2.
     - **tR maximum (137–138):** never filled. Some datasheets give a different maximum in
-      the feature list, e.g. ESMT "Page read: 30µs (MAX)" against 80 µs on the parameter
+      the feature list, e.g. ESMT: 30 µs maximum in the features against 80 µs on the parameter
       page, with or without internal ECC. It goes to stage 2.
     - **Plausibility:** if any value a datasheet's parameter page gives is implausible
       (page outside 512–32,768 bytes, spare outside 8–4,096, and so on), none of that
@@ -1667,17 +1666,18 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **Labelled values.** A value is used when every feature statement for that timing
       in the datasheet carries a label, and exactly one value's label fits the part. Label
       forms:
-      - a voltage in the qualifier: "PROGRAM PAGE: 220µs (TYP, 3.3V) – 300µs (TYP,
-        1.8V)", matched to the part's voltage class;
-      - part names after the value: "Random access: 30 µs (Max) (S34ML02G2, S34ML04G2)";
-      - a density before the value: "1Gb : Block erase time: 3 ms", "(1-Gb density) –
-        Block Erase time: 2.0 ms", matched to the part's density.
+      - a voltage in the qualifier (e.g. a typical program time for 3.3 V and another
+        for 1.8 V), matched to the part's voltage class;
+      - part names after the value (e.g. a random-access time followed by S34ML02G2,
+        S34ML04G2);
+      - a density before the value (a density label, or a note naming the density),
+        matched to the part's density.
     - **Unlabelled values backed by the timing table.** A single unlabelled feature value
       is used for every device only if the datasheet's own timing table agrees. Every row
       of that symbol (tPROG, tBERS, tR, tRC) must hold the same numbers: the value alone,
       or, for typical values, the value and one larger maximum.
-      - **Why:** Samsung tables have a column per device ("tRC 50 30 ns", "tR 20 20 µs"
-        against a feature-list 25 µs). Those fail, which is what this rule is for.
+      - **Why:** Samsung tables have a column per device (e.g. tRC 50 and 30 ns, or tR 20
+        and 20 µs against a feature-list 25 µs). Those fail, which is what this rule is for.
     - **Tested:** against values from other sources, labelled values had no
       disagreement. Table-backed values had one: `K9NBG08U5M-P`, where the support list
       gives tRC 50 ns but its datasheet (K9WAG08U1M) has one tRC column, 25 ns, for all
@@ -1686,13 +1686,13 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **Result:** 24 labelled and 378 table-backed timings added.
   - `bus_width`: from the memory organization, tied to the part.
     - **Product-list row:** the ORGANIZATION column right after the part's name
-      ("DSND4G08S3D X8 1.65 – 1.95 Volt", "DS35M1GA X1/X2/X4 …").
+      (part, width, supply range).
     - **Otherwise, for parallel parts:** the widths the datasheet's organization states
-      ("(128M x 8)", "1G x 8 Bit", "Bus: x8, x16"). Used only when there is exactly one.
+      (e.g. 128M x 8, or a bus line listing x8 and x16). Used only when there is exactly one.
     - **Convention:** parallel parts get `x8` / `x16`; quad-SPI parts get `x1/x2/x4`.
       A width that doesn't fit the part's interface is not used.
     - **Tested:** 191 known widths reproduced, none differing. A first pattern read
-      Macronix's "Bus: x8, x16" as x8 only. The list now counts both widths, so such a
+      Macronix's bus line listing x8 and x16 as x8 only. The list now counts both widths, so such a
       datasheet gives no single answer.
     - **Result:** 123 filled (90 parallel, 33 SPI). Now that widths are known, 7 more ID
       bytes came from width-specific rows of ID tables.
@@ -1700,25 +1700,25 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     text by column position, because these tables use merged cells.
     - **The table:** a header with PART NUMBER and PACKAGE / PKG. For each row, the
       package cell is the text chunk reaching into the package column, package names
-      only, kept as the datasheet writes it ("48TSOP1 / 52-ULGA").
+      only, kept as the datasheet writes it (e.g. `48TSOP1 / 52-ULGA`).
     - **Merged cell:** a table with one package cell for all its rows gives it to every
       part it names (Hynix centres one cell across four parts).
     - **Base parts:** a base number collects the cells of its suffixed rows,
-      `K9F1G08U0A` from "-Y,P TSOP1" and "-V,F WSOP1" → "TSOP1 / WSOP1". Hynix's
-      "HY27US0812(1/2)B" names both HY27US08121B and HY27US08122B.
+      `K9F1G08U0A` from its -Y,P row (TSOP1) and -V,F row (WSOP1) → `TSOP1 / WSOP1`. Hynix's
+      `HY27US0812(1/2)B` names both HY27US08121B and HY27US08122B.
     - **Missing cell:** if one of a part's rows has no cell of its own, nothing is filled.
     - **Result:** 30 of the 81 parts without a package (Hynix, Samsung, ST/Numonyx),
       each checked against its table.
   - `spi_max_clock_mhz`: the **highest clock the datasheet states** (user's choice).
-    - **Sources:** an fC table row ("Clock frequency fC – 83 MHz"), a feature line
-      ("83 MHz clock frequency"), or "SPI clock frequencies of up to 104 MHz".
-    - **Not clocks:** equivalent or effective dual/quad rates ("equivalent clock rates of
-      208MHz (104MHz x 2)") and MT/s data rates.
+    - **Sources:** an fC row in the AC table, a feature line giving the clock frequency
+      (number before or after the words), or a statement of the highest supported clock.
+    - **Not clocks:** equivalent or effective dual/quad rates (e.g. 208 MHz given as
+      twice 104 MHz) and MT/s data rates.
     - **Several voltages:** for a datasheet covering several voltages, the highest clock
       may be another device's, so it goes to stage 2.
     - **Tested:** 202 known clocks reproduced. Two fixes were needed first:
-      - Winbond's 208/266/332 MHz "equivalent" rates were being taken as clocks;
-      - ESMT's "83 MHz clock frequency" (number first) and "fC – 83 MHz" (a dash in the
+      - Winbond's 208/266/332 MHz equivalent (dual/quad) rates were being taken as clocks;
+      - ESMT's 83 MHz (number before the words, and an fC row with a dash in the
         row) were missed, leaving only the per-command 74 MHz.
     - **Source differences:** 4 parts where the website and the datasheet differ. ISSI
       IS37/38SML…8B: issi.com 104 MHz, datasheet fC 133 MHz. MX35LF2GE4AD:
@@ -1730,54 +1730,53 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **Where the code sits:** Micron, after level and classification (MT29F4G08AB**A**…);
       ST/Numonyx, after the density (NAND02G**W**3…); GigaDevice, GD9F**U**… and
       GD5F1GM7**U**E.
-    - **Which charts count:** only charts that state the range with the code: "A = 3.3V
-      (2.7–3.6V)", "W = VDD = 2.7 to 3.6 V", "U 2.7v ~ 3.6v" (columns VCCQ, VCC),
-      "U:3.3V(2.7~3.6V)". The lookup is confined to the numbering / ordering-scheme
-      section.
+    - **Which charts count:** only charts that state the range together with the code
+      (Micron, ST/Numonyx, and GigaDevice in both its table and its inline form). The
+      lookup is confined to the numbering / ordering-scheme section.
     - **Nominal-only charts:** Etron, ISSI and Dosilicon charts give only a nominal
-      voltage ("3 = 3.3V", "L = 3.3V"), which isn't a range (principle 6). Those parts
+      voltage per code, which isn't a range (principle 6). Those parts
       stay in stage 2.
-    - **VccQ:** a Micron code whose chart line gives VCC and VCCQ ("C = VCC: 3.3V
-      (2.7–3.6V); VCCQ: 1.8V (1.7–1.95V)") would also fill `vccq_*`. No part in the
+    - **VccQ:** a Micron code whose chart line gives both VCC and VCCQ ranges (code
+      C: VCC 2.7–3.6 V, VCCQ 1.7–1.95 V) would also fill `vccq_*`. No part in the
       database has such a code yet.
     - **Tested:** 33 known ranges reproduced, none differing. 97 parts filled.
   - **tRC and tWC from the AC table** (parallel parts). The minimum is filled when every
-    row of the symbol in the datasheet gives the same single number ("Write Cycle Time
-    tWC 25 - ns").
+    row of the symbol in the datasheet gives the same single number (only a minimum, e.g. tWC 25 ns).
     - **Rejected rows:** a row with several numbers, i.e. a column per device or per
       ONFI timing mode.
     - **Tested:** 164 known values reproduced. The only differences were source errors,
       now replaced (the datasheet wins):
-      - F59D2G81XA tRC 45 → 30 ns ("tRC/tWC: 30ns minimum");
-      - IS34/35MW01G084/164 tRC 25 → 45 ns ("Read Cycle Time tRC 45 ns");
+      - F59D2G81XA tRC 45 → 30 ns (the datasheet gives 30 ns minimum for tRC and tWC);
+      - IS34/35MW01G084/164 tRC 25 → 45 ns (AC table);
       - K9NBG08U5M-P tWC 45 → 25 ns.
     - **Result:** 204 tWC and 133 more tRC filled.
   - **More page geometry.** New wordings for pages per block:
-    - "1,024 Blocks X 64 Pages" and "Page address (64 Pages)" (Winbond SPI);
-    - "(2K + 64) bytes x 64 pages x 1024 blocks" (Dosilicon / Fidelix; this form also
+    - blocks × pages in the array description, and the page count in the address map
+      (Winbond SPI);
+    - page × pages × blocks in one line (Dosilicon / Fidelix; this form also
       gives page and spare);
-    - "1block = 64pages";
-    - "composed by 64 pages", "each block contains 64 pages".
+    - a block = pages equation written without spaces;
+    - a sentence saying how many pages a block contains.
 
-    Etron's product rows give page, spare and pages per block for each part named ("EM73C044VCH-H 1Gbits 3.3V 8bit
-    2048+128 Bytes 64 Pages 1024 Blocks").
+    Etron's product rows give page, spare and pages per block for each part named (part,
+    density, voltage, ECC, page + spare, pages, blocks).
     - **Tested:** 645 known pages-per-block and 475 page/spare values reproduced. The
-      one difference was a source error: TH58NVG4S0FTA20 spare 256 → 232 bytes ("(4096
-      + 232) bytes × 64 pages × 8192 blocks").
+      one difference was a source error: TH58NVG4S0FTA20 spare 256 → 232 bytes (its
+      organization: 4096 + 232 bytes × 64 pages × 8192 blocks).
     - **Result:** 230 pages per block, 71 page sizes, 74 spare sizes; the new geometry
       let 159 more block counts be checked and filled.
   - **CE count and LUNs from the numbering chart.**
-    - **Micron:** a "Classification" table gives die, CE# and R/B# per code ("D 2 1 1
-      1", "F 4 2 2 Common"). The code follows the width, after the level letter in
+    - **Micron:** a `Classification` table gives die, CE# and R/B# per code (e.g. code
+      D: 2 dies, 1 CE#). The code follows the width, after the level letter in
       charts that have a Level field; older charts (M29B) have none.
-    - **GigaDevice:** "NAND Type: E: SLC, 2Die, 1CE#".
+    - **GigaDevice:** the NAND-type code of the chart, with its dies and CE#.
     - **Result:** `ce_count` = CE#, `luns_per_ce` = dies ÷ CE#. 126 known values
       reproduced, none differing; 89 CE counts and 47 LUN counts filled.
   - **Overnight pass (user away; uncertain cases left in stage 2).**
-    - **Parameter pages with columns:** a row followed by more value bytes ("00h 04h 00h
-      00h 00h 08h 00h 00h") may hold a column per device, so it is read only when every
-      further column repeats the value ("01h 01h 01h": the same for all devices). A
-      following comma-separated run ("01h 28h, 00h (Block=2048)") is the next row's
+    - **Parameter pages with columns:** a row followed by more value bytes (e.g. two
+      4-byte block counts in a row) may hold a column per device, so it is read only when every
+      further column repeats the value (the same for all devices). A following
+      comma-separated run is the next row's
       field and doesn't count. No earlier parameter-page fill was lost by this.
     - **Parameter pages in datasheets covering several densities:** a page may describe
       one density only (S34ML01G1 has 1 plane, 02G1 has 2). LUNs, planes and timing mode
@@ -1786,20 +1785,20 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       exactly the part's density. A page of the 2 Gb device thus never "fits" a 4 Gb
       part twice over. 45 planes, 22 timing modes and 15 LUN counts were added.
     - **Pages per block, ranked:** block-size statements come first. Address-map counts
-      ("Page Address (64 Pages)") are read only when nothing else is stated, because
-      W25N01GV also shows an unrelated map ("64KB Block … Page Address (256 Pages)").
-    - **Page size:** "(2k + 64) Byte" with a lowercase k (FORESEE).
+      are read only when nothing else is stated, because W25N01GV also shows an unrelated
+      address map (with 256 pages).
+    - **Page size:** written with a lowercase k (FORESEE).
     - **Cell type:**
       - Dosilicon / Fidelix charts define the classification digit after the voltage
-        letter ("1 : SLC S/B 2 : MLC S/B 3 : SLC L/B 4 : MLC L/B"; DSND8G08U**3**N →
+        letter (1 and 3 = SLC, 2 and 4 = MLC, small / large block; DSND8G08U**3**N →
         SLC).
-      - ISSI titles read "1Gb SLC-4b ECC".
+      - ISSI titles, which give SLC together with the ECC requirement.
       - Tested: 333 known cell types reproduced, none differing; 68 filled.
       - Not done: the 100 old Samsung parts. Their datasheets state no cell type in a
         form read here, so they stay empty.
     - **Bus width:**
-      - the part's name with "(×8)" / "(×16)" (SkyHigh parameter-page rows);
-      - a voltage then the width ("HY27UG084G2M 3.3V x8").
+      - the part's name with its width in parentheses (SkyHigh parameter-page rows);
+      - a voltage then the width after the part's name (Hynix ID tables).
 
       177 known widths reproduced, none differing; 13 filled (SkyHigh S34ML…04 is x16, as
       its rows state).
@@ -1808,26 +1807,25 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       the timings of mixed-voltage or mixed-density datasheets (329).
   - **Second overnight pass.**
     - **Vcc via the nominal voltage.** Two statements of the same datasheet are
-      chained: its chart gives the nominal of the part's code (Etron "Supply Voltage 8 =
-      1.8V 3 = 3.3V", Alliance "1 = 1.8V , 3 = 3.3V", ISSI "VDD W = 1.8V L = 3.3V",
-      Dosilicon "U : 3.3V"), and the datasheet gives the range of that nominal ("VCC:
-      3.3V (3.0V to 3.6V)", "3.3V Device : Vcc = 2.7V ~ 3.6V"). The chain is used only
+      chained: its chart gives the nominal voltage of the part's code (Etron, Alliance,
+      ISSI and Dosilicon charts), and the datasheet gives the range of that nominal (a
+      nominal voltage followed by its range). The chain is used only
       when the chart gives one nominal for the code and the datasheet one range for it.
       32 known ranges reproduced, none differing; 43 Etron and Alliance parts filled.
       ISSI and Dosilicon don't state a range together with the nominal, so they stay in
       stage 2.
-    - **Page size labelled by density:** "1Gb/2Gb: page size: (2048+64) byte", "4Gb:
-      page size: (4096+128) byte" (Macronix). The label must include the part's density.
+    - **Page size labelled by density:** page sizes stated per density, e.g. one for
+      1 Gb / 2 Gb and one for 4 Gb (Macronix). The label must include the part's density.
     - **A comparison bug fixed.** Spare sizes are added only where the page size agrees
       with the source's. Some vendor readers give the page size as a number (2048),
       while the datasheet value was compared as text ("2048"), so the two never matched.
       With the fix, 42 Macronix spare sizes were filled.
     - **Error found in the pushed data, and removed.** Some parameter pages give a field
       per device, with a device label before each value:
-      - "84–85 Number of spare bytes per page S34ML02G2: 80h, 00h";
-      - "01G3-64 spare: 40h, 00h";
-      - "S35ML01G3 (128B spare): 80h, 00h";
-      - "100 # of logical units W29N08GVxIAD 01h".
+      - spare bytes per page, labelled with a full part name (S34ML…G2);
+      - spare bytes, labelled with a short code and the spare size (S34ML…G3);
+      - spare bytes, labelled with the part name and spare size (S35ML…G3);
+      - logical units, labelled with a Winbond part pattern (W29N08GV…).
 
       Such a row was read as if it held one value for all devices. That gave spare sizes
       to the S34ML…G2/G3, S34SL…G2 and S35ML…G3 parts from another device's label (e.g.
@@ -1848,17 +1846,17 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     were done.
     - **SPI bus width (`x1/x2/x4`, the convention for quad SPI).** Filled when the
       datasheet states the modes:
-      - "x1, x2, x4" (Micron titles, FORESEE's I/O Type column);
-      - Standard, Dual and Quad SPI described (XTX chapters, SkyHigh "single I/O, Dual
-        I/O, Quad I/O", Etron "Standard, Dual and Quad SPI");
-      - the chart's bus-width code: Etron "Bus Width 04 = x4", Alliance "04 = Quad SPI".
+      - x1, x2, x4 written out (Micron titles, FORESEE's I/O Type column);
+      - Standard, Dual and Quad SPI described (XTX chapters, SkyHigh and Etron feature
+        lines);
+      - the chart's bus-width code: Etron (04 = x4), Alliance (04 = quad SPI).
 
       Agrees with all 213 known `x1/x2/x4` values; 91 filled. The 21 Micron SPI parts
       whose catalog says `x1` are now `x1/x2/x4`, as their datasheets state (the
       datasheet wins).
     - **Program and erase times from timing tables, under each vendor's symbol** (tPP /
       tPROG; tBE / tERS / tBERS). The typical value is read from rows with the Min column
-      blank: "Average Program Time tPROG - 350 950 us", or "tPP 250 700 us" (Typ, Max).
+      blank: a dash then typical and maximum, or just typical and maximum.
       - Every row of the symbol must agree. Variants such as tPROG_ECC and tLPROG are
         other symbols.
       - Used only for cells still empty. ESMT's F59D1G161LB/MB datasheets contradict
@@ -1870,15 +1868,16 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         with ECC off and on (tRD1 / tRD2, tRD_ECC), which is the open question of which
         tR to record, so they are left.
     - **ID bytes from more table layouts:**
-      - a row per byte: "Byte 0 Manufacturer ID (Micron) … 2Ch, Byte 1 1Gb 3.3V Device
-        ID … 14h", "Byte0-Manufacturer C2h, Byte1: Device ID F1h, Byte2 80h …". Bytes
+      - a row per byte (Byte 0 the maker code, Byte 1 the device ID with the density
+        and voltage it applies to, and so on; Micron, Macronix, Toshiba). Bytes
         must follow in order with one value each. A row with a column per device, or
         another value in between, ends the run (a first version took the 4 Gb column
         for a 1 Gb Macronix part, caught in review). Every density, voltage or width
         written in a row must fit the part.
-      - Etron / Alliance "ID Definition Table" (address, value, R), only in a datasheet
+      - Etron / Alliance `ID Definition Table` (address, value, R), only in a datasheet
         for one device.
-      - Winbond "Device ID (ID15 - ID0) W35N02JW DF22h W35N04JW DF23h" → "EF DF 22",
+      - Winbond's identification table, which gives a 16-bit device ID per device name
+        (e.g. DF22h for W35N02JW → `EF DF 22`),
         for the device named. 32 known Winbond IDs reproduced, none differing.
       - 139 ID bytes filled in all. The byte-row results had no known values to compare
         against, so each was read against its row.
@@ -1909,6 +1908,19 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
   (`slc-parallel.html`, `Spansion-from-Mouser.pdf`). The Micron and Winbond readers skip
   the `devices.csv` they now share a folder with. The rebuild reproduced the committed
   vendor files byte for byte before anything new was filled.
+- **Values set by hand.** `utils/review_tui.py`, a terminal program kept in the repository, walks through
+  `TODO/stage2/check_values.csv`.
+  - **Review rows:** for each row it shows the part, the candidates, where they were
+    read, the reason, and the part's other fields. A candidate or a typed value goes
+    into the row's `value`.
+  - **Any field of any part:** it can also set these. Such values go to
+    `TODO/stage2/manual_values.csv` (vendor, part, column, value, note), which the build
+    applies last, so a value set by hand wins over every source and every datasheet rule.
+    It is recorded in `filled_from_datasheets.csv` with rule "set by hand"; the note stays
+    in `manual_values.csv` (local).
+  - **Validation:** the program refuses values in the wrong form (a non-number in a
+    number column, ID bytes not in hex pairs, an unknown cell type or width).
+  - **Saving:** both files are written through a temporary file on every change.
 - **TODO layout.** At the user's request, `TODO/` has two stages, both described in
   `TODO/README.md`, which the build writes:
   - `stage1/`: the datasheet matching;
@@ -1936,8 +1948,8 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     extracted again whenever the PDF is newer than its cached text, e.g. a file replaced
     under the same name, or cached while its upload was still in progress.
   - **Distributor pages are skipped.** Pages a distributor appended to a datasheet, such
-    as an X-ON Electronics "similar products" ad listing unrelated parts, aren't read.
-    Neither are Mouser "Authorized Distributor … Click to View Pricing" pages, which
+    as an X-ON Electronics advert listing similar but unrelated parts, aren't read.
+    Neither are the Mouser pricing pages appended to some PDFs, which
     list orderable numbers Mouser sells under that datasheet. They aren't the vendor's
     statement; for example, Mouser lists the BGA part `TC58BVG1S3HBAI6` on the TSOP
     datasheet of `TC58BVG1S3HTAI0`. Parts that matched only through such a page were
@@ -1953,8 +1965,8 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     evidence:
     - **exact:** the datasheet names the part number itself, outside its revision history.
       A part number followed by a code in parentheses counts as one part number, because
-      ESMT writes the part `F50D1G41LB(2M)` as "F50D1G41LB (2M)", and
-      "F59D1G81LB / F59D1G161LB (2M)" gives the code to both parts. Combined part numbers
+      ESMT writes the part `F50D1G41LB(2M)` as `F50D1G41LB (2M)`, and
+      `F59D1G81LB / F59D1G161LB (2M)` gives the code to both parts. Combined part numbers
       with alternatives in parentheses are expanded: Hynix's `HY27US0812(1/2)B` names
       `HY27US08121B` and `HY27US08122B`, and `HY27(U/S)S(08/16)121A` names four parts.
       This applies only to parentheses containing `/`, up to 16 combinations;
@@ -1971,8 +1983,8 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       `W25N02KWZEIRG` (base `W25N02KWZEIR`) and `W25N02LWCBIGG` (base `W25N02LWCBIG`).
       The datasheets list only the 12-character numbers. Winbond's
       [2026 Code Storage Flash product selection guide](https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2026-Product-Selection-Guide-Winbond-Code-Storage-Flash-Memory.pdf)
-      explains it in "Winbond's Renewable Energy Products": "To indicate the part
-      manufactured by renewable energy, the 13th code in the part No. is marked as 'G'".
+      explains it in its section on renewable-energy products: a part made with renewable
+      energy carries a G as the 13th character of its number.
       The electricity used to make the part came from renewable energy; the device
       itself is the same. It is not the "G" option letter within the 12-character number
       (e.g. the G in `W25N02LWCBIG`). This was first suggested by ChatGPT and then
@@ -2002,7 +2014,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       5. the file name, so that the result never depends on chance.
 
       Revision comes before date because two documents can be different variants rather
-      than revisions. For example, Macronix's "MX30LF1G18AC J Grade" datasheet is dated
+      than revisions. For example, Macronix's `MX30LF1G18AC J Grade` datasheet is dated
       after the standard MX30LF1G18AC v1.2 datasheet.
     - Only then, among the copies of the chosen document, is the file whose name is
       closest to the part number recorded. File-name similarity never decides between
@@ -2069,8 +2081,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **Open:** 5 MT29F1G08ABAEA…`:E` parts. In the M68M chart (`MT29F1G08ABAEAWP.pdf`)
       every code decodes except the design revision: the chart lists no values for it, and
       its example shows ":D".
-  - **Numonyx (18 yes, 23 no):** decoded with each ST/Numonyx "Ordering information
-    scheme" table.
+  - **Numonyx (18 yes, 23 no):** decoded with each ST/Numonyx `Ordering information scheme` table.
     - **yes:** the N (TSOP48) and ZA (VFBGA63/55) packages with temperature 6 and option E,
       e.g. `NAND02GW3B2DN6E`, `NAND01GW3B2CZA6E`, `NAND128W3A0BN6E`.
     - **no:**
@@ -2093,8 +2104,7 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
   as soon as the part's own datasheet arrives. Answers, and rows added by hand, are kept
   when the file is regenerated.
   - **Linked by hand to a family datasheet** (two ST parts; one through an outside source):
-    - **STMicroelectronics `NAND01GW3B2A`**, linked to the ST datasheet "NAND01G-B,
-      NAND02G-B" (Rev 4.0, February 2006;
+    - **STMicroelectronics `NAND01GW3B2A`**, linked to the ST datasheet `NAND01G-B, NAND02G-B` (Rev 4.0, February 2006;
       `datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf`, with a second copy
       `datasheets/ST NAND01G-B NAND02G-B.PDF`).
       - **Source:** alldatasheet.com, which lists NAND01G-B as the datasheet for
@@ -2105,12 +2115,11 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         A = first version.
       - **Record:** its `how_matched` starts "confirmed by hand … per alldatasheet.com
         (told by user)".
-    - **STMicroelectronics `NAND02GW3B2A`**, linked to the same ST datasheet "NAND01G-B,
-      NAND02G-B" (Rev 4.0, February 2006). The user asked for it to be removed for having
+    - **STMicroelectronics `NAND02GW3B2A`**, linked to the same ST datasheet `NAND01G-B, NAND02G-B` (Rev 4.0, February 2006). The user asked for it to be removed for having
       no datasheet. On checking, it turned out to be covered, so at the user's decision it
       was linked instead.
       - **Why the link is sound:** the datasheet covers both densities (its title is
-        "NAND01G-B, NAND02G-B"), and it names this device itself:
+        `NAND01G-B, NAND02G-B`), and it names this device itself:
         - Its product description table lists `NAND02GW3B` (2 Gbit, x8, 2.7–3.6 V,
           2048+64-byte page, 25 µs, 50 ns, 300 µs).
         - Its electronic-signature table gives NAND02GW3B the device code DAh. That
