@@ -45,6 +45,12 @@ It matches on density, page, spare, pages per block, width, cell type, voltage a
 vendor. Only parallel parts are used, since nandsim has no SPI NAND. `--legacy` writes
 the older `first_id_byte=…` form for kernels without `id_bytes`.
 
+## Read the CBOR file in C
+
+[`parser/`](parser/) holds a small demo that decodes `database.cborbin` with the QCBOR
+library and prints a few columns of each part. It has its own MIT License; build it with
+`parser/build.sh`, which also fetches QCBOR (a git submodule).
+
 ## How it was made
 
 1. **Parts** come from each vendor's own website (product pages, catalogs), or from a
@@ -85,6 +91,7 @@ column. The main rules:
 | `vendors.csv` | Part counts and sources per vendor |
 | `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
 | `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |
+| `parser/` | Demo in C: reading `database.cborbin` with QCBOR (MIT License) |
 
 ## Use of Claude Code
 
@@ -97,4 +104,4 @@ policy above, and anything uncertain is left for a person to check.
 
 ## License
 
-See [LICENSE.md](LICENSE.md).
+See [LICENSE.md](LICENSE.md). The demo parser in `parser/` is under the MIT License.

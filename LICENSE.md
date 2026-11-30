@@ -78,6 +78,10 @@ Users are responsible for independently verifying technical specifications befor
 
 The copyright holder may grant additional permissions or separate commercial licenses in writing.
 
+## **9\. Demo Parser (MIT License)**
+
+The demo parser in the `parser/` directory is software, not part of the database. It is licensed under the MIT License (see `parser/LICENSE`), and the terms above do not apply to it.
+
 ---
 
 For questions regarding licensing and commercial use, contact the project maintainer.

@@ -1,0 +1,3 @@
+[submodule "parser/external/QCBOR"]
+	path = parser/external/QCBOR
+	url = https://github.com/laurencelundblade/QCBOR.git
