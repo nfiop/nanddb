@@ -1843,6 +1843,53 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         "LUNs 34".
     - **Result of both passes:** 469 cells added since the last commit; 28 wrong cells
       emptied, none changed. Stage 2: 1,045 rows.
+  - **Third pass, by vendor (easiest gaps first).** The empty cells were counted per
+    vendor and column, ranked by how plainly the datasheets state them, and the easiest
+    were done.
+    - **SPI bus width (`x1/x2/x4`, the convention for quad SPI).** Filled when the
+      datasheet states the modes:
+      - "x1, x2, x4" (Micron titles, FORESEE's I/O Type column);
+      - Standard, Dual and Quad SPI described (XTX chapters, SkyHigh "single I/O, Dual
+        I/O, Quad I/O", Etron "Standard, Dual and Quad SPI");
+      - the chart's bus-width code: Etron "Bus Width 04 = x4", Alliance "04 = Quad SPI".
+
+      Agrees with all 213 known `x1/x2/x4` values; 91 filled. The 21 Micron SPI parts
+      whose catalog says `x1` are now `x1/x2/x4`, as their datasheets state (the
+      datasheet wins).
+    - **Program and erase times from timing tables, under each vendor's symbol** (tPP /
+      tPROG; tBE / tERS / tBERS). The typical value is read from rows with the Min column
+      blank: "Average Program Time tPROG - 350 950 us", or "tPP 250 700 us" (Typ, Max).
+      - Every row of the symbol must agree. Variants such as tPROG_ECC and tLPROG are
+        other symbols.
+      - Used only for cells still empty. ESMT's F59D1G161LB/MB datasheets contradict
+        themselves (feature list 300 µs, table 350 µs), and the feature value filled
+        earlier stays.
+      - Tested: 424 known program times and 443 erase times reproduced, none
+        differing; 240 and 294 filled (Winbond SPI included).
+      - Not done: read times (tRD / tR) from these tables. Most give separate values
+        with ECC off and on (tRD1 / tRD2, tRD_ECC), which is the open question of which
+        tR to record, so they are left.
+    - **ID bytes from more table layouts:**
+      - a row per byte: "Byte 0 Manufacturer ID (Micron) … 2Ch, Byte 1 1Gb 3.3V Device
+        ID … 14h", "Byte0-Manufacturer C2h, Byte1: Device ID F1h, Byte2 80h …". Bytes
+        must follow in order with one value each. A row with a column per device, or
+        another value in between, ends the run (a first version took the 4 Gb column
+        for a 1 Gb Macronix part, caught in review). Every density, voltage or width
+        written in a row must fit the part.
+      - Etron / Alliance "ID Definition Table" (address, value, R), only in a datasheet
+        for one device.
+      - Winbond "Device ID (ID15 - ID0) W35N02JW DF22h W35N04JW DF23h" → "EF DF 22",
+        for the device named. 32 known Winbond IDs reproduced, none differing.
+      - 139 ID bytes filled in all. The byte-row results had no known values to compare
+        against, so each was read against its row.
+    - **Result:** 764 cells filled since the last commit; 21 changed (Micron x1 →
+      x1/x2/x4); none emptied.
+    - **Still to do, harder:**
+      - CE count, planes and LUNs for parts without a parameter page (pin lists or
+        architecture drawings);
+      - read times (the ECC question);
+      - ONFI version and VccQ for parts that predate ONFI or have no separate VccQ,
+        where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
 - **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
