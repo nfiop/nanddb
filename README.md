@@ -45,6 +45,14 @@ It matches on density, page, spare, pages per block, width, cell type, voltage a
 vendor. Only parallel parts are used, since nandsim has no SPI NAND. `--legacy` writes
 the older `first_id_byte=…` form for kernels without `id_bytes`.
 
+`-T` (`--match-with-online-table`) matches with the Linux MTD project's
+[NAND flash table](http://www.linux-mtd.infradead.org/nand-data/nanddata.html) instead,
+downloaded into a temporary folder on each run. It prefers chips Linux detected fully
+(as assessed in 2011). A part that isn't in that table is matched by its parameters and
+ID from the database. The site has no valid HTTPS, so the page is fetched over plain
+HTTP, together with the Internet Archive's copy; the first to answer is used, within 5
+seconds (`--online-timeout`). `--online-table-file` takes a copy saved from a browser.
+
 ## Read the CBOR file in C
 
 [`parser/`](parser/) holds a small demo that decodes `database.cborbin` with the QCBOR
