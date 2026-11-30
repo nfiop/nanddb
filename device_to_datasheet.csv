@@ -1,23 +1,23 @@
 vendor,device_name,datasheet_file,datasheet_rev,how_matched
 Alliance Memory,AS5F11G04SNDC,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F12G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,datasheet lists orderable part numbers of this base part
+Alliance Memory,AS5F12G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),confirmed by hand (TODO/stage1/check_unsure.csv)
 Alliance Memory,AS5F12G04SNDC,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F14G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,datasheet lists orderable part numbers of this base part
+Alliance Memory,AS5F14G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),confirmed by hand (TODO/stage1/check_unsure.csv)
 Alliance Memory,AS5F14G04SNDC,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F18G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,part number named in the datasheet
 Alliance Memory,AS5F18G04SNDB,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F18G04SNDC,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F31G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,datasheet lists orderable part numbers of this base part
+Alliance Memory,AS5F31G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),confirmed by hand (TODO/stage1/check_unsure.csv)
 Alliance Memory,AS5F31G04SNDC,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F32G04SND-08LIN,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,part number named in the datasheet
+Alliance Memory,AS5F32G04SND-08LIN,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,part number named in the datasheet
 Alliance Memory,AS5F32G04SNDA,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F32G04SNDB,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F32G04SNDC,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F34G04SND-08LIN,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,part number named in the datasheet
+Alliance Memory,AS5F34G04SND-08LIN,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,part number named in the datasheet
 Alliance Memory,AS5F34G04SNDA,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F34G04SNDB,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS5F34G04SNDC,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,datasheet lists orderable part numbers of this base part
-Alliance Memory,AS5F38G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,datasheet lists orderable part numbers of this base part
+Alliance Memory,AS5F38G04SND,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),confirmed by hand (TODO/stage1/check_unsure.csv)
 Alliance Memory,AS5F38G04SNDA,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,part number named in the datasheet
 Alliance Memory,AS5F38G04SNDC,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,datasheet lists orderable part numbers of this base part
 Alliance Memory,AS9F14G08SA,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,datasheet lists orderable part numbers of this base part

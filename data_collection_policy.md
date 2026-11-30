@@ -187,6 +187,24 @@ vendor files together.
   - Parallel (AS9F) page: the product table gives density, bus width, package and speed
     (→ `t_rc_ns`). Its `Remarks` column gives page and spare size (`2K page, 128B
     Spare`). The page's second table, a part-numbering guide, isn't used.
+  - **SPI datasheet of July 2020** (`datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf`,
+    Rev 1.0, uploaded later).
+    - **Where it came from:** the user found it through a Google search for
+      `AS5F32G04SND-08LIN`. The link on alliancememory.com was broken, so the copy was
+      downloaded from scribd.
+    - **What it covers:** seven orderable numbers on its cover: `AS5F31G04SND-08LIN`,
+      `AS5F32G04SND-08LIN`, `AS5F34G04SND-08LIN`, `AS5F38G04SND-08LIN`,
+      `AS5F12G04SND-10LIN`, `AS5F14G04SND-10LIN` and `AS5F18G04SND-10LIN`.
+    - **Linked to:** the two that are in the database as orderable numbers,
+      `AS5F32G04SND-08LIN` and `AS5F34G04SND-08LIN`. It gave them page 2048 + 128 bytes,
+      64 pages per block, block count and package.
+    - **Not added:** the other five, which are in the database by base part number (from
+      the vendor's SPI list), as principle 2 requires.
+    - **Base parts kept on the newer datasheet:** the matcher would have moved four base
+      parts (`AS5F12G04SND`, `AS5F14G04SND`, `AS5F31G04SND`, `AS5F38G04SND`) to this 2020
+      document, because it names their orderables on its cover. Hand confirmations in
+      `TODO/stage1/check_unsure.csv` keep them on the January 2026 family datasheet (Ver
+      3.2), the newer document for the same devices.
 - **Cypress:**
   - Sources: two Cypress datasheets, found by a generic Google search for Cypress NAND
     flash devices. Both copies are hosted by DigiKey. No listing from a Cypress website
@@ -1891,6 +1909,23 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **One-device tables need a one-device datasheet, judged by every part it names.**
+  Three rules use a table that belongs to one device, trusting it only in a datasheet
+  for a single density: ID tables with a single row or with address/value pairs, and
+  the per-device parameter-page fields (LUNs, planes, timing mode).
+  - **The error:** whether a datasheet was single-density was judged only by the parts
+    linked to it. When the July 2020 Alliance datasheet arrived, the 1, 2 and 4 Gb parts
+    moved to it, and the January 2026 family datasheet was left with only its 8 Gb
+    parts. It then looked single-density, and `AS5F18G04SND` was given the ID of
+    another device from its address/value table. This was caught before any commit.
+  - **The fix:** for these three rules, the densities also include the parts the
+    datasheet names but which are linked to another document (the matcher's
+    `also_named_in`, in `TODO/stage1/4_review_choice_of_datasheet.csv`).
+  - **Timings are unchanged:** the timing rules still judge by the linked parts. The
+    S34ML08G1 datasheet names the S34ML04G1 (its die), but its features describe the
+    08G1 itself.
+  - **Effect:** only the LUN count of `MX30LF2G18AC` is no longer filled. Its
+    parameter page can't be shown to describe its own die, so it goes to stage 2.
 - **Values not certain enough: `TODO/stage2/check_values.csv`.** One row per part and
   column where the datasheet gives candidate values, but the rules above didn't settle
   one.

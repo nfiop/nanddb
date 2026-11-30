@@ -3,18 +3,18 @@ Alliance Memory,AS5F11G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory
 Alliance Memory,AS5F11G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F11G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F11G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F12G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F12G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F12G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F12G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F12G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F12G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F12G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F12G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F12G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F12G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F12G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F12G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F14G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F14G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F14G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F14G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F14G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F14G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F14G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F14G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F14G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F14G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
@@ -31,19 +31,25 @@ Alliance Memory,AS5F18G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory
 Alliance Memory,AS5F18G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F18G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F18G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F31G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F31G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F31G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F31G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F31G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F31G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F31G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F31G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F31G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F31G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F31G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F31G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F32G04SND-08LIN,bus_width,x1/x2/x4,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
-Alliance Memory,AS5F32G04SND-08LIN,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F32G04SND-08LIN,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F32G04SND-08LIN,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F32G04SND-08LIN,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F32G04SND-08LIN,page_size_b,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F32G04SND-08LIN,oob_size_b,128,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F32G04SND-08LIN,pages_per_block,64,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F32G04SND-08LIN,bus_width,x1/x2/x4,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+Alliance Memory,AS5F32G04SND-08LIN,package,LGA,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,1,product list: package cell of the part
+Alliance Memory,AS5F32G04SND-08LIN,cell_type,SLC,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,38,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F32G04SND-08LIN,vcc_min_v,3,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F32G04SND-08LIN,vcc_max_v,3.6,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F32G04SND-08LIN,block_count,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,stated number of blocks matching the geometry
+Alliance Memory,AS5F32G04SND-08LIN,t_prog_us,600,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,45,timing table: page program time (typical)
+Alliance Memory,AS5F32G04SND-08LIN,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS5F32G04SNDA,cell_type,SLC,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F32G04SNDA,vcc_min_v,3,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDA,vcc_max_v,3.6,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
@@ -54,11 +60,17 @@ Alliance Memory,AS5F32G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_
 Alliance Memory,AS5F32G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F34G04SND-08LIN,bus_width,x1/x2/x4,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
-Alliance Memory,AS5F34G04SND-08LIN,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F34G04SND-08LIN,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F34G04SND-08LIN,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F34G04SND-08LIN,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F34G04SND-08LIN,page_size_b,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F34G04SND-08LIN,oob_size_b,128,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F34G04SND-08LIN,pages_per_block,64,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
+Alliance Memory,AS5F34G04SND-08LIN,bus_width,x1/x2/x4,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+Alliance Memory,AS5F34G04SND-08LIN,package,LGA,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,1,product list: package cell of the part
+Alliance Memory,AS5F34G04SND-08LIN,cell_type,SLC,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,38,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F34G04SND-08LIN,vcc_min_v,3,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F34G04SND-08LIN,vcc_max_v,3.6,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F34G04SND-08LIN,block_count,4096,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,stated number of blocks matching the geometry
+Alliance Memory,AS5F34G04SND-08LIN,t_prog_us,600,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,45,timing table: page program time (typical)
+Alliance Memory,AS5F34G04SND-08LIN,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS5F34G04SNDA,cell_type,SLC,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F34G04SNDA,vcc_min_v,3,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDA,vcc_max_v,3.6,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
@@ -69,10 +81,10 @@ Alliance Memory,AS5F34G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_
 Alliance Memory,AS5F34G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
-Alliance Memory,AS5F38G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
-Alliance Memory,AS5F38G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F38G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F38G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
+Alliance Memory,AS5F38G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F38G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F38G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F38G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F38G04SNDA,cell_type,SLC,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F38G04SNDA,luns_per_ce,1,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 100 (LUNs)"
 Alliance Memory,AS5F38G04SNDA,planes_per_lun,1,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
@@ -2969,7 +2981,6 @@ Macronix,MX30LF1GE8AB,total_size_with_oob_b,138412032,,calculated,,,calculated: 
 Macronix,MX30LF2G18AC,oob_size_b,64,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,6,features: page size statement
 Macronix,MX30LF2G18AC,pages_per_block,64,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,7,features / organization: block size in pages
 Macronix,MX30LF2G18AC,onfi_version,1.0,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,43,"ONFI parameter page, bytes 4-5 (revision)"
-Macronix,MX30LF2G18AC,luns_per_ce,1,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,43,"ONFI parameter page, byte 100 (LUNs)"
 Macronix,MX30LF2G18AC,id_bytes,C2 DA 90 95 06,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,33,Read ID table: byte rows
 Macronix,MX30LF2G18AC,t_prog_us,300,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,6,features: page program time (typical)
 Macronix,MX30LF2G18AC,t_bers_ms,1,,datasheets/Macronix__MX30LF2G18AC_3V_2Gb_v1.5__c01245.pdf,,6,features: block erase time (typical)
