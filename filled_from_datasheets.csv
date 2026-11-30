@@ -2,42 +2,52 @@ vendor,device_name,column,value,replaced,datasheet_file,datasheet_rev,page,rule
 Alliance Memory,AS5F11G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F11G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F11G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F11G04SNDC,id_bytes,52 94,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F11G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F12G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F12G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F12G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F12G04SND,id_bytes,52 8E,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F12G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F12G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F12G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F12G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F12G04SNDC,id_bytes,52 95,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F12G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F14G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F14G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F14G04SND,id_bytes,52 8F,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F14G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F14G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F14G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F14G04SNDC,id_bytes,52 96,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F14G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F18G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F18G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F18G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F18G04SND,id_bytes,52 8D,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F18G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
 Alliance Memory,AS5F18G04SNDB,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F18G04SNDB,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F18G04SNDB,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F18G04SNDB,id_bytes,52 93,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F18G04SNDB,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,,46,timing table: page program time (typical)
 Alliance Memory,AS5F18G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F18G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F18G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F18G04SNDC,id_bytes,52 97,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F18G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F31G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F31G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F31G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F31G04SND,id_bytes,52 25,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F31G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F31G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F31G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F31G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F31G04SNDC,id_bytes,52 4C,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F31G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F32G04SND-08LIN,page_size_b,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Alliance Memory,AS5F32G04SND-08LIN,oob_size_b,128,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -48,17 +58,21 @@ Alliance Memory,AS5F32G04SND-08LIN,cell_type,SLC,,datasheets/alliancememory-spi-
 Alliance Memory,AS5F32G04SND-08LIN,vcc_min_v,3,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SND-08LIN,vcc_max_v,3.6,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SND-08LIN,block_count,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,stated number of blocks matching the geometry
+Alliance Memory,AS5F32G04SND-08LIN,id_bytes,52 2E,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F32G04SND-08LIN,t_prog_us,600,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,45,timing table: page program time (typical)
 Alliance Memory,AS5F32G04SND-08LIN,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS5F32G04SNDA,cell_type,SLC,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F32G04SNDA,vcc_min_v,3,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDA,vcc_max_v,3.6,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F32G04SNDA,id_bytes,52 3A,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F32G04SNDB,cell_type,SLC,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F32G04SNDB,vcc_min_v,3,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDB,vcc_max_v,3.6,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F32G04SNDB,id_bytes,52 41,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F32G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F32G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F32G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F32G04SNDC,id_bytes,52 4A,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F32G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F34G04SND-08LIN,page_size_b,2048,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Alliance Memory,AS5F34G04SND-08LIN,oob_size_b,128,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -69,31 +83,37 @@ Alliance Memory,AS5F34G04SND-08LIN,cell_type,SLC,,datasheets/alliancememory-spi-
 Alliance Memory,AS5F34G04SND-08LIN,vcc_min_v,3,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SND-08LIN,vcc_max_v,3.6,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SND-08LIN,block_count,4096,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,stated number of blocks matching the geometry
+Alliance Memory,AS5F34G04SND-08LIN,id_bytes,52 2F,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SND-08LIN,t_prog_us,600,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,45,timing table: page program time (typical)
 Alliance Memory,AS5F34G04SND-08LIN,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS5F34G04SNDA,cell_type,SLC,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F34G04SNDA,vcc_min_v,3,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDA,vcc_max_v,3.6,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F34G04SNDA,id_bytes,52 3B,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SNDB,cell_type,SLC,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F34G04SNDB,vcc_min_v,3,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDB,vcc_max_v,3.6,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F34G04SNDB,id_bytes,52 42,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F34G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F34G04SNDC,id_bytes,52 4B,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F38G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F38G04SND,vcc_min_v,3,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F38G04SND,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F38G04SND,id_bytes,52 2D,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F38G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F38G04SNDA,cell_type,SLC,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F38G04SNDA,luns_per_ce,1,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 100 (LUNs)"
 Alliance Memory,AS5F38G04SNDA,planes_per_lun,1,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,34,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F38G04SNDA,vcc_min_v,3,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F38G04SNDA,vcc_max_v,3.6,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
-Alliance Memory,AS5F38G04SNDA,id_bytes,52 3C,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,6,Read ID table: byte rows
+Alliance Memory,AS5F38G04SNDA,id_bytes,52 3C,,datasheets/Alliance__ALLIANCE-SPI-NAND-Flash-AS5F38G04SNDA-08LIN_Rev-1.0_20250728__2947ea.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F38G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
 Alliance Memory,AS5F38G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F38G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
+Alliance Memory,AS5F38G04SNDC,id_bytes,52 4D,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F38G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS9F14G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
 Alliance Memory,AS9F14G08SA,t_bers_ms,3.5,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,2,"features: block erase time (typical), labelled for the part"
@@ -499,6 +519,7 @@ Dosilicon,DSND4G08S3D-A2D,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 
 Dosilicon,DSND4G08S3D-A2D,vcc_min_v,1.65,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-A2D,vcc_max_v,1.95,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-A2D,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08S3D-A2D,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08S3D-A2D,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-A2D,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-A2D,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -511,6 +532,7 @@ Dosilicon,DSND4G08S3D-IA,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (
 Dosilicon,DSND4G08S3D-IA,vcc_min_v,1.65,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-IA,vcc_max_v,1.95,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-IA,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08S3D-IA,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08S3D-IA,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-IA,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-IA,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -523,6 +545,7 @@ Dosilicon,DSND4G08S3D-ID,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (
 Dosilicon,DSND4G08S3D-ID,vcc_min_v,1.65,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-ID,vcc_max_v,1.95,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08S3D-ID,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08S3D-ID,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08S3D-ID,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-ID,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-ID,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -535,6 +558,7 @@ Dosilicon,DSND4G08U3D-A2D,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 
 Dosilicon,DSND4G08U3D-A2D,vcc_min_v,2.7,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-A2D,vcc_max_v,3.6,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-A2D,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08U3D-A2D,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08U3D-A2D,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-A2D,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-A2D,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -547,6 +571,7 @@ Dosilicon,DSND4G08U3D-IA,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (
 Dosilicon,DSND4G08U3D-IA,vcc_min_v,2.7,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-IA,vcc_max_v,3.6,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-IA,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08U3D-IA,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08U3D-IA,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-IA,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-IA,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -559,6 +584,7 @@ Dosilicon,DSND4G08U3D-ID,bus_width,x8,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (
 Dosilicon,DSND4G08U3D-ID,vcc_min_v,2.7,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-ID,vcc_max_v,3.6,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND4G08U3D-ID,block_count,4096,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,stated number of blocks matching the geometry
+Dosilicon,DSND4G08U3D-ID,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND4G08U3D-ID,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-ID,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-ID,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -567,6 +593,7 @@ Dosilicon,DSND8G08L3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 
 Dosilicon,DSND8G08L3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G08L3N,pages_per_block,64,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features / organization: block size in pages
 Dosilicon,DSND8G08L3N,block_count,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",6,stated number of blocks matching the geometry
+Dosilicon,DSND8G08L3N,id_bytes,E5 D3 C1 A6 66,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND8G08L3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08L3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08L3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
@@ -702,6 +729,7 @@ Dosilicon,DSND8G08U3Q-IA,bus_width,x8,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (
 Dosilicon,DSND8G08U3Q-IA,vcc_min_v,2.7,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND8G08U3Q-IA,vcc_max_v,3.6,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND8G08U3Q-IA,block_count,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,stated number of blocks matching the geometry
+Dosilicon,DSND8G08U3Q-IA,id_bytes,E5 D3 C1 A6 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND8G08U3Q-IA,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-IA,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-IA,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -714,6 +742,7 @@ Dosilicon,DSND8G08U3Q-ID,bus_width,x8,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (
 Dosilicon,DSND8G08U3Q-ID,vcc_min_v,2.7,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND8G08U3Q-ID,vcc_max_v,3.6,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,product list: supply range in the row of the part
 Dosilicon,DSND8G08U3Q-ID,block_count,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),6,stated number of blocks matching the geometry
+Dosilicon,DSND8G08U3Q-ID,id_bytes,E5 D3 C1 A6 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND8G08U3Q-ID,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-ID,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-ID,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
@@ -722,6 +751,7 @@ Dosilicon,DSND8G16L3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 
 Dosilicon,DSND8G16L3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16L3N,pages_per_block,64,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features / organization: block size in pages
 Dosilicon,DSND8G16L3N,block_count,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",6,stated number of blocks matching the geometry
+Dosilicon,DSND8G16L3N,id_bytes,E5 C3 C1 E6 66,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Dosilicon,DSND8G16L3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16L3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16L3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
@@ -730,6 +760,7 @@ Dosilicon,DSND8G16S3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 
 Dosilicon,DSND8G16S3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16S3N,pages_per_block,64,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features / organization: block size in pages
 Dosilicon,DSND8G16S3N,block_count,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",6,stated number of blocks matching the geometry
+Dosilicon,DSND8G16S3N,id_bytes,E5 B3 C1 66 66,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",16,Read ID table: row for the part's density / width / voltage
 Dosilicon,DSND8G16S3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16S3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16S3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
@@ -738,6 +769,7 @@ Dosilicon,DSND8G16U3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 
 Dosilicon,DSND8G16U3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16U3N,pages_per_block,64,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features / organization: block size in pages
 Dosilicon,DSND8G16U3N,block_count,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",6,stated number of blocks matching the geometry
+Dosilicon,DSND8G16U3N,id_bytes,E5 C3 C1 E6 66,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",16,Read ID table: row for the part's density / width / voltage
 Dosilicon,DSND8G16U3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16U3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16U3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
@@ -1094,6 +1126,7 @@ ESMT,F50D1G41LC(2P),pages_per_block,64,,datasheets/ESMT-F50D1G41LC.pdf,,47,"ONFI
 ESMT,F50D1G41LC(2P),luns_per_ce,1,,datasheets/ESMT-F50D1G41LC.pdf,,47,"ONFI parameter page, byte 100 (LUNs)"
 ESMT,F50D1G41LC(2P),vcc_min_v,1.7,,datasheets/ESMT-F50D1G41LC.pdf,,1,supply voltage range (the only one stated)
 ESMT,F50D1G41LC(2P),vcc_max_v,1.95,,datasheets/ESMT-F50D1G41LC.pdf,,1,supply voltage range (the only one stated)
+ESMT,F50D1G41LC(2P),id_bytes,8C 2D,,datasheets/ESMT-F50D1G41LC.pdf,,39,Read ID table: row of the part
 ESMT,F50D1G41LC(2P),t_prog_us,400,,datasheets/ESMT-F50D1G41LC.pdf,,8,timing table: page program time (typical)
 ESMT,F50D1G41LC(2P),t_bers_ms,4,,datasheets/ESMT-F50D1G41LC.pdf,,8,timing table: block erase time (typical)
 ESMT,F50D1G41LC(2P),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -1177,6 +1210,7 @@ ESMT,F50L1G41LC(2P),pages_per_block,64,,datasheets/ESMT F50L1G41LC.pdf,,48,"ONFI
 ESMT,F50L1G41LC(2P),luns_per_ce,1,,datasheets/ESMT F50L1G41LC.pdf,,48,"ONFI parameter page, byte 100 (LUNs)"
 ESMT,F50L1G41LC(2P),vcc_min_v,2.7,,datasheets/ESMT F50L1G41LC.pdf,,1,supply voltage range (the only one stated)
 ESMT,F50L1G41LC(2P),vcc_max_v,3.6,,datasheets/ESMT F50L1G41LC.pdf,,1,supply voltage range (the only one stated)
+ESMT,F50L1G41LC(2P),id_bytes,8C 2C,,datasheets/ESMT F50L1G41LC.pdf,,41,Read ID table: row of the part
 ESMT,F50L1G41LC(2P),t_prog_us,400,,datasheets/ESMT F50L1G41LC.pdf,,8,timing table: page program time (typical)
 ESMT,F50L1G41LC(2P),t_bers_ms,4,,datasheets/ESMT F50L1G41LC.pdf,,8,timing table: block erase time (typical)
 ESMT,F50L1G41LC(2P),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -1520,7 +1554,7 @@ Etron Technology,EM73C044VCF-H,planes_per_lun,1,,datasheets/EM73C044VCF-H.pdf,,3
 Etron Technology,EM73C044VCF-H,vcc_min_v,3,,datasheets/EM73C044VCF-H.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73C044VCF-H,vcc_max_v,3.6,,datasheets/EM73C044VCF-H.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73C044VCF-H,block_count,1024,,datasheets/EM73C044VCF-H.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73C044VCF-H,id_bytes,D5 25,,datasheets/EM73C044VCF-H.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73C044VCF-H,id_bytes,D5 25,,datasheets/EM73C044VCF-H.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73C044VCF-H,t_prog_us,500,,datasheets/EM73C044VCF-H.pdf,,42,timing table: page program time (typical)
 Etron Technology,EM73C044VCF-H,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73C044VCG-H,page_size_b,2048,,datasheets/EM73C044VCG-SPI-NAND-Flash_Rev-1.3.pdf,,5,features: page size statement
@@ -1537,6 +1571,7 @@ Etron Technology,EM73C044VCH-H,cell_type,SLC,,datasheets/EM73CDEF044VC-SPI-NAND-
 Etron Technology,EM73C044VCH-H,vcc_min_v,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73C044VCH-H,vcc_max_v,3.6,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73C044VCH-H,block_count,1024,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM73C044VCH-H,id_bytes,D5 4C,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73C044VCH-H,t_bers_ms,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM73C044VCH-H,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73D044VCO-H,page_size_b,2048,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1549,7 +1584,7 @@ Etron Technology,EM73D044VCO-H,planes_per_lun,1,,datasheets/EM73D044VCOR-SPI-NAN
 Etron Technology,EM73D044VCO-H,vcc_min_v,3,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCO-H,vcc_max_v,3.6,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCO-H,block_count,2048,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73D044VCO-H,id_bytes,D5 3A,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73D044VCO-H,id_bytes,D5 3A,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73D044VCO-H,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73D044VCR-H,page_size_b,2048,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73D044VCR-H,oob_size_b,64,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1561,7 +1596,7 @@ Etron Technology,EM73D044VCR-H,planes_per_lun,1,,datasheets/EM73D044VCOR-SPI-NAN
 Etron Technology,EM73D044VCR-H,vcc_min_v,3,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCR-H,vcc_max_v,3.6,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCR-H,block_count,2048,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73D044VCR-H,id_bytes,D5 3A,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73D044VCR-H,id_bytes,D5 41,,datasheets/EM73D044VCOR-SPI-NAND-Flash_Rev-1.00.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73D044VCR-H,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73D044VCS-H,page_size_b,2048,,datasheets/EM73D044VCS-SPI-NAND-Flash_Rev-1.2.pdf,,5,features: page size statement
 Etron Technology,EM73D044VCS-H,oob_size_b,128,,datasheets/EM73D044VCS-SPI-NAND-Flash_Rev-1.2.pdf,,5,features: page size statement
@@ -1579,7 +1614,7 @@ Etron Technology,EM73D044VCT-H,planes_per_lun,1,,datasheets/EM73D044VCT-SPI-NAND
 Etron Technology,EM73D044VCT-H,vcc_min_v,3,,datasheets/EM73D044VCT-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCT-H,vcc_max_v,3.6,,datasheets/EM73D044VCT-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCT-H,block_count,2048,,datasheets/EM73D044VCT-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73D044VCT-H,id_bytes,D5 46,,datasheets/EM73D044VCT-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73D044VCT-H,id_bytes,D5 46,,datasheets/EM73D044VCT-SPI-NAND-Flash_Rev-1.00.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73D044VCT-H,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73D044VCU-H,page_size_b,2048,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73D044VCU-H,oob_size_b,128,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1589,6 +1624,7 @@ Etron Technology,EM73D044VCU-H,cell_type,SLC,,datasheets/EM73CDEF044VC-SPI-NAND-
 Etron Technology,EM73D044VCU-H,vcc_min_v,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCU-H,vcc_max_v,3.6,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73D044VCU-H,block_count,2048,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM73D044VCU-H,id_bytes,D5 4A,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73D044VCU-H,t_bers_ms,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM73D044VCU-H,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73E044VCE-H,page_size_b,2048,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1601,7 +1637,7 @@ Etron Technology,EM73E044VCE-H,planes_per_lun,1,,datasheets/EM73E044VCEG-SPI-NAN
 Etron Technology,EM73E044VCE-H,vcc_min_v,3,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCE-H,vcc_max_v,3.6,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCE-H,block_count,4096,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73E044VCE-H,id_bytes,D5 3B,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73E044VCE-H,id_bytes,D5 3B,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73E044VCE-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73E044VCG-H,page_size_b,2048,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73E044VCG-H,oob_size_b,64,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1613,7 +1649,7 @@ Etron Technology,EM73E044VCG-H,planes_per_lun,1,,datasheets/EM73E044VCEG-SPI-NAN
 Etron Technology,EM73E044VCG-H,vcc_min_v,3,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCG-H,vcc_max_v,3.6,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCG-H,block_count,4096,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73E044VCG-H,id_bytes,D5 3B,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73E044VCG-H,id_bytes,D5 42,,datasheets/EM73E044VCEG-SPI-NAND-Flash_Rev-1.01.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73E044VCG-H,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73E044VCJ-H,page_size_b,2048,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,5,features: page size statement
 Etron Technology,EM73E044VCJ-H,oob_size_b,128,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,5,features: page size statement
@@ -1625,7 +1661,7 @@ Etron Technology,EM73E044VCJ-H,planes_per_lun,1,,datasheets/EM73E044VCJ-SPI-NAND
 Etron Technology,EM73E044VCJ-H,vcc_min_v,3,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCJ-H,vcc_max_v,3.6,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCJ-H,block_count,4096,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73E044VCJ-H,id_bytes,D5 43,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73E044VCJ-H,id_bytes,D5 43,,datasheets/EM73E044VCJ-SPI-NAND-Flash_Rev-1.00.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73E044VCJ-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73E044VCK-H,page_size_b,4096,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73E044VCK-H,oob_size_b,256,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1635,6 +1671,7 @@ Etron Technology,EM73E044VCK-H,cell_type,SLC,,datasheets/EM73CDEF044VC-SPI-NAND-
 Etron Technology,EM73E044VCK-H,vcc_min_v,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCK-H,vcc_max_v,3.6,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCK-H,block_count,2048,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM73E044VCK-H,id_bytes,D5 4B,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73E044VCK-H,t_bers_ms,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM73E044VCK-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73F044VCA-H,page_size_b,4096,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,5,features: page size statement
@@ -1647,7 +1684,7 @@ Etron Technology,EM73F044VCA-H,planes_per_lun,1,,datasheets/EM738F044VCA-SPI-NAN
 Etron Technology,EM73F044VCA-H,vcc_min_v,3,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCA-H,vcc_max_v,3.6,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCA-H,block_count,4096,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73F044VCA-H,id_bytes,D5 2D,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73F044VCA-H,id_bytes,D5 2D,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73F044VCA-H,t_prog_us,600,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,43,timing table: page program time (typical)
 Etron Technology,EM73F044VCA-H,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73F044VCB-H,page_size_b,2048,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,5,features: page size statement
@@ -1660,7 +1697,7 @@ Etron Technology,EM73F044VCB-H,planes_per_lun,1,,datasheets/EM73F044VCB-SPI-NAND
 Etron Technology,EM73F044VCB-H,vcc_min_v,3,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCB-H,vcc_max_v,3.6,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCB-H,block_count,8192,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM73F044VCB-H,id_bytes,D5 3C,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM73F044VCB-H,id_bytes,D5 3C,,datasheets/EM73F044VCB-SPI-NAND-Flash_Rev-1.00.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73F044VCB-H,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM73F044VCE-H,page_size_b,4096,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73F044VCE-H,oob_size_b,256,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1670,6 +1707,7 @@ Etron Technology,EM73F044VCE-H,cell_type,SLC,,datasheets/EM73CDEF044VC-SPI-NAND-
 Etron Technology,EM73F044VCE-H,vcc_min_v,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCE-H,vcc_max_v,3.6,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73F044VCE-H,block_count,4096,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM73F044VCE-H,id_bytes,D5 4D,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM73F044VCE-H,t_bers_ms,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM73F044VCE-H,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78C044VCF-H,page_size_b,2048,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,10,features: page size statement
@@ -1682,7 +1720,7 @@ Etron Technology,EM78C044VCF-H,planes_per_lun,1,,datasheets/EM78C044VCF-SPI-NAND
 Etron Technology,EM78C044VCF-H,vcc_min_v,1.7,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78C044VCF-H,vcc_max_v,1.98,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78C044VCF-H,block_count,1024,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM78C044VCF-H,id_bytes,D5 85,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,6,Read ID table: byte rows
+Etron Technology,EM78C044VCF-H,id_bytes,D5 85,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78C044VCF-H,t_prog_us,500,,datasheets/EM78C044VCF-SPI-NAND-Flash_Rev-1.00.pdf,,40,timing table: page program time (typical)
 Etron Technology,EM78C044VCF-H,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78C044VCG-H,page_size_b,2048,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1693,6 +1731,7 @@ Etron Technology,EM78C044VCG-H,cell_type,SLC,,datasheets/EM78CDEF044VC-SPI-NAND-
 Etron Technology,EM78C044VCG-H,vcc_min_v,1.7,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78C044VCG-H,vcc_max_v,1.98,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78C044VCG-H,block_count,1024,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78C044VCG-H,id_bytes,D5 94,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78C044VCG-H,t_bers_ms,3,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM78C044VCG-H,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78D044VCG-H,page_size_b,2048,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1703,6 +1742,7 @@ Etron Technology,EM78D044VCG-H,cell_type,SLC,,datasheets/EM78CDEF044VC-SPI-NAND-
 Etron Technology,EM78D044VCG-H,vcc_min_v,1.7,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78D044VCG-H,vcc_max_v,1.98,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78D044VCG-H,block_count,2048,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78D044VCG-H,id_bytes,D5 95,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78D044VCG-H,t_bers_ms,3,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM78D044VCG-H,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78D044VCM-H,page_size_b,2048,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1713,6 +1753,7 @@ Etron Technology,EM78D044VCM-H,cell_type,SLC,,datasheets/EM78DE044VC-SPI-NAND-Fl
 Etron Technology,EM78D044VCM-H,vcc_min_v,1.7,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78D044VCM-H,vcc_max_v,1.98,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78D044VCM-H,block_count,2048,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78D044VCM-H,id_bytes,D5 8E,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78D044VCM-H,t_prog_us,600,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,40,timing table: page program time (typical)
 Etron Technology,EM78D044VCM-H,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78E044VCA-H,page_size_b,4096,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1725,7 +1766,7 @@ Etron Technology,EM78E044VCA-H,planes_per_lun,1,,datasheets/EM78E044VCA-SPI-NAND
 Etron Technology,EM78E044VCA-H,vcc_min_v,1.7,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCA-H,vcc_max_v,1.98,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCA-H,block_count,2048,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM78E044VCA-H,id_bytes,D5 8C,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,6,Read ID table: byte rows
+Etron Technology,EM78E044VCA-H,id_bytes,D5 8C,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78E044VCA-H,t_prog_us,600,,datasheets/EM78E044VCA-SPI-NAND-Flash_Rev-1.00-2.pdf,,40,timing table: page program time (typical)
 Etron Technology,EM78E044VCA-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78E044VCD-H,page_size_b,2048,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1736,6 +1777,7 @@ Etron Technology,EM78E044VCD-H,cell_type,SLC,,datasheets/EM78DE044VC-SPI-NAND-Fl
 Etron Technology,EM78E044VCD-H,vcc_min_v,1.7,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCD-H,vcc_max_v,1.98,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCD-H,block_count,4096,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78E044VCD-H,id_bytes,D5 8F,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,18,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78E044VCD-H,t_prog_us,600,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,40,timing table: page program time (typical)
 Etron Technology,EM78E044VCD-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78E044VCE-H,page_size_b,4096,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1746,6 +1788,7 @@ Etron Technology,EM78E044VCE-H,cell_type,SLC,,datasheets/EM78CDEF044VC-SPI-NAND-
 Etron Technology,EM78E044VCE-H,vcc_min_v,1.7,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCE-H,vcc_max_v,1.98,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCE-H,block_count,2048,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78E044VCE-H,id_bytes,D5 96,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78E044VCE-H,t_bers_ms,3,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM78E044VCE-H,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78F044VCA-H,page_size_b,4096,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,5,features: page size statement
@@ -1758,7 +1801,7 @@ Etron Technology,EM78F044VCA-H,planes_per_lun,1,,datasheets/EM738F044VCA-SPI-NAN
 Etron Technology,EM78F044VCA-H,vcc_min_v,1.7,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78F044VCA-H,vcc_max_v,1.98,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78F044VCA-H,block_count,4096,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,7,stated number of blocks matching the geometry
-Etron Technology,EM78F044VCA-H,id_bytes,D5 2D,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,6,Read ID table: byte rows
+Etron Technology,EM78F044VCA-H,id_bytes,D5 8D,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,19,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78F044VCA-H,t_prog_us,600,,datasheets/EM738F044VCA-SPI-NAND-Flash_Rev-1.02.pdf,,43,timing table: page program time (typical)
 Etron Technology,EM78F044VCA-H,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Etron Technology,EM78F044VCC-H,page_size_b,4096,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
@@ -1769,12 +1812,14 @@ Etron Technology,EM78F044VCC-H,cell_type,SLC,,datasheets/EM78CDEF044VC-SPI-NAND-
 Etron Technology,EM78F044VCC-H,vcc_min_v,1.7,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78F044VCC-H,vcc_max_v,1.98,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78F044VCC-H,block_count,4096,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
+Etron Technology,EM78F044VCC-H,id_bytes,D5 97,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,22,ID definition table: device ID of the part's orderable number
 Etron Technology,EM78F044VCC-H,t_bers_ms,3,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,46,timing table: block erase time (typical)
 Etron Technology,EM78F044VCC-H,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Fidelix,FMND1G08L3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G08L3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G08L3D,pages_per_block,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features / organization: block size in pages
 Fidelix,FMND1G08L3D,block_count,1024,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,stated number of blocks matching the geometry
+Fidelix,FMND1G08L3D,id_bytes,F8 F1 80 95,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Fidelix,FMND1G08L3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G08L3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G08L3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
@@ -1783,6 +1828,7 @@ Fidelix,FMND1G16L3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 
 Fidelix,FMND1G16L3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16L3D,pages_per_block,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features / organization: block size in pages
 Fidelix,FMND1G16L3D,block_count,1024,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,stated number of blocks matching the geometry
+Fidelix,FMND1G16L3D,id_bytes,F8 C1 80 D5,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Fidelix,FMND1G16L3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16L3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16L3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
@@ -1791,6 +1837,7 @@ Fidelix,FMND1G16S3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 
 Fidelix,FMND1G16S3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16S3D,pages_per_block,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features / organization: block size in pages
 Fidelix,FMND1G16S3D,block_count,1024,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,stated number of blocks matching the geometry
+Fidelix,FMND1G16S3D,id_bytes,F8 B1 80 55,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),16,Read ID table: row for the part's density / width / voltage
 Fidelix,FMND1G16S3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16S3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16S3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
@@ -1799,6 +1846,7 @@ Fidelix,FMND1G16U3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 
 Fidelix,FMND1G16U3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16U3D,pages_per_block,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features / organization: block size in pages
 Fidelix,FMND1G16U3D,block_count,1024,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,stated number of blocks matching the geometry
+Fidelix,FMND1G16U3D,id_bytes,F8 C1 80 D5,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),16,Read ID table: row for the part's density / width / voltage
 Fidelix,FMND1G16U3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16U3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16U3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
@@ -1879,6 +1927,7 @@ GigaDevice,GD9AS2G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00550-GD9Ax
 GigaDevice,GD9AS2G8F3A,vcc_min_v,1.7,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9AS2G8F3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9AS2G8F3A,block_count,2048,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AS2G8F3A,id_bytes,C8 AA 90 15 D6,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9AS2G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,4,features: block erase time (typical)
 GigaDevice,GD9AS2G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,68,timing table: page program time (typical)
 GigaDevice,GD9AS4G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,features / organization: block size in pages
@@ -1887,6 +1936,7 @@ GigaDevice,GD9AS4G8F3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF
 GigaDevice,GD9AS4G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AS4G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AS4G8F3A,block_count,4096,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AS4G8F3A,id_bytes,C8 AC 90 15 D6,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9AS4G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
 GigaDevice,GD9AS4G8F3A,t_prog_us,400,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,72,timing table: page program time (typical)
 GigaDevice,GD9AS8G8E3A,pages_per_block,64,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,features / organization: block size in pages
@@ -1895,12 +1945,14 @@ GigaDevice,GD9AS8G8E3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE
 GigaDevice,GD9AS8G8E3A,ce_count,1,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AS8G8E3A,luns_per_ce,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AS8G8E3A,block_count,8192,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AS8G8E3A,id_bytes,C8 A3 D1 15 DA,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9AS8G8E3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
 GigaDevice,GD9AS8G8E3A,t_prog_us,400,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,72,timing table: page program time (typical)
 GigaDevice,GD9AU2G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,4,features / organization: block size in pages
 GigaDevice,GD9AU2G8F3A,vcc_min_v,2.7,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9AU2G8F3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9AU2G8F3A,block_count,2048,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AU2G8F3A,id_bytes,C8 DA 90 95 D6,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9AU2G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,4,features: block erase time (typical)
 GigaDevice,GD9AU2G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,68,timing table: page program time (typical)
 GigaDevice,GD9AU4G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,features / organization: block size in pages
@@ -1909,6 +1961,7 @@ GigaDevice,GD9AU4G8F3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3
 GigaDevice,GD9AU4G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AU4G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AU4G8F3A,block_count,4096,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AU4G8F3A,id_bytes,C8 DC 90 95 D6,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9AU4G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
 GigaDevice,GD9AU4G8F3A,t_prog_us,400,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,72,timing table: page program time (typical)
 GigaDevice,GD9AU8G8E3A,pages_per_block,64,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,features / organization: block size in pages
@@ -1917,6 +1970,7 @@ GigaDevice,GD9AU8G8E3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3
 GigaDevice,GD9AU8G8E3A,ce_count,1,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AU8G8E3A,luns_per_ce,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,76,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9AU8G8E3A,block_count,8192,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9AU8G8E3A,id_bytes,C8 D3 D1 95 DA,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9AU8G8E3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
 GigaDevice,GD9AU8G8E3A,t_prog_us,400,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,72,timing table: page program time (typical)
 GigaDevice,GD9FS1G8F2D,pages_per_block,64,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,4,features / organization: block size in pages
@@ -1932,6 +1986,7 @@ GigaDevice,GD9FS2G8F2A,pages_per_block,64,,datasheets/GigaDevice__DS-00880-GD9FS
 GigaDevice,GD9FS2G8F2A,vcc_min_v,1.7,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FS2G8F2A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FS2G8F2A,block_count,2048,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FS2G8F2A,id_bytes,C8 AA 90 15 46,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9FS2G8F2A,t_r_us,25,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FS2G8F2A,t_prog_us,300,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FS2G8F2A,t_bers_ms,3,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -1939,6 +1994,7 @@ GigaDevice,GD9FS2G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00882-GD9FS
 GigaDevice,GD9FS2G8F3A,vcc_min_v,1.7,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FS2G8F3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FS2G8F3A,block_count,2048,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FS2G8F3A,id_bytes,C8 AA 90 15 56,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9FS2G8F3A,t_r_us,25,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FS2G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FS2G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -1948,6 +2004,7 @@ GigaDevice,GD9FS4G8F3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00886-GD9FS4G8F
 GigaDevice,GD9FS4G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS4G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS4G8F3A,block_count,4096,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FS4G8F3A,id_bytes,C8 AC 90 15 56,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9FS4G8F3A,t_r_us,25,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FS4G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FS4G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -1969,6 +2026,7 @@ GigaDevice,GD9FS8G8E3A,vcc_max_v,1.95,,datasheets/GigaDevice__DS-00886-GD9FS4G8F
 GigaDevice,GD9FS8G8E3A,ce_count,1,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS8G8E3A,luns_per_ce,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS8G8E3A,block_count,8192,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FS8G8E3A,id_bytes,C8 A3 D1 15 5A,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9FS8G8E3A,t_r_us,25,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FS8G8E3A,t_prog_us,300,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FS8G8E3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -1997,6 +2055,7 @@ GigaDevice,GD9FU2G8F2A,pages_per_block,64,,datasheets/GigaDevice__DS-00880-GD9FS
 GigaDevice,GD9FU2G8F2A,vcc_min_v,2.7,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FU2G8F2A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FU2G8F2A,block_count,2048,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FU2G8F2A,id_bytes,C8 DA 90 95 46,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9FU2G8F2A,t_r_us,25,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FU2G8F2A,t_prog_us,300,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FU2G8F2A,t_bers_ms,3,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -2004,6 +2063,7 @@ GigaDevice,GD9FU2G8F3A,pages_per_block,64,,datasheets/GigaDevice__DS-00881-GD9FU
 GigaDevice,GD9FU2G8F3A,vcc_min_v,2.7,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FU2G8F3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,70,"numbering chart: voltage code of the part, with its range"
 GigaDevice,GD9FU2G8F3A,block_count,2048,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FU2G8F3A,id_bytes,C8 DA 90 95 56,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,40,Read ID table: row of the part
 GigaDevice,GD9FU2G8F3A,t_r_us,25,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FU2G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FU2G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -2013,6 +2073,7 @@ GigaDevice,GD9FU4G8F3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3
 GigaDevice,GD9FU4G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU4G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU4G8F3A,block_count,4096,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FU4G8F3A,id_bytes,C8 DC 90 95 56,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9FU4G8F3A,t_r_us,25,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FU4G8F3A,t_prog_us,300,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FU4G8F3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -2034,6 +2095,7 @@ GigaDevice,GD9FU8G8E3A,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3
 GigaDevice,GD9FU8G8E3A,ce_count,1,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU8G8E3A,luns_per_ce,2,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,73,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU8G8E3A,block_count,8192,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FU8G8E3A,id_bytes,C8 D3 D1 95 5A,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,41,Read ID table: row of the part
 GigaDevice,GD9FU8G8E3A,t_r_us,25,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FU8G8E3A,t_prog_us,300,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FU8G8E3A,t_bers_ms,3,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -2654,6 +2716,7 @@ ISSI,IS37SML04G8B,luns_per_ce,2,,datasheets/IS37SML04G8B.pdf,,36,"ONFI parameter
 ISSI,IS37SML04G8B,planes_per_lun,1,,datasheets/IS37SML04G8B.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 ISSI,IS37SML04G8B,vcc_min_v,2.7,,datasheets/IS37SML04G8B.pdf,,2,supply voltage range (the only one stated)
 ISSI,IS37SML04G8B,vcc_max_v,3.6,,datasheets/IS37SML04G8B.pdf,,2,supply voltage range (the only one stated)
+ISSI,IS37SML04G8B,id_bytes,9D 34,,datasheets/IS37SML04G8B.pdf,,34,Read ID table: byte rows
 ISSI,IS37SML04G8B,t_prog_us,300,,datasheets/IS37SML04G8B.pdf,,2,features: page program time (typical)
 ISSI,IS37SML04G8B,t_bers_ms,2,,datasheets/IS37SML04G8B.pdf,,26,timing table: block erase time (typical)
 ISSI,IS37SML04G8B,spi_max_clock_mhz,133,104,datasheets/IS37SML04G8B.pdf,,25,highest clock frequency stated
@@ -2682,6 +2745,7 @@ ISSI,IS37SMW04G8B,luns_per_ce,2,,datasheets/IS37SMW04G8B.pdf,,36,"ONFI parameter
 ISSI,IS37SMW04G8B,planes_per_lun,1,,datasheets/IS37SMW04G8B.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 ISSI,IS37SMW04G8B,vcc_min_v,1.7,,datasheets/IS37SMW04G8B.pdf,,2,supply voltage range (the only one stated)
 ISSI,IS37SMW04G8B,vcc_max_v,1.95,,datasheets/IS37SMW04G8B.pdf,,2,supply voltage range (the only one stated)
+ISSI,IS37SMW04G8B,id_bytes,9D 35,,datasheets/IS37SMW04G8B.pdf,,34,Read ID table: byte rows
 ISSI,IS37SMW04G8B,t_prog_us,300,,datasheets/IS37SMW04G8B.pdf,,2,features: page program time (typical)
 ISSI,IS37SMW04G8B,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS38SML01G1,cell_type,SLC,,datasheets/IS38SML01G1.pdf,,1,title / features: cell type stated
@@ -2723,6 +2787,7 @@ ISSI,IS38SML04G8B,luns_per_ce,2,,datasheets/IS38SML04G8B.pdf,,36,"ONFI parameter
 ISSI,IS38SML04G8B,planes_per_lun,1,,datasheets/IS38SML04G8B.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 ISSI,IS38SML04G8B,vcc_min_v,2.7,,datasheets/IS38SML04G8B.pdf,,2,supply voltage range (the only one stated)
 ISSI,IS38SML04G8B,vcc_max_v,3.6,,datasheets/IS38SML04G8B.pdf,,2,supply voltage range (the only one stated)
+ISSI,IS38SML04G8B,id_bytes,9D 34,,datasheets/IS38SML04G8B.pdf,,34,Read ID table: byte rows
 ISSI,IS38SML04G8B,t_prog_us,300,,datasheets/IS38SML04G8B.pdf,,2,features: page program time (typical)
 ISSI,IS38SML04G8B,t_bers_ms,2,,datasheets/IS38SML04G8B.pdf,,26,timing table: block erase time (typical)
 ISSI,IS38SML04G8B,spi_max_clock_mhz,133,104,datasheets/IS38SML04G8B.pdf,,25,highest clock frequency stated
@@ -2751,6 +2816,7 @@ ISSI,IS38SMW04G8B,luns_per_ce,2,,datasheets/IS38SMW04G8B.pdf,,36,"ONFI parameter
 ISSI,IS38SMW04G8B,planes_per_lun,1,,datasheets/IS38SMW04G8B.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 ISSI,IS38SMW04G8B,vcc_min_v,1.7,,datasheets/IS38SMW04G8B.pdf,,2,supply voltage range (the only one stated)
 ISSI,IS38SMW04G8B,vcc_max_v,1.95,,datasheets/IS38SMW04G8B.pdf,,2,supply voltage range (the only one stated)
+ISSI,IS38SMW04G8B,id_bytes,9D 35,,datasheets/IS38SMW04G8B.pdf,,34,Read ID table: byte rows
 ISSI,IS38SMW04G8B,t_prog_us,300,,datasheets/IS38SMW04G8B.pdf,,2,features: page program time (typical)
 ISSI,IS38SMW04G8B,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Longsys,F35SQA001G-WAT,page_size_b,2048,,datasheets/c2189d9c10b5357be5a7ec302d7141b6.pdf,Rev 1.3,5,features: page size statement
@@ -2785,6 +2851,7 @@ Longsys,F35SQA002G-WAT,oob_size_b,64,,datasheets/LM-00006FORESEEF35SQA002GDatash
 Longsys,F35SQA002G-WAT,pages_per_block,64,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,6,features / organization: block size in pages
 Longsys,F35SQA002G-WAT,bus_width,x1/x2/x4,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Longsys,F35SQA002G-WAT,block_count,2048,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,11,stated number of blocks matching the geometry
+Longsys,F35SQA002G-WAT,id_bytes,CD 72 72,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35SQA002G-WAT,t_prog_us,350,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,6,features: page program time (typical)
 Longsys,F35SQA002G-WAT,t_bers_ms,2,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,6,features: block erase time (typical)
 Longsys,F35SQA002G-WAT,spi_max_clock_mhz,104,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,Rev 1.2,6,highest clock frequency stated
@@ -2794,6 +2861,7 @@ Longsys,F35SQA002G-WWT,oob_size_b,64,,datasheets/LM-00006FORESEEF35SQA002GDatash
 Longsys,F35SQA002G-WWT,pages_per_block,64,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,6,features / organization: block size in pages
 Longsys,F35SQA002G-WWT,bus_width,x1/x2/x4,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Longsys,F35SQA002G-WWT,block_count,2048,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,11,stated number of blocks matching the geometry
+Longsys,F35SQA002G-WWT,id_bytes,CD 72 72,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35SQA002G-WWT,t_prog_us,350,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,6,features: page program time (typical)
 Longsys,F35SQA002G-WWT,t_bers_ms,2,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,6,features: block erase time (typical)
 Longsys,F35SQA002G-WWT,spi_max_clock_mhz,104,,datasheets/LM-00006FORESEEF35SQA002GDatasheet_1650183701.pdf,,6,highest clock frequency stated
@@ -2845,11 +2913,13 @@ Longsys,F35SQA512M-WWT,spi_max_clock_mhz,133,,datasheets/2c1f73cb2e5d58138752af6
 Longsys,F35SQA512M-WWT,total_size_with_oob_b,69206016,,calculated,,,calculated: size x (page + spare) / page
 Longsys,F35SQB004G-WAT,pages_per_block,64,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,6,features / organization: block size in pages
 Longsys,F35SQB004G-WAT,bus_width,x1/x2/x4,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+Longsys,F35SQB004G-WAT,id_bytes,CD 53 53,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35SQB004G-WAT,t_prog_us,350,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,6,features: page program time (typical)
 Longsys,F35SQB004G-WAT,t_bers_ms,2,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,6,features: block erase time (typical)
 Longsys,F35SQB004G-WAT,spi_max_clock_mhz,166,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,Rev 1.0,6,highest clock frequency stated
 Longsys,F35SQB004G-WWT,pages_per_block,64,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,6,features / organization: block size in pages
 Longsys,F35SQB004G-WWT,bus_width,x1/x2/x4,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+Longsys,F35SQB004G-WWT,id_bytes,CD 53 53,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35SQB004G-WWT,t_prog_us,350,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,6,features: page program time (typical)
 Longsys,F35SQB004G-WWT,t_bers_ms,2,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,6,features: block erase time (typical)
 Longsys,F35SQB004G-WWT,spi_max_clock_mhz,166,,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,,6,highest clock frequency stated
@@ -2894,6 +2964,7 @@ Longsys,F35UQA002G-WAT,oob_size_b,64,,datasheets/1104041dac9996151fea3d40d20a7a1
 Longsys,F35UQA002G-WAT,pages_per_block,64,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features / organization: block size in pages
 Longsys,F35UQA002G-WAT,bus_width,x1/x2/x4,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Longsys,F35UQA002G-WAT,block_count,2048,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,11,stated number of blocks matching the geometry
+Longsys,F35UQA002G-WAT,id_bytes,CD 62 62,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35UQA002G-WAT,t_prog_us,350,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features: page program time (typical)
 Longsys,F35UQA002G-WAT,t_bers_ms,2,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features: block erase time (typical)
 Longsys,F35UQA002G-WAT,spi_max_clock_mhz,83,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,highest clock frequency stated
@@ -2903,6 +2974,7 @@ Longsys,F35UQA002G-WWT,oob_size_b,64,,datasheets/1104041dac9996151fea3d40d20a7a1
 Longsys,F35UQA002G-WWT,pages_per_block,64,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features / organization: block size in pages
 Longsys,F35UQA002G-WWT,bus_width,x1/x2/x4,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Longsys,F35UQA002G-WWT,block_count,2048,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,11,stated number of blocks matching the geometry
+Longsys,F35UQA002G-WWT,id_bytes,CD 62 62,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,,"JEDEC ID table: maker code, byte 1, byte 2"
 Longsys,F35UQA002G-WWT,t_prog_us,350,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features: page program time (typical)
 Longsys,F35UQA002G-WWT,t_bers_ms,2,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,features: block erase time (typical)
 Longsys,F35UQA002G-WWT,spi_max_clock_mhz,83,,datasheets/1104041dac9996151fea3d40d20a7a1e.pdf,Rev 1.2,6,highest clock frequency stated
@@ -2972,6 +3044,7 @@ Macronix,MX30LF1G18AC,total_size_with_oob_b,138412032,,calculated,,,calculated: 
 Macronix,MX30LF1G28AD,pages_per_block,64,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,7,features / organization: block size in pages
 Macronix,MX30LF1G28AD,onfi_version,1.0,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,44,"ONFI parameter page, bytes 4-5 (revision)"
 Macronix,MX30LF1G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,44,"ONFI parameter page, byte 100 (LUNs)"
+Macronix,MX30LF1G28AD,id_bytes,C2 F1 80 91 03 03,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,,Read ID table: column for the part's density / width / voltage
 Macronix,MX30LF1G28AD,t_prog_us,320,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,6,features: page program time (typical)
 Macronix,MX30LF1G28AD,t_bers_ms,4,,datasheets/Macronix__MX30LF1G28AD_3V_1Gb_v1.3__e5e65e.pdf,,6,features: block erase time (typical)
 Macronix,MX30LF1GE8AB,oob_size_b,64,,datasheets/Macronix__MX30LF1GE8AB_3V_1Gb_v1.3__736da5.pdf,,6,features: page size statement
@@ -2988,6 +3061,7 @@ Macronix,MX30LF2G18AC,total_size_with_oob_b,276824064,,calculated,,,calculated: 
 Macronix,MX30LF2G28AD,pages_per_block,64,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,7,features / organization: block size in pages
 Macronix,MX30LF2G28AD,onfi_version,1.0,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,44,"ONFI parameter page, bytes 4-5 (revision)"
 Macronix,MX30LF2G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,44,"ONFI parameter page, byte 100 (LUNs)"
+Macronix,MX30LF2G28AD,id_bytes,C2 DA 90 91 07 03,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,,Read ID table: column for the part's density / width / voltage
 Macronix,MX30LF2G28AD,t_prog_us,320,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,6,features: page program time (typical)
 Macronix,MX30LF2G28AD,t_bers_ms,4,,datasheets/Macronix__MX30LF2G28AD_3V_2Gb_v1.3__cd674a.pdf,,6,features: block erase time (typical)
 Macronix,MX30LF2GE8AB,oob_size_b,64,,datasheets/Macronix__MX30LF1GE8AB_3V_1Gb_v1.3__736da5.pdf,,6,features: page size statement
@@ -3011,6 +3085,7 @@ Macronix,MX30LF4G28AC,total_size_with_oob_b,566231040,,calculated,,,calculated: 
 Macronix,MX30LF4G28AD,pages_per_block,64,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,7,features / organization: block size in pages
 Macronix,MX30LF4G28AD,onfi_version,1.0,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,44,"ONFI parameter page, bytes 4-5 (revision)"
 Macronix,MX30LF4G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,44,"ONFI parameter page, byte 100 (LUNs)"
+Macronix,MX30LF4G28AD,id_bytes,C2 DC 90 A2 57 03,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,,Read ID table: column for the part's density / width / voltage
 Macronix,MX30LF4G28AD,t_prog_us,320,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,6,features: page program time (typical)
 Macronix,MX30LF4G28AD,t_bers_ms,4,,datasheets/Macronix__MX30LF4G28AD_3V_4Gb_v1.3__b5eaf1.pdf,,6,features: block erase time (typical)
 Macronix,MX30UF1G16AC,oob_size_b,64,,datasheets/Macronix__MX30UF1G18AC_1.8V_1Gb_v1.2__8c948f.pdf,,5,features: page size statement
@@ -4915,6 +4990,7 @@ SkyHigh,S34ML08G2,luns_per_ce,2,,datasheets/S34ML08G2.pdf,,8,"ONFI parameter pag
 SkyHigh,S34ML08G2,vcc_min_v,2.7,,datasheets/S34ML08G2.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML08G2,vcc_max_v,3.6,,datasheets/S34ML08G2.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML08G2,block_count,8192,,datasheets/S34ML08G2.pdf,,10,stated number of blocks matching the geometry
+SkyHigh,S34ML08G2,id_bytes,01 D3 D1 95 5A,,datasheets/S34ML08G2.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34ML08G2,t_r_us,30,,datasheets/S34ML08G2.pdf,,1,features: page read time (max)
 SkyHigh,S34ML08G2,t_prog_us,300,,datasheets/S34ML08G2.pdf,,1,features: page program time (typical)
 SkyHigh,S34ML08G2,t_bers_ms,3.5,,datasheets/S34ML08G2.pdf,,1,features: block erase time (typical)
@@ -4925,6 +5001,7 @@ SkyHigh,S34ML08G3,luns_per_ce,1,,datasheets/SkyHigh 002_23046-1669745.pdf,,9,"ON
 SkyHigh,S34ML08G3,vcc_min_v,2.7,,datasheets/SkyHigh 002_23046-1669745.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML08G3,vcc_max_v,3.6,,datasheets/SkyHigh 002_23046-1669745.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML08G3,block_count,8192,,datasheets/SkyHigh 002_23046-1669745.pdf,,19,stated number of blocks matching the geometry
+SkyHigh,S34ML08G3,id_bytes,01 D3 01 05 04,,datasheets/SkyHigh 002_23046-1669745.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34ML08G3,t_prog_us,350,,datasheets/SkyHigh 002_23046-1669745.pdf,,1,features: page program time (typical)
 SkyHigh,S34ML08G3,t_bers_ms,4,,datasheets/SkyHigh 002_23046-1669745.pdf,,1,features: block erase time (typical)
 SkyHigh,S34ML16G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,,1,features: page size statement
@@ -4961,6 +5038,7 @@ SkyHigh,S34MS08G2,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_
 SkyHigh,S34MS08G2,vcc_min_v,1.7,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS08G2,vcc_max_v,1.95,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS08G2,block_count,8192,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,12,stated number of blocks matching the geometry
+SkyHigh,S34MS08G2,id_bytes,01 A3 D1 15 5A,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34MS08G2,t_r_us,30,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page read time (max)
 SkyHigh,S34MS08G2,t_prog_us,300,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page program time (typical)
 SkyHigh,S34MS08G2,t_bers_ms,3.5,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: block erase time (typical)
@@ -4972,6 +5050,7 @@ SkyHigh,S34MS16G2,luns_per_ce,1,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.p
 SkyHigh,S34MS16G2,vcc_min_v,1.7,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS16G2,vcc_max_v,1.95,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS16G2,block_count,16384,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,12,stated number of blocks matching the geometry
+SkyHigh,S34MS16G2,id_bytes,01 A5 D2 15 5E,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34MS16G2,t_r_us,30,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,1,features: page read time (max)
 SkyHigh,S34MS16G2,t_prog_us,300,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,1,features: page program time (typical)
 SkyHigh,S34MS16G2,t_bers_ms,3.5,,datasheets/ONFI_S34MS16G2_Page_2KB_002-00464A.pdf,,1,features: block erase time (typical)
@@ -4982,6 +5061,7 @@ SkyHigh,S34SL01G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page
 SkyHigh,S34SL01G2,vcc_min_v,2.7,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL01G2,vcc_max_v,3.6,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL01G2,block_count,1024,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,7,stated number of blocks matching the geometry
+SkyHigh,S34SL01G2,id_bytes,01 F1 80 1D,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34SL01G2,t_r_us,25,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,"features: page read time (max), labelled for the part"
 SkyHigh,S34SL02G2,pages_per_block,64,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,features / organization: block size in pages
 SkyHigh,S34SL02G2,bus_width,x8,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,2,memory organization (e.g. 128M x 8)
@@ -4997,6 +5077,7 @@ SkyHigh,S34SL04G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page
 SkyHigh,S34SL04G2,vcc_min_v,2.7,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL04G2,vcc_max_v,3.6,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL04G2,block_count,4096,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,7,stated number of blocks matching the geometry
+SkyHigh,S34SL04G2,id_bytes,01 DC 90 95 56,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 SkyHigh,S34SL04G2,t_r_us,30,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,"features: page read time (max), labelled for the part"
 SkyHigh,S35ML01G3,pages_per_block,64,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,features / organization: block size in pages
 SkyHigh,S35ML01G3,bus_width,x1/x2/x4,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,50,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
@@ -5027,12 +5108,14 @@ Spansion,S34ML01G100BHI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_Re
 Spansion,S34ML01G100BHI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML01G100BHI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
 Spansion,S34ML01G100BHI000,block_count,1024,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,stated number of blocks matching the geometry
+Spansion,S34ML01G100BHI000,id_bytes,01 F1 00 1D,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML01G100BHI000,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34ML01G100TFI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML01G100TFI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML01G100TFI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML01G100TFI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
 Spansion,S34ML01G100TFI000,block_count,1024,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,stated number of blocks matching the geometry
+Spansion,S34ML01G100TFI000,id_bytes,01 F1 00 1D,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML01G100TFI000,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34ML01G200BHI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML01G200BHI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
@@ -5075,12 +5158,14 @@ Spansion,S34ML04G100BHI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_Re
 Spansion,S34ML04G100BHI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML04G100BHI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
 Spansion,S34ML04G100BHI000,block_count,4096,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
+Spansion,S34ML04G100BHI000,id_bytes,01 DC 90 95 54,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML04G100BHI000,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34ML04G100TFI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML04G100TFI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML04G100TFI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML04G100TFI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
 Spansion,S34ML04G100TFI000,block_count,4096,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
+Spansion,S34ML04G100TFI000,id_bytes,01 DC 90 95 54,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML04G100TFI000,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34ML04G200BHI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML04G200BHI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
@@ -5115,6 +5200,7 @@ Spansion,S34MS01G100BHI000,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"R
 Spansion,S34MS01G100BHI000,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
 Spansion,S34MS01G100BHI000,bus_width,x8,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",28,product list / ID table: width in the row of the part
 Spansion,S34MS01G100BHI000,block_count,1024,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,stated number of blocks matching the geometry
+Spansion,S34MS01G100BHI000,id_bytes,01 A1 00 15,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34MS01G100BHI000,t_bers_ms,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS01G100BHI000,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34MS01G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
@@ -5122,6 +5208,7 @@ Spansion,S34MS01G104BHI010,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"R
 Spansion,S34MS01G104BHI010,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
 Spansion,S34MS01G104BHI010,bus_width,x16,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",28,product list / ID table: width in the row of the part
 Spansion,S34MS01G104BHI010,block_count,1024,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,stated number of blocks matching the geometry
+Spansion,S34MS01G104BHI010,id_bytes,01 B1 00 55,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34MS01G104BHI010,t_bers_ms,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS01G104BHI010,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34MS02G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
@@ -5137,6 +5224,7 @@ Spansion,S34MS04G100TFI000,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"R
 Spansion,S34MS04G100TFI000,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
 Spansion,S34MS04G100TFI000,bus_width,x8,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",28,product list / ID table: width in the row of the part
 Spansion,S34MS04G100TFI000,block_count,4096,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",33,stated number of blocks matching the geometry
+Spansion,S34MS04G100TFI000,id_bytes,01 AC 90 15 54,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34MS04G100TFI000,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS04G100TFI000,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 STMicroelectronics,NAND01GW3B2B,package,TSOP48,,datasheets/ST__NAND01G-B2B_NAND02G-B2C__bdcc12.pdf,,,product list: package cell of the part
@@ -5148,48 +5236,66 @@ STMicroelectronics,NAND04GW3C2A,id_bytes,20 DC 84,20 DC,datasheets/NAND04GA3C2A.
 STMicroelectronics,NAND08GW3B2A,block_count,8192,,datasheets/ST NAND04GW3B2B NAND08GW3B2A.PDF,,8,stated number of blocks matching the geometry
 STMicroelectronics,NAND08GW3B2A,id_bytes,20 D3 81 95,20 D3,datasheets/ST NAND04GW3B2B NAND08GW3B2A.PDF,,30,Read ID table: row of the part
 Toshiba,TC58BVG0S3HBAI4,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG0S3HBAI4,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG0S3HBAI6,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG0S3HBAI6,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HBAI6,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG0S3HTA00,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG0S3HTA00,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HTA00,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG0S3HTAI0,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG0S3HTAI0,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HTAI0,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG1S3HBAI4,block_count,2048,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG1S3HBAI4,id_bytes,98 DA 90 15 F6,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG1S3HBAI6,block_count,2048,,datasheets/TC58BVG1S3HBAI6.PDF,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG1S3HBAI6,id_bytes,98 DA 90 15 F6,,datasheets/TC58BVG1S3HBAI6.PDF,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HBAI6,t_rc_ns,25,,datasheets/TC58BVG1S3HBAI6.PDF,,1,features: read cycle time (min)
 Toshiba,TC58BVG1S3HTA00,block_count,2048,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG1S3HTA00,id_bytes,98 DA 90 15 F6,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HTA00,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG1S3HTAI0,block_count,2048,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG1S3HTAI0,id_bytes,98 DA 90 15 F6,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HTAI0,t_rc_ns,25,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG2S0HBAI4,block_count,2048,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG2S0HBAI4,id_bytes,98 DC 90 26 F6,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG2S0HBAI6,block_count,2048,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG2S0HBAI6,id_bytes,98 DC 90 26 F6,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HBAI6,t_rc_ns,25,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG2S0HTA00,block_count,2048,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG2S0HTA00,id_bytes,98 DC 90 26 F6,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HTA00,t_rc_ns,25,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BVG2S0HTAI0,block_count,2048,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58BVG2S0HTAI0,id_bytes,98 DC 90 26 F6,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HTAI0,t_rc_ns,25,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG0S3HBAI4,pages_per_block,64,,datasheets/DOC043429011.pdf,,1,features / organization: block size in pages
 Toshiba,TC58BYG0S3HBAI4,vcc_min_v,1.7,,datasheets/DOC043429011.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI4,vcc_max_v,1.95,,datasheets/DOC043429011.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG0S3HBAI4,id_bytes,98 A1 80 15 F2,,datasheets/DOC043429011.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG0S3HBAI4,t_rc_ns,25,,datasheets/DOC043429011.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG0S3HBAI6,pages_per_block,64,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,features / organization: block size in pages
 Toshiba,TC58BYG0S3HBAI6,vcc_min_v,1.7,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI6,vcc_max_v,1.95,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG0S3HBAI6,id_bytes,98 A1 80 15 F2,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG0S3HBAI6,t_rc_ns,25,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG1S3HBAI4,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI4,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG1S3HBAI4,id_bytes,98 AA 90 15 F6,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG1S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG1S3HBAI6,vcc_min_v,1.7,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI6,vcc_max_v,1.95,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG1S3HBAI6,id_bytes,98 AA 90 15 F6,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG1S3HBAI6,t_rc_ns,25,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG2S0HBAI4,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI4,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG2S0HBAI4,id_bytes,98 AC 90 26 F6,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG2S0HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG2S0HBAI6,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI6,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58BYG2S0HBAI6,id_bytes,98 AC 90 26 F6,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG2S0HBAI6,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58CVG0S3HQAIE,oob_size_b,64,,datasheets/Toshiba_Memory_America_Inc_10242017_TC58CVG0S3HxAI-1673761.pdf,,5,features: page size statement
 Toshiba,TC58CVG0S3HQAIE,luns_per_ce,1,,datasheets/Toshiba_Memory_America_Inc_10242017_TC58CVG0S3HxAI-1673761.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
@@ -5230,6 +5336,7 @@ Toshiba,TC58CYG2S0HQAIE,total_size_with_oob_b,553648128,,calculated,,,calculated
 Toshiba,TC58DVG02D5TA00,vcc_min_v,2.7,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58DVG02D5TA00,vcc_max_v,3.6,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58DVG02D5TA00,block_count,1024,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58DVG02D5TA00,id_bytes,98 F1,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58DVM92A5TA00,block_count,4096,,datasheets/TC58DVM92A5TA00.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58DVM92A5TA00,t_rc_ns,40,,datasheets/TC58DVM92A5TA00.pdf,,1,features: read cycle time (min)
 Toshiba,TC58DVM92A5TAI0,block_count,4096,,datasheets/TC58DVM92A5TAI0.pdf,,1,stated number of blocks matching the geometry
@@ -5237,103 +5344,139 @@ Toshiba,TC58DVM92A5TAI0,t_rc_ns,40,,datasheets/TC58DVM92A5TAI0.pdf,,1,features: 
 Toshiba,TC58NVG1S3ETAI0,vcc_min_v,2.7,,datasheets/Kioxia__TC58NVG1S3ETAI0__481a56.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG1S3ETAI0,vcc_max_v,3.6,,datasheets/Kioxia__TC58NVG1S3ETAI0__481a56.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG1S3ETAI0,block_count,2048,,datasheets/Kioxia__TC58NVG1S3ETAI0__481a56.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG1S3ETAI0,id_bytes,98 DA,,datasheets/Kioxia__TC58NVG1S3ETAI0__481a56.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG1S3HBAI4,block_count,2048,,datasheets/KIOXIA_TC58NVG1S3HBAI4_Rev2.00_E191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG1S3HBAI4,id_bytes,98 DA 90 15 76,,datasheets/KIOXIA_TC58NVG1S3HBAI4_Rev2.00_E191001C.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG1S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58NVG1S3HBAI4_Rev2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG1S3HBAI6,block_count,2048,,datasheets/Kioxia__KIOXIA_TC58NVG1S3HBAI6_Rev2.00_E191001C__d4669f.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG1S3HBAI6,id_bytes,98 DA 90 15 76,,datasheets/Kioxia__KIOXIA_TC58NVG1S3HBAI6_Rev2.00_E191001C__d4669f.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG1S3HTA00,block_count,2048,,datasheets/TC58NVG1S3HTA00.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG1S3HTA00,id_bytes,98 DA 90 15 76,,datasheets/TC58NVG1S3HTA00.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG1S3HTAI0,block_count,2048,,datasheets/datasheet_en_20181214-1484065.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG1S3HTAI0,id_bytes,98 DA 90 15 76,,datasheets/datasheet_en_20181214-1484065.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0FBAI4,vcc_min_v,2.7,,datasheets/TC58NVG2S0FBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FBAI4,vcc_max_v,3.6,,datasheets/TC58NVG2S0FBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FBAI4,block_count,2048,,datasheets/TC58NVG2S0FBAI4.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0FBAI4,id_bytes,98 DC,,datasheets/TC58NVG2S0FBAI4.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0FTA00,vcc_min_v,2.7,,datasheets/TC58NVG2S0FTA00.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FTA00,vcc_max_v,3.6,,datasheets/TC58NVG2S0FTA00.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FTA00,block_count,2048,,datasheets/TC58NVG2S0FTA00.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0FTA00,id_bytes,98 DC,,datasheets/TC58NVG2S0FTA00.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HBAI4,block_count,2048,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0HBAI4,id_bytes,98 DC 90 26 76,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HBAI4,t_rc_ns,25,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG2S0HBAI6,block_count,2048,,datasheets/TC58NVG2S0HBAI6_datasheet_en_20130705-768865.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0HBAI6,id_bytes,98 DC 90 26 76,,datasheets/TC58NVG2S0HBAI6_datasheet_en_20130705-768865.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HBAI6,t_rc_ns,25,,datasheets/TC58NVG2S0HBAI6_datasheet_en_20130705-768865.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG2S0HTA00,block_count,2048,,datasheets/KIOXIA_TC58NVG2S0HTA00_Rev2.00_E191001C.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0HTA00,id_bytes,98 DC 90 26 76,,datasheets/KIOXIA_TC58NVG2S0HTA00_Rev2.00_E191001C.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HTA00,t_rc_ns,25,,datasheets/KIOXIA_TC58NVG2S0HTA00_Rev2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG2S0HTAI0,block_count,2048,,datasheets/TC58NVG2S0HTAI0.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S0HTAI0,id_bytes,98 DC 90 26 76,,datasheets/TC58NVG2S0HTAI0.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HTAI0,t_rc_ns,25,,datasheets/TC58NVG2S0HTAI0.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG2S3EBAI5,vcc_min_v,2.7,,datasheets/TC58NVG2S3EBAI5.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S3EBAI5,vcc_max_v,3.6,,datasheets/TC58NVG2S3EBAI5.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S3EBAI5,block_count,4096,,datasheets/TC58NVG2S3EBAI5.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG2S3EBAI5,id_bytes,98 DC,,datasheets/TC58NVG2S3EBAI5.pdf,,52,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG3S0FTA00,oob_size_b,232,,datasheets/DST_TC58NVG3S0FTA00-TDE_EN_31437-771586.pdf,,1,features: page size statement
 Toshiba,TC58NVG3S0FTA00,block_count,4096,,datasheets/DST_TC58NVG3S0FTA00-TDE_EN_31437-771586.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG3S0FTA00,id_bytes,98 D3,,datasheets/DST_TC58NVG3S0FTA00-TDE_EN_31437-771586.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG3S0FTA00,t_rc_ns,25,,datasheets/DST_TC58NVG3S0FTA00-TDE_EN_31437-771586.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG3S0FTA00,total_size_with_oob_b,1134559232,,calculated,,,calculated: size x (page + spare) / page
 Toshiba,TC58NVG3S0FTAI0,oob_size_b,232,,datasheets/toscs49536-1.pdf,,1,features: page size statement
 Toshiba,TC58NVG3S0FTAI0,block_count,4096,,datasheets/toscs49536-1.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVG3S0FTAI0,id_bytes,98 D3,,datasheets/toscs49536-1.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG3S0FTAI0,t_rc_ns,25,,datasheets/toscs49536-1.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NVG3S0FTAI0,total_size_with_oob_b,1134559232,,calculated,,,calculated: size x (page + spare) / page
 Toshiba,TC58NVM9S3EBAI4,vcc_min_v,2.7,,datasheets/TC58NVM9S3EBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVM9S3EBAI4,vcc_max_v,3.6,,datasheets/TC58NVM9S3EBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVM9S3EBAI4,block_count,512,,datasheets/TC58NVM9S3EBAI4.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NVM9S3EBAI4,id_bytes,98 F0,,datasheets/TC58NVM9S3EBAI4.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG0S3HBAI4,vcc_min_v,1.7,,datasheets/TC58NYG0S3HBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG0S3HBAI4,vcc_max_v,1.95,,datasheets/TC58NYG0S3HBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG0S3HBAI4,block_count,1024,,datasheets/TC58NYG0S3HBAI4.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NYG0S3HBAI4,id_bytes,98 A1 80 15 72,,datasheets/TC58NYG0S3HBAI4.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG0S3HBAI6,vcc_min_v,1.7,,datasheets/DST_TC58NYG0S3HBAI6_TDE_EN_31424.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG0S3HBAI6,vcc_max_v,1.95,,datasheets/DST_TC58NYG0S3HBAI6_TDE_EN_31424.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG0S3HBAI6,block_count,1024,,datasheets/DST_TC58NYG0S3HBAI6_TDE_EN_31424.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NYG0S3HBAI6,id_bytes,98 A1 80 15 72,,datasheets/DST_TC58NYG0S3HBAI6_TDE_EN_31424.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG1S3HBAI4,vcc_min_v,1.7,,datasheets/kioxia_tc58nyg1s3hbai4_rev2.00_e191001c_1.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG1S3HBAI4,vcc_max_v,1.95,,datasheets/kioxia_tc58nyg1s3hbai4_rev2.00_e191001c_1.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58NYG1S3HBAI4,id_bytes,98 AA 90 15 76,,datasheets/kioxia_tc58nyg1s3hbai4_rev2.00_e191001c_1.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG1S3HBAI4,t_rc_ns,25,,datasheets/kioxia_tc58nyg1s3hbai4_rev2.00_e191001c_1.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NYG1S3HBAI6,vcc_min_v,1.7,,datasheets/TC58NYG1S3HBAI6.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG1S3HBAI6,vcc_max_v,1.95,,datasheets/TC58NYG1S3HBAI6.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG1S3HBAI6,block_count,2048,,datasheets/TC58NYG1S3HBAI6.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NYG1S3HBAI6,id_bytes,98 AA 90 15 76,,datasheets/TC58NYG1S3HBAI6.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG2S0FBAI4,vcc_min_v,1.7,,datasheets/TC58NYG2S0FBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0FBAI4,vcc_max_v,1.95,,datasheets/TC58NYG2S0FBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0FBAI4,block_count,2048,,datasheets/TC58NYG2S0FBAI4.PDF,,1,stated number of blocks matching the geometry
+Toshiba,TC58NYG2S0FBAI4,id_bytes,98 AC,,datasheets/TC58NYG2S0FBAI4.PDF,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG2S0HBAI4,vcc_min_v,1.7,,datasheets/TC58NYG2S0HBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0HBAI4,vcc_max_v,1.95,,datasheets/TC58NYG2S0HBAI4.PDF,,1,supply voltage range (the only one stated)
+Toshiba,TC58NYG2S0HBAI4,id_bytes,98 AC 90 26 76,,datasheets/TC58NYG2S0HBAI4.PDF,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG2S0HBAI4,t_rc_ns,25,,datasheets/TC58NYG2S0HBAI4.PDF,,1,features: read cycle time (min)
 Toshiba,TC58NYG2S0HBAI6,vcc_min_v,1.7,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0HBAI6,vcc_max_v,1.95,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TC58NYG2S0HBAI6,id_bytes,98 AC 90 26 76,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NYG2S0HBAI6,t_rc_ns,25,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,1,features: read cycle time (min)
 Toshiba,TC58NYG2S3EBAI5,vcc_min_v,1.7,,datasheets/toscs32909-1.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S3EBAI5,vcc_max_v,1.95,,datasheets/toscs32909-1.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S3EBAI5,block_count,4096,,datasheets/toscs32909-1.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58NYG2S3EBAI5,id_bytes,98 AC,,datasheets/toscs32909-1.pdf,,52,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BVG2S3HBAI4,vcc_min_v,2.7,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58BVG2S3HBAI4,vcc_max_v,3.6,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58BVG2S3HBAI4,id_bytes,98 DC 91 15 F6,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BVG2S3HBAI4,t_rc_ns,25,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,1,features: read cycle time (min)
 Toshiba,TH58BVG3S0HTA00,block_count,4096,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58BVG3S0HTA00,id_bytes,98 D3 91 26 F6,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,36,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BVG3S0HTA00,t_rc_ns,25,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,1,features: read cycle time (min)
 Toshiba,TH58BYG3S0HBAI6,pages_per_block,64,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,features / organization: block size in pages
 Toshiba,TH58BYG3S0HBAI6,vcc_min_v,1.7,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58BYG3S0HBAI6,vcc_max_v,1.95,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58BYG3S0HBAI6,id_bytes,98 A3 91 26 F6,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,36,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BYG3S0HBAI6,t_rc_ns,25,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG3S0HBAI4,block_count,4096,,datasheets/datasheet_en_20181214-1484051.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58NVG3S0HBAI4,id_bytes,98 D3 91 26 76,,datasheets/datasheet_en_20181214-1484051.pdf,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG3S0HBAI4,t_rc_ns,25,,datasheets/datasheet_en_20181214-1484051.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG3S0HTA00,block_count,4096,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58NVG3S0HTA00,id_bytes,98 D3 91 26 76,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG3S0HTA00,t_rc_ns,25,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG3S0HTAI0,block_count,4096,,datasheets/Kioxia__KIOXIA_TH58NVG3S0HTAI0_Rev2.00_E191001C__40cb70.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58NVG3S0HTAI0,id_bytes,98 D3 91 26 76,,datasheets/Kioxia__KIOXIA_TH58NVG3S0HTAI0_Rev2.00_E191001C__40cb70.pdf,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG3S0HTAI0,t_rc_ns,25,,datasheets/Kioxia__KIOXIA_TH58NVG3S0HTAI0_Rev2.00_E191001C__40cb70.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG4S0FTA20,oob_size_b,232,256,datasheets/TH58NVG4S0FTA20_datasheet_en_20110701-771423.pdf,,1,features: page size statement
 Toshiba,TH58NVG4S0FTA20,block_count,8192,,datasheets/TH58NVG4S0FTA20_datasheet_en_20110701-771423.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58NVG4S0FTA20,id_bytes,98 D3,,datasheets/TH58NVG4S0FTA20_datasheet_en_20110701-771423.pdf,,57,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG4S0FTA20,t_rc_ns,25,,datasheets/TH58NVG4S0FTA20_datasheet_en_20110701-771423.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG4S0FTA20,total_size_with_oob_b,2269118464,2281701376,calculated,,,calculated: size x (page + spare) / page
 Toshiba,TH58NVG4S0HTA20,pages_per_block,64,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,1,features / organization: block size in pages
 Toshiba,TH58NVG4S0HTA20,vcc_min_v,2.7,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58NVG4S0HTA20,vcc_max_v,3.6,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58NVG4S0HTA20,id_bytes,98 D3 91 26 76,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,51,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG4S0HTA20,t_rc_ns,25,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG4S0HTAK0,pages_per_block,64,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,1,features / organization: block size in pages
 Toshiba,TH58NVG4S0HTAK0,vcc_min_v,2.7,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58NVG4S0HTAK0,vcc_max_v,3.6,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58NVG4S0HTAK0,id_bytes,98 D3 91 26 76,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,51,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG4S0HTAK0,t_rc_ns,25,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG5S0FTA20,oob_size_b,232,,datasheets/Kioxia__TH58NVG5S0FTA20__6b2c80.pdf,,1,features: page size statement
 Toshiba,TH58NVG5S0FTA20,block_count,16384,,datasheets/Kioxia__TH58NVG5S0FTA20__6b2c80.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TH58NVG5S0FTA20,id_bytes,98 D5,,datasheets/Kioxia__TH58NVG5S0FTA20__6b2c80.pdf,,57,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG5S0FTA20,t_rc_ns,25,,datasheets/Kioxia__TH58NVG5S0FTA20__6b2c80.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NVG5S0FTA20,total_size_with_oob_b,4538236928,,calculated,,,calculated: size x (page + spare) / page
 Toshiba,TH58NYG2S3HBAI4,pages_per_block,64,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,1,features / organization: block size in pages
 Toshiba,TH58NYG2S3HBAI4,vcc_min_v,1.7,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58NYG2S3HBAI4,vcc_max_v,1.95,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58NYG2S3HBAI4,id_bytes,98 AC 91 15 76,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NYG2S3HBAI4,t_rc_ns,25,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NYG3S0HBAI4,vcc_min_v,1.7,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58NYG3S0HBAI4,vcc_max_v,1.95,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
+Toshiba,TH58NYG3S0HBAI4,id_bytes,98 A3 91 26 76,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NYG3S0HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,1,features: read cycle time (min)
 Toshiba,TH58NYG3S0HBAI6,vcc_min_v,1.7,,datasheets/TH58NYG3S0HBAI6.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TH58NYG3S0HBAI6,vcc_max_v,1.95,,datasheets/TH58NYG3S0HBAI6.PDF,,1,supply voltage range (the only one stated)
+Toshiba,TH58NYG3S0HBAI6,id_bytes,98 A3 91 26 76,,datasheets/TH58NYG3S0HBAI6.PDF,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NYG3S0HBAI6,t_rc_ns,25,,datasheets/TH58NYG3S0HBAI6.PDF,,1,features: read cycle time (min)
 Winbond,W25N01GVSFIG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
 Winbond,W25N01GVSFIG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
@@ -7885,6 +8028,7 @@ XTX,XT26G01CBGIGA,oob_size_b,128,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pd
 XTX,XT26G01CBGIGA,pages_per_block,64,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features / organization: block size in pages
 XTX,XT26G01CBGIGA,bus_width,x1/x2/x4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G01CBGIGA,block_count,1024,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,stated number of blocks matching the geometry
+XTX,XT26G01CBGIGA,id_bytes,0B 11,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01CBGIGA,t_prog_us,450,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features: page program time (typical)
 XTX,XT26G01CBGIGA,t_bers_ms,4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",44,timing table: block erase time (typical)
 XTX,XT26G01CBGIGA,spi_max_clock_mhz,104,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",43,highest clock frequency stated
@@ -7894,6 +8038,7 @@ XTX,XT26G01CWSIGA,oob_size_b,128,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pd
 XTX,XT26G01CWSIGA,pages_per_block,64,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features / organization: block size in pages
 XTX,XT26G01CWSIGA,bus_width,x1/x2/x4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G01CWSIGA,block_count,1024,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,stated number of blocks matching the geometry
+XTX,XT26G01CWSIGA,id_bytes,0B 11,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01CWSIGA,t_prog_us,450,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features: page program time (typical)
 XTX,XT26G01CWSIGA,t_bers_ms,4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",44,timing table: block erase time (typical)
 XTX,XT26G01CWSIGA,spi_max_clock_mhz,104,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",43,highest clock frequency stated
@@ -7903,6 +8048,7 @@ XTX,XT26G01CWSIGT,oob_size_b,128,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pd
 XTX,XT26G01CWSIGT,pages_per_block,64,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features / organization: block size in pages
 XTX,XT26G01CWSIGT,bus_width,x1/x2/x4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G01CWSIGT,block_count,1024,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,stated number of blocks matching the geometry
+XTX,XT26G01CWSIGT,id_bytes,0B 11,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01CWSIGT,t_prog_us,450,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features: page program time (typical)
 XTX,XT26G01CWSIGT,t_bers_ms,4,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",44,timing table: block erase time (typical)
 XTX,XT26G01CWSIGT,spi_max_clock_mhz,104,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",43,highest clock frequency stated
@@ -7915,6 +8061,7 @@ XTX,XT26G01DBGIGA,cell_type,SLC,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf
 XTX,XT26G01DBGIGA,luns_per_ce,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G01DBGIGA,planes_per_lun,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G01DBGIGA,block_count,1024,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G01DBGIGA,id_bytes,0B 31,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01DBGIGA,t_prog_us,360,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: page program time (typical)
 XTX,XT26G01DBGIGA,t_bers_ms,3.5,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: block erase time (typical)
 XTX,XT26G01DBGIGA,spi_max_clock_mhz,120,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,54,highest clock frequency stated
@@ -7927,6 +8074,7 @@ XTX,XT26G01DLAIGA,cell_type,SLC,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf
 XTX,XT26G01DLAIGA,luns_per_ce,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G01DLAIGA,planes_per_lun,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G01DLAIGA,block_count,1024,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G01DLAIGA,id_bytes,0B 31,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01DLAIGA,t_prog_us,360,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: page program time (typical)
 XTX,XT26G01DLAIGA,t_bers_ms,3.5,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: block erase time (typical)
 XTX,XT26G01DLAIGA,spi_max_clock_mhz,120,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,54,highest clock frequency stated
@@ -7939,6 +8087,7 @@ XTX,XT26G01DWSIGA,cell_type,SLC,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf
 XTX,XT26G01DWSIGA,luns_per_ce,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G01DWSIGA,planes_per_lun,1,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G01DWSIGA,block_count,1024,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G01DWSIGA,id_bytes,0B 31,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G01DWSIGA,t_prog_us,360,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: page program time (typical)
 XTX,XT26G01DWSIGA,t_bers_ms,3.5,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,5,features: block erase time (typical)
 XTX,XT26G01DWSIGA,spi_max_clock_mhz,120,,datasheets/f7ce08084a25f074707f96ac29632cc7.pdf,,54,highest clock frequency stated
@@ -7959,6 +8108,7 @@ XTX,XT26G02CWSIGA,oob_size_b,128,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pd
 XTX,XT26G02CWSIGA,pages_per_block,64,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",4,features / organization: block size in pages
 XTX,XT26G02CWSIGA,bus_width,x1/x2/x4,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G02CWSIGA,block_count,2048,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",4,stated number of blocks matching the geometry
+XTX,XT26G02CWSIGA,id_bytes,0B 12,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G02CWSIGA,t_prog_us,350,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",4,features: page program time (typical)
 XTX,XT26G02CWSIGA,t_bers_ms,4,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",47,timing table: block erase time (typical)
 XTX,XT26G02CWSIGA,spi_max_clock_mhz,104,,datasheets/d5f7bbcaa4bf503f813aed1bb4084a1a.pdf,"Rev 1.8 (Oct 25, 2022)",46,highest clock frequency stated
@@ -7971,6 +8121,7 @@ XTX,XT26G02DBGIGA,cell_type,SLC,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf
 XTX,XT26G02DBGIGA,luns_per_ce,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G02DBGIGA,planes_per_lun,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G02DBGIGA,block_count,2048,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G02DBGIGA,id_bytes,0B 32,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G02DBGIGA,t_prog_us,360,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: page program time (typical)
 XTX,XT26G02DBGIGA,t_bers_ms,3.5,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: block erase time (typical)
 XTX,XT26G02DBGIGA,spi_max_clock_mhz,120,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,54,highest clock frequency stated
@@ -7983,6 +8134,7 @@ XTX,XT26G02DLAIGA,cell_type,SLC,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf
 XTX,XT26G02DLAIGA,luns_per_ce,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G02DLAIGA,planes_per_lun,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G02DLAIGA,block_count,2048,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G02DLAIGA,id_bytes,0B 32,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G02DLAIGA,t_prog_us,360,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: page program time (typical)
 XTX,XT26G02DLAIGA,t_bers_ms,3.5,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: block erase time (typical)
 XTX,XT26G02DLAIGA,spi_max_clock_mhz,120,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,54,highest clock frequency stated
@@ -7995,6 +8147,7 @@ XTX,XT26G02DWSIGA,cell_type,SLC,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf
 XTX,XT26G02DWSIGA,luns_per_ce,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G02DWSIGA,planes_per_lun,1,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G02DWSIGA,block_count,2048,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26G02DWSIGA,id_bytes,0B 32,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G02DWSIGA,t_prog_us,360,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: page program time (typical)
 XTX,XT26G02DWSIGA,t_bers_ms,3.5,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,5,features: block erase time (typical)
 XTX,XT26G02DWSIGA,spi_max_clock_mhz,120,,datasheets/2663a42bf9e064171665dd687cc2a8a8.pdf,,54,highest clock frequency stated
@@ -8017,6 +8170,7 @@ XTX,XT26G04CWSIGA,oob_size_b,256,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pd
 XTX,XT26G04CWSIGA,pages_per_block,64,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",4,features / organization: block size in pages
 XTX,XT26G04CWSIGA,bus_width,x1/x2/x4,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G04CWSIGA,block_count,2048,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",4,stated number of blocks matching the geometry
+XTX,XT26G04CWSIGA,id_bytes,0B 13,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G04CWSIGA,t_prog_us,360,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",4,features: page program time (typical)
 XTX,XT26G04CWSIGA,t_bers_ms,3.5,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",4,features: block erase time (typical)
 XTX,XT26G04CWSIGA,spi_max_clock_mhz,104,,datasheets/8c2b341bf03176d4eddaa8bca87faa83.pdf,"Rev 1.9 (Jan 02, 2025)",45,highest clock frequency stated
@@ -8026,6 +8180,7 @@ XTX,XT26G04CWSIGA-B,oob_size_b,256,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v
 XTX,XT26G04CWSIGA-B,pages_per_block,64,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",4,features / organization: block size in pages
 XTX,XT26G04CWSIGA-B,bus_width,x1/x2/x4,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G04CWSIGA-B,block_count,2048,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",4,stated number of blocks matching the geometry
+XTX,XT26G04CWSIGA-B,id_bytes,0B 13,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G04CWSIGA-B,t_prog_us,360,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",4,features: page program time (typical)
 XTX,XT26G04CWSIGA-B,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",4,features: block erase time (typical)
 XTX,XT26G04CWSIGA-B,spi_max_clock_mhz,104,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04C-B_v1.2.pdf,"Rev 1.2 (Jan 02, 2025)",45,highest clock frequency stated
@@ -8038,6 +8193,7 @@ XTX,XT26G04DWSIGA,cell_type,SLC,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf
 XTX,XT26G04DWSIGA,luns_per_ce,1,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,27,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G04DWSIGA,planes_per_lun,1,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,27,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G04DWSIGA,block_count,2048,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G04DWSIGA,id_bytes,0B 33,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G04DWSIGA,t_prog_us,400,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,4,features: page program time (typical)
 XTX,XT26G04DWSIGA,t_bers_ms,3.5,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,4,features: block erase time (typical)
 XTX,XT26G04DWSIGA,spi_max_clock_mhz,120,,datasheets/fc87c76172f5244c215f7eeebfd6e7e9.pdf,,50,highest clock frequency stated
@@ -8050,6 +8206,7 @@ XTX,XT26G04DWSIGA-B,cell_type,SLC,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Sp
 XTX,XT26G04DWSIGA-B,luns_per_ce,1,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,27,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G04DWSIGA-B,planes_per_lun,1,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,27,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G04DWSIGA-B,block_count,2048,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G04DWSIGA-B,id_bytes,0B 33,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G04DWSIGA-B,t_prog_us,400,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,4,features: page program time (typical)
 XTX,XT26G04DWSIGA-B,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,4,features: block erase time (typical)
 XTX,XT26G04DWSIGA-B,spi_max_clock_mhz,120,,datasheets/XTX_SPI Nand_3.3V_4G_XT26G04D-B_Spec_v1.1.pdf,,50,highest clock frequency stated
@@ -8062,6 +8219,7 @@ XTX,XT26G08DWSIGA,cell_type,SLC,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf
 XTX,XT26G08DWSIGA,luns_per_ce,1,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,27,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G08DWSIGA,planes_per_lun,1,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,27,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G08DWSIGA,block_count,4096,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G08DWSIGA,id_bytes,0B 37,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G08DWSIGA,t_prog_us,400,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,4,features: page program time (typical)
 XTX,XT26G08DWSIGA,t_bers_ms,3.5,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,4,features: block erase time (typical)
 XTX,XT26G08DWSIGA,spi_max_clock_mhz,120,,datasheets/4abca340bf4d53fb53cf4c18a80cc88f.pdf,,50,highest clock frequency stated
@@ -8071,6 +8229,7 @@ XTX,XT26G11CWSIGA,oob_size_b,128,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.
 XTX,XT26G11CWSIGA,pages_per_block,64,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",4,features / organization: block size in pages
 XTX,XT26G11CWSIGA,bus_width,x1/x2/x4,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G11CWSIGA,block_count,1024,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",4,stated number of blocks matching the geometry
+XTX,XT26G11CWSIGA,id_bytes,0B 15,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",25,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G11CWSIGA,t_prog_us,360,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",4,features: page program time (typical)
 XTX,XT26G11CWSIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",48,timing table: block erase time (typical)
 XTX,XT26G11CWSIGA,spi_max_clock_mhz,104,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C_v1.8.pdf,"Rev 1.8 (Dec 31, 2024)",47,highest clock frequency stated
@@ -8080,6 +8239,7 @@ XTX,XT26G11CWSIGA-B,oob_size_b,128,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v
 XTX,XT26G11CWSIGA-B,pages_per_block,64,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",4,features / organization: block size in pages
 XTX,XT26G11CWSIGA-B,bus_width,x1/x2/x4,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 XTX,XT26G11CWSIGA-B,block_count,1024,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",4,stated number of blocks matching the geometry
+XTX,XT26G11CWSIGA-B,id_bytes,0B 15,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",25,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G11CWSIGA-B,t_prog_us,360,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",4,features: page program time (typical)
 XTX,XT26G11CWSIGA-B,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",47,timing table: block erase time (typical)
 XTX,XT26G11CWSIGA-B,spi_max_clock_mhz,104,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11C-B_v1.2.pdf,"Rev 1.2 (Dec 31, 2024)",46,highest clock frequency stated
@@ -8092,6 +8252,7 @@ XTX,XT26G11DWSIGA,cell_type,SLC,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v
 XTX,XT26G11DWSIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,28,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G11DWSIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,28,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G11DWSIGA,block_count,1024,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G11DWSIGA,id_bytes,0B 34,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G11DWSIGA,t_prog_us,360,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,4,features: page program time (typical)
 XTX,XT26G11DWSIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,4,features: block erase time (typical)
 XTX,XT26G11DWSIGA,spi_max_clock_mhz,120,,datasheets/XTX_SPI Nand_3.3V_1G_XT26G11D_Spec_v1.0.pdf,,51,highest clock frequency stated
@@ -8104,6 +8265,7 @@ XTX,XT26G12DWSIGA,cell_type,SLC,,datasheets/247a953defc670c3468f210479d597a8.pdf
 XTX,XT26G12DWSIGA,luns_per_ce,1,,datasheets/247a953defc670c3468f210479d597a8.pdf,,28,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G12DWSIGA,planes_per_lun,1,,datasheets/247a953defc670c3468f210479d597a8.pdf,,28,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G12DWSIGA,block_count,2048,,datasheets/247a953defc670c3468f210479d597a8.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G12DWSIGA,id_bytes,0B 35,,datasheets/247a953defc670c3468f210479d597a8.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G12DWSIGA,t_prog_us,360,,datasheets/247a953defc670c3468f210479d597a8.pdf,,4,features: page program time (typical)
 XTX,XT26G12DWSIGA,t_bers_ms,3.5,,datasheets/247a953defc670c3468f210479d597a8.pdf,,4,features: block erase time (typical)
 XTX,XT26G12DWSIGA,spi_max_clock_mhz,120,,datasheets/247a953defc670c3468f210479d597a8.pdf,,51,highest clock frequency stated
@@ -8116,6 +8278,7 @@ XTX,XT26G12DWSIGA-B,cell_type,SLC,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Sp
 XTX,XT26G12DWSIGA-B,luns_per_ce,1,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,28,"ONFI parameter page, byte 100 (LUNs)"
 XTX,XT26G12DWSIGA-B,planes_per_lun,1,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,28,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26G12DWSIGA-B,block_count,2048,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26G12DWSIGA-B,id_bytes,0B 35,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26G12DWSIGA-B,t_prog_us,360,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,4,features: page program time (typical)
 XTX,XT26G12DWSIGA-B,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,4,features: block erase time (typical)
 XTX,XT26G12DWSIGA-B,spi_max_clock_mhz,120,,datasheets/XTX_SPI Nand_3.3V_2G_XT26G12D-B_Spec_v1.2.pdf,,51,highest clock frequency stated
@@ -8129,6 +8292,7 @@ XTX,XT26Q01DLAIGA,luns_per_ce,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf
 XTX,XT26Q01DLAIGA,planes_per_lun,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q01DLAIGA,vcc_max_v,1.95,1.9,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q01DLAIGA,block_count,1024,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q01DLAIGA,id_bytes,0B 51,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,25,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q01DLAIGA,t_prog_us,360,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: page program time (typical)
 XTX,XT26Q01DLAIGA,t_bers_ms,3.5,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: block erase time (typical)
 XTX,XT26Q01DLAIGA,spi_max_clock_mhz,108,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,52,highest clock frequency stated
@@ -8142,6 +8306,7 @@ XTX,XT26Q01DWSIGA,luns_per_ce,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf
 XTX,XT26Q01DWSIGA,planes_per_lun,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q01DWSIGA,vcc_max_v,1.95,1.9,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q01DWSIGA,block_count,1024,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q01DWSIGA,id_bytes,0B 51,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,25,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q01DWSIGA,t_prog_us,360,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: page program time (typical)
 XTX,XT26Q01DWSIGA,t_bers_ms,3.5,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: block erase time (typical)
 XTX,XT26Q01DWSIGA,spi_max_clock_mhz,108,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,52,highest clock frequency stated
@@ -8155,6 +8320,7 @@ XTX,XT26Q01DWSIGT,luns_per_ce,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf
 XTX,XT26Q01DWSIGT,planes_per_lun,1,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q01DWSIGT,vcc_max_v,1.95,1.9,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q01DWSIGT,block_count,1024,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q01DWSIGT,id_bytes,0B 51,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,25,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q01DWSIGT,t_prog_us,360,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: page program time (typical)
 XTX,XT26Q01DWSIGT,t_bers_ms,3.5,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,5,features: block erase time (typical)
 XTX,XT26Q01DWSIGT,spi_max_clock_mhz,108,,datasheets/7a61dda4af4f72f54e29029f3f52d7ba.pdf,,52,highest clock frequency stated
@@ -8179,6 +8345,7 @@ XTX,XT26Q02DBGIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v
 XTX,XT26Q02DBGIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q02DBGIGA,vcc_max_v,1.95,1.9,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q02DBGIGA,block_count,2048,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q02DBGIGA,id_bytes,0B 52,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q02DBGIGA,t_prog_us,360,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: page program time (typical)
 XTX,XT26Q02DBGIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: block erase time (typical)
 XTX,XT26Q02DBGIGA,spi_max_clock_mhz,108,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,54,highest clock frequency stated
@@ -8192,6 +8359,7 @@ XTX,XT26Q02DLAIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v
 XTX,XT26Q02DLAIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q02DLAIGA,vcc_max_v,1.95,1.9,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q02DLAIGA,block_count,2048,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q02DLAIGA,id_bytes,0B 52,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q02DLAIGA,t_prog_us,360,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: page program time (typical)
 XTX,XT26Q02DLAIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: block erase time (typical)
 XTX,XT26Q02DLAIGA,spi_max_clock_mhz,108,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,54,highest clock frequency stated
@@ -8205,6 +8373,7 @@ XTX,XT26Q02DWSIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v
 XTX,XT26Q02DWSIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,31,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q02DWSIGA,vcc_max_v,1.95,1.9,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,supply voltage range (the only one stated)
 XTX,XT26Q02DWSIGA,block_count,2048,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,stated number of blocks matching the geometry
+XTX,XT26Q02DWSIGA,id_bytes,0B 52,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,27,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q02DWSIGA,t_prog_us,360,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: page program time (typical)
 XTX,XT26Q02DWSIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,5,features: block erase time (typical)
 XTX,XT26Q02DWSIGA,spi_max_clock_mhz,108,,datasheets/XTX_SPI Nand_1.8V_2G_XT26Q02D_Spec_v1.3.pdf,,54,highest clock frequency stated
@@ -8240,6 +8409,7 @@ XTX,XT26Q04DBGIGA,luns_per_ce,1,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf
 XTX,XT26Q04DBGIGA,planes_per_lun,1,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q04DBGIGA,vcc_max_v,1.95,1.9,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,supply voltage range (the only one stated)
 XTX,XT26Q04DBGIGA,block_count,2048,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26Q04DBGIGA,id_bytes,0B 53,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,26,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q04DBGIGA,t_prog_us,400,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,features: page program time (typical)
 XTX,XT26Q04DBGIGA,t_bers_ms,3.5,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,features: block erase time (typical)
 XTX,XT26Q04DBGIGA,spi_max_clock_mhz,108,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,52,highest clock frequency stated
@@ -8264,6 +8434,7 @@ XTX,XT26Q04DWSIGA,luns_per_ce,1,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf
 XTX,XT26Q04DWSIGA,planes_per_lun,1,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q04DWSIGA,vcc_max_v,1.95,1.9,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,supply voltage range (the only one stated)
 XTX,XT26Q04DWSIGA,block_count,2048,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26Q04DWSIGA,id_bytes,0B 53,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,26,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q04DWSIGA,t_prog_us,400,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,features: page program time (typical)
 XTX,XT26Q04DWSIGA,t_bers_ms,3.5,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,4,features: block erase time (typical)
 XTX,XT26Q04DWSIGA,spi_max_clock_mhz,108,,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,,52,highest clock frequency stated
@@ -8288,6 +8459,7 @@ XTX,XT26Q12DWSIGA,luns_per_ce,1,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf
 XTX,XT26Q12DWSIGA,planes_per_lun,1,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,28,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q12DWSIGA,vcc_max_v,1.95,1.9,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,4,supply voltage range (the only one stated)
 XTX,XT26Q12DWSIGA,block_count,2048,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26Q12DWSIGA,id_bytes,0B 55,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q12DWSIGA,t_prog_us,360,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,4,features: page program time (typical)
 XTX,XT26Q12DWSIGA,t_bers_ms,3.5,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,4,features: block erase time (typical)
 XTX,XT26Q12DWSIGA,spi_max_clock_mhz,108,,datasheets/83ed46c19fbd122f67bb34a1b2059324.pdf,,51,highest clock frequency stated
@@ -8301,6 +8473,7 @@ XTX,XT26Q14DWSIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v
 XTX,XT26Q14DWSIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,27,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q14DWSIGA,vcc_max_v,1.95,1.9,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,4,supply voltage range (the only one stated)
 XTX,XT26Q14DWSIGA,block_count,2048,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26Q14DWSIGA,id_bytes,0B 56,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q14DWSIGA,t_prog_us,400,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,4,features: page program time (typical)
 XTX,XT26Q14DWSIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,4,features: block erase time (typical)
 XTX,XT26Q14DWSIGA,spi_max_clock_mhz,108,,datasheets/XTX_SPI Nand_1.8V_4G_XT26Q14D_Spec_v1.0.pdf,,50,highest clock frequency stated
@@ -8314,6 +8487,7 @@ XTX,XT26Q18DWSIGA,luns_per_ce,1,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v
 XTX,XT26Q18DWSIGA,planes_per_lun,1,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,27,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 XTX,XT26Q18DWSIGA,vcc_max_v,1.95,1.9,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,4,supply voltage range (the only one stated)
 XTX,XT26Q18DWSIGA,block_count,4096,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,4,stated number of blocks matching the geometry
+XTX,XT26Q18DWSIGA,id_bytes,0B 58,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 XTX,XT26Q18DWSIGA,t_prog_us,400,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,4,features: page program time (typical)
 XTX,XT26Q18DWSIGA,t_bers_ms,3.5,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,4,features: block erase time (typical)
 XTX,XT26Q18DWSIGA,spi_max_clock_mhz,108,,datasheets/XTX_SPI Nand_1.8V_8G_XT26Q18D_Spec_v1.0.pdf,,50,highest clock frequency stated

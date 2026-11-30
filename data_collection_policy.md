@@ -1909,6 +1909,54 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **ID bytes from more table layouts, and an ID check.** 174 ID bytes filled, and 3 wrong ones
+  corrected; no other cell changed. `id_bytes` went from 476 empty to 302.
+  - **New readers** (in the order they are tried, after the existing ones):
+    - **Device ID per orderable number** (Alliance, Etron SPI `ID Definition Table`: a
+      device ID row per orderable number). The row of the part's own number is used: the
+      number itself, or followed by `-` (never a longer sibling such as `…SNDB`). 30 filled.
+    - **Labels spanning rows** (SkyHigh, Spansion, Dosilicon, Fidelix): density, width or
+      voltage written once for a group of rows, beside the middle one. In the layout text
+      each row takes the label of the nearest line carrying one, only when that line is
+      strictly the nearest; the one row whose labels all fit the part gives the bytes. 25
+      filled.
+    - **A column per device** (Macronix `ID Codes`, ISSI `X8 X16`): the column whose
+      heading fits the part, and no other. 3 filled.
+    - **Rows labelled 1st, 2nd, 3rd …** (Toshiba `Code table`, XTX):
+      the same rules as the `Byte 0, Byte 1` rows. A table whose rows state no density,
+      voltage or width is used only in a datasheet for one device (a Samsung datasheet for
+      a 1.8 V and a 3.3 V part lists only the 3.3 V device code, caught in testing). 86
+      filled: Toshiba 55, XTX 31.
+    - **Longsys `JEDEC ID` table** (maker code, byte 1, byte 2), only in a datasheet for
+      one density. 6 filled.
+  - **Formats now read** by every ID rule (the existing ones filled 24 more with them:
+    GigaDevice 14, ISSI 4, Dosilicon 2, Fidelix 2, ESMT 2): `C8H` (GigaDevice writes `H`), 16-bit words for x16 parts
+    (`00F8h` → `F8`), and the vendors' other maker codes: ISSI `9D` (its own, beside `C8`
+    of partner dies), ESMT `8C`, Fidelix `F8` (beside the Hynix-compatible `AD`).
+  - **Tested first:** every reader was run on all parts. Where a part already had an ID,
+    the reader agreed with it, apart from the cases below.
+  - **Three wrong IDs corrected (Etron).** A datasheet for two parts of the same density
+    (e.g. `EM73D044VCO-H`, device ID 3Ah, and `EM73D044VCR-H`, 41h) gave both the first
+    row's ID through the address/value rule, which judged "one device" by density only.
+    That rule now applies only when the table names one device; the orderable-number
+    reader gives `EM73D044VCR-H` `D5 41`, `EM73E044VCG-H` `D5 42`, `EM78F044VCA-H` `D5 8D`.
+  - **ID check (`utils/check_ids.py`, run at the end of every build).** It decodes each
+    parallel part's ID the way Linux does and compares it with the part's columns:
+    - the maker code is one of the vendor's;
+    - the classic device codes (`F1h`, `DAh`, `DCh`, `D3h` … and their 1.8 V and x16
+      forms) give voltage class, width and the size of one chip enable (the part may be
+      2, 4 or 8 times that);
+    - the 4th byte gives page, spare and block size and width. This is checked only for
+      parts with 8 or 16 spare bytes per 512, since larger spare areas use vendor layouts
+      (on Micron MLC parts, bit 6 isn't the width).
+    - **Tested:** on the database before this change, these rules agreed with every stored
+      value they apply to (319 device codes, 170 4th bytes). On the database from before
+      the Winbond width correction below, they flag 104 of its 108 parts. After this run:
+      no conflicts, the new IDs included.
+  - **Still empty:** 302 parts. Most are in datasheets whose ID table gives a device code
+    per part and option bits per byte (Micron's `Device ID and Configuration Codes`), or
+    in old Samsung datasheets that list the device codes in a diagram; these need a
+    person, or a reader per layout.
 - **Winbond parallel bus width corrected from the ordering chart.** Winbond's purchasing
   guide gives `16bit` in its I/O column for almost every W29N part. But each datasheet's
   ordering chart gives the letter after the version as voltage and bus width (V and Z:
