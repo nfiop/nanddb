@@ -94,6 +94,7 @@ column. The main rules:
 | `vendors/<vendor>/devices.csv` | The parts, one file per vendor |
 | `build.py` | Merges them into `build/database.csv`, `.json` and `.cborbin` |
 | `docs/data_collection_policy.md` | Sources, rules and decisions |
+| `docs/linux_spi_nand_missing.md` | Which SPI NAND parts Linux doesn't support yet (as of 30.11.2026) |
 | `device_to_datasheet.csv` | The datasheet of each part |
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
