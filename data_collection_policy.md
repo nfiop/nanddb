@@ -1967,6 +1967,13 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
   - **Validation:** the program refuses values in the wrong form (a non-number in a
     number column, ID bytes not in hex pairs, an unknown cell type or width).
   - **Saving:** both files are written through a temporary file on every change.
+  - **Overwriting is opt-in.** By default the program only fills empty fields, or
+    changes values set by hand earlier.
+    - **`--overwrite`:** started with this flag (and optionally `--vendor` or `--part`),
+      it browses the parts themselves rather than the review rows. Each field is shown
+      with where it came from: the vendor's source, a datasheet page and rule, or by hand.
+      Any field can then be changed, including values already filled.
+    - **Either way,** the value goes to `manual_values.csv` and wins over every source.
 - **TODO layout.** At the user's request, `TODO/` has two stages, both described in
   `TODO/README.md`, which the build writes:
   - `stage1/`: the datasheet matching;

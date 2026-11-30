@@ -15,6 +15,15 @@ datasheet itself, the PDFs in datasheets/.
   python3 utils/review_tui.py --column t_r_us  only one column
   python3 utils/review_tui.py --vendor Micron  only one vendor
   python3 utils/review_tui.py --open           start on the first row without an answer
+  python3 utils/review_tui.py --overwrite      browse parts and change any value
+  python3 utils/review_tui.py --overwrite --part MT29F4G   only parts starting with this
+
+Overwrite mode (--overwrite): instead of the review rows, it walks through the parts
+themselves. Each part's fields are shown with where they came from (the vendor's
+source, a datasheet page and rule, or set by hand), and `f` changes any of them,
+including values already filled. Without --overwrite, `f` only fills empty fields (or
+changes values you set by hand), so nothing is overwritten by accident. Values set
+either way go to manual_values.csv and win over every other source.
 
 Keys (also shown with ?):
   → n Space   next row            ← p        previous row
@@ -24,6 +33,12 @@ Keys (also shown with ?):
   u           only rows without an answer (toggle)
   /           find a part         g          go to row number
   ?           help                q          quit (everything is already saved)
+
+Keys in overwrite mode:
+  → n Space   next part           ← p        previous part
+  f           change a field      o          open the datasheet
+  /           find a part         g          go to part number
+  ?           help                q          quit
 """
 import argparse
 import csv
@@ -40,6 +55,8 @@ STAGE2 = ROOT / "TODO" / "stage2" / "check_values.csv"
 MANUAL = ROOT / "TODO" / "stage2" / "manual_values.csv"
 MANUAL_FIELDS = ["vendor", "device_name", "column", "value", "note"]
 CACHE = ROOT / "text_cache"
+PROVENANCE = ROOT / "filled_from_datasheets.csv"
+DATASHEETS = ROOT / "device_to_datasheet.csv"
 
 NUMBER_COLUMNS = {
     "vcc_min_v", "vcc_max_v", "vccq_min_v", "vccq_max_v", "page_size_b", "oob_size_b",
@@ -137,6 +154,7 @@ class App:
         self.mfields = mf or MANUAL_FIELDS
         self.parts, self.columns = read_parts()
         self.col_filter, self.vendor_filter = args.column, args.vendor
+        self.overwrite = getattr(args, "overwrite", False)
         self.only_open = args.open
         self.msg = "? for help"
         self.view = self.visible()
@@ -363,6 +381,9 @@ class App:
         key = (r["vendor"], r["device_name"])
         old = next((m for m in self.manual if (m["vendor"], m["device_name"], m["column"]) == key + (col,)), None)
         current = old["value"] if old else self.parts.get(key, {}).get(col, "")
+        if current and not old and not self.overwrite:
+            self.msg = f"{col} already has a value ({current}); start with --overwrite to change it"
+            return
         val = self.ask(f"{col} = ", current)
         if val is None:
             return
@@ -383,8 +404,9 @@ class App:
         self.msg = f"saved by hand: {col} = {val.strip() or '(removed)'}   (run build_database.py to apply)"
 
     def open_datasheet(self):
-        path = ROOT / self.row()["datasheet_file"]
-        if not path.exists():
+        f = self.row().get("datasheet_file") or ""
+        path = ROOT / f
+        if not f or not path.is_file():
             self.msg = f"not found: {path}"
             return
         opener = "open" if sys.platform == "darwin" else "xdg-open"
@@ -467,14 +489,128 @@ class App:
                 pass
 
 
+class PartsApp(App):
+    """Overwrite mode: one screen per part, every field with where it came from."""
+
+    KEYS = [("→/n", "next part"), ("←/p", "back"), ("f", "change a field"), ("o", "open PDF"),
+            ("/", "find"), ("g", "go to part"), ("?", "help"), ("q", "quit")]
+
+    def __init__(self, scr, args):
+        self.scr = scr
+        self.rows, self.fields = [], []
+        self.manual, mf = read_csv(MANUAL)
+        self.mfields = mf or MANUAL_FIELDS
+        self.parts, self.columns = read_parts()
+        self.overwrite = True
+        self.only_open = False
+        self.msg = "overwrite mode: f changes any field   ? for help"
+        prefix = re.sub(r"[^A-Z0-9]", "", (args.part or "").upper())
+        self.keys = sorted(k for k in self.parts
+                           if (not args.vendor or k[0].lower() == args.vendor.lower())
+                           and re.sub(r"[^A-Z0-9]", "", k[1].upper()).startswith(prefix))
+        if not self.keys:
+            raise SystemExit("no parts match the filter")
+        self.view = list(range(len(self.keys)))
+        self.i = 0
+        ds, _ = read_csv(DATASHEETS)
+        self.datasheet = {(r["vendor"], r["device_name"]): r["datasheet_file"] for r in ds}
+        prov, _ = read_csv(PROVENANCE)
+        self.where = {(r["vendor"], r["device_name"], r["column"]): r for r in prov}
+
+    def key(self):
+        return self.keys[self.view[self.i]]
+
+    def row(self):
+        """What the shared actions need: the part, and its datasheet."""
+        v, p = self.key()
+        return {"vendor": v, "device_name": p, "datasheet_file": self.datasheet.get((v, p), "")}
+
+    def origin(self, k, col, manual):
+        if col in manual:
+            return "set by hand"
+        e = self.where.get(k + (col,))
+        if not e:
+            return "vendor source" if self.parts[k].get(col) else ""
+        page = f" p.{e['page']}" if e.get("page") else ""
+        return ("calculated" if e["datasheet_file"] == "calculated" else "datasheet" + page) + ": " + e["rule"]
+
+    def draw(self):
+        s = self.scr
+        s.erase()
+        h, w = s.getmaxyx()
+        k = self.key()
+        part = self.parts[k]
+        manual = {m["column"]: m["value"] for m in self.manual if (m["vendor"], m["device_name"]) == k}
+        self.put(0, 0, f" Parts (overwrite mode)   part {self.i + 1}/{len(self.view)}".ljust(w - 1), curses.A_REVERSE)
+        self.put(2, 1, f"{k[0]}  ", curses.A_BOLD)
+        self.put(2, 3 + len(k[0]), k[1], curses.A_BOLD | curses.A_UNDERLINE)
+        y = self.wrap(3, "datasheet: ", self.datasheet.get(k, "(none)"), curses.A_DIM, 2) + 1
+        self.put(y, 1, "field                  value                   from   (* = set by hand; f to change)", curses.A_DIM)
+        y += 1
+        for col in (c for c in self.columns if c not in ("vendor", "device_name")):
+            if y >= h - 2:
+                break
+            v = manual.get(col, part.get(col, ""))
+            mark = "*" if col in manual else " "
+            self.put(y, 1, f"{mark}{col[:21]:21}  {v[:22]:22}", 0 if v else curses.A_DIM)
+            self.put(y, 48, self.origin(k, col, manual)[:max(0, w - 50)], curses.A_DIM)
+            y += 1
+        self.keybar(h - 2, self.KEYS)
+        self.put(h - 1, 0, (" " + self.msg)[:w - 1].ljust(w - 1))
+        s.refresh()
+
+    def find(self):
+        q = self.ask("find part: ")
+        if not q:
+            return
+        q = q.upper()
+        for step in range(1, len(self.view) + 1):
+            j = (self.i + step) % len(self.view)
+            if q in self.keys[self.view[j]][1].upper():
+                self.i = j
+                self.msg = f"found {self.keys[self.view[j]][1]}"
+                return
+        self.msg = "not found"
+
+    def run(self):
+        curses.curs_set(0)
+        self.scr.keypad(True)
+        while True:
+            self.draw()
+            c = self.scr.get_wch()
+            if c in ("q", "Q"):
+                return
+            if c in (curses.KEY_RIGHT, "n", " ", curses.KEY_NPAGE):
+                self.i = min(len(self.view) - 1, self.i + 1)
+            elif c in (curses.KEY_LEFT, "p", curses.KEY_PPAGE):
+                self.i = max(0, self.i - 1)
+            elif c == "f":
+                self.set_field()
+            elif c == "o":
+                self.open_datasheet()
+            elif c == "/":
+                self.find()
+            elif c == "g":
+                v = self.ask("go to part: ")
+                if v and v.isdigit():
+                    self.i = max(0, min(len(self.view) - 1, int(v) - 1))
+            elif c == "?":
+                self.pager("help", __doc__)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--column", help="only rows of this column (e.g. t_r_us, vcc)")
     ap.add_argument("--vendor", help="only rows of this vendor")
     ap.add_argument("--open", action="store_true", help="only rows without an answer")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="browse the parts and change any field, including values already filled")
+    ap.add_argument("--part", help="with --overwrite: only parts whose number starts with this")
     args = ap.parse_args()
+    if args.part and not args.overwrite:
+        ap.error("--part is for --overwrite mode")
     os.environ.setdefault("ESCDELAY", "25")
-    curses.wrapper(lambda scr: App(scr, args).run())
+    curses.wrapper(lambda scr: (PartsApp if args.overwrite else App)(scr, args).run())
 
 
 if __name__ == "__main__":

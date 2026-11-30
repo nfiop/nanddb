@@ -83,7 +83,7 @@ column. The main rules:
 | `device_to_datasheet.csv` | The datasheet of each part |
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
-| `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of, and to set any field by hand |
+| `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
 | `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |
 
 ## Use of Claude Code
