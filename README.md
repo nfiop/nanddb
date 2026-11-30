@@ -30,6 +30,21 @@ files disagree on columns, a row is in the wrong vendor's folder, a part is list
 twice, or a number column holds something else. Everything in `build/` is generated.
 Don't edit it or commit it.
 
+## Simulate a part with nandsim
+
+`utils/nandsim_cmd.py` prints the `insmod` (and `modprobe`) command that loads Linux's
+NAND simulator with a part's ID bytes, so the kernel sees that chip:
+
+```sh
+python3 utils/nandsim_cmd.py K9F1G08U0D                  # a part by number
+python3 utils/nandsim_cmd.py --size 1Gb --page 2048 --top 5   # the closest parts
+python3 utils/nandsim_cmd.py MT29F4G08ABADAWP --delays   # also simulate its timings
+```
+
+It matches on density, page, spare, pages per block, width, cell type, voltage and
+vendor. Only parallel parts are used, since nandsim has no SPI NAND. `--legacy` writes
+the older `first_id_byte=…` form for kernels without `id_bytes`.
+
 ## How it was made
 
 1. **Parts** come from each vendor's own website (product pages, catalogs), or from a
@@ -69,6 +84,7 @@ column. The main rules:
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
 | `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of, and to set any field by hand |
+| `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |
 
 ## Use of Claude Code
 
