@@ -98,6 +98,7 @@ column. The main rules:
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
 | `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
+| `utils/check_ids.py` | Checks each part's ID bytes against its geometry, width and voltage, as Linux decodes them |
 | `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |
 | `parser/` | Demo in C: reading `database.cborbin` with QCBOR (MIT License) |
 
