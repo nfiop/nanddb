@@ -6,7 +6,8 @@
  *
  * The file is a CBOR array of maps, one map per part. Each map has one
  * text-string key per column of the database; a value is a text string,
- * a number (integer or double), or null when the cell is empty.
+ * a number (integer or double), null when the cell is empty, or (t_r_us) an
+ * array of two read times [ECC off, ECC on].
  *
  * The demo enters the array, then each map, and walks the map's items one
  * by one, keeping the few columns it prints. Walking the items (rather than
@@ -86,9 +87,11 @@ static QCBORError decode_part(QCBORDecodeContext *ctx, Part *p)
     if (QCBORDecode_GetError(ctx) != QCBOR_SUCCESS)
         return QCBORDecode_GetError(ctx);
 
-    /* For a map, uCount is the number of key/value pairs. */
+    /* For a map, uCount is the number of key/value pairs. VGetNextConsume()
+     * returns each value whole: for an array (t_r_us "off;on") it also skips
+     * the array's items, so they aren't counted as pairs of this map. */
     for (uint16_t i = 0; i < map.val.uCount; i++) {
-        QCBORDecode_VGetNext(ctx, &item);
+        QCBORDecode_VGetNextConsume(ctx, &item);
         if (QCBORDecode_GetError(ctx) != QCBOR_SUCCESS)
             return QCBORDecode_GetError(ctx);
 

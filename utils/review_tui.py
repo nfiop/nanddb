@@ -106,11 +106,15 @@ def check(column, value):
         return None if re.fullmatch(r"\d+(\.\d+)?\s*-\s*\d+(\.\d+)?", v) else "write min-max, e.g. 2.7-3.6"
     if column == "page_size_b+oob_size_b":
         return None if re.fullmatch(r"\d+\s*\+\s*\d+", v) else "write page+spare, e.g. 2048+64"
+    if column == "t_r_us" and ";" in v:
+        if not re.fullmatch(r"(\d+(\.\d+)?)?;(\d+(\.\d+)?)?", v) or v == ";":
+            return "a number, or the read times with on-chip ECC disabled;enabled (25;60, ;280)"
+        return None
     if column in NUMBER_COLUMNS:
         try:
             float(v)
         except ValueError:
-            return "a number is expected"
+            return "a number is expected" + (" (or off;on, e.g. 25;60)" if column == "t_r_us" else "")
     if column == "id_bytes" and not re.fullmatch(r"([0-9A-Fa-f]{2})( [0-9A-Fa-f]{2})*", v):
         return "hex bytes separated by spaces, e.g. EC F1 00 95 40"
     if column == "cell_type" and v not in ("SLC", "MLC", "TLC", "QLC"):

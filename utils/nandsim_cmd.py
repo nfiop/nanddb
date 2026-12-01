@@ -245,7 +245,11 @@ def params(r, legacy=False, delays=False):
     if delays:
         for col, name in (("t_r_us", "access_delay"), ("t_prog_us", "programm_delay"), ("t_bers_ms", "erase_delay"),
                           ("t_rc_ns", "output_cycle"), ("t_wc_ns", "input_cycle")):
-            v = num(r.get(col))
+            val = r.get(col) or ""
+            if ";" in val:              # t_r_us "off;on": nandsim has no on-chip ECC, so the ECC-off time
+                off, on = val.split(";", 1)
+                val = off or on
+            v = num(val)
             if v:
                 out.append(f"{name}={math.ceil(v)}")
         out.append("do_delays=1")

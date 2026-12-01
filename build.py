@@ -8,14 +8,17 @@ Reads every vendors/<vendor>/devices.csv and writes, into build/:
   database.cborbin   the same array as database.json, encoded as CBOR (RFC 8949)
 
 In the JSON and CBOR files, number columns (sizes, counts, voltages, timings) are
-numbers, empty cells are null, and every other column is a string. Needs only
+numbers, empty cells are null, and every other column is a string. t_r_us holds one
+read time ("25") or the read times with on-chip ECC disabled and enabled ("25;60",
+";280" when only one is stated); in JSON and CBOR a pair is an array [off, on], with
+null for a side not stated. See docs/database_structure.md. Needs only
 Python 3 (standard library) and this repository.
 
 Checks, and stops with an error if any fails:
   - every devices.csv has the same header;
   - every row's `vendor` matches the folder it is in;
   - no part number appears twice for the same vendor;
-  - every value of a number column is a number.
+  - every value of a number column is a number (t_r_us: a number or a pair "off;on").
 
   python3 build.py                 write build/database.{csv,json,cborbin}
   python3 build.py -o other/dir    write them somewhere else
@@ -69,6 +72,16 @@ def read_vendor_files():
     return header, rows, len(files)
 
 
+# Columns that may hold a pair "a;b" instead of one number: t_r_us, the read time with
+# on-chip ECC disabled;enabled.
+PAIR_COLUMNS = {"t_r_us"}
+
+
+def number(text):
+    x = float(text)
+    return int(x) if x.is_integer() and "." not in text else x
+
+
 def as_objects(header, rows):
     """One dict per part: numbers for number columns, None for empty cells."""
     out, errors = [], []
@@ -77,6 +90,16 @@ def as_objects(header, rows):
         for col, val in zip(header, row):
             if val == "":
                 obj[col] = None
+            elif col in PAIR_COLUMNS and ";" in val:
+                sides = val.split(";")
+                try:
+                    pair = [None if x.strip() == "" else number(x.strip()) for x in sides]
+                except ValueError:
+                    pair = []
+                if len(pair) != 2 or pair == [None, None]:
+                    errors.append(f"{row[1]}: {col} = {val!r} is not a number or a pair off;on")
+                    continue
+                obj[col] = pair
             elif col in NUMBER_COLUMNS:
                 try:
                     x = float(val)
