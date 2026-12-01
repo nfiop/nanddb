@@ -1,0 +1,63 @@
+# Checks every push and pull request: the per-vendor files merge into the database
+# (build.py), each part's ID bytes agree with its other columns (utils/check_ids.py),
+# and the demo parser builds against the QCBOR submodule and reads the CBOR file.
+name: Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the database
+        run: python3 build.py
+
+      - name: Check ID bytes against the other columns
+        run: python3 utils/check_ids.py
+
+      - name: The other tools start
+        run: |
+          python3 utils/nandsim_cmd.py K9F1G08U0D
+          python3 utils/review_tui.py --help > /dev/null
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: database
+          path: |
+            build/database.cborbin
+            build/database.csv
+
+  parser:
+    needs: database
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: database
+          path: build
+
+      - name: Build the demo parser (and QCBOR)
+        run: parser/build.sh
+
+      - name: Read the CBOR database (every part, the same count as the CSV)
+        run: |
+          parser/nanddb_parse build/database.cborbin > parsed.txt
+          tail -1 parsed.txt
+          parts=$(( $(wc -l < build/database.csv) - 1 ))
+          test "$(tail -1 parsed.txt)" = "$parts of $parts parts"
