@@ -63,6 +63,10 @@ vendor files together.
      134,217,728 bytes).
    - `total_size_with_oob_b`: density plus spare area, calculated only when the page
      and spare sizes are both given (`total / page × (page + spare)`).
+   - `block_count`: when the datasheet doesn't state the number of blocks but states
+     density, page size and pages per block (`total / (page × pages per block)`).
+     Decided by the user on 30.11.2026; before, these went to the stage-2 review list.
+   Calculated values have `calculated` as their datasheet in `filled_from_datasheets.csv`.
 5. **Not recorded (for now):** part status (production, EOL, NRND), temperature range,
    ECC requirement, automotive grade, read modes and similar properties.
 6. **Nominal voltages are not converted into ranges.** `vcc_min_v`/`vcc_max_v` are
@@ -1909,6 +1913,60 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Read time with and without on-chip ECC (`t_r_us` as `off;on`).** Parts with on-chip
+  ECC state two read times. At the user's decision (30.11.2026) both are stored,
+  separated by `;`: the time with on-chip ECC disabled first, then enabled (`25;60`). A
+  side the datasheet doesn't state is left empty (`;280`). A single value is a read time
+  the datasheet gives without telling ECC on from off. In JSON and CBOR a pair is an array
+  `[off, on]`. The format is described in `docs/database_structure.md`.
+  - **Rule:** the timing table's read-time rows: symbol (`tR`, `tRD`, `tRD1`/`tRD2`,
+    `tR_ECC`, `tRD_ECC`), the row's label, up to three columns (min, typ, max) and µs.
+    The maximum is taken, as for the other read times. With three columns it is the
+    third, and a row with a blank there gives none; with one or two, the last.
+    - A row is "ECC on" when its symbol says so (`tRD2`, `…_ECC`) or its label does
+      (with ECC, ECC enabled, ECC ON). It is "ECC off" when its symbol is `tRD1` or its
+      label says without ECC or ECC disabled.
+    - An unlabelled `tR` / `tRD` row is the ECC-off time when the datasheet also has an
+      ECC-on row.
+    - Each side must have one value in the whole datasheet, and off must be shorter than
+      on.
+  - **Without an ECC row:** a single plain `tR` / `tRD` value in the timing table fills a
+    read time still empty after the feature list, unless the datasheet mentions ECC
+    beside a read time at all.
+    - **Tested:** this agreed with 245 of the 246 read times already stored. The one
+      exception is `HY27UF082G2A`, whose datasheet gives 25 µs in its features, 20 µs in
+      its AC table, and a revision note changing tR from 25 to 20. The feature-list
+      value stays, as for other contradictions.
+  - **A bug caught in review:** the first version took the last number of a row, which
+    for `tRD - 70 - us` (Min, Typ, Max) is the typical time. It now reads by column, and 4
+    such values (Etron, Alliance) stayed empty.
+  - **Result:** 445 read times filled: 176 pairs (Winbond 148, GigaDevice 12, Micron 6,
+    Macronix 4, XTX 4, Toshiba 2) and 269 single values. `t_r_us` stage-2 rows went from
+    257 to 188.
+  - **Parameter-page read times stay in stage 2:** where both are known, the ONFI
+    parameter page's tR is the ECC-on time in some datasheets (Macronix, Toshiba, XTX)
+    and the ECC-off time in others (Micron). On its own, it can't be given a side.
+  - **Format checks:** `build.py` accepts a number or a pair in `t_r_us`, and so does the
+    review program. `nandsim_cmd.py --delays` uses the ECC-off time, since nandsim has
+    no on-chip ECC.
+- **Block counts calculated (84).** As principle 4 now allows, where the datasheet states
+  density, page size and pages per block but not the number of blocks. They are filled
+  last, after the other rules have completed the geometry.
+- **Kernel and database geometry compared (12 parts, from `docs/linux_spi_nand_missing.md`).**
+  Each was checked in the part's datasheet:
+  - **Database right, kernel entry from another die:**
+    - Toshiba `TC58C…HQAIE` (6): the datasheet states `(2048 + 64) bytes`, and the
+      parameter page gives 40h = 64. The kernel matches their ID to the HRAIG parts and
+      uses 128.
+    - `MX35LF1GE4AB Z4IG`: the datasheet states `(2048+96)`, and the parameter page 96.
+      The kernel's `MX35LF1GE4AB` entry uses 64.
+  - **Not decided: usable spare or physical spare.**
+    - Macronix `MX35UF…GE4AD` (3): a table gives 2048+64 with ECC enabled and 2048+128
+      with ECC disabled. The database has the first; the kernel and the parameter page
+      have the second.
+    - `W25N01KV`: 64 user spare bytes plus 32 of ECC parity; the parameter page gives 96,
+      the kernel 96, the vendor's list 64.
+    - What `oob_size_b` holds for parts with on-chip ECC is a question for the user.
 - **ID bytes from more table layouts, and an ID check.** 174 ID bytes filled, and 3 wrong ones
   corrected; no other cell changed. `id_bytes` went from 476 empty to 302.
   - **New readers** (in the order they are tried, after the existing ones):

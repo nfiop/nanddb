@@ -2,7 +2,7 @@
 
 **These results are true as of 30.11.2026.** Linux and the database both change, so parts listed here as missing may have been added since.
 
-A comparison of this database's SPI NAND parts with the SPI NAND drivers of Linux 7.4-rc5 (`drivers/mtd/nand/spi/`, commit fe6ff8d5d (2026-11-29)). Database: commit 09aeb55 (2026-11-30), 397 SPI parts (quad and octal). Linux lists 133 SPI NAND devices from 16 manufacturers.
+A comparison of this database's SPI NAND parts with the SPI NAND drivers of Linux 7.4-rc5 (`drivers/mtd/nand/spi/`, commit fe6ff8d5d (2026-11-29)). Database: as of 30.11.2026, 397 SPI parts (quad and octal). Linux lists 133 SPI NAND devices from 16 manufacturers.
 
 ## How parts were matched
 
@@ -179,21 +179,21 @@ No ID in the database (the datasheet's ID table wasn't read, or isn't there) and
 
 ## Geometry the kernel and the database disagree on
 
-Parts the kernel supports, where its entry's geometry differs from the database. One side is wrong, or the kernel entry covers a related die (same ID) with another spare size; each needs a look at the datasheet.
+Parts the kernel supports, where its entry's geometry differs from the database. Each was checked in the part's datasheet (the last column).
 
-| Kernel entry | Database parts | Database | Kernel |
-|---|---|---|---|
-| `MX35LF1GE4AB` (macronix.c) | `MX35LF1GE4AB Z4IG` | spare 96 | spare 64 |
-| `MX35UF1GE4AD` (macronix.c) | `MX35UF1GE4AD` | spare 64 | spare 128 |
-| `MX35UF2GE4AD` (macronix.c) | `MX35UF2GE4AD` | spare 64 | spare 128 |
-| `MX35UF4GE4AD` (macronix.c) | `MX35UF4GE4AD` | spare 128 | spare 256 |
-| `TC58CVG0S3HRAIG` (toshiba.c) | `TC58CVG0S3HQAIE` | spare 64 | spare 128 |
-| `TC58CVG1S3HRAIG` (toshiba.c) | `TC58CVG1S3HQAIE` | spare 64 | spare 128 |
-| `TC58CVG2S0HRAIG` (toshiba.c) | `TC58CVG2S0HQAIE` | spare 128 | spare 256 |
-| `TC58CYG0S3HRAIG` (toshiba.c) | `TC58CYG0S3HQAIE` | spare 64 | spare 128 |
-| `TC58CYG1S3HRAIG` (toshiba.c) | `TC58CYG1S3HQAIE` | spare 64 | spare 128 |
-| `TC58CYG2S0HRAIG` (toshiba.c) | `TC58CYG2S0HQAIE` | spare 128 | spare 256 |
-| `W25N01KV` (winbond.c) | `W25N01KVZEIE`, `W25N01KVZEIEG` | spare 64 | spare 96 |
+| Kernel entry | Database parts | Database | Kernel | The datasheet |
+|---|---|---|---|---|
+| `MX35LF1GE4AB` (macronix.c) | `MX35LF1GE4AB Z4IG` | spare 96 | spare 64 | The datasheet states (2048+96) and its parameter page 96: the database is right; the kernel entry is for an older die with the same ID. |
+| `MX35UF1GE4AD` (macronix.c) | `MX35UF1GE4AD` | spare 64 | spare 128 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
+| `MX35UF2GE4AD` (macronix.c) | `MX35UF2GE4AD` | spare 64 | spare 128 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
+| `MX35UF4GE4AD` (macronix.c) | `MX35UF4GE4AD` | spare 128 | spare 256 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
+| `TC58CVG0S3HRAIG` (toshiba.c) | `TC58CVG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CVG1S3HRAIG` (toshiba.c) | `TC58CVG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CVG2S0HRAIG` (toshiba.c) | `TC58CVG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CYG0S3HRAIG` (toshiba.c) | `TC58CYG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CYG1S3HRAIG` (toshiba.c) | `TC58CYG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CYG2S0HRAIG` (toshiba.c) | `TC58CYG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `W25N01KV` (winbond.c) | `W25N01KVZEIE`, `W25N01KVZEIEG` | spare 64 | spare 96 | 64 user spare bytes plus 32 of ECC parity: the database (from Winbond's list) has the usable size, the kernel the physical 96 (as the parameter page). |
 
 ## Supported
 
