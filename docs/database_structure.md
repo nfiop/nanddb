@@ -76,7 +76,7 @@ All sizes are in bytes. Spare bytes (also called OOB) are not part of a page's d
 | Column | Type | Meaning |
 |---|---|---|
 | `page_size_b` | number | Data bytes per page (`2048`). |
-| `oob_size_b` | number | Spare bytes per page (`64`). |
+| `oob_size_b` | number | Spare bytes per page (`64`): the **physical** spare. For a part with on-chip ECC, this includes the bytes the ECC uses for its parity, i.e. the spare seen with the ECC disabled (as the ONFI parameter page and Linux count it), not the smaller part left to the user with the ECC enabled. |
 | `pages_per_block` | number | Pages per erase block. |
 | `block_count` | number | Erase blocks in the whole part. |
 | `planes_per_lun` | number | Planes per LUN (die). |

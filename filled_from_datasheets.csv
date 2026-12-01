@@ -15,11 +15,15 @@ Alliance Memory,AS5F12G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemor
 Alliance Memory,AS5F12G04SNDC,id_bytes,52 95,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F12G04SNDC,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS5F14G04SND,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F14G04SND,luns_per_ce,1,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F14G04SND,planes_per_lun,1,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F14G04SND,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SND,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SND,id_bytes,52 8F,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),20,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F14G04SND,t_prog_us,600,,datasheets/Alliance__AllianceMemory_AS5F_QSPI_NAND_Flash_3V-1Gb-8Gb_1p8V-2Gb-4Gb-8Gb_Ver3.2_Jan2026-r__759ee7.pdf,Ver 3.2 (Jan 2026),46,timing table: page program time (typical)
 Alliance Memory,AS5F14G04SNDC,cell_type,SLC,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F14G04SNDC,luns_per_ce,1,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F14G04SNDC,planes_per_lun,1,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F14G04SNDC,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SNDC,vcc_max_v,1.98,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F14G04SNDC,id_bytes,52 96,,datasheets/Alliance__AllianceMemory_1V8_AS5F_QSPI_NAND_Flash_1Gb-2Gb-4Gb-8Gb_C-die_Ver1.0_Feb2026__9536d6.pdf,,22,ID definition table: device ID of the part's orderable number
@@ -80,6 +84,8 @@ Alliance Memory,AS5F34G04SND-08LIN,pages_per_block,64,,datasheets/alliancememory
 Alliance Memory,AS5F34G04SND-08LIN,bus_width,x1/x2/x4,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,2,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Alliance Memory,AS5F34G04SND-08LIN,package,LGA,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,1,product list: package cell of the part
 Alliance Memory,AS5F34G04SND-08LIN,cell_type,SLC,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,38,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F34G04SND-08LIN,luns_per_ce,1,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,38,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F34G04SND-08LIN,planes_per_lun,1,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F34G04SND-08LIN,vcc_min_v,3,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SND-08LIN,vcc_max_v,3.6,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SND-08LIN,block_count,4096,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,7,stated number of blocks matching the geometry
@@ -87,14 +93,20 @@ Alliance Memory,AS5F34G04SND-08LIN,id_bytes,52 2F,,datasheets/alliancememory-spi
 Alliance Memory,AS5F34G04SND-08LIN,t_prog_us,600,,datasheets/alliancememory-spi-nand-flash-july2020-rev1-0.pdf,,45,timing table: page program time (typical)
 Alliance Memory,AS5F34G04SND-08LIN,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS5F34G04SNDA,cell_type,SLC,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F34G04SNDA,luns_per_ce,1,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F34G04SNDA,planes_per_lun,1,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F34G04SNDA,vcc_min_v,3,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDA,vcc_max_v,3.6,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDA,id_bytes,52 3B,,datasheets/AllianceMemory_RevA_3V_2Gb_4Gb_SPI_NAND_Flash_Augu-3051827.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SNDB,cell_type,SLC,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F34G04SNDB,luns_per_ce,1,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,33,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F34G04SNDB,planes_per_lun,1,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F34G04SNDB,vcc_min_v,3,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDB,vcc_max_v,3.6,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDB,id_bytes,52 42,,datasheets/AllianceMemory_RevB_3V_2Gb_4Gb_SPI_NAND_Flash_Marc-3385523.pdf,,18,ID definition table: device ID of the part's orderable number
 Alliance Memory,AS5F34G04SNDC,cell_type,SLC,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
+Alliance Memory,AS5F34G04SNDC,luns_per_ce,1,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
+Alliance Memory,AS5F34G04SNDC,planes_per_lun,1,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Alliance Memory,AS5F34G04SNDC,vcc_min_v,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDC,vcc_max_v,3.6,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Alliance Memory,AS5F34G04SNDC,id_bytes,52 4B,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,22,ID definition table: device ID of the part's orderable number
@@ -1682,6 +1694,8 @@ Etron Technology,EM73E044VCK-H,oob_size_b,256,,datasheets/EM73CDEF044VC-SPI-NAND
 Etron Technology,EM73E044VCK-H,pages_per_block,64,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM73E044VCK-H,bus_width,x1/x2/x4,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Etron Technology,EM73E044VCK-H,cell_type,SLC,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
+Etron Technology,EM73E044VCK-H,luns_per_ce,1,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
+Etron Technology,EM73E044VCK-H,planes_per_lun,1,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Etron Technology,EM73E044VCK-H,vcc_min_v,3,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCK-H,vcc_max_v,3.6,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM73E044VCK-H,block_count,2048,,datasheets/EM73CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
@@ -1789,6 +1803,8 @@ Etron Technology,EM78E044VCD-H,oob_size_b,128,,datasheets/EM78DE044VC-SPI-NAND-F
 Etron Technology,EM78E044VCD-H,pages_per_block,64,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM78E044VCD-H,bus_width,x1/x2/x4,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Etron Technology,EM78E044VCD-H,cell_type,SLC,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,33,"ONFI parameter page, byte 102 (bits per cell)"
+Etron Technology,EM78E044VCD-H,luns_per_ce,1,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,33,"ONFI parameter page, byte 100 (LUNs)"
+Etron Technology,EM78E044VCD-H,planes_per_lun,1,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Etron Technology,EM78E044VCD-H,vcc_min_v,1.7,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCD-H,vcc_max_v,1.98,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCD-H,block_count,4096,,datasheets/EM78DE044VC-SPI-NAND-Flash_Rev-1.01.pdf,,7,stated number of blocks matching the geometry
@@ -1800,6 +1816,8 @@ Etron Technology,EM78E044VCE-H,oob_size_b,256,,datasheets/EM78CDEF044VC-SPI-NAND
 Etron Technology,EM78E044VCE-H,pages_per_block,64,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"product list: row of the part (page + spare, pages)"
 Etron Technology,EM78E044VCE-H,bus_width,x1/x2/x4,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
 Etron Technology,EM78E044VCE-H,cell_type,SLC,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 102 (bits per cell)"
+Etron Technology,EM78E044VCE-H,luns_per_ce,1,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
+Etron Technology,EM78E044VCE-H,planes_per_lun,1,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,37,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Etron Technology,EM78E044VCE-H,vcc_min_v,1.7,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCE-H,vcc_max_v,1.98,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,numbering chart: nominal voltage of the part; supply range of that nominal
 Etron Technology,EM78E044VCE-H,block_count,2048,,datasheets/EM78CDEF044VC-SPI-NAND-Flash_Rev-1.0.pdf,,7,stated number of blocks matching the geometry
@@ -3258,18 +3276,18 @@ Macronix,MX35LF2G14AC,total_size_with_oob_b,276824064,,calculated,,,calculated: 
 Macronix,MX35LF2G24AD,t_prog_us,320,,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,5,features: page program time (typical)
 Macronix,MX35LF2G24AD,t_bers_ms,4,,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,5,features: block erase time (typical)
 Macronix,MX35LF2G24AD,t_r_us,25,,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,63,timing table: page read time (max)
-Macronix,MX35LF2GE4AD,oob_size_b,64,,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,5,features: page size statement
+Macronix,MX35LF2GE4AD,oob_size_b,128,,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,16,"page size table, on-chip ECC disabled (physical spare)"
 Macronix,MX35LF2GE4AD,t_prog_us,360,,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,5,features: page program time (typical)
 Macronix,MX35LF2GE4AD,t_bers_ms,4,,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,5,features: block erase time (typical)
 Macronix,MX35LF2GE4AD,spi_max_clock_mhz,104,133,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,5,highest clock frequency stated
-Macronix,MX35LF2GE4AD,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
+Macronix,MX35LF2GE4AD,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Macronix,MX35LF4G24AD,oob_size_b,256,,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,,5,features: page size statement
 Macronix,MX35LF4G24AD,t_r_us,25,,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,,63,timing table: page read time (max)
 Macronix,MX35LF4G24AD,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
-Macronix,MX35LF4GE4AD,oob_size_b,128,,datasheets/Macronix__MX35LF4GE4AD_3V_4Gb_v1.6__df3444.pdf,,5,features: page size statement
+Macronix,MX35LF4GE4AD,oob_size_b,256,,datasheets/Macronix__MX35LF4GE4AD_3V_4Gb_v1.6__df3444.pdf,,16,"page size table, on-chip ECC disabled (physical spare)"
 Macronix,MX35LF4GE4AD,t_prog_us,360,,datasheets/Macronix__MX35LF4GE4AD_3V_4Gb_v1.6__df3444.pdf,,5,features: page program time (typical)
 Macronix,MX35LF4GE4AD,t_bers_ms,4,,datasheets/Macronix__MX35LF4GE4AD_3V_4Gb_v1.6__df3444.pdf,,5,features: block erase time (typical)
-Macronix,MX35LF4GE4AD,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
+Macronix,MX35LF4GE4AD,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Macronix,MX35UF1G14AC,oob_size_b,64,,datasheets/Macronix__MX35UF1G14AC_1.8V_1Gb_v1.1__d4758e.pdf,,5,features: page size statement
 Macronix,MX35UF1G14AC,t_prog_us,320,,datasheets/Macronix__MX35UF1G14AC_1.8V_1Gb_v1.1__d4758e.pdf,,5,features: page program time (typical)
 Macronix,MX35UF1G14AC,t_bers_ms,1,,datasheets/Macronix__MX35UF1G14AC_1.8V_1Gb_v1.1__d4758e.pdf,,5,features: block erase time (typical)
@@ -3280,10 +3298,10 @@ Macronix,MX35UF1GE4AC,oob_size_b,64,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_
 Macronix,MX35UF1GE4AC,t_prog_us,360,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,67,timing table: page program time (typical)
 Macronix,MX35UF1GE4AC,t_bers_ms,1,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,67,timing table: block erase time (typical)
 Macronix,MX35UF1GE4AC,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
-Macronix,MX35UF1GE4AD,oob_size_b,64,,datasheets/Macronix__MX35UF1GE4AD_1.8V_1Gb_v1.7__eddea6.pdf,,5,features: page size statement
+Macronix,MX35UF1GE4AD,oob_size_b,128,,datasheets/Macronix__MX35UF1GE4AD_1.8V_1Gb_v1.7__eddea6.pdf,,16,"page size table, on-chip ECC disabled (physical spare)"
 Macronix,MX35UF1GE4AD,t_prog_us,360,,datasheets/Macronix__MX35UF1GE4AD_1.8V_1Gb_v1.7__eddea6.pdf,,5,features: page program time (typical)
 Macronix,MX35UF1GE4AD,t_bers_ms,4,,datasheets/Macronix__MX35UF1GE4AD_1.8V_1Gb_v1.7__eddea6.pdf,,5,features: block erase time (typical)
-Macronix,MX35UF1GE4AD,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
+Macronix,MX35UF1GE4AD,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Macronix,MX35UF2G14AC,oob_size_b,64,,datasheets/Macronix__MX35UF2G14AC_1.8V_2Gb_v1.1__2fcbd3.pdf,,5,features: page size statement
 Macronix,MX35UF2G14AC,t_prog_us,320,,datasheets/Macronix__MX35UF2G14AC_1.8V_2Gb_v1.1__2fcbd3.pdf,,5,features: page program time (typical)
 Macronix,MX35UF2G14AC,t_bers_ms,1,,datasheets/Macronix__MX35UF2G14AC_1.8V_2Gb_v1.1__2fcbd3.pdf,,5,features: block erase time (typical)
@@ -3294,15 +3312,15 @@ Macronix,MX35UF2GE4AC,oob_size_b,64,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_
 Macronix,MX35UF2GE4AC,t_prog_us,360,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,67,timing table: page program time (typical)
 Macronix,MX35UF2GE4AC,t_bers_ms,1,,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,67,timing table: block erase time (typical)
 Macronix,MX35UF2GE4AC,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
-Macronix,MX35UF2GE4AD,oob_size_b,64,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,5,features: page size statement
+Macronix,MX35UF2GE4AD,oob_size_b,128,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,16,"page size table, on-chip ECC disabled (physical spare)"
 Macronix,MX35UF2GE4AD,t_bers_ms,4,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,70,timing table: block erase time (typical)
-Macronix,MX35UF2GE4AD,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
+Macronix,MX35UF2GE4AD,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Macronix,MX35UF4G24AD,oob_size_b,256,,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,5,features: page size statement
 Macronix,MX35UF4G24AD,t_r_us,25,,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,64,timing table: page read time (max)
 Macronix,MX35UF4G24AD,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
-Macronix,MX35UF4GE4AD,oob_size_b,128,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,5,features: page size statement
+Macronix,MX35UF4GE4AD,oob_size_b,256,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,16,"page size table, on-chip ECC disabled (physical spare)"
 Macronix,MX35UF4GE4AD,t_bers_ms,4,,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,70,timing table: block erase time (typical)
-Macronix,MX35UF4GE4AD,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
+Macronix,MX35UF4GE4AD,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Macronix,MX60LF8G18AC,oob_size_b,64,,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,6,features: page size statement
 Macronix,MX60LF8G18AC,pages_per_block,64,,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,7,features / organization: block size in pages
 Macronix,MX60LF8G18AC,onfi_version,1.0,,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,43,"ONFI parameter page, bytes 4-5 (revision)"
@@ -5970,6 +5988,7 @@ Winbond,W25N01JWZEJGG,block_count,1024,,datasheets/Winbond__W25N01JWxxxGT_RevC_2
 Winbond,W25N01JWZEJGG,id_bytes,EF BC 21,,datasheets/Winbond__W25N01JWxxxGT_RevC_210524__032902.pdf,,28,device identification table: ID of the part
 Winbond,W25N01JWZEJGG,t_r_us,25;60,,datasheets/Winbond__W25N01JWxxxGT_RevC_210524__032902.pdf,,80,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Winbond,W25N01KVZEIE,pages_per_block,64,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,9,features / organization: block size in pages
+Winbond,W25N01KVZEIE,oob_size_b,96,64,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, bytes 84-85 (spare size)"
 Winbond,W25N01KVZEIE,cell_type,SLC,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W25N01KVZEIE,luns_per_ce,1,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, byte 100 (LUNs)"
 Winbond,W25N01KVZEIE,block_count,1024,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,9,stated number of blocks matching the geometry
@@ -5977,7 +5996,9 @@ Winbond,W25N01KVZEIE,id_bytes,EF AE 21,,datasheets/Winbond__W25N01KVxxxE_Datashe
 Winbond,W25N01KVZEIE,t_r_us,25;60,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Winbond,W25N01KVZEIE,t_prog_us,380,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,timing table: page program time (typical)
 Winbond,W25N01KVZEIE,t_bers_ms,2,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,timing table: block erase time (typical)
+Winbond,W25N01KVZEIE,total_size_with_oob_b,140509184,138412032,calculated,,,calculated: size x (page + spare) / page
 Winbond,W25N01KVZEIEG,pages_per_block,64,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,9,features / organization: block size in pages
+Winbond,W25N01KVZEIEG,oob_size_b,96,64,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, bytes 84-85 (spare size)"
 Winbond,W25N01KVZEIEG,cell_type,SLC,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W25N01KVZEIEG,luns_per_ce,1,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,47,"ONFI parameter page, byte 100 (LUNs)"
 Winbond,W25N01KVZEIEG,block_count,1024,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,9,stated number of blocks matching the geometry
@@ -5985,6 +6006,7 @@ Winbond,W25N01KVZEIEG,id_bytes,EF AE 21,,datasheets/Winbond__W25N01KVxxxE_Datash
 Winbond,W25N01KVZEIEG,t_r_us,25;60,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Winbond,W25N01KVZEIEG,t_prog_us,380,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,timing table: page program time (typical)
 Winbond,W25N01KVZEIEG,t_bers_ms,2,,datasheets/Winbond__W25N01KVxxxE_Datasheet_Rev.A__110752.pdf,,54,timing table: block erase time (typical)
+Winbond,W25N01KVZEIEG,total_size_with_oob_b,140509184,138412032,calculated,,,calculated: size x (page + spare) / page
 Winbond,W25N01KWZEIE,pages_per_block,64,,datasheets/Winbond__W25N01KWxxxUE_Datasheet_Rev.E__14be2e.pdf,,7,features / organization: block size in pages
 Winbond,W25N01KWZEIE,cell_type,SLC,,datasheets/Winbond__W25N01KWxxxUE_Datasheet_Rev.E__14be2e.pdf,,55,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W25N01KWZEIE,luns_per_ce,1,,datasheets/Winbond__W25N01KWxxxUE_Datasheet_Rev.E__14be2e.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"

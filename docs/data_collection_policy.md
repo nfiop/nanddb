@@ -1913,6 +1913,37 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **`oob_size_b` is the physical spare (user's decision, 1.12.2026).** For parts with
+  on-chip ECC, the spare including the ECC's parity bytes, as seen with the ECC disabled;
+  this is what the ONFI parameter page and Linux give.
+  - **Where the database had the usable size:** only where a datasheet states both. In
+    Macronix's `…GE4AD` datasheets a table gives page + spare with ECC enabled and
+    disabled (`2048+64` / `2048+128`). A new rule takes the ECC-disabled column for the
+    part's density, before the feature list's statement (which gives the usable size).
+    `W25N01KV` had Winbond's list's 64; its parameter page gives 96.
+  - **Parameter pages with `84~85`:** offsets written with `~` (Winbond, Alliance, Etron)
+    are now read. A parameter page holds one device's geometry, so its page size, spare
+    and pages per block replace a vendor list's values only in a datasheet for one
+    device.
+    - **Caught in testing:** without that guard, Alliance's datasheets for several
+      densities gave nine 1, 2 and 4 Gb parts the 8 Gb device's 4096-byte page (and
+      another device's spare). The first rebuild with `~` did this; the guard undid it
+      before anything was committed.
+    - The newly read pages also gave 18 LUN and plane counts (1 and 1) for Alliance and
+      Etron parts, through the existing per-device rule (the page geometry must fit the
+      part). The kernel's entry for `AS5F34G04SND` agrees.
+  - **Checked:** where the parameter page's spare is readable and the part's page size
+    matches, it agrees with 578 of 583 stored spares. The other 5 (Alliance 8 Gb, Etron
+    `EM73D044VCR-H`, `EM73E044VCG-H`) are in datasheets for several devices whose
+    parameter page is another device's; they keep their product-table values. Etron and
+    Alliance product tables give each orderable its own page size (`2048+64` or
+    `2048+128`, by ECC strength), so those values were already physical.
+  - **Result:** 7 spare sizes changed to the physical one: Macronix `MX35LF2GE4AD`,
+    `MX35LF4GE4AD`, `MX35UF1GE4AD`, `MX35UF2GE4AD`, `MX35UF4GE4AD`, and `W25N01KV` (2
+    parts), with their size including spare. In the Linux report, the kernel's
+    `MX35UF…GE4AD` and `W25N01KV` entries now agree with the database; its
+    `MX35LF2GE4AD` and `MX35LF4GE4AD` entries use the usable size, although their
+    datasheets have the same table.
 - **Read time with and without on-chip ECC (`t_r_us` as `off;on`).** Parts with on-chip
   ECC state two read times. At the user's decision (30.11.2026) both are stored,
   separated by `;`: the time with on-chip ECC disabled first, then enabled (`25;60`). A
@@ -1966,7 +1997,8 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       have the second.
     - `W25N01KV`: 64 user spare bytes plus 32 of ECC parity; the parameter page gives 96,
       the kernel 96, the vendor's list 64.
-    - What `oob_size_b` holds for parts with on-chip ECC is a question for the user.
+    - Decided by the user (1.12.2026): `oob_size_b` is the physical spare. See the next
+      entry.
 - **ID bytes from more table layouts, and an ID check.** 174 ID bytes filled, and 3 wrong ones
   corrected; no other cell changed. `id_bytes` went from 476 empty to 302.
   - **New readers** (in the order they are tried, after the existing ones):

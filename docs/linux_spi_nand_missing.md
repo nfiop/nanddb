@@ -184,16 +184,14 @@ Parts the kernel supports, where its entry's geometry differs from the database.
 | Kernel entry | Database parts | Database | Kernel | The datasheet |
 |---|---|---|---|---|
 | `MX35LF1GE4AB` (macronix.c) | `MX35LF1GE4AB Z4IG` | spare 96 | spare 64 | The datasheet states (2048+96) and its parameter page 96: the database is right; the kernel entry is for an older die with the same ID. |
-| `MX35UF1GE4AD` (macronix.c) | `MX35UF1GE4AD` | spare 64 | spare 128 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
-| `MX35UF2GE4AD` (macronix.c) | `MX35UF2GE4AD` | spare 64 | spare 128 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
-| `MX35UF4GE4AD` (macronix.c) | `MX35UF4GE4AD` | spare 128 | spare 256 | The datasheet gives two spare sizes: the database's with on-chip ECC enabled, the kernel's with it disabled (physical). The database has the usable size, the kernel the physical one. |
+| `MX35LF2GE4AD` (macronix.c) | `MX35LF2GE4AD` | spare 128 | spare 64 | The datasheet gives two spare sizes: the kernel's with on-chip ECC enabled, the database's with it disabled (physical). The kernel's MX35UF…GE4AD entries use the physical size; these 3 V entries use the usable one. |
+| `MX35LF4GE4AD` (macronix.c) | `MX35LF4GE4AD` | spare 256 | spare 128 | The datasheet gives two spare sizes: the kernel's with on-chip ECC enabled, the database's with it disabled (physical). The kernel's MX35UF…GE4AD entries use the physical size; these 3 V entries use the usable one. |
 | `TC58CVG0S3HRAIG` (toshiba.c) | `TC58CVG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CVG1S3HRAIG` (toshiba.c) | `TC58CVG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CVG2S0HRAIG` (toshiba.c) | `TC58CVG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG0S3HRAIG` (toshiba.c) | `TC58CYG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG1S3HRAIG` (toshiba.c) | `TC58CYG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG2S0HRAIG` (toshiba.c) | `TC58CYG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
-| `W25N01KV` (winbond.c) | `W25N01KVZEIE`, `W25N01KVZEIEG` | spare 64 | spare 96 | 64 user spare bytes plus 32 of ECC parity: the database (from Winbond's list) has the usable size, the kernel the physical 96 (as the parameter page). |
 
 ## Supported
 
