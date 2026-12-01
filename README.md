@@ -14,7 +14,8 @@ Download it from the latest release, in the format you need:
 - CBOR (the same array as the JSON):
   <https://github.com/nfiop/nanddb/releases/latest/download/database.cborbin>
 
-In JSON and CBOR, number columns are numbers and empty cells are `null`. A GitHub
+In JSON and CBOR, number columns are numbers and empty cells are `null`. The columns,
+units and formats are described in [docs/database_structure.md](docs/database_structure.md). A GitHub
 workflow rebuilds all three on every change to the data.
 
 ## Build it yourself
@@ -93,6 +94,7 @@ column. The main rules:
 |---|---|
 | `vendors/<vendor>/devices.csv` | The parts, one file per vendor |
 | `build.py` | Merges them into `build/database.csv`, `.json` and `.cborbin` |
+| `docs/database_structure.md` | The columns, their units and formats, and how CSV, JSON and CBOR store them |
 | `docs/data_collection_policy.md` | Sources, rules and decisions |
 | `docs/linux_spi_nand_missing.md` | Which SPI NAND parts Linux doesn't support yet (as of 30.11.2026) |
 | `device_to_datasheet.csv` | The datasheet of each part |

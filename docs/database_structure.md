@@ -1,0 +1,153 @@
+# Database structure
+
+The database is one table: one row per NAND flash part number, one column per property.
+This document describes the columns, the values they can hold, and how the table is
+stored in each format. How the values were collected, and from where, is in
+[data_collection_policy.md](data_collection_policy.md).
+
+## Files
+
+| File | Format |
+|---|---|
+| `vendors/<vendor>/devices.csv` | The source: one CSV file per vendor, all with the same header |
+| `build/database.csv` | All vendors merged by `build.py`, sorted by vendor and part number |
+| `build/database.json` | The same rows as an array of objects, one field per column |
+| `build/database.cborbin` | The same array as the JSON file, encoded as CBOR (RFC 8949) |
+
+The three files in `build/` are generated (`python3 build.py`) and published as the
+assets of the latest release.
+
+### CSV
+
+UTF-8, comma-separated, with a header row. Fields are quoted only where needed (a comma
+or a quote in the value). **An empty field means the value isn't known**: the part's
+sources don't state it, or it doesn't apply to the part (VccQ for a part without a
+separate I/O supply, the ONFI version of a part that predates ONFI).
+
+### JSON and CBOR
+
+An array of objects (CBOR: an array of maps with text-string keys). Each object has
+every column as a key, in the CSV's column order:
+
+- **Empty cells** are `null`.
+- **Number columns** (marked *number* below) are numbers: an integer when the value
+  is a whole number, otherwise a floating-point number (in CBOR, a 64-bit float).
+- **`t_r_us`** is a number, or an array of two numbers for a pair (see below).
+- **Every other column** is a string.
+
+## Columns
+
+### Identity
+
+| Column | Type | Meaning |
+|---|---|---|
+| `vendor` | string | The manufacturer, as the database names it (`Micron`, `Winbond`, `Alliance Memory`). Matches the folder in `vendors/`. |
+| `device_name` | string | The part number, as the vendor's source writes it: an orderable number (`W25N01GVZEIG`) or a base part number (`AS5F12G04SND`), depending on the source. Unique within a vendor. |
+
+### Interface
+
+| Column | Type | Values |
+|---|---|---|
+| `interface` | string | `parallel`, `SPI` (quad SPI) or `SPI (octal)`. Toggle-mode parts are `parallel`. |
+| `bus_width` | string | `x8`, `x16` or `x8/x16` for parallel parts; `x1/x2/x4` for quad SPI (`x1` where the vendor's catalog says so); `x8` for octal SPI. |
+| `onfi_version` | string | The ONFI revision the part complies with (`1.0`, `2.2`). A string, since it is a version label, not a quantity. |
+| `onfi_timing_mode` | number | The highest ONFI timing mode supported (0 to 5). |
+| `spi_max_clock_mhz` | number | The highest SPI clock frequency the datasheet states, in MHz. |
+| `id_bytes` | string | The bytes returned by the Read ID command, in hex, separated by spaces, the manufacturer code first (`EF AA 21`). As many bytes as the datasheet gives. |
+
+### Cell and package
+
+| Column | Type | Values |
+|---|---|---|
+| `cell_type` | string | `SLC`, `MLC`, `TLC` or `QLC`. |
+| `package` | string | The package as the source writes it, with dimensions where given (`SON 8x6 mm`, `48-pin TSOP I 12x20mm`). The spelling varies between sources. |
+
+### Supply voltages
+
+| Column | Type | Meaning |
+|---|---|---|
+| `vcc_min_v`, `vcc_max_v` | number | The core supply range, in volts (`2.7` to `3.6`). |
+| `vccq_min_v`, `vccq_max_v` | number | The I/O supply range, in volts, for parts with a separate one. |
+
+### Geometry
+
+All sizes are in bytes. Spare bytes (also called OOB) are not part of a page's data size.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `page_size_b` | number | Data bytes per page (`2048`). |
+| `oob_size_b` | number | Spare bytes per page (`64`). |
+| `pages_per_block` | number | Pages per erase block. |
+| `block_count` | number | Erase blocks in the whole part. |
+| `planes_per_lun` | number | Planes per LUN (die). |
+| `luns_per_ce` | number | LUNs (dies) per chip enable. |
+| `ce_count` | number | Chip enables (CE#) of the part. |
+| `total_size_b` | number | The part's data capacity, without spare bytes (`134217728` for 1 Gbit). |
+| `total_size_with_oob_b` | number | The capacity including spare bytes. |
+| `datasheet_capacity` | string | The density exactly as the source writes it (`1Gb`, `512Mbit`, `64GB`). |
+
+`block_count` and `total_size_with_oob_b` are calculated where the datasheet doesn't state
+them but states the rest of the geometry:
+
+- `block_count` = `total_size_b` / (`page_size_b` × `pages_per_block`)
+- `total_size_with_oob_b` = `total_size_b` / `page_size_b` × (`page_size_b` + `oob_size_b`)
+
+Such values are marked `calculated` in `filled_from_datasheets.csv`.
+
+### Timings
+
+| Column | Type | Meaning |
+|---|---|---|
+| `t_rc_ns` | number | Read cycle time, minimum, in ns. |
+| `t_wc_ns` | number | Write cycle time, minimum, in ns. |
+| `t_r_us` | number, or pair | Page read time (array to register), maximum, in µs. See below. |
+| `t_prog_us` | number | Page program time, typical, in µs. |
+| `t_bers_ms` | number | Block erase time, typical, in ms. |
+
+#### `t_r_us`: one read time, or two
+
+Parts with on-chip ECC take longer to read a page with the ECC enabled, and their
+datasheets state both times. `t_r_us` then holds both, separated by a semicolon: the
+time **with on-chip ECC disabled first, then with it enabled**.
+
+| CSV value | Meaning | JSON |
+|---|---|---|
+| `25` | The datasheet states one read time | `25` |
+| `25;60` | 25 µs with on-chip ECC disabled, 60 µs with it enabled | `[25, 60]` |
+| `;280` | Only the time with on-chip ECC enabled is stated | `[null, 280]` |
+| `25;` | Only the time with on-chip ECC disabled is stated | `[25, null]` |
+| (empty) | Not known | `null` |
+
+A single value is the read time the datasheet gives without telling ECC on from off.
+For a part without on-chip ECC, that is simply its read time.
+
+A program reading the JSON or CBOR file should accept a number or a two-element array
+here. In C, with QCBOR, the value's type is `QCBOR_TYPE_ARRAY` for a pair; see
+[`parser/nanddb_parse.c`](../parser/nanddb_parse.c) for how to step over it.
+
+### Other
+
+| Column | Type | Meaning |
+|---|---|---|
+| `notes` | string | Free text. |
+
+## Files beside the database
+
+These are kept in the repository, not in the release:
+
+| File | Columns | What |
+|---|---|---|
+| `device_to_datasheet.csv` | `vendor`, `device_name`, `datasheet_file`, `datasheet_rev`, `how_matched` | The datasheet of each part (the PDFs themselves aren't in the repository). |
+| `filled_from_datasheets.csv` | `vendor`, `device_name`, `column`, `value`, `replaced`, `datasheet_file`, `datasheet_rev`, `page`, `rule` | For each value read from a datasheet: the datasheet, the page, and the rule that read it (`replaced` holds the source's value when the datasheet's won). Calculated values have `calculated` as `datasheet_file`. |
+| `vendors.csv` | `vendor`, `database_vendor`, `folder`, `found`, `source`, `how_found`, `parts_in_database` | Where each vendor's parts came from. |
+
+A value that is in `vendors/<vendor>/devices.csv` but not in `filled_from_datasheets.csv`
+comes from the vendor's own source (product list, catalog or selection guide).
+
+## Checks
+
+`build.py` refuses to build when the vendor files disagree on columns, a row is in the
+wrong vendor's folder, a part is listed twice, or a number column holds something that
+isn't a number (for `t_r_us`, a number or a pair as above). `utils/check_ids.py` checks
+each part's ID bytes against its geometry, bus width and voltage. Both run on every push
+(`.github/workflows/check.yml`).
