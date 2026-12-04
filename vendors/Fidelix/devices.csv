@@ -1,8 +1,8 @@
 vendor,device_name,interface,bus_width,cell_type,package,vcc_min_v,vcc_max_v,vccq_min_v,vccq_max_v,id_bytes,onfi_version,page_size_b,oob_size_b,pages_per_block,block_count,planes_per_lun,luns_per_ce,ce_count,total_size_b,total_size_with_oob_b,datasheet_capacity,onfi_timing_mode,t_rc_ns,t_wc_ns,t_r_us,t_prog_us,t_bers_ms,spi_max_clock_mhz,notes
-Fidelix,FMND1G08L3D,parallel,x8,SLC,"FBGA, TSOP",2.5,3.0,,,F8 F1 80 95,,2048,64,64,1024,,,1,134217728,138412032,1Gb,,,,25,300,2,,
-Fidelix,FMND1G16L3D,parallel,x16,SLC,"FBGA, TSOP",2.5,3.0,,,F8 C1 80 D5,,2048,64,64,1024,,,1,134217728,138412032,1Gb,,,,25,300,2,,
-Fidelix,FMND1G16S3D,parallel,x16,SLC,FBGA,1.7,1.95,,,F8 B1 80 55,,2048,64,64,1024,,,1,134217728,138412032,1Gb,,,,25,300,2,,
-Fidelix,FMND1G16U3D,parallel,x16,SLC,"FBGA, TSOP",2.7,3.6,,,F8 C1 80 D5,,2048,64,64,1024,,,1,134217728,138412032,1Gb,,,,25,300,2,,
+Fidelix,FMND1G08L3D,parallel,x8,SLC,"FBGA, TSOP",2.5,3.0,,,F8 F1 80 95,,2048,64,64,1024,,1,1,134217728,138412032,1Gb,,,,25,300,2,,
+Fidelix,FMND1G16L3D,parallel,x16,SLC,"FBGA, TSOP",2.5,3.0,,,F8 C1 80 D5,,2048,64,64,1024,,1,1,134217728,138412032,1Gb,,,,25,300,2,,
+Fidelix,FMND1G16S3D,parallel,x16,SLC,FBGA,1.7,1.95,,,F8 B1 80 55,,2048,64,64,1024,,1,1,134217728,138412032,1Gb,,,,25,300,2,,
+Fidelix,FMND1G16U3D,parallel,x16,SLC,"FBGA, TSOP",2.7,3.6,,,F8 C1 80 D5,,2048,64,64,1024,,1,1,134217728,138412032,1Gb,,,,25,300,2,,
 Fidelix,FMND2G08U3J-IA,parallel,x8,SLC,48-pin TSOP 12x20mm,2.7,3.6,,,AD DA 90 95 46,1.0,2048,128,64,2048,2,,,268435456,285212672,2Gbit,,25,25,30,300,3.5,,
 Fidelix,FMND2G08U3J-ID,parallel,x8,SLC,63-ball FBGA,2.7,3.6,,,AD DA 90 95 46,1.0,2048,128,64,2048,2,,,268435456,285212672,2Gbit,,25,25,30,300,3.5,,
 Fidelix,FMND2G08U3J-IF,parallel,x8,SLC,67-ball FBGA,2.7,3.6,,,AD DA 90 95 46,1.0,2048,128,64,2048,2,,,268435456,285212672,2Gbit,,25,25,30,300,3.5,,

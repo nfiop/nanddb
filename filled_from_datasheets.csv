@@ -1524,6 +1524,7 @@ ESMT,F59D4G81XB(2X),onfi_timing_mode,3,,datasheets/F59D4G81XB.pdf,,25,"ONFI para
 ESMT,F59D4G81XB(2X),vcc_min_v,1.7,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D4G81XB(2X),vcc_max_v,1.95,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D4G81XB(2X),ce_count,1,,datasheets/F59D4G81XB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
+ESMT,F59D4G81XB(2X),t_wc_ns,30,,datasheets/F59D4G81XB.pdf,,1,"features: tRC/tWC line, the part's voltage"
 ESMT,F59D4G81XB(2X),total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D4G81XB(2X),block_count,2048,,calculated,,,calculated: size / (page x pages per block)
 ESMT,F59D8G81KSA(2R),cell_type,SLC,,datasheets/ESMT-F59D8G81KSA_2R.pdf,,1,title / features: cell type stated
@@ -3580,6 +3581,8 @@ Micron,MT29F128G08AJAAAWP-ITZ:A,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/Mic
 Micron,MT29F128G08AJAAAWP-ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F128G08AJAAAWP-ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F128G08AJAAAWP-ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F128G08AJAAAWP-ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AJAAAWP-ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AJAAAWP-ITZ:A,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AKAAAC5,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F128G08AKAAAC5,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3590,6 +3593,8 @@ Micron,MT29F128G08AKAAAC5,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F128G08AKAAAC5,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F128G08AKAAAC5,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F128G08AKAAAC5,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F128G08AKAAAC5,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AKAAAC5,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AKAAAC5,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AKCABH2,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F128G08AKCABH2,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3600,6 +3605,8 @@ Micron,MT29F128G08AKCABH2,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F128G08AKCABH2,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F128G08AKCABH2,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F128G08AKCABH2,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F128G08AKCABH2,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AKCABH2,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AKCABH2,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AMAAAC5,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F128G08AMAAAC5,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3612,6 +3619,8 @@ Micron,MT29F128G08AMAAAC5,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F128G08AMAAAC5,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F128G08AMAAAC5,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F128G08AMAAAC5,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F128G08AMAAAC5,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AMAAAC5,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AMAAAC5,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AMCABH2,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F128G08AMCABH2,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3624,6 +3633,8 @@ Micron,MT29F128G08AMCABH2,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F128G08AMCABH2,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F128G08AMCABH2,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F128G08AMCABH2,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F128G08AMCABH2,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AMCABH2,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AMCABH2,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AMCABJ2,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F128G08AMCABJ2,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3636,6 +3647,8 @@ Micron,MT29F128G08AMCABJ2,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F128G08AMCABJ2,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F128G08AMCABJ2,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F128G08AMCABJ2,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F128G08AMCABJ2,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AMCABJ2,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AMCABJ2,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AUABAC5,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F128G08AUABAC5,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -3646,6 +3659,8 @@ Micron,MT29F128G08AUABAC5,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb
 Micron,MT29F128G08AUABAC5,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F128G08AUABAC5,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F128G08AUABAC5,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F128G08AUABAC5,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AUABAC5,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AUABAC5,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08AUCBBH3,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F128G08AUCBBH3,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -3656,6 +3671,8 @@ Micron,MT29F128G08AUCBBH3,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb
 Micron,MT29F128G08AUCBBH3,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F128G08AUCBBH3,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F128G08AUCBBH3,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F128G08AUCBBH3,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08AUCBBH3,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08AUCBBH3,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08CKCCBH2,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F128G08CKCCBH2,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -3668,6 +3685,8 @@ Micron,MT29F128G08CKCCBH2,id_bytes,2C 88 05 CA A9 00 00 00,,datasheets/MT29F32G0
 Micron,MT29F128G08CKCCBH2,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F128G08CKCCBH2,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F128G08CKCCBH2,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F128G08CKCCBH2,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08CKCCBH2,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08CKCCBH2,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F128G08CXACAD1,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F128G08CXACAD1,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -3680,6 +3699,8 @@ Micron,MT29F128G08CXACAD1,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G0
 Micron,MT29F128G08CXACAD1,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F128G08CXACAD1,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F128G08CXACAD1,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F128G08CXACAD1,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F128G08CXACAD1,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F128G08CXACAD1,total_size_with_oob_b,18119393280,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F16G08ABABAWP,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F16G08ABABAWP,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -3692,6 +3713,8 @@ Micron,MT29F16G08ABABAWP,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F16G08ABABAWP,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F16G08ABABAWP,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F16G08ABABAWP,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F16G08ABABAWP,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F16G08ABABAWP,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F16G08ABABAWP,total_size_with_oob_b,2264924160,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F16G08ABCBBH1,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F16G08ABCBBH1,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -3704,6 +3727,8 @@ Micron,MT29F16G08ABCBBH1,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F16G08ABCBBH1,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F16G08ABCBBH1,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F16G08ABCBBH1,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F16G08ABCBBH1,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F16G08ABCBBH1,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F16G08ABCBBH1,total_size_with_oob_b,2264924160,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F16G08AJADAWP,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F16G08AJADAWP,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
@@ -3713,6 +3738,8 @@ Micron,MT29F16G08AJADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Re
 Micron,MT29F16G08AJADAWP,block_count,16384,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F16G08AJADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F16G08AJADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F16G08AJADAWP,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F16G08AJADAWP,t_wc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F16G08AJADAWP,total_size_with_oob_b,2214592512,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F16G08FAA,page_size_b,2048,,datasheets/MT29.pdf,Rev. B 2/07,1,features: page size statement
 Micron,MT29F16G08FAA,oob_size_b,64,,datasheets/MT29.pdf,Rev. B 2/07,1,features: page size statement
@@ -3806,6 +3833,8 @@ Micron,MT29F1G08ABAFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.
 Micron,MT29F1G08ABAFAH4-AAT:F,id_bytes,2C D1,,datasheets/Micron__m78a__cfa328.pdf,,34,Read ID table: byte rows
 Micron,MT29F1G08ABAFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
+Micron,MT29F1G08ABAFAH4-AAT:F,t_rc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABAFAH4-AAT:F,t_wc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABAFAH4-AAT:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G08ABAFAH4-ITE:F,page_size_b,2048,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,features: page size statement
 Micron,MT29F1G08ABAFAH4-ITE:F,oob_size_b,128,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,features: page size statement
@@ -3819,6 +3848,8 @@ Micron,MT29F1G08ABAFAH4-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf
 Micron,MT29F1G08ABAFAH4-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
 Micron,MT29F1G08ABAFAH4-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAH4-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: block erase time (typical)
+Micron,MT29F1G08ABAFAH4-ITE:F,t_rc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABAFAH4-ITE:F,t_wc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABAFAH4-ITE:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G08ABAFAWP-AAT:F,page_size_b,2048,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
 Micron,MT29F1G08ABAFAWP-AAT:F,oob_size_b,128,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
@@ -3834,6 +3865,8 @@ Micron,MT29F1G08ABAFAWP-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.
 Micron,MT29F1G08ABAFAWP-AAT:F,id_bytes,2C D1,,datasheets/Micron__m78a__cfa328.pdf,,34,Read ID table: byte rows
 Micron,MT29F1G08ABAFAWP-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAWP-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
+Micron,MT29F1G08ABAFAWP-AAT:F,t_rc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABAFAWP-AAT:F,t_wc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABAFAWP-AAT:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G08ABAFAWP-ITE:F,page_size_b,2048,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,features: page size statement
 Micron,MT29F1G08ABAFAWP-ITE:F,oob_size_b,128,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,features: page size statement
@@ -3847,6 +3880,8 @@ Micron,MT29F1G08ABAFAWP-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf
 Micron,MT29F1G08ABAFAWP-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
 Micron,MT29F1G08ABAFAWP-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAWP-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: block erase time (typical)
+Micron,MT29F1G08ABAFAWP-ITE:F,t_rc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABAFAWP-ITE:F,t_wc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABAFAWP-ITE:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G08ABBFAH4-AAT:F,page_size_b,2048,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
 Micron,MT29F1G08ABBFAH4-AAT:F,oob_size_b,128,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
@@ -3861,6 +3896,8 @@ Micron,MT29F1G08ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1
 Micron,MT29F1G08ABBFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
 Micron,MT29F1G08ABBFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABBFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
+Micron,MT29F1G08ABBFAH4-AAT:F,t_rc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABBFAH4-AAT:F,t_wc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABBFAH4-AAT:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G08ABBFAH4-ITE:F,page_size_b,2048,,datasheets/m78a-1gb-embedded.pdf,,1,features: page size statement
 Micron,MT29F1G08ABBFAH4-ITE:F,oob_size_b,128,,datasheets/m78a-1gb-embedded.pdf,,1,features: page size statement
@@ -3875,6 +3912,8 @@ Micron,MT29F1G08ABBFAH4-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,,1,"n
 Micron,MT29F1G08ABBFAH4-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,,1,stated number of blocks matching the geometry
 Micron,MT29F1G08ABBFAH4-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,,79,timing table: page program time (typical)
 Micron,MT29F1G08ABBFAH4-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,,79,timing table: block erase time (typical)
+Micron,MT29F1G08ABBFAH4-ITE:F,t_rc_ns,30,,datasheets/m78a-1gb-embedded.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G08ABBFAH4-ITE:F,t_wc_ns,30,,datasheets/m78a-1gb-embedded.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G08ABBFAH4-ITE:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1G16ABBFAH4-AAT:F,page_size_b,2048,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
 Micron,MT29F1G16ABBFAH4-AAT:F,oob_size_b,128,,datasheets/Micron__m78a__cfa328.pdf,,1,features: page size statement
@@ -3889,6 +3928,8 @@ Micron,MT29F1G16ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1
 Micron,MT29F1G16ABBFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
 Micron,MT29F1G16ABBFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G16ABBFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
+Micron,MT29F1G16ABBFAH4-AAT:F,t_rc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F1G16ABBFAH4-AAT:F,t_wc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F1G16ABBFAH4-AAT:F,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F1T08GBLCEN48R3WC1-M,pages_per_block,2816,,datasheets/n48r-media-die-nand-datasheet.pdf,Rev. E 03/25/2022,1,features / organization: block size in pages
 Micron,MT29F1T08GBLCEN48R3WC1-M,page_size_b,16384,,datasheets/n48r-media-die-nand-datasheet.pdf,Rev. E 03/25/2022,22,"ONFI parameter page, bytes 80-83 (page size)"
@@ -3904,6 +3945,8 @@ Micron,MT29F256G08AUAAAC5,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F256G08AUAAAC5,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F256G08AUAAAC5,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F256G08AUAAAC5,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F256G08AUAAAC5,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F256G08AUAAAC5,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F256G08AUAAAC5,total_size_with_oob_b,36238786560,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F256G08AUCABH3-10ITZ:A,page_size_b,8192,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
 Micron,MT29F256G08AUCABH3-10ITZ:A,oob_size_b,448,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
@@ -3914,6 +3957,8 @@ Micron,MT29F256G08AUCABH3-10ITZ:A,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/M
 Micron,MT29F256G08AUCABH3-10ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F256G08AUCABH3-10ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F256G08AUCABH3-10ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F256G08AUCABH3-10ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F256G08AUCABH3-10ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F256G08AUCABH3-10ITZ:A,total_size_with_oob_b,36238786560,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F256G08AUCABJ3,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F256G08AUCABJ3,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -3924,6 +3969,8 @@ Micron,MT29F256G08AUCABJ3,id_bytes,2C 88 01 A7 A9 00 00 00,,datasheets/m73a-32gb
 Micron,MT29F256G08AUCABJ3,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F256G08AUCABJ3,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F256G08AUCABJ3,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F256G08AUCABJ3,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F256G08AUCABJ3,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F256G08AUCABJ3,total_size_with_oob_b,36238786560,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F256G08CUCCBH3,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F256G08CUCCBH3,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -3934,6 +3981,8 @@ Micron,MT29F256G08CUCCBH3,id_bytes,2C 88 05 CA A9 00 00 00,,datasheets/MT29F32G0
 Micron,MT29F256G08CUCCBH3,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F256G08CUCCBH3,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F256G08CUCCBH3,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F256G08CUCCBH3,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F256G08CUCCBH3,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F256G08CUCCBH3,total_size_with_oob_b,36238786560,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G01ABAGD12-AAT:G,page_size_b,2048,,datasheets/m79a-2gb-nand-spi-auto.pdf,,12,features: page size statement
 Micron,MT29F2G01ABAGD12-AAT:G,oob_size_b,128,,datasheets/m79a-2gb-nand-spi-auto.pdf,,12,features: page size statement
@@ -4096,6 +4145,8 @@ Micron,MT29F2G08ABAEAH4-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 
 Micron,MT29F2G08ABAEAH4-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAEAH4-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAH4-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABAEAH4-IT:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAEAH4-IT:E,t_wc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAEAH4-IT:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAEAH4:E,page_size_b,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
 Micron,MT29F2G08ABAEAH4:E,oob_size_b,64,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
@@ -4110,6 +4161,8 @@ Micron,MT29F2G08ABAEAH4:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/
 Micron,MT29F2G08ABAEAH4:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAEAH4:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAH4:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABAEAH4:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAEAH4:E,t_wc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAEAH4:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAEAWP-IT:E,page_size_b,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
 Micron,MT29F2G08ABAEAWP-IT:E,oob_size_b,64,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
@@ -4124,6 +4177,8 @@ Micron,MT29F2G08ABAEAWP-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 
 Micron,MT29F2G08ABAEAWP-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAEAWP-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAWP-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABAEAWP-IT:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAEAWP-IT:E,t_wc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAEAWP-IT:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAEAWP:E,page_size_b,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
 Micron,MT29F2G08ABAEAWP:E,oob_size_b,64,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
@@ -4138,6 +4193,8 @@ Micron,MT29F2G08ABAEAWP:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/
 Micron,MT29F2G08ABAEAWP:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAEAWP:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAWP:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABAEAWP:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAEAWP:E,t_wc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAEAWP:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAH4-AAT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAH4-AAT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4152,6 +4209,8 @@ Micron,MT29F2G08ABAGAH4-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAH4-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAH4-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAH4-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAH4-AAT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAH4-AAT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAH4-AIT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAH4-AIT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4166,6 +4225,8 @@ Micron,MT29F2G08ABAGAH4-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAH4-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAH4-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAH4-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAH4-AIT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAH4-AIT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAH4-IT:G,page_size_b,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,features: page size statement
 Micron,MT29F2G08ABAGAH4-IT:G,oob_size_b,128,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,features: page size statement
@@ -4181,6 +4242,8 @@ Micron,MT29F2G08ABAGAH4-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand
 Micron,MT29F2G08ABAGAH4-IT:G,id_bytes,2C DA,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,39,Read ID table: byte rows
 Micron,MT29F2G08ABAGAH4-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAH4-IT:G,t_rc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAH4-IT:G,t_wc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAH4-IT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAH4-ITE:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAH4-ITE:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4195,6 +4258,8 @@ Micron,MT29F2G08ABAGAH4-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAH4-ITE:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAH4-ITE:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-ITE:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAH4-ITE:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAH4-ITE:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAH4-ITE:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAWP-AAT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAWP-AAT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4209,6 +4274,8 @@ Micron,MT29F2G08ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAWP-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAWP-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAWP-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAWP-AAT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAWP-AAT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAWP-AIT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAWP-AIT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4223,6 +4290,8 @@ Micron,MT29F2G08ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAWP-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAWP-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAWP-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAWP-AIT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAWP-AIT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAWP-IT:G,page_size_b,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,features: page size statement
 Micron,MT29F2G08ABAGAWP-IT:G,oob_size_b,128,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,features: page size statement
@@ -4238,6 +4307,8 @@ Micron,MT29F2G08ABAGAWP-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand
 Micron,MT29F2G08ABAGAWP-IT:G,id_bytes,2C DA,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,39,Read ID table: byte rows
 Micron,MT29F2G08ABAGAWP-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAWP-IT:G,t_rc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAWP-IT:G,t_wc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAWP-IT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABAGAWP-ITE:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABAGAWP-ITE:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4252,6 +4323,8 @@ Micron,MT29F2G08ABAGAWP-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G08ABAGAWP-ITE:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABAGAWP-ITE:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-ITE:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G08ABAGAWP-ITE:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABAGAWP-ITE:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABAGAWP-ITE:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABBEAH4-IT:E,page_size_b,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
 Micron,MT29F2G08ABBEAH4-IT:E,oob_size_b,64,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
@@ -4267,6 +4340,8 @@ Micron,MT29F2G08ABBEAH4-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,R
 Micron,MT29F2G08ABBEAH4-IT:E,id_bytes,2C AA,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),34,Read ID table: byte rows
 Micron,MT29F2G08ABBEAH4-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABBEAH4-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABBEAH4-IT:E,t_rc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABBEAH4-IT:E,t_wc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABBEAH4-IT:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABBEAHC-IT:E,page_size_b,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
 Micron,MT29F2G08ABBEAHC-IT:E,oob_size_b,64,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,features: page size statement
@@ -4282,6 +4357,8 @@ Micron,MT29F2G08ABBEAHC-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,R
 Micron,MT29F2G08ABBEAHC-IT:E,id_bytes,2C AA,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),34,Read ID table: byte rows
 Micron,MT29F2G08ABBEAHC-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABBEAHC-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
+Micron,MT29F2G08ABBEAHC-IT:E,t_rc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABBEAHC-IT:E,t_wc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABBEAHC-IT:E,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABBGAH4-AAT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G08ABBGAH4-AAT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4311,6 +4388,8 @@ Micron,MT29F2G08ABBGAH4-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_o
 Micron,MT29F2G08ABBGAH4-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABBGAH4-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABBGAH4-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
+Micron,MT29F2G08ABBGAH4-IT:G,t_rc_ns,30,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G08ABBGAH4-IT:G,t_wc_ns,30,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G08ABBGAH4-IT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G08ABD,page_size_b,2048,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,16,features: page size statement
 Micron,MT29F2G08ABD,oob_size_b,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,16,features: page size statement
@@ -4352,6 +4431,8 @@ Micron,MT29F2G16ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G16ABAGAWP-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G16ABAGAWP-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G16ABAGAWP-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G16ABAGAWP-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G16ABAGAWP-AAT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G16ABAGAWP-AAT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G16ABAGAWP-AIT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G16ABAGAWP-AIT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4366,6 +4447,8 @@ Micron,MT29F2G16ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F
 Micron,MT29F2G16ABAGAWP-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
 Micron,MT29F2G16ABAGAWP-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G16ABAGAWP-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
+Micron,MT29F2G16ABAGAWP-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F2G16ABAGAWP-AIT:G,t_wc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F2G16ABAGAWP-AIT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F2G16ABBGAH4-AIT:G,page_size_b,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
 Micron,MT29F2G16ABBGAH4-AIT:G,oob_size_b,128,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,features: page size statement
@@ -4404,6 +4487,8 @@ Micron,MT29F32G08ABAAAWP-ITZ:A,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/Micr
 Micron,MT29F32G08ABAAAWP-ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F32G08ABAAAWP-ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F32G08ABAAAWP-ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F32G08ABAAAWP-ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F32G08ABAAAWP-ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F32G08ABAAAWP-ITZ:A,total_size_with_oob_b,4529848320,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F32G08ABCABH1-10ITZ:A,page_size_b,8192,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
 Micron,MT29F32G08ABCABH1-10ITZ:A,oob_size_b,448,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
@@ -4418,6 +4503,8 @@ Micron,MT29F32G08ABCABH1-10ITZ:A,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/Mi
 Micron,MT29F32G08ABCABH1-10ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F32G08ABCABH1-10ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F32G08ABCABH1-10ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F32G08ABCABH1-10ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F32G08ABCABH1-10ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F32G08ABCABH1-10ITZ:A,total_size_with_oob_b,4529848320,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F32G08AECBBH1,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F32G08AECBBH1,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4430,6 +4517,8 @@ Micron,MT29F32G08AECBBH1,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F32G08AECBBH1,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F32G08AECBBH1,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F32G08AECBBH1,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F32G08AECBBH1,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F32G08AECBBH1,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F32G08AECBBH1,total_size_with_oob_b,4529848320,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F32G08AFABAWP,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F32G08AFABAWP,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4442,6 +4531,8 @@ Micron,MT29F32G08AFABAWP,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F32G08AFABAWP,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F32G08AFABAWP,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F32G08AFABAWP,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F32G08AFABAWP,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F32G08AFABAWP,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F32G08AFABAWP,total_size_with_oob_b,4529848320,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F32G08CBACAWP,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F32G08CBACAWP,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -4454,6 +4545,8 @@ Micron,MT29F32G08CBACAWP,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G08
 Micron,MT29F32G08CBACAWP,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F32G08CBACAWP,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F32G08CBACAWP,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F32G08CBACAWP,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F32G08CBACAWP,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F32G08CBACAWP,total_size_with_oob_b,4529848320,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G01ABAFD12-AAT:F,page_size_b,4096,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,,12,features: page size statement
 Micron,MT29F4G01ABAFD12-AAT:F,oob_size_b,256,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,,12,features: page size statement
@@ -4545,6 +4638,8 @@ Micron,MT29F4G08ABADAH4-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAH4-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-AATX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAH4-AATX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAH4-AATX:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAH4-AATX:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAH4-AITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4-AITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4560,6 +4655,8 @@ Micron,MT29F4G08ABADAH4-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAH4-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-AITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAH4-AITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAH4-AITX:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAH4-AITX:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4575,6 +4672,8 @@ Micron,MT29F4G08ABADAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABADAH4-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAH4-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAH4-IT:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAH4-IT:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAH4:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4590,6 +4689,8 @@ Micron,MT29F4G08ABADAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAH4:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAH4:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAH4:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAH4:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAWP-AATX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-AATX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4605,6 +4706,8 @@ Micron,MT29F4G08ABADAWP-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAWP-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-AATX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAWP-AATX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAWP-AATX:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAWP-AATX:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAWP-AITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-AITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4620,6 +4723,8 @@ Micron,MT29F4G08ABADAWP-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAWP-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-AITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAWP-AITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAWP-AITX:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAWP-AITX:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAWP-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4635,6 +4740,8 @@ Micron,MT29F4G08ABADAWP-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABADAWP-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAWP-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAWP-IT:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAWP-IT:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAWP-ITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-ITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4650,6 +4757,8 @@ Micron,MT29F4G08ABADAWP-ITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev.
 Micron,MT29F4G08ABADAWP-ITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-ITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-ITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAWP-ITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAWP-ITX:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAWP-ITX:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABADAWP:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4665,6 +4774,8 @@ Micron,MT29F4G08ABADAWP:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAWP:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABADAWP:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABADAWP:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABADAWP:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABAFAH4-AAT:F,page_size_b,4096,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
 Micron,MT29F4G08ABAFAH4-AAT:F,oob_size_b,256,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
@@ -4681,6 +4792,8 @@ Micron,MT29F4G08ABAFAH4-AAT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pd
 Micron,MT29F4G08ABAFAH4-AAT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAH4-AAT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAH4-AAT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
+Micron,MT29F4G08ABAFAH4-AAT:F,t_rc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABAFAH4-AAT:F,t_wc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABAFAH4-AAT:F,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABAFAH4-IT:F,page_size_b,4096,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
 Micron,MT29F4G08ABAFAH4-IT:F,oob_size_b,256,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
@@ -4697,6 +4810,8 @@ Micron,MT29F4G08ABAFAH4-IT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf
 Micron,MT29F4G08ABAFAH4-IT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAH4-IT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAH4-IT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
+Micron,MT29F4G08ABAFAH4-IT:F,t_rc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABAFAH4-IT:F,t_wc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABAFAH4-IT:F,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABAFAWP-AAT:F,page_size_b,4096,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
 Micron,MT29F4G08ABAFAWP-AAT:F,oob_size_b,256,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
@@ -4713,6 +4828,8 @@ Micron,MT29F4G08ABAFAWP-AAT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pd
 Micron,MT29F4G08ABAFAWP-AAT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAWP-AAT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAWP-AAT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
+Micron,MT29F4G08ABAFAWP-AAT:F,t_rc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABAFAWP-AAT:F,t_wc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABAFAWP-AAT:F,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABAFAWP-IT:F,page_size_b,4096,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
 Micron,MT29F4G08ABAFAWP-IT:F,oob_size_b,256,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,features: page size statement
@@ -4729,6 +4846,8 @@ Micron,MT29F4G08ABAFAWP-IT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf
 Micron,MT29F4G08ABAFAWP-IT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAWP-IT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAWP-IT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
+Micron,MT29F4G08ABAFAWP-IT:F,t_rc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABAFAWP-IT:F,t_wc_ns,20,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABAFAWP-IT:F,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABBDAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4743,6 +4862,8 @@ Micron,MT29F4G08ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G08ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABBDAH4-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABBDAH4-IT:D,t_wc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABBDAH4-IT:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABBDAH4:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAH4:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4757,6 +4878,8 @@ Micron,MT29F4G08ABBDAH4:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2
 Micron,MT29F4G08ABBDAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABBDAH4:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABBDAH4:D,t_wc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABBDAH4:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABBDAHC-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAHC-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4771,6 +4894,8 @@ Micron,MT29F4G08ABBDAHC-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G08ABBDAHC-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAHC-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAHC-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G08ABBDAHC-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G08ABBDAHC-IT:D,t_wc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G08ABBDAHC-IT:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G08ABBFAH4-AAT:F,page_size_b,4096,,datasheets/mict_s_a0011488948_1-2291054.pdf,,14,features: page size statement
 Micron,MT29F4G08ABBFAH4-AAT:F,oob_size_b,256,,datasheets/mict_s_a0011488948_1-2291054.pdf,,14,features: page size statement
@@ -4822,6 +4947,8 @@ Micron,MT29F4G16ABADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F4G16ABADAH4,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F4G16ABADAH4,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G16ABADAH4,t_wc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G16ABADAH4,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G16ABADAWP,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F4G16ABADAWP,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
@@ -4832,6 +4959,8 @@ Micron,MT29F4G16ABADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F4G16ABADAWP,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F4G16ABADAWP,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G16ABADAWP,t_wc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G16ABADAWP,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G16ABBDAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G16ABBDAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -4846,6 +4975,8 @@ Micron,MT29F4G16ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G16ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F4G16ABBDAH4-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G16ABBDAH4-IT:D,t_wc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G16ABBDAH4-IT:D,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G16ABBDAHC,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F4G16ABBDAHC,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
@@ -4856,6 +4987,8 @@ Micron,MT29F4G16ABBDAHC,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F4G16ABBDAHC,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABBDAHC,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAHC,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F4G16ABBDAHC,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F4G16ABBDAHC,t_wc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F4G16ABBDAHC,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F4G16BABWP,page_size_b,2048,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,Rev. I 1/06,1,features: page size statement
 Micron,MT29F4G16BABWP,oob_size_b,64,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,Rev. I 1/06,1,features: page size statement
@@ -4880,6 +5013,8 @@ Micron,MT29F64G08AECABH1-10ITZ:A,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/Mi
 Micron,MT29F64G08AECABH1-10ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F64G08AECABH1-10ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F64G08AECABH1-10ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F64G08AECABH1-10ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AECABH1-10ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AECABH1-10ITZ:A,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AECABJ1,page_size_b,8192,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
 Micron,MT29F64G08AECABJ1,oob_size_b,448,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,features: page size statement
@@ -4892,6 +5027,8 @@ Micron,MT29F64G08AECABJ1,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/m73a-32gb-
 Micron,MT29F64G08AECABJ1,t_prog_us,350,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page program time (typical)
 Micron,MT29F64G08AECABJ1,t_bers_ms,1.5,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: block erase time (typical)
 Micron,MT29F64G08AECABJ1,t_r_us,35,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,132,timing table: page read time (max)
+Micron,MT29F64G08AECABJ1,t_rc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AECABJ1,t_wc_ns,20,,datasheets/m73a-32gb-64gb-128gb-256gb-asyncsync-nand.pdf,Rev. K 8/21,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AECABJ1,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AFAAAWP-ITZ:A,page_size_b,8192,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
 Micron,MT29F64G08AFAAAWP-ITZ:A,oob_size_b,448,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
@@ -4904,6 +5041,8 @@ Micron,MT29F64G08AFAAAWP-ITZ:A,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/Micr
 Micron,MT29F64G08AFAAAWP-ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
 Micron,MT29F64G08AFAAAWP-ITZ:A,t_bers_ms,1.5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: block erase time (typical)
 Micron,MT29F64G08AFAAAWP-ITZ:A,t_r_us,35,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page read time (max)
+Micron,MT29F64G08AFAAAWP-ITZ:A,t_rc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AFAAAWP-ITZ:A,t_wc_ns,20,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AFAAAWP-ITZ:A,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AJABAWP,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AJABAWP,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4916,6 +5055,8 @@ Micron,MT29F64G08AJABAWP,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F64G08AJABAWP,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F64G08AJABAWP,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F64G08AJABAWP,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F64G08AJABAWP,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AJABAWP,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AJABAWP,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AKABAC5,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AKABAC5,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4926,6 +5067,8 @@ Micron,MT29F64G08AKABAC5,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F64G08AKABAC5,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F64G08AKABAC5,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F64G08AKABAC5,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F64G08AKABAC5,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AKABAC5,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AKABAC5,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AKCBBH2,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AKCBBH2,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4936,6 +5079,8 @@ Micron,MT29F64G08AKCBBH2,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F64G08AKCBBH2,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F64G08AKCBBH2,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F64G08AKCBBH2,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F64G08AKCBBH2,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AKCBBH2,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AKCBBH2,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AMABAC5,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AMABAC5,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4948,6 +5093,8 @@ Micron,MT29F64G08AMABAC5,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F64G08AMABAC5,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F64G08AMABAC5,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F64G08AMABAC5,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F64G08AMABAC5,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AMABAC5,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AMABAC5,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08AMCBBH2,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AMCBBH2,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
@@ -4960,6 +5107,8 @@ Micron,MT29F64G08AMCBBH2,id_bytes,2C 48 00 26 89 00 00 00,,datasheets/M62B_16Gb_
 Micron,MT29F64G08AMCBBH2,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
 Micron,MT29F64G08AMCBBH2,t_bers_ms,0.7,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: block erase time (typical)
 Micron,MT29F64G08AMCBBH2,t_r_us,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page read time (max)
+Micron,MT29F64G08AMCBBH2,t_rc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08AMCBBH2,t_wc_ns,25,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08AMCBBH2,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08CEACAD1,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F64G08CEACAD1,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -4972,6 +5121,8 @@ Micron,MT29F64G08CEACAD1,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G08
 Micron,MT29F64G08CEACAD1,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F64G08CEACAD1,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F64G08CEACAD1,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F64G08CEACAD1,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08CEACAD1,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08CEACAD1,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08CECCBH1,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F64G08CECCBH1,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -4984,6 +5135,8 @@ Micron,MT29F64G08CECCBH1,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G08
 Micron,MT29F64G08CECCBH1,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F64G08CECCBH1,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F64G08CECCBH1,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F64G08CECCBH1,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08CECCBH1,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08CECCBH1,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08CFACAWP,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F64G08CFACAWP,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -4996,6 +5149,8 @@ Micron,MT29F64G08CFACAWP,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G08
 Micron,MT29F64G08CFACAWP,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F64G08CFACAWP,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F64G08CFACAWP,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F64G08CFACAWP,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08CFACAWP,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08CFACAWP,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F64G08CFACBWP,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F64G08CFACBWP,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
@@ -5008,6 +5163,8 @@ Micron,MT29F64G08CFACBWP,id_bytes,2C 68 04 4A A9 00 00 00,,datasheets/MT29F32G08
 Micron,MT29F64G08CFACBWP,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
 Micron,MT29F64G08CFACBWP,t_bers_ms,3.8,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: block erase time (typical)
 Micron,MT29F64G08CFACBWP,t_r_us,75,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page read time (max)
+Micron,MT29F64G08CFACBWP,t_rc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F64G08CFACBWP,t_wc_ns,20,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F64G08CFACBWP,total_size_with_oob_b,9059696640,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G01ADAFD12-AAT:F,page_size_b,4096,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,,12,features: page size statement
 Micron,MT29F8G01ADAFD12-AAT:F,oob_size_b,256,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,,12,features: page size statement
@@ -5049,6 +5206,8 @@ Micron,MT29F8G08ABACAH4-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-Rev
 Micron,MT29F8G08ABACAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAH4-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABACAH4-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
+Micron,MT29F8G08ABACAH4-IT:C,t_rc_ns,20,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G08ABACAH4-IT:C,t_wc_ns,20,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G08ABACAH4-IT:C,total_size_with_oob_b,1132462080,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G08ABACAWP-IT:C,page_size_b,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
 Micron,MT29F8G08ABACAWP-IT:C,oob_size_b,224,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
@@ -5064,6 +5223,8 @@ Micron,MT29F8G08ABACAWP-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-Rev
 Micron,MT29F8G08ABACAWP-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAWP-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABACAWP-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
+Micron,MT29F8G08ABACAWP-IT:C,t_rc_ns,20,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G08ABACAWP-IT:C,t_wc_ns,20,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G08ABACAWP-IT:C,total_size_with_oob_b,1132462080,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G08ABBCAH4-IT:C,page_size_b,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
 Micron,MT29F8G08ABBCAH4-IT:C,oob_size_b,224,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
@@ -5080,6 +5241,8 @@ Micron,MT29F8G08ABBCAH4-IT:C,id_bytes,2C A3,,datasheets/Micron__Micron-8Gb-RevC-
 Micron,MT29F8G08ABBCAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABBCAH4-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABBCAH4-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
+Micron,MT29F8G08ABBCAH4-IT:C,t_rc_ns,30,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G08ABBCAH4-IT:C,t_wc_ns,30,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G08ABBCAH4-IT:C,total_size_with_oob_b,1132462080,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G08ADADAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F8G08ADADAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
@@ -5094,6 +5257,8 @@ Micron,MT29F8G08ADADAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F8G08ADADAH4-IT:D,block_count,8192,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ADADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F8G08ADADAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
+Micron,MT29F8G08ADADAH4-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G08ADADAH4-IT:D,t_wc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G08ADADAH4-IT:D,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G08ADBDAH4,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F8G08ADBDAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
@@ -5104,6 +5269,8 @@ Micron,MT29F8G08ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F8G08ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G08ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F8G08ADBDAH4,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G08ADBDAH4,t_wc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G08ADBDAH4,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G08BAA,page_size_b,2048,,datasheets/MT29.pdf,Rev. B 2/07,1,features: page size statement
 Micron,MT29F8G08BAA,oob_size_b,64,,datasheets/MT29.pdf,Rev. B 2/07,1,features: page size statement
@@ -5133,6 +5300,8 @@ Micron,MT29F8G16ADADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F8G16ADADAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G16ADADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F8G16ADADAH4,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G16ADADAH4,t_wc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G16ADADAH4,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Micron,MT29F8G16ADBDAH4,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F8G16ADBDAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
@@ -5143,6 +5312,8 @@ Micron,MT29F8G16ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev
 Micron,MT29F8G16ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G16ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
+Micron,MT29F8G16ADBDAH4,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
+Micron,MT29F8G16ADBDAH4,t_wc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
 Micron,MT29F8G16ADBDAH4,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Numonyx,NAND01GR3B2CZA6E,pages_per_block,64,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,15,features / organization: block size in pages
 Numonyx,NAND01GR3B2CZA6E,vcc_min_v,1.7,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
@@ -9590,6 +9761,265 @@ XTX,XT27Q08ABSIGA,t_rc_ns,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"R
 XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",11,timing table: page read time (max)
 XTX,XT27Q08ABSIGA,ce_count,1,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
+Dosilicon,DSND4G08S3D-A2D,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08S3D-A2D,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08S3D-IA,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08S3D-IA,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08S3D-ID,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08S3D-ID,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-A2D,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-A2D,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-IA,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-IA,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-ID,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND4G08U3D-ID,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08L3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08L3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3M-ID,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3M-ID,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3M-JD,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3M-JD,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3N-ID,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3N-JD,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3N-JD,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3M,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3M,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3N-IA,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3N-IA,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3N-ID,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3Q-IA,planes_per_lun,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08U3Q-ID,planes_per_lun,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16L3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16L3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16S3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16S3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16U3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G16U3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+ESMT,F59D1G161LB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59D1G161MB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161MB.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59D1G81LB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59D1G81MB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161MB.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L1G81LA(2Y),luns_per_ce,1,,datasheets/F59L1G81LA.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L1G81LA(2Y),planes_per_lun,1,,datasheets/F59L1G81LA.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L1G81LB(2M),planes_per_lun,1,,datasheets/F59L1G81LB.PDF,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L1G81MB(2M),planes_per_lun,1,,datasheets/F59L1G81MB.PDF,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L2G81A,luns_per_ce,1,,datasheets/F59L2G81A.pdf,,,ID bytes decoded with the datasheet's ID definition
+ESMT,F59L2G81A,planes_per_lun,2,,datasheets/F59L2G81A.pdf,,,ID bytes decoded with the datasheet's ID definition
+Fidelix,FMND1G08L3D,luns_per_ce,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,ID bytes decoded with the datasheet's ID definition
+Fidelix,FMND1G16L3D,luns_per_ce,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,ID bytes decoded with the datasheet's ID definition
+Fidelix,FMND1G16S3D,luns_per_ce,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,ID bytes decoded with the datasheet's ID definition
+Fidelix,FMND1G16U3D,luns_per_ce,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AS2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AS8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AU2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AU4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9AU8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UF081G2A,luns_per_ce,1,,datasheets/HY27UF081G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UF082G2A,luns_per_ce,1,,datasheets/HY27UF082G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UF082G2A,planes_per_lun,1,,datasheets/HY27UF082G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UF084G2M,luns_per_ce,1,,datasheets/HY27UF084G2M.PDF,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UG088G5M,luns_per_ce,1,,datasheets/HY27UG088G5M.PDF,Rev 0.6 (Dec. 2006),,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UG088GDM,luns_per_ce,1,,datasheets/HY27UG088G5M.PDF,Rev 0.6 (Dec. 2006),,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UH08AG5M,luns_per_ce,2,,datasheets/HY27UH08AG5M.PDF,Rev 0.6 (Dec. 2006),,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UH08AGDM,luns_per_ce,2,,datasheets/HY27UH08AG5M.PDF,Rev 0.6 (Dec. 2006),,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UK08BGFM,luns_per_ce,2,,datasheets/HY27UK08BGFM.PDF,"Rev 0.0 (Feb. 2007, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27US081G1M,luns_per_ce,2,,datasheets/HY27US081G1M.pdf,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UT088G2M,luns_per_ce,1,,datasheets/5b3f0e96aabf4.pdf,,,ID bytes decoded with the datasheet's ID definition
+Hynix,HY27UT088G2M,planes_per_lun,2,,datasheets/5b3f0e96aabf4.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML01G081,luns_per_ce,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML01G081,planes_per_lun,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML01G084,luns_per_ce,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML01G084,planes_per_lun,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML02G081,luns_per_ce,1,,datasheets/ISSI 34-35ML02G081.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML02G081,planes_per_lun,2,,datasheets/ISSI 34-35ML02G081.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML02G084,luns_per_ce,1,,datasheets/ISSI 34-35ML02G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML02G084,planes_per_lun,2,,datasheets/ISSI 34-35ML02G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML04G081,luns_per_ce,1,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML04G081,planes_per_lun,2,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML04G084,luns_per_ce,1,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34ML04G084,planes_per_lun,2,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW01G084,luns_per_ce,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW01G084,planes_per_lun,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW01G164,luns_per_ce,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW01G164,planes_per_lun,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW02G084,luns_per_ce,1,,datasheets/34-35MW02G084-164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW02G084,planes_per_lun,2,,datasheets/34-35MW02G084-164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW02G164,luns_per_ce,1,,datasheets/IS35MW02G164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW02G164,planes_per_lun,2,,datasheets/IS35MW02G164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW04G084,luns_per_ce,1,,datasheets/IS35MW04G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS34MW04G084,planes_per_lun,2,,datasheets/IS35MW04G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML01G081,luns_per_ce,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML01G081,planes_per_lun,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML01G084,luns_per_ce,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML01G084,planes_per_lun,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML02G081,luns_per_ce,1,,datasheets/ISSI 34-35ML02G081.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML02G081,planes_per_lun,2,,datasheets/ISSI 34-35ML02G081.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML02G084,luns_per_ce,1,,datasheets/ISSI 34-35ML02G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML02G084,planes_per_lun,2,,datasheets/ISSI 34-35ML02G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML04G081,luns_per_ce,1,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML04G081,planes_per_lun,2,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML04G084,luns_per_ce,1,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35ML04G084,planes_per_lun,2,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW01G084,luns_per_ce,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW01G084,planes_per_lun,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW01G164,luns_per_ce,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW01G164,planes_per_lun,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW02G084,luns_per_ce,1,,datasheets/34-35MW02G084-164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW02G084,planes_per_lun,2,,datasheets/34-35MW02G084-164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW02G164,luns_per_ce,1,,datasheets/IS35MW02G164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW02G164,planes_per_lun,2,,datasheets/IS35MW02G164.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW04G084,luns_per_ce,1,,datasheets/IS35MW04G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+ISSI,IS35MW04G084,planes_per_lun,2,,datasheets/IS35MW04G084.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GR3B2DN6E,luns_per_ce,1,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GR3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GR3B2DZA6E,luns_per_ce,1,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GR3B2DZA6E,planes_per_lun,2,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GW3B2DN6E,luns_per_ce,1,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GW3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GW3B2DZA6E,luns_per_ce,1,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND02GW3B2DZA6E,planes_per_lun,2,,datasheets/Micron__NAND02GxxBxD__2bb01d.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND04GR3B2DN6E,luns_per_ce,1,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND04GR3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND04GW3B2DN6E,luns_per_ce,1,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND04GW3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3B2CN6E,luns_per_ce,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3B2CN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3C2A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3C2A,planes_per_lun,8,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3F2AN6E,luns_per_ce,1,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND08GW3F2AN6E,planes_per_lun,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND16GW3F2AN6E,luns_per_ce,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND16GW3F2AN6E,planes_per_lun,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F1G08U0B-P,luns_per_ce,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F1G08U0B-P,planes_per_lun,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08R0A-J,luns_per_ce,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08R0A-J,planes_per_lun,2,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08U0A-I,luns_per_ce,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08U0A-I,planes_per_lun,2,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08U0A-P,luns_per_ce,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F2G08U0A-P,planes_per_lun,2,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0A-I,luns_per_ce,1,,datasheets/K9XXG08UXA.PDF,"Rev 0.1 (Jan. 10. 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0A-I,planes_per_lun,2,,datasheets/K9XXG08UXA.PDF,"Rev 0.1 (Jan. 10. 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0A-P,luns_per_ce,1,,datasheets/K9XXG08UXA.PDF,"Rev 0.1 (Jan. 10. 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0A-P,planes_per_lun,2,,datasheets/K9XXG08UXA.PDF,"Rev 0.1 (Jan. 10. 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0M-I,luns_per_ce,1,,datasheets/K9K8G08U1M.PDF,"Rev 0.0 (Nov. 15. 2004, Advance)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0M-P,luns_per_ce,1,,datasheets/K9K8G08U1M.PDF,"Rev 0.0 (Nov. 15. 2004, Advance)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9F4G08U0M-Y,luns_per_ce,1,,datasheets/K9K8G08U1M.PDF,"Rev 0.0 (Nov. 15. 2004, Advance)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9G4G08U0A-I,luns_per_ce,1,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9G4G08U0A-I,planes_per_lun,2,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9G4G08U0A-P,luns_per_ce,1,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9G4G08U0A-P,planes_per_lun,2,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0A-Y,luns_per_ce,2,,datasheets/K9WAG08U1A.pdf,Rev 1.1 (July 18th 2006),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0A-Y,planes_per_lun,2,,datasheets/K9WAG08U1A.pdf,Rev 1.1 (July 18th 2006),,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0M-P,luns_per_ce,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0M-P,planes_per_lun,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0M-Y,luns_per_ce,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9K8G08U0M-Y,planes_per_lun,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9L8G08U0M-P,luns_per_ce,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9L8G08U0M-P,planes_per_lun,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9L8G08U0M-Y,luns_per_ce,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9L8G08U0M-Y,planes_per_lun,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9LAG08U0M-P,luns_per_ce,2,,datasheets/K9LAG08U0M.pdf,"Rev 0.7 (June 24th 2006, Advance)",,ID bytes decoded with the datasheet's ID definition
+Samsung,K9LAG08U0M-P,planes_per_lun,2,,datasheets/K9LAG08U0M.pdf,"Rev 0.7 (June 24th 2006, Advance)",,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34ML02G3,planes_per_lun,2,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34ML04G3,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34ML04G3_Page_2KB_002_19204.pdf,,,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34ML08G3,planes_per_lun,1,,datasheets/SkyHigh 002_23046-1669745.pdf,,,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34SL01G2,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34SL02G2,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
+SkyHigh,S34SL04G2,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML01G100BHI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML01G100TFI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML02G100BHI000,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML02G100TFA000,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML02G100TFI000,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML02G104TFI010,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML04G100BHI000,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML04G100TFI000,planes_per_lun,2,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34MS01G100BHI000,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34MS01G104BHI010,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34MS02G104BHI010,planes_per_lun,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,ID bytes decoded with the datasheet's ID definition
+Spansion,S34MS04G100TFI000,planes_per_lun,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,ID bytes decoded with the datasheet's ID definition
+STMicroelectronics,NAND04GA3C2A,luns_per_ce,1,,datasheets/NAND04GA3C2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+STMicroelectronics,NAND04GW3B2B,luns_per_ce,1,,datasheets/ST NAND04GW3B2B NAND08GW3B2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+STMicroelectronics,NAND04GW3C2A,luns_per_ce,1,,datasheets/NAND04GA3C2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+STMicroelectronics,NAND08GW3B2A,luns_per_ce,2,,datasheets/ST NAND04GW3B2B NAND08GW3B2A.PDF,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG0S3HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG0S3HBAI6,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG0S3HTA00,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG0S3HTAI0,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG1S3HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG1S3HBAI6,luns_per_ce,1,,datasheets/TC58BVG1S3HBAI6.PDF,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG1S3HTA00,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG1S3HTAI0,luns_per_ce,1,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG1S3HTAI0,planes_per_lun,2,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HBAI6,luns_per_ce,1,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HTA00,luns_per_ce,1,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HTA00,planes_per_lun,2,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HTAI0,luns_per_ce,1,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BVG2S0HTAI0,planes_per_lun,2,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG0S3HBAI4,luns_per_ce,1,,datasheets/DOC043429011.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG0S3HBAI6,luns_per_ce,1,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG0S3HBAI6,planes_per_lun,1,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG1S3HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG1S3HBAI6,luns_per_ce,1,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG2S0HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58BYG2S0HBAI6,luns_per_ce,1,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG1S3HBAI4,luns_per_ce,1,,datasheets/KIOXIA_TC58NVG1S3HBAI4_Rev2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG1S3HBAI6,luns_per_ce,1,,datasheets/Kioxia__KIOXIA_TC58NVG1S3HBAI6_Rev2.00_E191001C__d4669f.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG1S3HTA00,luns_per_ce,1,,datasheets/TC58NVG1S3HTA00.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG1S3HTA00,planes_per_lun,2,,datasheets/TC58NVG1S3HTA00.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG1S3HTAI0,luns_per_ce,1,,datasheets/datasheet_en_20181214-1484065.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HBAI4,luns_per_ce,1,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HBAI4,planes_per_lun,2,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HBAI6,luns_per_ce,1,,datasheets/TC58NVG2S0HBAI6_datasheet_en_20130705-768865.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HBAI6,planes_per_lun,2,,datasheets/TC58NVG2S0HBAI6_datasheet_en_20130705-768865.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HTA00,luns_per_ce,1,,datasheets/KIOXIA_TC58NVG2S0HTA00_Rev2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HTAI0,luns_per_ce,1,,datasheets/TC58NVG2S0HTAI0.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NVG2S0HTAI0,planes_per_lun,2,,datasheets/TC58NVG2S0HTAI0.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG0S3HBAI4,luns_per_ce,1,,datasheets/TC58NYG0S3HBAI4.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG0S3HBAI4,planes_per_lun,1,,datasheets/TC58NYG0S3HBAI4.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG0S3HBAI6,luns_per_ce,1,,datasheets/DST_TC58NYG0S3HBAI6_TDE_EN_31424.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG1S3HBAI4,luns_per_ce,1,,datasheets/kioxia_tc58nyg1s3hbai4_rev2.00_e191001c_1.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG1S3HBAI6,luns_per_ce,1,,datasheets/TC58NYG1S3HBAI6.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG1S3HBAI6,planes_per_lun,2,,datasheets/TC58NYG1S3HBAI6.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG2S0HBAI4,luns_per_ce,1,,datasheets/TC58NYG2S0HBAI4.PDF,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TC58NYG2S0HBAI6,luns_per_ce,1,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58BVG2S3HBAI4,luns_per_ce,2,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58BVG2S3HBAI4,planes_per_lun,1,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58BVG3S0HTA00,luns_per_ce,2,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58BYG3S0HBAI6,luns_per_ce,2,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG3S0HBAI4,luns_per_ce,2,,datasheets/datasheet_en_20181214-1484051.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG3S0HTA00,luns_per_ce,2,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG3S0HTA00,planes_per_lun,1,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG3S0HTAI0,luns_per_ce,2,,datasheets/Kioxia__KIOXIA_TH58NVG3S0HTAI0_Rev2.00_E191001C__40cb70.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG4S0HTA20,luns_per_ce,2,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG4S0HTA20,planes_per_lun,1,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG4S0HTAK0,luns_per_ce,2,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NVG4S0HTAK0,planes_per_lun,1,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NYG2S3HBAI4,luns_per_ce,2,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NYG2S3HBAI4,planes_per_lun,1,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NYG3S0HBAI4,luns_per_ce,2,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
+Toshiba,TH58NYG3S0HBAI6,luns_per_ce,2,,datasheets/TH58NYG3S0HBAI6.PDF,,,ID bytes decoded with the datasheet's ID definition
 Alliance Memory,AS9F14G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
 Alliance Memory,AS9F14G08SA,vcc_max_v,1.95,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
 Alliance Memory,AS9F18G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
@@ -9615,30 +10045,24 @@ Etron Technology,EM73C044VCG-H,cell_type,SLC,,datasheets/EM73C044VCG-SPI-NAND-Fl
 Etron Technology,EM73D044VCS-H,cell_type,SLC,,datasheets/EM73C044VCG-SPI-NAND-Flash_Rev-1.3.pdf,,2,part number: EM7 SPI numbering chart
 GigaDevice,GD9AS2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AS2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9AS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AS4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AS8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AU2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AU2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9AU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AU4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9AU8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS1G8F2D,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS2G8F2A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS2G8F2A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9FS2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9FS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FS8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU1G8F2D,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU2G8F2A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU2G8F2A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9FU2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
-GigaDevice,GD9FU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 GigaDevice,GD9FU8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
 ISSI,IS34ML08G088,vcc_min_v,2.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
@@ -9922,15 +10346,12 @@ Samsung,K9K8G08U1M-I,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Re
 Samsung,K9L8G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9L8G08U0M,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9L8G08U0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: K9 NAND numbering chart
-Samsung,K9L8G08U0M-P,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9L8G08U0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: K9 NAND numbering chart
-Samsung,K9L8G08U0M-Y,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9L8G08U1A-I,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Sep. 25st 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9L8G08U1A-I,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Sep. 25st 2006, Preliminary)",1,part number: dies / chip enables
 Samsung,K9LAG08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9LAG08U0M,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9LAG08U0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.7 (June 24th 2006, Advance)",1,part number: K9 NAND numbering chart
-Samsung,K9LAG08U0M-P,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.7 (June 24th 2006, Advance)",1,part number: dies / chip enables
 Samsung,K9MBG08U5M-P,ce_count,4,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9MBG08U5M-Y,ce_count,4,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9MCG08U5M-P,ce_count,4,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.7 (June 24th 2006, Advance)",1,part number: K9 NAND numbering chart
@@ -9980,8 +10401,6 @@ Spansion,S34ML04G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_
 Spansion,S34ML04G200TFI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
 Spansion,S34ML08G101BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
 Spansion,S34ML08G101TFI200,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
-Spansion,S34MS01G100BHI000,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *M (May 03, 2019)",16,part number: dies / chip enables
-Spansion,S34MS01G104BHI010,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *M (May 03, 2019)",16,part number: dies / chip enables
 Spansion,S34MS01G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *E (June 9, 2017)",16,part number: S34 parallel numbering chart
 STMicroelectronics,NAND01GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,Rev 4.0 (February 2006),53,part number: NAND A/B/F numbering chart
 STMicroelectronics,NAND01GW3B2B,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart

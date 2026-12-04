@@ -1923,6 +1923,47 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Dies and planes from the ID bytes; cycle times from "tRC/tWC" lines (user's
+  decision, 5.12.2026).**
+  - **ID bytes.** Samsung-style ID definitions, used by Samsung, Hynix, Toshiba, ISSI,
+    Dosilicon and others, give the dies per chip enable in the 3rd byte (bits 1-0,
+    "Internal Chip Number": 1, 2, 4, 8). They give the planes per chip enable in the 5th
+    byte (bits 3-2, "Plane Number"). The stored ID bytes are decoded this way, to fill
+    empty `luns_per_ce` and `planes_per_lun` (planes ÷ dies):
+    - only where the part's own datasheet defines these fields by those names;
+    - only for parallel parts.
+    - **Not used elsewhere:** Micron's and Winbond's 5th bytes don't follow this layout
+      (decoding it gave 20 Micron and 14 Winbond plane counts that disagree with their
+      datasheets). Their datasheets don't use these field names, so they're left out.
+    - **Tested:** where the database already had the value, 49 of 51 agree. The other
+      two were stored errors:
+      - `S34SL02G2`'s 16 planes, fixed in the previous commit; the ID now gives 2;
+      - `S34ML08G3` (below).
+    - **Open: `S34ML08G3`.** Its parameter page gives 1 LUN, but SkyHigh's numbering
+      chart ("Dual Die, 1CE") and its ID (2 dies) say 2 dies on one CE. A parameter
+      page of a two-die part likely describes one die. The stored 1 is kept until the
+      user decides which source wins.
+  - **"tRC/tWC" feature lines.** Micron's feature lists give both cycle times in one
+    line: "tRC/tWC: 20ns (3.3V), 25ns (1.8V)", "20ns/20ns (3.3V), 30ns/30ns (1.8V)",
+    or "25ns (MIN)".
+    - **Which value:** the one for the part's voltage class, or an unlabelled one for
+      all its devices. All such lines in the datasheet must agree. A line that gives
+      only another class's value gives none.
+    - **Filling:** only cells the AC table left empty.
+    - **Tested:** this agrees with 4 of the 5 stored values it overlaps. The fifth is a
+      contradiction in ESMT's own datasheet: `F59D4G81XB` has a line "tRC/tWC: 30ns"
+      and an AC table giving 45 ns. The table's value stays.
+    - **One more datasheet inconsistency:** Micron `MT29F8G08ABBCAH4` (1.8 V) now gets
+      30 ns from its line, while its parameter page claims timing mode 4 (≤ 25 ns). The
+      consistency check reports it as its 44th warning.
+  - **Result:** 419 empty cells filled; no value changed:
+    - `luns_per_ce` 131 (Toshiba 43, ISSI 22, Dosilicon 19, Samsung 14, Hynix 10,
+      Numonyx 10, …);
+    - `planes_per_lun` 117 (ISSI 22, Dosilicon 19, Toshiba 15, GigaDevice 14,
+      Samsung 14, …);
+    - `t_rc_ns` 85 and `t_wc_ns` 86 (Micron).
+    11 more LUN counts, already filled with the same value by the part-number rule, now
+    name this rule. Stage 2 has 510 rows.
 - **Consistency check (5.12.2026).** `utils/check_consistency.py` checks each part's
   columns against each other. It runs on every push and at the end of each build.
   - **Errors:**
