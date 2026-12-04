@@ -1923,6 +1923,57 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Parameter-page rows per device, and timing tables with a column per device
+  (5.12.2026).**
+  - **Rows labelled with part numbers.** Some parameter pages give a value per device
+    in one row, each labelled with a part number:
+    - Micron: "100 Number of logical units MT29F4G08ABBDA3W 01h MT29F8G08ADBDA3W 02h";
+    - SkyHigh: "96-99 Number of blocks per LUN S34MS02G1: 00h, 08h, … S34MS04G1:
+      00h, 10h, …".
+
+    The reader skipped such rows. Now the value labelled with the part's own number (the
+    label is the part number or its start, at least 8 characters) is taken. A row whose
+    description is followed by a plain value isn't read this way, since its next labels
+    belong to later rows.
+    - **Timing mode and planes:** used directly.
+    - **LUN count:** used only when it makes the page's geometry (blocks per LUN × LUNs
+      × pages per block × page size × CEs) the part's density. Micron's page labels
+      `MT29F16G08AJADAWP` with 4, the package's dies; Micron's chart gives 4 dies on 2
+      CE#, so 2 LUNs per CE. That value was caught in review before commit.
+    - **Unlabelled values on the same page:** with the part's own rows merged in, the
+      geometry check for datasheets covering several densities (`page_fits`) now
+      succeeds for parts it couldn't place. The page's unlabelled values (planes, timing
+      mode) then apply to the part.
+    - **Tested:** of the 138 stage-2 questions about such pages, 31 were resolved
+      this way before the rule went in, every one with the value that had been
+      asked.
+  - **Timing tables with a column per device.** Samsung's AC tables have a column per
+    device under Min and under Max. The header names the devices twice ("Min Max
+    Parameter Symbol Unit K9F1G08Q0A K9F1G08U0A K9F1G08Q0A K9F1G08U0A", or
+    "1.8V 3.3V 1.8V 3.3V"), and the row gives "tRC 50 30 - - ns".
+    - **The part's column:** a label that is its part number (`X` in a label stands
+      for any character, as in `K9F12XXD0A`), its density, or a voltage in its Vcc
+      range. All columns that fit must agree.
+    - **Only clean headers:** a header whose labels don't repeat exactly isn't read.
+      In `K9W8G08U1M`'s, text extraction puts the 3.3 V label before the 1.8 V one, and
+      reading it in order would swap the values.
+    - **Tested:** the reader gave the stored value for all 118 values it overlaps
+      (`t_r_us` 47, `t_rc_ns` 42, `t_wc_ns` 29), with no disagreement. It only fills
+      cells still empty after the other timing rules.
+  - **Result:** 98 empty cells filled; no value changed:
+    - `onfi_timing_mode` 56 (Micron);
+    - `luns_per_ce` 21 (SkyHigh 11, Spansion 10);
+    - `planes_per_lun` 8 (Micron 6, SkyHigh 2);
+    - `t_rc_ns` 6, `t_wc_ns` 6, `t_r_us` 1 (Samsung).
+    Stage 2 went from 551 to 517 rows.
+  - **Not automated: the side of a parameter-page read time.** Where a datasheet also
+    gives an ECC pair, the parameter page's tR matches the ECC-on side for GigaDevice
+    (6 parts), Macronix (4), Toshiba (2) and XTX (1), but both sides for Micron (4 off,
+    2 on), and neither side for 64 of 148 Winbond parts. Most of the 174 questions are
+    for vendors with no such example (Alliance, Etron, Longsys, ESMT, ISSI). A rule per
+    vendor would rest on too few cases, so these stay in stage 2. A reader for feature
+    lines giving both sides ("25µs with ECC disabled; 70µs with ECC enabled") found only
+    3 parts, one of them from interleaved text, so it wasn't added either.
 - **Part numbers decoded with the vendors' numbering charts (user's decision, 4.12.2026).**
   Most datasheets print a chart of how the part number is built. The charts are written
   down as tables in `part_numbers/` (`schemes.csv`: a pattern per numbering scheme, with

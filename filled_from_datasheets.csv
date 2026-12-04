@@ -3538,6 +3538,8 @@ Micron,MT29F128G08CKCCBH2,page_size_b,4096,,datasheets/MT29F32G08CBACA.pdf,Rev. 
 Micron,MT29F128G08CKCCBH2,oob_size_b,224,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features: page size statement
 Micron,MT29F128G08CKCCBH2,pages_per_block,256,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,features / organization: block size in pages
 Micron,MT29F128G08CKCCBH2,onfi_version,2.2,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,56,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F128G08CKCCBH2,planes_per_lun,2,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,58,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F128G08CKCCBH2,onfi_timing_mode,5,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,59,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Micron,MT29F128G08CKCCBH2,block_count,16384,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,1,stated number of blocks matching the geometry
 Micron,MT29F128G08CKCCBH2,id_bytes,2C 88 05 CA A9 00 00 00,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,54,Read ID table: row of the part
 Micron,MT29F128G08CKCCBH2,t_prog_us,1300,,datasheets/MT29F32G08CBACA.pdf,Rev. D 12/11,124,timing table: page program time (typical)
@@ -3584,6 +3586,7 @@ Micron,MT29F16G08AJADAWP,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev.
 Micron,MT29F16G08AJADAWP,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F16G08AJADAWP,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F16G08AJADAWP,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F16G08AJADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F16G08AJADAWP,block_count,16384,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F16G08AJADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F16G08AJADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -3672,6 +3675,7 @@ Micron,MT29F1G08ABAFAH4-AAT:F,pages_per_block,64,,datasheets/Micron__m78a__cfa32
 Micron,MT29F1G08ABAFAH4-AAT:F,onfi_version,1.0,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABAFAH4-AAT:F,luns_per_ce,1,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABAFAH4-AAT:F,planes_per_lun,2,,datasheets/Micron__m78a__cfa328.pdf,,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABAFAH4-AAT:F,onfi_timing_mode,5,,datasheets/Micron__m78a__cfa328.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAH4-AAT:F,vcc_min_v,2.7,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAH4-AAT:F,vcc_max_v,3.6,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -3686,6 +3690,7 @@ Micron,MT29F1G08ABAFAH4-ITE:F,pages_per_block,64,,datasheets/m78a-1gb-embedded.p
 Micron,MT29F1G08ABAFAH4-ITE:F,onfi_version,1.0,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABAFAH4-ITE:F,luns_per_ce,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABAFAH4-ITE:F,planes_per_lun,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABAFAH4-ITE:F,onfi_timing_mode,5,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAH4-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAH4-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,stated number of blocks matching the geometry
 Micron,MT29F1G08ABAFAH4-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
@@ -3698,6 +3703,7 @@ Micron,MT29F1G08ABAFAWP-AAT:F,pages_per_block,64,,datasheets/Micron__m78a__cfa32
 Micron,MT29F1G08ABAFAWP-AAT:F,onfi_version,1.0,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABAFAWP-AAT:F,luns_per_ce,1,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABAFAWP-AAT:F,planes_per_lun,2,,datasheets/Micron__m78a__cfa328.pdf,,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABAFAWP-AAT:F,onfi_timing_mode,5,,datasheets/Micron__m78a__cfa328.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAWP-AAT:F,vcc_min_v,2.7,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAWP-AAT:F,vcc_max_v,3.6,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAWP-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -3712,6 +3718,7 @@ Micron,MT29F1G08ABAFAWP-ITE:F,pages_per_block,64,,datasheets/m78a-1gb-embedded.p
 Micron,MT29F1G08ABAFAWP-ITE:F,onfi_version,1.0,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABAFAWP-ITE:F,luns_per_ce,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABAFAWP-ITE:F,planes_per_lun,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,35,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABAFAWP-ITE:F,onfi_timing_mode,5,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAWP-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAWP-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,stated number of blocks matching the geometry
 Micron,MT29F1G08ABAFAWP-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
@@ -3724,6 +3731,7 @@ Micron,MT29F1G08ABBFAH4-AAT:F,pages_per_block,64,,datasheets/Micron__m78a__cfa32
 Micron,MT29F1G08ABBFAH4-AAT:F,onfi_version,1.0,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABBFAH4-AAT:F,luns_per_ce,1,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABBFAH4-AAT:F,planes_per_lun,2,,datasheets/Micron__m78a__cfa328.pdf,,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABBFAH4-AAT:F,onfi_timing_mode,3,,datasheets/Micron__m78a__cfa328.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABBFAH4-AAT:F,vcc_min_v,1.7,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-AAT:F,vcc_max_v,1.95,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -3737,6 +3745,7 @@ Micron,MT29F1G08ABBFAH4-ITE:F,pages_per_block,64,,datasheets/m78a-1gb-embedded.p
 Micron,MT29F1G08ABBFAH4-ITE:F,onfi_version,1.0,,datasheets/m78a-1gb-embedded.pdf,,35,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G08ABBFAH4-ITE:F,luns_per_ce,1,,datasheets/m78a-1gb-embedded.pdf,,35,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G08ABBFAH4-ITE:F,planes_per_lun,2,,datasheets/m78a-1gb-embedded.pdf,,35,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G08ABBFAH4-ITE:F,onfi_timing_mode,3,,datasheets/m78a-1gb-embedded.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABBFAH4-ITE:F,vcc_min_v,1.7,,datasheets/m78a-1gb-embedded.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-ITE:F,vcc_max_v,1.95,,datasheets/m78a-1gb-embedded.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -3750,6 +3759,7 @@ Micron,MT29F1G16ABBFAH4-AAT:F,pages_per_block,64,,datasheets/Micron__m78a__cfa32
 Micron,MT29F1G16ABBFAH4-AAT:F,onfi_version,1.0,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F1G16ABBFAH4-AAT:F,luns_per_ce,1,,datasheets/Micron__m78a__cfa328.pdf,,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F1G16ABBFAH4-AAT:F,planes_per_lun,2,,datasheets/Micron__m78a__cfa328.pdf,,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F1G16ABBFAH4-AAT:F,onfi_timing_mode,3,,datasheets/Micron__m78a__cfa328.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G16ABBFAH4-AAT:F,vcc_min_v,1.7,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G16ABBFAH4-AAT:F,vcc_max_v,1.95,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G16ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -3944,6 +3954,7 @@ Micron,MT29F2G08AAD,oob_size_b,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,
 Micron,MT29F2G08AAD,pages_per_block,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,features / organization: block size in pages
 Micron,MT29F2G08AAD,onfi_version,1.0,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,32,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08AAD,planes_per_lun,1,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08AAD,onfi_timing_mode,4,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08AAD,block_count,2048,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,stated number of blocks matching the geometry
 Micron,MT29F2G08AAD,id_bytes,2C DA,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,30,Read ID table: byte rows
 Micron,MT29F2G08AAD,t_prog_us,220,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,"features: page program time (typical), labelled for the part"
@@ -3955,6 +3966,7 @@ Micron,MT29F2G08ABAEAH4-IT:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf
 Micron,MT29F2G08ABAEAH4-IT:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAEAH4-IT:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAEAH4-IT:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAEAH4-IT:E,onfi_timing_mode,5,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAEAH4-IT:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4-IT:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -3968,6 +3980,7 @@ Micron,MT29F2G08ABAEAH4:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf,Re
 Micron,MT29F2G08ABAEAH4:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAEAH4:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAEAH4:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAEAH4:E,onfi_timing_mode,5,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAEAH4:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -3981,6 +3994,7 @@ Micron,MT29F2G08ABAEAWP-IT:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf
 Micron,MT29F2G08ABAEAWP-IT:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAEAWP-IT:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAEAWP-IT:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAEAWP-IT:E,onfi_timing_mode,5,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAEAWP-IT:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP-IT:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -3994,6 +4008,7 @@ Micron,MT29F2G08ABAEAWP:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf,Re
 Micron,MT29F2G08ABAEAWP:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAEAWP:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAEAWP:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAEAWP:E,onfi_timing_mode,5,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAEAWP:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4007,6 +4022,7 @@ Micron,MT29F2G08ABAGAH4-AAT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAH4-AAT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAH4-AAT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAH4-AAT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAH4-AAT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAH4-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4020,6 +4036,7 @@ Micron,MT29F2G08ABAGAH4-AIT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAH4-AIT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAH4-AIT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAH4-AIT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAH4-AIT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAH4-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4033,6 +4050,7 @@ Micron,MT29F2G08ABAGAH4-IT:G,pages_per_block,64,,datasheets/m79a_2gb_embedded_na
 Micron,MT29F2G08ABAGAH4-IT:G,onfi_version,1.0,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAH4-IT:G,luns_per_ce,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAH4-IT:G,planes_per_lun,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAH4-IT:G,onfi_timing_mode,5,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAH4-IT:G,vcc_min_v,2.7,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-IT:G,vcc_max_v,3.6,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4047,6 +4065,7 @@ Micron,MT29F2G08ABAGAH4-ITE:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAH4-ITE:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAH4-ITE:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAH4-ITE:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAH4-ITE:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAH4-ITE:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-ITE:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4060,6 +4079,7 @@ Micron,MT29F2G08ABAGAWP-AAT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAWP-AAT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAWP-AAT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAWP-AAT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAWP-AAT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAWP-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4073,6 +4093,7 @@ Micron,MT29F2G08ABAGAWP-AIT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAWP-AIT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAWP-AIT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAWP-AIT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAWP-AIT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAWP-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4086,6 +4107,7 @@ Micron,MT29F2G08ABAGAWP-IT:G,pages_per_block,64,,datasheets/m79a_2gb_embedded_na
 Micron,MT29F2G08ABAGAWP-IT:G,onfi_version,1.0,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAWP-IT:G,luns_per_ce,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAWP-IT:G,planes_per_lun,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAWP-IT:G,onfi_timing_mode,5,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAWP-IT:G,vcc_min_v,2.7,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-IT:G,vcc_max_v,3.6,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4100,6 +4122,7 @@ Micron,MT29F2G08ABAGAWP-ITE:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABAGAWP-ITE:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABAGAWP-ITE:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABAGAWP-ITE:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABAGAWP-ITE:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABAGAWP-ITE:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-ITE:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4113,6 +4136,7 @@ Micron,MT29F2G08ABBEAH4-IT:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf
 Micron,MT29F2G08ABBEAH4-IT:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABBEAH4-IT:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABBEAH4-IT:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABBEAH4-IT:E,onfi_timing_mode,4,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABBEAH4-IT:E,vcc_min_v,1.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAH4-IT:E,vcc_max_v,1.95,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAH4-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4127,6 +4151,7 @@ Micron,MT29F2G08ABBEAHC-IT:E,pages_per_block,64,,datasheets/MT29F2G16ABBEAHC.pdf
 Micron,MT29F2G08ABBEAHC-IT:E,onfi_version,1.0,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABBEAHC-IT:E,luns_per_ce,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),38,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABBEAHC-IT:E,planes_per_lun,2,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),39,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABBEAHC-IT:E,onfi_timing_mode,4,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABBEAHC-IT:E,vcc_min_v,1.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAHC-IT:E,vcc_max_v,1.95,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAHC-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4141,6 +4166,7 @@ Micron,MT29F2G08ABBGAH4-AAT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G08ABBGAH4-AAT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABBGAH4-AAT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABBGAH4-AAT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABBGAH4-AAT:G,onfi_timing_mode,3,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABBGAH4-AAT:G,vcc_min_v,1.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-AAT:G,vcc_max_v,1.95,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4155,6 +4181,7 @@ Micron,MT29F2G08ABBGAH4-IT:G,pages_per_block,64,,datasheets/m79a_2gb_embedded_na
 Micron,MT29F2G08ABBGAH4-IT:G,onfi_version,1.0,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABBGAH4-IT:G,luns_per_ce,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G08ABBGAH4-IT:G,planes_per_lun,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABBGAH4-IT:G,onfi_timing_mode,3,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABBGAH4-IT:G,vcc_min_v,1.7,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-IT:G,vcc_max_v,1.95,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
@@ -4167,6 +4194,7 @@ Micron,MT29F2G08ABD,oob_size_b,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,
 Micron,MT29F2G08ABD,pages_per_block,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,features / organization: block size in pages
 Micron,MT29F2G08ABD,onfi_version,1.0,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,32,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G08ABD,planes_per_lun,1,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G08ABD,onfi_timing_mode,2,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G08ABD,block_count,2048,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,stated number of blocks matching the geometry
 Micron,MT29F2G08ABD,t_prog_us,300,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,"features: page program time (typical), labelled for the part"
 Micron,MT29F2G08ABD,t_r_us,25,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,68,timing table: page read time (max)
@@ -4183,6 +4211,7 @@ Micron,MT29F2G16AAD,oob_size_b,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,
 Micron,MT29F2G16AAD,pages_per_block,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,features / organization: block size in pages
 Micron,MT29F2G16AAD,onfi_version,1.0,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,32,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G16AAD,planes_per_lun,1,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G16AAD,onfi_timing_mode,4,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G16AAD,block_count,2048,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,stated number of blocks matching the geometry
 Micron,MT29F2G16AAD,t_prog_us,220,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,"features: page program time (typical), labelled for the part"
 Micron,MT29F2G16AAD,t_r_us,25,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,68,timing table: page read time (max)
@@ -4193,6 +4222,7 @@ Micron,MT29F2G16ABAGAWP-AAT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G16ABAGAWP-AAT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G16ABAGAWP-AAT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G16ABAGAWP-AAT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G16ABAGAWP-AAT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G16ABAGAWP-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4206,6 +4236,7 @@ Micron,MT29F2G16ABAGAWP-AIT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G16ABAGAWP-AIT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G16ABAGAWP-AIT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G16ABAGAWP-AIT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G16ABAGAWP-AIT:G,onfi_timing_mode,5,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G16ABAGAWP-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4219,6 +4250,7 @@ Micron,MT29F2G16ABBGAH4-AIT:G,pages_per_block,64,,datasheets/MT29F2G08ABAGAH4.pd
 Micron,MT29F2G16ABBGAH4-AIT:G,onfi_version,1.0,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G16ABBGAH4-AIT:G,luns_per_ce,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,37,"ONFI parameter page, byte 100 (LUNs)"
 Micron,MT29F2G16ABBGAH4-AIT:G,planes_per_lun,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,38,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G16ABBGAH4-AIT:G,onfi_timing_mode,3,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G16ABBGAH4-AIT:G,vcc_min_v,1.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABBGAH4-AIT:G,vcc_max_v,1.95,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABBGAH4-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
@@ -4231,6 +4263,7 @@ Micron,MT29F2G16ABD,oob_size_b,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,
 Micron,MT29F2G16ABD,pages_per_block,64,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,features / organization: block size in pages
 Micron,MT29F2G16ABD,onfi_version,1.0,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,32,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F2G16ABD,planes_per_lun,1,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,33,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F2G16ABD,onfi_timing_mode,2,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F2G16ABD,block_count,2048,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,stated number of blocks matching the geometry
 Micron,MT29F2G16ABD,t_prog_us,300,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,1,"features: page program time (typical), labelled for the part"
 Micron,MT29F2G16ABD,t_r_us,25,,datasheets/MT29F2G16AADWPDTR.PDF,Rev. A 8/08,68,timing table: page read time (max)
@@ -4239,10 +4272,10 @@ Micron,MT29F32G08ABAAAWP-ITZ:A,page_size_b,8192,,datasheets/Micron__MT29F256G08A
 Micron,MT29F32G08ABAAAWP-ITZ:A,oob_size_b,448,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features: page size statement
 Micron,MT29F32G08ABAAAWP-ITZ:A,pages_per_block,128,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,features / organization: block size in pages
 Micron,MT29F32G08ABAAAWP-ITZ:A,onfi_version,2.2,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),62,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F32G08ABAAAWP-ITZ:A,luns_per_ce,1,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F32G08ABAAAWP-ITZ:A,planes_per_lun,2,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),65,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F32G08ABAAAWP-ITZ:A,onfi_timing_mode,5,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),66,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Micron,MT29F32G08ABAAAWP-ITZ:A,ce_count,1,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F32G08ABAAAWP-ITZ:A,luns_per_ce,1,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F32G08ABAAAWP-ITZ:A,block_count,4096,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),1,stated number of blocks matching the geometry
 Micron,MT29F32G08ABAAAWP-ITZ:A,id_bytes,2C 68 00 27 A9 00 00 00,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),60,Read ID table: row of the part
 Micron,MT29F32G08ABAAAWP-ITZ:A,t_prog_us,350,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),132,timing table: page program time (typical)
@@ -4379,11 +4412,12 @@ Micron,MT29F4G08ABADAH4-AATX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAH4-AATX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4-AATX:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAH4-AATX:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAH4-AATX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-AATX:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAH4-AATX:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-AATX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AATX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AATX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAH4-AATX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAH4-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4393,11 +4427,12 @@ Micron,MT29F4G08ABADAH4-AITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAH4-AITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4-AITX:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAH4-AITX:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAH4-AITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-AITX:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAH4-AITX:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-AITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAH4-AITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAH4-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4407,11 +4442,12 @@ Micron,MT29F4G08ABADAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABADAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAH4-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAH4-IT:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAH4-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAH4-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4421,11 +4457,12 @@ Micron,MT29F4G08ABADAH4:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAH4:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAH4:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAH4:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAH4:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAH4:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAH4:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAH4:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAH4:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAH4:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4435,11 +4472,12 @@ Micron,MT29F4G08ABADAWP-AATX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAWP-AATX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-AATX:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAWP-AATX:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAWP-AATX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-AATX:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAWP-AATX:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-AATX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AATX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AATX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAWP-AATX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAWP-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4449,11 +4487,12 @@ Micron,MT29F4G08ABADAWP-AITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev
 Micron,MT29F4G08ABADAWP-AITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-AITX:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAWP-AITX:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAWP-AITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-AITX:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAWP-AITX:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-AITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAWP-AITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAWP-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4463,11 +4502,12 @@ Micron,MT29F4G08ABADAWP-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABADAWP-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAWP-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAWP-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAWP-IT:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAWP-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAWP-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4477,11 +4517,12 @@ Micron,MT29F4G08ABADAWP-ITX:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev.
 Micron,MT29F4G08ABADAWP-ITX:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP-ITX:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAWP-ITX:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAWP-ITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-ITX:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAWP-ITX:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAWP-ITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-ITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-ITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAWP-ITX:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-ITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAWP-ITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP-ITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4491,11 +4532,12 @@ Micron,MT29F4G08ABADAWP:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAWP:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABADAWP:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABADAWP:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABADAWP:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABADAWP:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABADAWP:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABADAWP:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABADAWP:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABADAWP:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
 Micron,MT29F4G08ABADAWP:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
@@ -4569,11 +4611,12 @@ Micron,MT29F4G08ABBDAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABBDAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAH4-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABBDAH4-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABBDAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABBDAH4-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABBDAH4-IT:D,onfi_timing_mode,4,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABBDAH4-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABBDAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
@@ -4582,11 +4625,12 @@ Micron,MT29F4G08ABBDAH4:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABBDAH4:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAH4:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABBDAH4:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABBDAH4:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABBDAH4:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABBDAH4:D,onfi_timing_mode,4,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABBDAH4:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABBDAH4:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
@@ -4595,11 +4639,12 @@ Micron,MT29F4G08ABBDAHC-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G08ABBDAHC-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G08ABBDAHC-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G08ABBDAHC-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G08ABBDAHC-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G08ABBDAHC-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G08ABBDAHC-IT:D,onfi_timing_mode,4,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G08ABBDAHC-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAHC-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAHC-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G08ABBDAHC-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAHC-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G08ABBDAHC-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAHC-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
@@ -4650,6 +4695,7 @@ Micron,MT29F4G16ABADAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 1
 Micron,MT29F4G16ABADAH4,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F4G16ABADAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F4G16ABADAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G16ABADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABADAH4,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -4659,6 +4705,7 @@ Micron,MT29F4G16ABADAWP,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 1
 Micron,MT29F4G16ABADAWP,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F4G16ABADAWP,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F4G16ABADAWP,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G16ABADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABADAWP,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -4667,11 +4714,12 @@ Micron,MT29F4G16ABBDAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F4G16ABBDAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F4G16ABBDAH4-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F4G16ABBDAH4-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F4G16ABBDAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F4G16ABBDAH4-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G16ABBDAH4-IT:D,onfi_timing_mode,4,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABBDAH4-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G16ABBDAH4-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G16ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F4G16ABBDAH4-IT:D,luns_per_ce,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G16ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
@@ -4681,6 +4729,7 @@ Micron,MT29F4G16ABBDAHC,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 1
 Micron,MT29F4G16ABBDAHC,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F4G16ABBDAHC,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F4G16ABBDAHC,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F4G16ABBDAHC,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABBDAHC,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F4G16ABBDAHC,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAHC,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -4737,6 +4786,8 @@ Micron,MT29F64G08AJABAWP,page_size_b,4096,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_
 Micron,MT29F64G08AJABAWP,oob_size_b,224,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features: page size statement
 Micron,MT29F64G08AJABAWP,pages_per_block,128,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,features / organization: block size in pages
 Micron,MT29F64G08AJABAWP,onfi_version,2.1,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,61,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F64G08AJABAWP,planes_per_lun,2,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,64,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F64G08AJABAWP,onfi_timing_mode,4,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,65,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Micron,MT29F64G08AJABAWP,block_count,16384,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,1,stated number of blocks matching the geometry
 Micron,MT29F64G08AJABAWP,id_bytes,2C 68 01 A6 89 00 00 00,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,54,Read ID table: row of the part
 Micron,MT29F64G08AJABAWP,t_prog_us,230,,datasheets/M62B_16Gb_32Gb_64Gb_128Gb_AsyncSync_NAND.pdf,Rev. E 3/10,123,timing table: page program time (typical)
@@ -4865,11 +4916,12 @@ Micron,MT29F8G08ABACAH4-IT:C,page_size_b,4096,,datasheets/Micron__Micron-8Gb-Rev
 Micron,MT29F8G08ABACAH4-IT:C,oob_size_b,224,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
 Micron,MT29F8G08ABACAH4-IT:C,pages_per_block,64,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features / organization: block size in pages
 Micron,MT29F8G08ABACAH4-IT:C,onfi_version,1.0,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,39,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G08ABACAH4-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F8G08ABACAH4-IT:C,planes_per_lun,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,41,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G08ABACAH4-IT:C,onfi_timing_mode,5,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ABACAH4-IT:C,vcc_min_v,2.7,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAH4-IT:C,vcc_max_v,3.6,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAH4-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F8G08ABACAH4-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABACAH4-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ABACAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAH4-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
@@ -4879,11 +4931,12 @@ Micron,MT29F8G08ABACAWP-IT:C,page_size_b,4096,,datasheets/Micron__Micron-8Gb-Rev
 Micron,MT29F8G08ABACAWP-IT:C,oob_size_b,224,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
 Micron,MT29F8G08ABACAWP-IT:C,pages_per_block,64,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features / organization: block size in pages
 Micron,MT29F8G08ABACAWP-IT:C,onfi_version,1.0,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,39,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G08ABACAWP-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F8G08ABACAWP-IT:C,planes_per_lun,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,41,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G08ABACAWP-IT:C,onfi_timing_mode,5,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ABACAWP-IT:C,vcc_min_v,2.7,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAWP-IT:C,vcc_max_v,3.6,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAWP-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F8G08ABACAWP-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABACAWP-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ABACAWP-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAWP-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
@@ -4893,11 +4946,12 @@ Micron,MT29F8G08ABBCAH4-IT:C,page_size_b,4096,,datasheets/Micron__Micron-8Gb-Rev
 Micron,MT29F8G08ABBCAH4-IT:C,oob_size_b,224,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features: page size statement
 Micron,MT29F8G08ABBCAH4-IT:C,pages_per_block,64,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,features / organization: block size in pages
 Micron,MT29F8G08ABBCAH4-IT:C,onfi_version,1.0,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,39,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G08ABBCAH4-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
 Micron,MT29F8G08ABBCAH4-IT:C,planes_per_lun,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,41,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G08ABBCAH4-IT:C,onfi_timing_mode,4,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ABBCAH4-IT:C,vcc_min_v,1.7,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABBCAH4-IT:C,vcc_max_v,1.95,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABBCAH4-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F8G08ABBCAH4-IT:C,luns_per_ce,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABBCAH4-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ABBCAH4-IT:C,id_bytes,2C A3,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,36,Read ID table: byte rows
 Micron,MT29F8G08ABBCAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
@@ -4908,10 +4962,12 @@ Micron,MT29F8G08ADADAH4-IT:D,page_size_b,2048,,datasheets/MICTS06228-1.pdf,Rev. 
 Micron,MT29F8G08ADADAH4-IT:D,oob_size_b,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features: page size statement
 Micron,MT29F8G08ADADAH4-IT:D,pages_per_block,64,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,features / organization: block size in pages
 Micron,MT29F8G08ADADAH4-IT:D,onfi_version,1.0,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G08ADADAH4-IT:D,luns_per_ce,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, byte 100 (LUNs), value labelled with the part number"
+Micron,MT29F8G08ADADAH4-IT:D,planes_per_lun,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G08ADADAH4-IT:D,onfi_timing_mode,5,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ADADAH4-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ADADAH4-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ADADAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
-Micron,MT29F8G08ADADAH4-IT:D,luns_per_ce,2,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ADADAH4-IT:D,block_count,8192,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ADADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F8G08ADADAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
@@ -4920,6 +4976,8 @@ Micron,MT29F8G08ADBDAH4,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G08ADBDAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F8G08ADBDAH4,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F8G08ADBDAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G08ADBDAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G08ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G08ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G08ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -4947,6 +5005,8 @@ Micron,MT29F8G16ADADAH4,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G16ADADAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F8G16ADADAH4,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F8G16ADADAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G16ADADAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G16ADADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G16ADADAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G16ADADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -4955,6 +5015,8 @@ Micron,MT29F8G16ADBDAH4,page_size_b,2048,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G16ADBDAH4,oob_size_b,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features: page size statement
 Micron,MT29F8G16ADBDAH4,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,features / organization: block size in pages
 Micron,MT29F8G16ADBDAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
+Micron,MT29F8G16ADBDAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Micron,MT29F8G16ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G16ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
 Micron,MT29F8G16ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
@@ -5084,13 +5146,15 @@ Samsung,K9F1208U0A,block_count,4096,,datasheets/K9F1208U0A.pdf,,9,stated number 
 Samsung,K9F1208U0A,t_r_us,12,,datasheets/K9F1208U0A.pdf,,3,"features: page read time (max), the only value the datasheet gives"
 Samsung,K9F1208U0A,t_prog_us,200,,datasheets/K9F1208U0A.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1208U0A,t_bers_ms,2,,datasheets/K9F1208U0A.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9F1208U0A,t_rc_ns,50,,datasheets/K9F1208U0A.pdf,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9F1208U0A,t_wc_ns,50,,datasheets/K9F1208U0A.pdf,,,"timing table: write cycle time (min), the part's column"
 Samsung,K9F1208U0B,bus_width,x8,,datasheets/K9F1208Q0B.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1208U0B,package,TSOP1 / FBGA / WSOP1,,datasheets/K9F1208Q0B.PDF,,,product list: package cell of the part
 Samsung,K9F1208U0B,block_count,4096,,datasheets/K9F1208Q0B.PDF,,8,stated number of blocks matching the geometry
 Samsung,K9F1208U0B,t_r_us,15,,datasheets/K9F1208Q0B.PDF,,2,"features: page read time (max), the only value the datasheet gives"
 Samsung,K9F1208U0B,t_prog_us,200,,datasheets/K9F1208Q0B.PDF,,2,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1208U0B,t_bers_ms,2,,datasheets/K9F1208Q0B.PDF,,2,"features: block erase time (typical), confirmed by the timing table"
-Samsung,K9F1208U0B,t_rc_ns,50,,datasheets/K9F1208Q0B.PDF,,15,AC table: read cycle time (min)
+Samsung,K9F1208U0B,t_rc_ns,50,,datasheets/K9F1208Q0B.PDF,,,"timing table: read cycle time (min), the part's column"
 Samsung,K9F1208U0B,t_wc_ns,45,,datasheets/K9F1208Q0B.PDF,,14,AC table: write cycle time (min)
 Samsung,K9F1208U0M,bus_width,x8,,datasheets/K9F1208U0M-.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1208U0M,block_count,4096,,datasheets/K9F1208U0M-.PDF,,7,stated number of blocks matching the geometry
@@ -5105,6 +5169,8 @@ Samsung,K9F1G08U0A,block_count,1024,,datasheets/K9F1G08Q0A.PDF,,6,stated number 
 Samsung,K9F1G08U0A,t_r_us,25,,datasheets/K9F1G08Q0A.PDF,,2,"features: page read time (max), confirmed by the timing table"
 Samsung,K9F1G08U0A,t_prog_us,300,,datasheets/K9F1G08Q0A.PDF,,2,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1G08U0A,t_bers_ms,2,,datasheets/K9F1G08Q0A.PDF,,2,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9F1G08U0A,t_rc_ns,30,,datasheets/K9F1G08Q0A.PDF,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9F1G08U0A,t_wc_ns,30,,datasheets/K9F1G08Q0A.PDF,,,"timing table: write cycle time (min), the part's column"
 Samsung,K9F1G08U0B,bus_width,x8,,datasheets/K9F1G08U0B.PDF,,2,memory organization (e.g. 128M x 8)
 Samsung,K9F1G08U0B,package,TSOP1,,datasheets/K9F1G08U0B.PDF,,,product list: package cell of the part
 Samsung,K9F1G08U0B,block_count,1024,,datasheets/K9F1G08U0B.PDF,,6,stated number of blocks matching the geometry
@@ -5119,10 +5185,14 @@ Samsung,K9F2G08U0A,block_count,2048,,datasheets/K9F2G08UXA.PDF,,9,stated number 
 Samsung,K9F2G08U0A,t_r_us,25,,datasheets/K9F2G08UXA.PDF,,3,"features: page read time (max), confirmed by the timing table"
 Samsung,K9F2G08U0A,t_prog_us,200,,datasheets/K9F2G08UXA.PDF,,3,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F2G08U0A,t_bers_ms,1.5,,datasheets/K9F2G08UXA.PDF,,3,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9F2G08U0A,t_rc_ns,25,,datasheets/K9F2G08UXA.PDF,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9F2G08U0A,t_wc_ns,25,,datasheets/K9F2G08UXA.PDF,,,"timing table: write cycle time (min), the part's column"
 Samsung,K9F2G08U0M,block_count,2048,,datasheets/K9K4G08U1M.PDF,,8,stated number of blocks matching the geometry
 Samsung,K9F2G08U0M,t_r_us,25,,datasheets/K9K4G08U1M.PDF,,4,"features: page read time (max), confirmed by the timing table"
 Samsung,K9F2G08U0M,t_prog_us,200,,datasheets/K9K4G08U1M.PDF,,4,"features: page program time (typical), the only value the datasheet gives"
 Samsung,K9F2G08U0M,t_bers_ms,2,,datasheets/K9K4G08U1M.PDF,,4,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9F2G08U0M,t_rc_ns,30,,datasheets/K9K4G08U1M.PDF,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9F2G08U0M,t_wc_ns,30,,datasheets/K9K4G08U1M.PDF,,,"timing table: write cycle time (min), the part's column"
 Samsung,K9F4G08U0A,bus_width,x8,,datasheets/K9XXG08UXA.PDF,,2,memory organization (e.g. 128M x 8)
 Samsung,K9F4G08U0A,block_count,4096,,datasheets/K9XXG08UXA.PDF,,8,stated number of blocks matching the geometry
 Samsung,K9F4G08U0A,t_r_us,25,,datasheets/K9XXG08UXA.PDF,,3,"features: page read time (max), confirmed by the timing table"
@@ -5178,11 +5248,16 @@ Samsung,K9K1G08U0B,package,FBGA,,datasheets/K9K1G08U0B.pdf,,,product list: packa
 Samsung,K9K1G08U0B,block_count,8192,,datasheets/K9K1G08U0B.pdf,,6,stated number of blocks matching the geometry
 Samsung,K9K1G08U0B,t_prog_us,200,,datasheets/K9K1G08U0B.pdf,,2,"features: page program time (typical), the only value the datasheet gives"
 Samsung,K9K1G08U0B,t_bers_ms,2,,datasheets/K9K1G08U0B.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9K1G08U0B,t_rc_ns,50,,datasheets/K9K1G08U0B.pdf,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9K1G08U0B,t_wc_ns,50,,datasheets/K9K1G08U0B.pdf,,,"timing table: write cycle time (min), the part's column"
+Samsung,K9K1G08U0B,t_r_us,15,,datasheets/K9K1G08U0B.pdf,,,"timing table: page read time (max), the part's column"
 Samsung,K9K2G08U0A,bus_width,x8,,datasheets/K9K2G08U0A.pdf,,2,memory organization (e.g. 128M x 8)
 Samsung,K9K2G08U0A,package,WSOP1,,datasheets/K9K2G08U0A.pdf,,,product list: package cell of the part
 Samsung,K9K2G08U0A,block_count,2048,,datasheets/K9K2G08U0A.pdf,,8,stated number of blocks matching the geometry
 Samsung,K9K2G08U0A,t_r_us,25,,datasheets/K9K2G08U0A.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Samsung,K9K2G08U0A,t_bers_ms,2,,datasheets/K9K2G08U0A.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9K2G08U0A,t_rc_ns,30,,datasheets/K9K2G08U0A.pdf,,,"timing table: read cycle time (min), the part's column"
+Samsung,K9K2G08U0A,t_wc_ns,30,,datasheets/K9K2G08U0A.pdf,,,"timing table: write cycle time (min), the part's column"
 Samsung,K9K2G08U1A,bus_width,x8,,datasheets/K9K2G08U1A.pdf,,1,memory organization (e.g. 128M x 8)
 Samsung,K9K2G08U1A,package,52-ULGA,,datasheets/K9K2G08U1A.pdf,,,product list: package cell of the part
 Samsung,K9K2G08U1A,block_count,2048,,datasheets/K9K2G08U1A.pdf,,10,stated number of blocks matching the geometry
@@ -5279,6 +5354,7 @@ SkyHigh,S34ML01G3,t_bers_ms,4,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_00
 SkyHigh,S34ML02G1,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,9,features: page size statement
 SkyHigh,S34ML02G1,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,9,features: page size statement
 SkyHigh,S34ML02G1,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,features / organization: block size in pages
+SkyHigh,S34ML02G1,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,30,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34ML02G1,vcc_min_v,2.7,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G1,vcc_max_v,3.6,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G1,block_count,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,34,stated number of blocks matching the geometry
@@ -5287,6 +5363,7 @@ SkyHigh,S34ML02G1,t_prog_us,200,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-1
 SkyHigh,S34ML02G1,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 SkyHigh,S34ML02G2,pages_per_block,64,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML02G2,page_size_b,2048,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,30,"ONFI parameter page, bytes 80-83 (page size)"
+SkyHigh,S34ML02G2,luns_per_ce,1,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,30,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34ML02G2,vcc_min_v,2.7,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G2,vcc_max_v,3.6,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G2,block_count,2048,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,10,stated number of blocks matching the geometry
@@ -5294,6 +5371,7 @@ SkyHigh,S34ML02G2,t_r_us,30,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__
 SkyHigh,S34ML02G2,t_prog_us,300,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 SkyHigh,S34ML02G3,pages_per_block,64,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML02G3,bus_width,x8,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,3,memory organization (e.g. 128M x 8)
+SkyHigh,S34ML02G3,luns_per_ce,1,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34ML02G3,vcc_min_v,2.7,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G3,vcc_max_v,3.6,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML02G3,block_count,2048,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,8,stated number of blocks matching the geometry
@@ -5302,6 +5380,7 @@ SkyHigh,S34ML02G3,t_bers_ms,4,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_00
 SkyHigh,S34ML04G1,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,9,features: page size statement
 SkyHigh,S34ML04G1,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,9,features: page size statement
 SkyHigh,S34ML04G1,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,features / organization: block size in pages
+SkyHigh,S34ML04G1,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,30,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34ML04G1,vcc_min_v,2.7,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML04G1,vcc_max_v,3.6,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML04G1,block_count,4096,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,34,stated number of blocks matching the geometry
@@ -5310,6 +5389,7 @@ SkyHigh,S34ML04G1,t_prog_us,200,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-1
 SkyHigh,S34ML04G1,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 SkyHigh,S34ML04G2,pages_per_block,64,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML04G2,page_size_b,2048,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,30,"ONFI parameter page, bytes 80-83 (page size)"
+SkyHigh,S34ML04G2,luns_per_ce,1,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,30,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34ML04G2,vcc_min_v,2.7,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML04G2,vcc_max_v,3.6,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34ML04G2,block_count,4096,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,10,stated number of blocks matching the geometry
@@ -5373,6 +5453,7 @@ SkyHigh,S34ML16G2,total_size_with_oob_b,2281701376,,calculated,,,calculated: siz
 SkyHigh,S34MS02G1,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS02G1,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS02G1,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,,1,features / organization: block size in pages
+SkyHigh,S34MS02G1,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,,29,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34MS02G1,vcc_min_v,1.7,,datasheets/skyh-s-a0009360095-1.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS02G1,vcc_max_v,1.95,,datasheets/skyh-s-a0009360095-1.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS02G1,block_count,2048,,datasheets/skyh-s-a0009360095-1.pdf,,33,stated number of blocks matching the geometry
@@ -5383,6 +5464,7 @@ SkyHigh,S34MS02G1,total_size_with_oob_b,276824064,,calculated,,,calculated: size
 SkyHigh,S34MS04G1,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS04G1,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS04G1,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,,1,features / organization: block size in pages
+SkyHigh,S34MS04G1,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,,29,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34MS04G1,vcc_min_v,1.7,,datasheets/skyh-s-a0009360095-1.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS04G1,vcc_max_v,1.95,,datasheets/skyh-s-a0009360095-1.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34MS04G1,block_count,4096,,datasheets/skyh-s-a0009360095-1.pdf,,33,stated number of blocks matching the geometry
@@ -5417,6 +5499,7 @@ SkyHigh,S34MS16G2,total_size_with_oob_b,2281701376,,calculated,,,calculated: siz
 SkyHigh,S34SL01G2,pages_per_block,64,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,features / organization: block size in pages
 SkyHigh,S34SL01G2,bus_width,x8,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,2,memory organization (e.g. 128M x 8)
 SkyHigh,S34SL01G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,28,"ONFI parameter page, bytes 80-83 (page size)"
+SkyHigh,S34SL01G2,planes_per_lun,1,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,"ONFI parameter page, byte 113 (interleaved address bits = planes), value labelled with the part number"
 SkyHigh,S34SL01G2,vcc_min_v,2.7,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL01G2,vcc_max_v,3.6,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL01G2,block_count,1024,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,7,stated number of blocks matching the geometry
@@ -5426,6 +5509,8 @@ SkyHigh,S34SL01G2,t_prog_us,300,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2K
 SkyHigh,S34SL02G2,pages_per_block,64,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,features / organization: block size in pages
 SkyHigh,S34SL02G2,bus_width,x8,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,2,memory organization (e.g. 128M x 8)
 SkyHigh,S34SL02G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,28,"ONFI parameter page, bytes 80-83 (page size)"
+SkyHigh,S34SL02G2,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,29,"ONFI parameter page, byte 100 (LUNs)"
+SkyHigh,S34SL02G2,planes_per_lun,16,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,"ONFI parameter page, byte 113 (interleaved address bits = planes), value labelled with the part number"
 SkyHigh,S34SL02G2,vcc_min_v,2.7,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL02G2,vcc_max_v,3.6,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL02G2,block_count,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,7,stated number of blocks matching the geometry
@@ -5435,6 +5520,7 @@ SkyHigh,S34SL02G2,t_prog_us,300,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2K
 SkyHigh,S34SL04G2,pages_per_block,64,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,features / organization: block size in pages
 SkyHigh,S34SL04G2,bus_width,x8,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,2,memory organization (e.g. 128M x 8)
 SkyHigh,S34SL04G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,28,"ONFI parameter page, bytes 80-83 (page size)"
+SkyHigh,S34SL04G2,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,29,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S34SL04G2,vcc_min_v,2.7,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL04G2,vcc_max_v,3.6,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S34SL04G2,block_count,4096,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,7,stated number of blocks matching the geometry
@@ -5451,6 +5537,7 @@ SkyHigh,S35ML01G3,t_bers_ms,4,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf
 SkyHigh,S35ML01G3,spi_max_clock_mhz,104,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,highest clock frequency stated
 SkyHigh,S35ML02G3,pages_per_block,64,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,features / organization: block size in pages
 SkyHigh,S35ML02G3,bus_width,x1/x2/x4,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,50,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+SkyHigh,S35ML02G3,luns_per_ce,1,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,21,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S35ML02G3,vcc_min_v,2.7,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S35ML02G3,vcc_max_v,3.6,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S35ML02G3,block_count,2048,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,8,stated number of blocks matching the geometry
@@ -5459,6 +5546,7 @@ SkyHigh,S35ML02G3,t_bers_ms,4,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf
 SkyHigh,S35ML02G3,spi_max_clock_mhz,104,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,highest clock frequency stated
 SkyHigh,S35ML04G3,pages_per_block,64,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,features / organization: block size in pages
 SkyHigh,S35ML04G3,bus_width,x1/x2/x4,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,50,"I/O modes stated (x1, x2, x4 / standard, dual, quad)"
+SkyHigh,S35ML04G3,luns_per_ce,1,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,21,"ONFI parameter page, byte 100 (LUNs)"
 SkyHigh,S35ML04G3,vcc_min_v,2.7,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S35ML04G3,vcc_max_v,3.6,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,1,supply voltage range (the only one stated)
 SkyHigh,S35ML04G3,block_count,4096,,datasheets/SkyHigh SPI_S35ML01_04G3_002_19205.pdf,,8,stated number of blocks matching the geometry
@@ -5501,6 +5589,7 @@ Spansion,S34ML02G100BHI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML02G100BHI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G100BHI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML02G100BHI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML02G100BHI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML02G100BHI000,block_count,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML02G100BHI000,id_bytes,01 DA 90 95 44,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",26,Read ID table: row for the part's density / width / voltage
 Spansion,S34ML02G100BHI000,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5511,6 +5600,7 @@ Spansion,S34ML02G100TFA000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML02G100TFA000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G100TFA000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML02G100TFA000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML02G100TFA000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML02G100TFA000,block_count,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML02G100TFA000,id_bytes,01 DA 90 95 44,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",26,Read ID table: row for the part's density / width / voltage
 Spansion,S34ML02G100TFA000,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5521,6 +5611,7 @@ Spansion,S34ML02G100TFI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML02G100TFI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G100TFI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML02G100TFI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML02G100TFI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML02G100TFI000,block_count,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML02G100TFI000,id_bytes,01 DA 90 95 44,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",26,Read ID table: row for the part's density / width / voltage
 Spansion,S34ML02G100TFI000,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5531,6 +5622,7 @@ Spansion,S34ML02G104TFI010,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML02G104TFI010,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G104TFI010,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML02G104TFI010,bus_width,x16,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML02G104TFI010,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML02G104TFI010,block_count,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML02G104TFI010,id_bytes,01 CA 90 D5 44,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",26,Read ID table: row for the part's density / width / voltage
 Spansion,S34ML02G104TFI010,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5541,6 +5633,7 @@ Spansion,S34ML04G100BHI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML04G100BHI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML04G100BHI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML04G100BHI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML04G100BHI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML04G100BHI000,block_count,4096,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML04G100BHI000,id_bytes,01 DC 90 95 54,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML04G100BHI000,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5551,6 +5644,7 @@ Spansion,S34ML04G100TFI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1
 Spansion,S34ML04G100TFI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML04G100TFI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
 Spansion,S34ML04G100TFI000,bus_width,x8,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",29,product list / ID table: width in the row of the part
+Spansion,S34ML04G100TFI000,luns_per_ce,1,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML04G100TFI000,block_count,4096,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",34,stated number of blocks matching the geometry
 Spansion,S34ML04G100TFI000,id_bytes,01 DC 90 95 54,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34ML04G100TFI000,t_r_us,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5559,12 +5653,14 @@ Spansion,S34ML04G100TFI000,t_rc_ns,25,,datasheets/Cypress__S34ML01_02_04G1_RevV_
 Spansion,S34ML04G100TFI000,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34ML04G200BHI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML04G200BHI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
+Spansion,S34ML04G200BHI000,luns_per_ce,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML04G200BHI000,block_count,4096,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),10,stated number of blocks matching the geometry
 Spansion,S34ML04G200BHI000,t_r_us,30,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML04G200BHI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34ML04G200BHI000,t_rc_ns,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: read cycle time (min), the only value the datasheet gives"
 Spansion,S34ML04G200TFI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML04G200TFI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
+Spansion,S34ML04G200TFI000,luns_per_ce,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),30,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34ML04G200TFI000,block_count,4096,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),10,stated number of blocks matching the geometry
 Spansion,S34ML04G200TFI000,t_r_us,30,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML04G200TFI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
@@ -5615,6 +5711,7 @@ Spansion,S34MS02G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf
 Spansion,S34MS02G104BHI010,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS02G104BHI010,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
 Spansion,S34MS02G104BHI010,bus_width,x16,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",28,product list / ID table: width in the row of the part
+Spansion,S34MS02G104BHI010,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",29,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34MS02G104BHI010,block_count,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",33,stated number of blocks matching the geometry
 Spansion,S34MS02G104BHI010,id_bytes,01 BA 90 55 44,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",25,Read ID table: row for the part's density / width / voltage
 Spansion,S34MS02G104BHI010,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page read time (max), the only value the datasheet gives"
@@ -5626,6 +5723,7 @@ Spansion,S34MS04G100TFI000,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf
 Spansion,S34MS04G100TFI000,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS04G100TFI000,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
 Spansion,S34MS04G100TFI000,bus_width,x8,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",28,product list / ID table: width in the row of the part
+Spansion,S34MS04G100TFI000,luns_per_ce,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",29,"ONFI parameter page, byte 100 (LUNs)"
 Spansion,S34MS04G100TFI000,block_count,4096,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",33,stated number of blocks matching the geometry
 Spansion,S34MS04G100TFI000,id_bytes,01 AC 90 15 54,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,Read ID table: row for the part's density / width / voltage (labels spanning rows)
 Spansion,S34MS04G100TFI000,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page read time (max), the only value the datasheet gives"
