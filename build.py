@@ -7,6 +7,9 @@ Reads every vendors/<vendor>/devices.csv and writes, into build/:
   database.json      the same parts as an array of objects, one field per column
   database.cborbin   the same array as database.json, encoded as CBOR (RFC 8949)
 
+and, into the repository's top folder, ic_packages.csv: each IC package and the number
+of parts that come in it (package names normalized from the package column).
+
 In the JSON and CBOR files, number columns (sizes, counts, voltages, timings) are
 numbers, empty cells (not known) are null, cells marked "n/a" (the column doesn't apply
 to the part) are the string "n/a", and every other column is a string. t_r_us holds one
@@ -29,6 +32,7 @@ Checks, and stops with an error if any fails:
 import argparse
 import csv
 import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -160,6 +164,106 @@ def cbor(value):
     raise TypeError(f"cannot encode {type(value).__name__} as CBOR")
 
 
+# ---------------------------------------------------------------- IC packages
+# ic_packages.csv: each IC package and how many parts come in it. The package column is
+# the sources' own text ("8x6mm 8-WSON 3.4X4.3EP", "SON 8x6 mm", "48 pin TSOPI, 63 ball
+# BGA"), so each entry is split into its packages, and each package is named in one
+# form, "family-pins body-size", as far as the text states them. The rules are in
+# docs/database_structure.md.
+PKG_FAMILIES = [  # (regex, family) in order; the first match wins
+    (r"WLCSP", "WLCSP"), (r"\b(?:bare\s+)?die\b", "die"),
+    (r"ULGA", "ULGA"), (r"TLGA", "TLGA"), (r"VLGA", "VLGA"), (r"WLGA", "WLGA"),
+    (r"(?<![A-Z])LGA", "LGA"),
+    (r"W?SON", "WSON"),                      # Winbond's list writes "SON" for its WSON
+    (r"USOP", "USOP"), (r"WSOP", "WSOP"),
+    (r"TSOP|\bTSP\b", "TSOP"),
+    (r"SOIC|(?<![A-Z])SOP", "SOIC"),
+    (r"[A-Z]*BGA", "BGA"),                   # FBGA, VFBGA, TFBGA, TBGA, LBGA, VBGA
+]
+
+
+def package_name(piece):
+    """One package's name, "family-pins size" ("TSOP-48 12x20mm", "BGA-63 9x11mm"), with
+    only what the text states (WSON parts are 8-pad); None for an empty piece."""
+    p = piece.strip()
+    if not p:
+        return None
+    # "TSOP I", "TSOP1", "TSOP Type 1", "WSOP1": type I, not a pin count
+    p = re.sub(r"(TSOP|WSOP|USOP)\s*(?:Type\s*1|I|1)\b", r"\1", p, flags=re.I)
+    # ball matrices ("5x5 ball array", "(4-4 ball array)") and exposed pads ("3.4X4.3EP")
+    # are neither pin counts nor body sizes
+    p = re.sub(r"\(?\d+\s*[-xX]\s*\d+\s*ball\s+array\)?|\d+(?:\.\d+)?\s*[xX]\s*\d+(?:\.\d+)?\s*EP\b",
+               " ", p, flags=re.I)
+    stacked = bool(re.search(r"\bDSP\b|stacked", p, re.I))
+    tosh = re.search(r"P-([A-Z]+?)(\d{2,3})-(\d\d)(\d\d)-", p)       # Toshiba P-TFBGA63-0911-0.80
+    tosh2 = re.search(r"(\d{2,3})-P-(\d\d)(\d\d)-", p)               # Toshiba TSOP I 48-P-1220-0.50
+    fam = next((f for rx, f in PKG_FAMILIES if re.search(rx, p, re.I)), None)
+    pins = None
+    m = (re.search(r"(?<![\d.xX])(\d{1,3})\s*-?\s*(?:pin|ball|pad|contact|b)\b", p, re.I)
+         or re.search(r"(?<![\d.xX])(\d{1,3})\s*-?\s*(?:TSOP|[A-Z]*BGA|WSON|ULGA|TLGA|VLGA|WLGA|LGA|SOIC|SOP|WSOP|USOP)",
+                      p, re.I)
+         or re.search(r"(?:TSOP|BGA|WSON|LGA|SOP|SOIC|ULGA|TLGA|VLGA|WSOP|USOP|TSP)\s*-?(\d{1,3})(?!\d)"
+                      r"(?!\s*(?:[xX.]|mils?\b))", p, re.I))
+    if m:
+        pins = int(m.group(1))
+    if tosh:
+        pins = int(tosh.group(2))
+    if tosh2:
+        pins = int(tosh2.group(1))
+    if fam is None and re.search(r"\bball\b", p, re.I):
+        fam = "BGA"
+    if fam == "WSON" and pins is None:
+        pins = 8
+    size = None
+    for sm in re.finditer(r"(\d+(?:\.\d+)?)\s*(?:mm)?\s*[xX×]\s*(\d+(?:\.\d+)?)\s*(?:mm)?"
+                          r"(?:\s*[xX×]\s*\d+(?:\.\d+)?)?\s*(?:mm)?", p):
+        a, b = float(sm.group(1)), float(sm.group(2))
+        if min(a, b) < 5 or a == b == 5:
+            continue
+        size = tuple(sorted((a, b)))
+        break
+    if tosh:
+        size = tuple(sorted((int(tosh.group(3)), int(tosh.group(4)))))
+    if tosh2:
+        size = tuple(sorted((int(tosh2.group(2)), int(tosh2.group(3)))))
+    if size is None and re.search(r"300\s*mil", p, re.I):
+        size = "300mil"
+    fmt = lambda x: str(int(x)) if x == int(x) else str(x)  # noqa: E731
+    name = fam or ""
+    if pins:
+        name = f"{name}-{pins}" if name else f"{pins}-pin"
+    if stacked:
+        name += " stacked"
+    if size:
+        name += " " + (size if isinstance(size, str) else f"{fmt(size[0])}x{fmt(size[1])}mm")
+    return name.strip() or None
+
+
+def package_names(cell):
+    """The packages a package cell lists (separated by commas or slashes), each once."""
+    out = []
+    for piece in re.split(r",|/(?![^()]*\))", cell or ""):
+        n = package_name(piece)
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
+def write_ic_packages(header, rows, path):
+    """ic_packages.csv: package, devices (how many parts come in it), most used first. A
+    part listing several packages counts once for each."""
+    col = header.index("package")
+    count = {}
+    for row in rows:
+        for n in package_names(row[col]):
+            count[n] = count.get(n, 0) + 1
+    with open(path, "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["package", "devices"])
+        w.writerows(sorted(count.items(), key=lambda x: (-x[1], x[0])))
+    return len(count)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawTextHelpFormatter)
@@ -179,6 +283,8 @@ def main():
     (out / "database.cborbin").write_bytes(cbor(objects))
     print(f"Wrote {out}/database.csv, database.json, database.cborbin: "
           f"{len(rows)} parts from {nvendors} vendors")
+    n = write_ic_packages(header, rows, ROOT / "ic_packages.csv")
+    print(f"Wrote {ROOT / 'ic_packages.csv'}: {n} packages")
 
 
 if __name__ == "__main__":

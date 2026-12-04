@@ -26,6 +26,9 @@ jobs:
       - name: Build the database
         run: python3 build.py
 
+      - name: ic_packages.csv is up to date
+        run: git diff --exit-code ic_packages.csv
+
       - name: Check ID bytes against the other columns
         run: python3 utils/check_ids.py
 

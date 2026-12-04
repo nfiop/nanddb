@@ -159,6 +159,31 @@ vendor files together.
 
    Each part is named in its vendor's section below.
 
+## IC package list (`ic_packages.csv`)
+
+`build.py` writes `ic_packages.csv` on every build: one row per IC package, with the
+number of parts that come in it (added 5.12.2026 at the user's request). The `package`
+column holds the sources' own text, with 147 spellings, so each cell is split into its
+packages (at commas and slashes) and each is named in one form, `family-pins size`.
+- **Family:**
+  - all BGA variants (FBGA, VFBGA, TFBGA, TBGA, LBGA, VBGA) are `BGA`;
+  - TSOP I, TSOP1 and TSP are `TSOP`;
+  - SOP and SOIC are `SOIC`;
+  - Winbond's "SON" is `WSON`;
+  - ULGA, TLGA, VLGA and WLGA stay apart.
+- **Pins and body size:** only as stated. The size is written smaller side first.
+  - **Not a size:** a ball matrix ("5x5 ball array") or an exposed pad ("3.4X4.3EP").
+  - **Toshiba's codes are decoded** (`P-TFBGA63-0911` is `BGA-63 9x11mm`).
+  - **The one exception:** WSON packages of these parts are all 8-pad.
+- **Partly stated entries** stay as they are: `TSOP-48` without a size, `48-pin 12x20mm`
+  without a family. So one physical package can appear in several rows (`BGA-63`,
+  `BGA 9x11mm`, `BGA-63 9x11mm`). Merging them is an open task (`TODO/open_tasks.md`):
+  either complete names with standard sizes, marked as inferred, or look each package
+  up in the part's datasheet.
+
+A part counts once for each package it comes in. CI checks that the committed list is
+up to date.
+
 ## Column conventions
 
 | Column | Convention |
