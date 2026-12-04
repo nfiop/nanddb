@@ -9315,6 +9315,154 @@ XTX,XT27Q08ABSIGA,block_count,4096,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.
 XTX,XT27Q08ABSIGA,t_rc_ns,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",3,features: read cycle time (min)
 XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",11,timing table: page read time (max)
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
+Alliance Memory,AS9F14G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F14G08SA,vcc_max_v,1.95,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F18G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F18G08SA,vcc_max_v,1.95,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F31G08SA,vcc_min_v,2.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F31G08SA,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F32G08SA,vcc_min_v,2.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F32G08SA,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F34G08SA,vcc_min_v,2.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F34G08SA,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F38G08SA,vcc_min_v,2.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Alliance Memory,AS9F38G08SA,vcc_max_v,3.6,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
+Dosilicon,FMND1G08U3D-JA,bus_width,x8,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",4,part number: FMND/DSND parallel numbering chart
+Dosilicon,FMND1G08U3D-JA,vcc_min_v,2.7,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",6,supply range of the part's voltage class (part number)
+Dosilicon,FMND1G08U3D-JA,vcc_max_v,3.6,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",6,supply range of the part's voltage class (part number)
+Eon,EN27LN2G08,interface,parallel,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Eon,EN27LN2G08,bus_width,x8,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Eon,EN27LN4G08,interface,parallel,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Eon,EN27LN4G08,bus_width,x8,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Eon,EN27LN51208,interface,parallel,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Eon,EN27LN51208,bus_width,x8,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Etron Technology,EM73C044VCG-H,cell_type,SLC,,datasheets/EM73C044VCG-SPI-NAND-Flash_Rev-1.3.pdf,,2,part number: EM7 SPI numbering chart
+Etron Technology,EM73D044VCS-H,cell_type,SLC,,datasheets/EM73C044VCG-SPI-NAND-Flash_Rev-1.3.pdf,,2,part number: EM7 SPI numbering chart
+GigaDevice,GD9AS2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AS2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AS4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AS8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AU2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AU2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AU4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9AU8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS1G8F2D,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F2A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F2A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FS8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU1G8F2D,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F2A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F2A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F3A,ce_count,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU4G8F3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+GigaDevice,GD9FU8G8E3A,cell_type,SLC,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,73,part number: GD9 parallel numbering chart
+ISSI,IS34ML08G088,vcc_min_v,2.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34ML08G088,vcc_max_v,3.6,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34ML08G168,vcc_min_v,2.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34ML08G168,vcc_max_v,3.6,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34MW08G088,vcc_min_v,1.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34MW08G088,vcc_max_v,1.95,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34MW08G168,vcc_min_v,1.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS34MW08G168,vcc_max_v,1.95,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35ML08G088,vcc_min_v,2.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35ML08G088,vcc_max_v,3.6,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35ML08G168,vcc_min_v,2.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35ML08G168,vcc_max_v,3.6,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35MW08G088,vcc_min_v,1.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35MW08G088,vcc_max_v,1.95,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35MW08G168,vcc_min_v,1.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+ISSI,IS35MW08G168,vcc_max_v,1.95,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+Macronix,MX30LF1G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF1G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF1GE8AB,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF1GE8AB,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX30LF2G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF2G18AC,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX30LF2G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF2GE8AB,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF2GE8AB,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX30LF4G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF4G28AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30LF4G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF1G16AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF1G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF1G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF1G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX30UF2G16AB,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF2G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF2G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF2G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX30UF4G18AB,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF4G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF4G28AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF4G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
+Macronix,MX30UF4G28AD,luns_per_ce,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: dies / chip enables
+Macronix,MX60LF8G18AC,ce_count,1,,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,8,part number: MX60 parallel numbering chart
+Macronix,MX60UF8G18AC,ce_count,1,,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,8,part number: MX60 parallel numbering chart
+Micron,MT29F128G08AJAAAWP-ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F128G08AJAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F1G01ABAFDWB-IT:F,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. H 02/22,2,part number: MT29F SPI numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,ce_count,4,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,vccq_min_v,1.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,vccq_max_v,1.95,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F256G08AUCABH3-10ITZ:A,luns_per_ce,2,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: dies / chip enables
+Micron,MT29F2G01ABAGDSF,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. H 03/2025,2,part number: MT29F SPI numbering chart
+Micron,MT29F2G01ABAGDWB-IT:G,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. G 03/2022,2,part number: MT29F SPI numbering chart
+Micron,MT29F2G01ABBGDSF,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. G 04/22,2,part number: MT29F SPI numbering chart
+Micron,MT29F2G01ABBGDWB-IT:G,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. G 04/22,2,part number: MT29F SPI numbering chart
+Micron,MT29F2G08AAB,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F2G08AACWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F32G08ABAAAWP-ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F32G08ABAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F32G08ABCABH1-10ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F32G08ABCABH1-10ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F32G08ABCABH1-10ITZ:A,vccq_min_v,1.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F32G08ABCABH1-10ITZ:A,vccq_max_v,1.95,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F4G08AAA,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F4G08BABWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F64G08AECABH1-10ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F64G08AECABH1-10ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F64G08AECABH1-10ITZ:A,vccq_min_v,1.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F64G08AECABH1-10ITZ:A,vccq_max_v,1.95,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F64G08AFAAAWP-ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F64G08AFAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
+Micron,MT29F8G08FABWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Spansion,S34ML01G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML01G200TFI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML04G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML04G200TFI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML08G101BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
+Spansion,S34ML08G101TFI200,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
+Spansion,S34MS01G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *E (June 9, 2017)",16,part number: S34 parallel numbering chart
+STMicroelectronics,NAND01GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,Rev 4.0 (February 2006),53,part number: NAND A/B/F numbering chart
+STMicroelectronics,NAND01GW3B2B,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
+STMicroelectronics,NAND02GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,Rev 4.0 (February 2006),53,part number: NAND A/B/F numbering chart
+STMicroelectronics,NAND02GW3B2C,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
+STMicroelectronics,NAND04GW3B2B,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
+STMicroelectronics,NAND04GW3C2A,bus_width,x8,,datasheets/NAND04GA3C2A.PDF,,49,part number: NAND C numbering chart
+STMicroelectronics,NAND08GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
+Winbond,W25N02KWTBIR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWTBIRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWTBIU,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWTBIUG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEIR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEIRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEIU,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEIUG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEJR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
+Winbond,W25N02KWZEJRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
 Alliance Memory,AS5F11G04SNDC,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Alliance Memory,AS5F12G04SND,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Alliance Memory,AS5F12G04SNDC,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
@@ -9472,11 +9620,6 @@ Macronix,MX35UF2GE4AC,ce_count,1,,calculated,,,calculated: SPI parts have one ch
 Macronix,MX35UF2GE4AD,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Macronix,MX35UF4G24AD,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Macronix,MX35UF4GE4AD,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
-Micron,MT29F1G01ABAFDWB-IT:F,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
-Micron,MT29F2G01ABAGDSF,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
-Micron,MT29F2G01ABAGDWB-IT:G,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
-Micron,MT29F2G01ABBGDSF,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
-Micron,MT29F2G01ABBGDWB-IT:G,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Micron,MT29F8G01ADAFD12-AAT:F,notes,"2 dies share one CS# line: the host selects the die with a command, not with a chip select",,calculated,,,calculated: dies of an SPI part share its one chip select
 Micron,MT29F8G01ADBFD12-AAT:F,notes,"2 dies share one CS# line: the host selects the die with a command, not with a chip select",,calculated,,,calculated: dies of an SPI part share its one chip select
 SkyHigh,S35ML01G3,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)

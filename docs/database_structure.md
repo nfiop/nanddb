@@ -140,6 +140,7 @@ These are kept in the repository, not in the release:
 | `device_to_datasheet.csv` | `vendor`, `device_name`, `datasheet_file`, `datasheet_rev`, `how_matched` | The datasheet of each part (the PDFs themselves aren't in the repository). |
 | `filled_from_datasheets.csv` | `vendor`, `device_name`, `column`, `value`, `replaced`, `datasheet_file`, `datasheet_rev`, `page`, `rule` | For each value read from a datasheet: the datasheet, the page, and the rule that read it (`replaced` holds the source's value when the datasheet's won). Calculated values have `calculated` as `datasheet_file`. |
 | `vendors.csv` | `vendor`, `database_vendor`, `folder`, `found`, `source`, `how_found`, `parts_in_database` | Where each vendor's parts came from. |
+| `part_numbers/schemes.csv`, `part_numbers/codes.csv` | see [`part_numbers/README.md`](../part_numbers/README.md) | The vendors' part-numbering charts: what each code in a part number means, with the datasheet and page of the chart. |
 
 A value that is in `vendors/<vendor>/devices.csv` but not in `filled_from_datasheets.csv`
 comes from the vendor's own source (product list, catalog or selection guide).
@@ -149,5 +150,6 @@ comes from the vendor's own source (product list, catalog or selection guide).
 `build.py` refuses to build when the vendor files disagree on columns, a row is in the
 wrong vendor's folder, a part is listed twice, or a number column holds something that
 isn't a number (for `t_r_us`, a number or a pair as above). `utils/check_ids.py` checks
-each part's ID bytes against its geometry, bus width and voltage. Both run on every push
-(`.github/workflows/check.yml`).
+each part's ID bytes against its geometry, bus width and voltage, and
+`utils/decode_part.py --check` its part number against its density, width, voltage, cell
+type and dies. All three run on every push (`.github/workflows/check.yml`).

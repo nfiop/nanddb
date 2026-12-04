@@ -56,8 +56,14 @@ vendor files together.
      (`replaced` column).
    - **Exception, `package`:** it is never replaced, because sources and product lists
      name the same package differently (`WSON 8x6mm` / `8-WSON (8x6mm)`). It is only
-     filled when empty. Nothing is assumed from part
-   numbering rules or typical values.
+     filled when empty.
+   - **Nothing is assumed from typical values.**
+   - **Part numbers** are decoded only with the vendor's own numbering chart, as printed
+     in its datasheets. The charts are written down, with their datasheet and page, in
+     `part_numbers/` (user's decision, 4.12.2026; before, nothing was taken from part
+     numbering). A decoded value only fills an **empty** cell, after every datasheet
+     rule. Where both are known, they must agree (`utils/decode_part.py --check`, run on
+     every push).
 4. **Calculated values are only exact ones:**
    - `total_size_b`: the stated density converted to bytes (1 Gb = 2^30 bits =
      134,217,728 bytes).
@@ -1917,6 +1923,57 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Part numbers decoded with the vendors' numbering charts (user's decision, 4.12.2026).**
+  Most datasheets print a chart of how the part number is built. The charts are written
+  down as tables in `part_numbers/` (`schemes.csv`: a pattern per numbering scheme, with
+  the chart's datasheet and page; `codes.csv`: what each code means).
+  `utils/decode_part.py` decodes a part number with them (see principle 3).
+  - **Read from each chart as printed:**
+    - Codes are entered only as the chart states them. A chart saying "Serial NAND Flash"
+      without "SLC" gives no cell type (XTX). A code another family's chart defines
+      isn't carried over.
+    - Where the chart gives a nominal voltage only ("L = 3.3V": ISSI, Etron, Dosilicon),
+      or the vendor's charts give different ranges for one code (XTX `26Q`: 1.65–1.95 V
+      in some, 1.7–1.95 V in others; GigaDevice SPI `R`: 1.7–2.0 V), only the nominal
+      voltage is recorded. It is used for checking, and to choose among ranges a
+      datasheet states (below), never turned into a range.
+    - ST's charts use the voltage letter for VDD in families A, B and F, but for VDDQ in
+      family C, so family C has its own scheme.
+    - Macronix's charts state "Mode A: 1 die, 1 CE#" for `MX30` and "2 dies, 1 CE#" for
+      `MX60`.
+    - Micron's charts differ by generation (2004–2007: classification, voltage,
+      generation; later: level, classification, voltage, interface), so each has its own
+      scheme. Voltage `C` gives Vcc 2.7–3.6 V with a separate 1.8 V VccQ.
+  - **Covered:** 749 of 1146 parts, from 24 schemes (Alliance, Dosilicon/Fidelix, Eon,
+    Etron, GigaDevice, ISSI, Longsys, Macronix, Micron, SkyHigh/Spansion/Cypress,
+    ST/Numonyx, Winbond, XTX).
+  - **Not covered:** Samsung, Hynix, Toshiba/Kioxia and ESMT, whose datasheets have no
+    numbering chart. Samsung printed its scheme in separate product selection guides; the
+    copies found are third-party hosted and the codes changed between years, so they
+    aren't used (not decided).
+  - **Checked first:** where the database already had the value, the decoded value agrees
+    in every case, about 3,000 comparisons: width, cell type, Vcc, density, dies and CE
+    count, interface. `decode_part.py --check` repeats this on every push.
+  - **How the build uses it:**
+    - After every datasheet rule, a decoded value fills an **empty** cell; it never
+      replaces one.
+    - The rule is `part number: <scheme> numbering chart`, with the chart's datasheet and
+      page.
+    - A nominal voltage picks, among the supply ranges a datasheet for several devices
+      states, the one range containing it (stage-2 `vcc` questions).
+    - Dies, with a known CE count, give `luns_per_ce`.
+    - Review questions answered this way leave the stage-2 list.
+  - **Result:** 143 empty cells filled; no value changed:
+    - `cell_type` 28 (GigaDevice 16, Winbond `W25N02KW` 10, Etron 2);
+    - `ce_count` 28 (Macronix 21, GigaDevice 6, Micron 1);
+    - `bus_width` 23 (ST 7, Spansion 7, Micron 5, Eon 3, Dosilicon 1);
+    - Vcc ranges 21 (ISSI 8 and Dosilicon 1 by voltage class, Alliance 6, Micron 6);
+    - `luns_per_ce` 13;
+    - VccQ ranges 3 (Micron);
+    - `interface` 3 (Eon).
+    Stage 2 went from 589 to 557 rows. Still asked:
+    - the base part numbers (`S34ML02G1`, Samsung, Hynix), which don't encode the width;
+    - Etron's two parts, whose 3.3 V class fits both of the datasheet's ranges.
 - **A time a datasheet for several devices gives once (user's decision, 4.12.2026).**
   A feature-list time (program, erase, read or read cycle) in a datasheet covering several
   voltages or densities was left for review, since it might be one device's. It now applies

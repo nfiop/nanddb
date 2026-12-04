@@ -79,8 +79,9 @@ library and prints a few columns of each part. It has its own MIT License; build
 every source, every search, every removed part and why, and every rule used to fill a
 column. The main rules:
 
-- **Stated values only:** nothing is guessed from part-numbering rules or typical
-  values.
+- **Stated values only:** nothing is guessed from typical values. Part numbers are
+  decoded only with the vendor's own numbering chart, written down with its datasheet
+  and page in [`part_numbers/`](part_numbers/), and only to fill empty cells.
 - **Vendor sources first.**
 - **Every value is traceable:** `device_to_datasheet.csv` names each part's datasheet,
   and `filled_from_datasheets.csv` gives, for each value read from a datasheet, the page
@@ -102,6 +103,8 @@ column. The main rules:
 | `vendors.csv` | Part counts and sources per vendor |
 | `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
 | `utils/check_ids.py` | Checks each part's ID bytes against its geometry, width and voltage, as Linux decodes them |
+| `part_numbers/` | The vendors' part-numbering charts as tables: what each code in a part number means, with the datasheet page of the chart |
+| `utils/decode_part.py` | Decodes a part number with those tables; `--check` compares every part's columns with its decoded values |
 | `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |
 | `parser/` | Demo in C: reading `database.cborbin` with QCBOR (MIT License) |
 

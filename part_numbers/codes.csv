@@ -1,0 +1,282 @@
+vendor,scheme,field,code,column,value
+ISSI,IS34/35 parallel,technology,M,cell_type,SLC
+ISSI,IS34/35 parallel,technology,M,interface,parallel
+ISSI,IS34/35 parallel,vdd,L,vcc_nominal_v,3.3
+ISSI,IS34/35 parallel,vdd,W,vcc_nominal_v,1.8
+ISSI,IS34/35 parallel,density,01G,density,1Gb
+ISSI,IS34/35 parallel,density,02G,density,2Gb
+ISSI,IS34/35 parallel,density,04G,density,4Gb
+ISSI,IS34/35 parallel,density,08G,density,8Gb
+ISSI,IS34/35 parallel,width,08,bus_width,x8
+ISSI,IS34/35 parallel,width,16,bus_width,x16
+ISSI,IS37/38 SPI,technology,SM,cell_type,SLC
+ISSI,IS37/38 SPI,technology,SM,interface,SPI
+ISSI,IS37/38 SPI,vdd,L,vcc_nominal_v,3.3
+ISSI,IS37/38 SPI,vdd,W,vcc_nominal_v,1.8
+ISSI,IS37/38 SPI,density,01G,density,1Gb
+ISSI,IS37/38 SPI,density,02G,density,2Gb
+ISSI,IS37/38 SPI,density,04G,density,4Gb
+GigaDevice,GD9 parallel,supply,U,vcc_min_v,2.7
+GigaDevice,GD9 parallel,supply,U,vcc_max_v,3.6
+GigaDevice,GD9 parallel,supply,S,vcc_min_v,1.7
+GigaDevice,GD9 parallel,supply,S,vcc_max_v,1.95
+GigaDevice,GD9 parallel,density,1G,density,1Gb
+GigaDevice,GD9 parallel,density,2G,density,2Gb
+GigaDevice,GD9 parallel,density,4G,density,4Gb
+GigaDevice,GD9 parallel,density,8G,density,8Gb
+GigaDevice,GD9 parallel,density,AG,density,16Gb
+GigaDevice,GD9 parallel,organization,8,bus_width,x8
+GigaDevice,GD9 parallel,organization,6,bus_width,x16
+GigaDevice,GD9 parallel,nand_type,F,cell_type,SLC
+GigaDevice,GD9 parallel,nand_type,F,ce_count,1
+GigaDevice,GD9 parallel,nand_type,F,luns_per_ce,1
+GigaDevice,GD9 parallel,nand_type,E,cell_type,SLC
+GigaDevice,GD9 parallel,nand_type,E,ce_count,1
+GigaDevice,GD9 parallel,nand_type,E,luns_per_ce,2
+GigaDevice,GD9 parallel,nand_type,D,cell_type,SLC
+GigaDevice,GD9 parallel,nand_type,D,ce_count,1
+GigaDevice,GD9 parallel,nand_type,D,luns_per_ce,4
+GigaDevice,GD9 parallel,type,9A,interface,parallel
+GigaDevice,GD9 parallel,type,9F,interface,parallel
+Etron Technology,EM7 SPI,supply,3,vcc_nominal_v,3.3
+Etron Technology,EM7 SPI,supply,8,vcc_nominal_v,1.8
+Etron Technology,EM7 SPI,density,C,density,1Gb
+Etron Technology,EM7 SPI,density,D,density,2Gb
+Etron Technology,EM7 SPI,density,E,density,4Gb
+Etron Technology,EM7 SPI,density,F,density,8Gb
+Etron Technology,EM7 SPI,configuration,4,cell_type,SLC
+Etron Technology,EM7 SPI,configuration,4,interface,SPI
+Dosilicon|Fidelix,FMND/DSND parallel,density,1G,density,1Gb
+Dosilicon|Fidelix,FMND/DSND parallel,density,2G,density,2Gb
+Dosilicon|Fidelix,FMND/DSND parallel,density,4G,density,4Gb
+Dosilicon|Fidelix,FMND/DSND parallel,density,8G,density,8Gb
+Dosilicon|Fidelix,FMND/DSND parallel,density,6G,density,16Gb
+Dosilicon|Fidelix,FMND/DSND parallel,organization,08,bus_width,x8
+Dosilicon|Fidelix,FMND/DSND parallel,organization,16,bus_width,x16
+Dosilicon|Fidelix,FMND/DSND parallel,voltage,U,vcc_nominal_v,3.3
+Dosilicon|Fidelix,FMND/DSND parallel,voltage,S,vcc_nominal_v,1.8
+Dosilicon|Fidelix,FMND/DSND parallel,classification,1,cell_type,SLC
+Dosilicon|Fidelix,FMND/DSND parallel,classification,2,cell_type,MLC
+Dosilicon|Fidelix,FMND/DSND parallel,classification,3,cell_type,SLC
+Dosilicon|Fidelix,FMND/DSND parallel,classification,4,cell_type,MLC
+STMicroelectronics|Numonyx,NAND A/B/F,density,128,density,128Mb
+STMicroelectronics|Numonyx,NAND A/B/F,density,256,density,256Mb
+STMicroelectronics|Numonyx,NAND A/B/F,density,512,density,512Mb
+STMicroelectronics|Numonyx,NAND A/B/F,density,01G,density,1Gb
+STMicroelectronics|Numonyx,NAND A/B/F,density,02G,density,2Gb
+STMicroelectronics|Numonyx,NAND A/B/F,density,04G,density,4Gb
+STMicroelectronics|Numonyx,NAND A/B/F,density,08G,density,8Gb
+STMicroelectronics|Numonyx,NAND A/B/F,density,16G,density,16Gb
+STMicroelectronics|Numonyx,NAND A/B/F,density,32G,density,32Gb
+STMicroelectronics|Numonyx,NAND A/B/F,voltage,R,vcc_min_v,1.7
+STMicroelectronics|Numonyx,NAND A/B/F,voltage,R,vcc_max_v,1.95
+STMicroelectronics|Numonyx,NAND A/B/F,voltage,W,vcc_min_v,2.7
+STMicroelectronics|Numonyx,NAND A/B/F,voltage,W,vcc_max_v,3.6
+STMicroelectronics|Numonyx,NAND A/B/F,width,3,bus_width,x8
+STMicroelectronics|Numonyx,NAND A/B/F,width,4,bus_width,x16
+STMicroelectronics|Numonyx,NAND C,density,04G,density,4Gb
+STMicroelectronics|Numonyx,NAND C,density,08G,density,8Gb
+STMicroelectronics|Numonyx,NAND C,density,16G,density,16Gb
+STMicroelectronics|Numonyx,NAND C,width,3,bus_width,x8
+STMicroelectronics|Numonyx,NAND C,width,4,bus_width,x16
+STMicroelectronics|Numonyx,NAND C,family,C,cell_type,MLC
+SkyHigh|Spansion|Cypress,S34 parallel,family,ML,cell_type,SLC
+SkyHigh|Spansion|Cypress,S34 parallel,family,ML,vcc_nominal_v,3.3
+SkyHigh|Spansion|Cypress,S34 parallel,family,MS,cell_type,SLC
+SkyHigh|Spansion|Cypress,S34 parallel,family,MS,vcc_nominal_v,1.8
+SkyHigh|Spansion|Cypress,S34 parallel,density,01G,density,1Gb
+SkyHigh|Spansion|Cypress,S34 parallel,density,02G,density,2Gb
+SkyHigh|Spansion|Cypress,S34 parallel,density,04G,density,4Gb
+SkyHigh|Spansion|Cypress,S34 parallel,density,08G,density,8Gb
+SkyHigh|Spansion|Cypress,S34 parallel,density,16G,density,16Gb
+SkyHigh|Spansion|Cypress,S34 parallel,width,00,bus_width,x8
+SkyHigh|Spansion|Cypress,S34 parallel,width,00,dies,1
+SkyHigh|Spansion|Cypress,S34 parallel,width,04,bus_width,x16
+SkyHigh|Spansion|Cypress,S34 parallel,width,04,dies,1
+SkyHigh|Spansion|Cypress,S34 parallel,width,01,bus_width,x8
+SkyHigh|Spansion|Cypress,S34 parallel,width,01,dies,2
+SkyHigh|Spansion|Cypress,S34 parallel,width,02,bus_width,x8
+SkyHigh|Spansion|Cypress,S34 parallel,width,02,dies,4
+SkyHigh|Spansion|Cypress,S34 parallel,width,05,bus_width,x16
+SkyHigh|Spansion|Cypress,S34 parallel,width,05,dies,2
+Micron,MT29F parallel (2004-2007),width,08,bus_width,x8
+Micron,MT29F parallel (2004-2007),width,16,bus_width,x16
+Micron,MT29F parallel (2004-2007),voltage,A,vcc_min_v,2.7
+Micron,MT29F parallel (2004-2007),voltage,A,vcc_max_v,3.6
+Micron,MT29F parallel (2004-2007),classification,A,dies,1
+Micron,MT29F parallel (2004-2007),classification,A,ce_count,1
+Micron,MT29F parallel (2004-2007),classification,B,dies,2
+Micron,MT29F parallel (2004-2007),classification,B,ce_count,1
+Micron,MT29F parallel (2004-2007),classification,D,dies,2
+Micron,MT29F parallel (2004-2007),classification,D,ce_count,2
+Micron,MT29F parallel (2004-2007),classification,F,dies,4
+Micron,MT29F parallel (2004-2007),classification,F,ce_count,2
+Micron,MT29F parallel (level),width,08,bus_width,x8
+Micron,MT29F parallel (level),width,16,bus_width,x16
+Micron,MT29F parallel (level),level,A,cell_type,SLC
+Micron,MT29F parallel (level),voltage,A,vcc_min_v,2.7
+Micron,MT29F parallel (level),voltage,A,vcc_max_v,3.6
+Micron,MT29F parallel (level),classification,B,dies,1
+Micron,MT29F parallel (level),classification,B,ce_count,1
+Micron,MT29F parallel (level),classification,E,dies,2
+Micron,MT29F parallel (level),classification,E,ce_count,2
+Micron,MT29F parallel (level),classification,F,dies,2
+Micron,MT29F parallel (level),classification,F,ce_count,2
+Micron,MT29F parallel (level),classification,J,dies,4
+Micron,MT29F parallel (level),classification,J,ce_count,2
+Micron,MT29F parallel (level),classification,K,dies,4
+Micron,MT29F parallel (level),classification,K,ce_count,2
+Micron,MT29F parallel (level),classification,M,dies,4
+Micron,MT29F parallel (level),classification,M,ce_count,4
+Micron,MT29F parallel (level),classification,U,dies,8
+Micron,MT29F parallel (level),classification,U,ce_count,4
+Eon,EN27LN parallel,family,27LN,vcc_nominal_v,3.0
+Eon,EN27LN parallel,family,27LN,interface,parallel
+Eon,EN27LN parallel,density,512,density,512Mb
+Eon,EN27LN parallel,density,1G,density,1Gb
+Eon,EN27LN parallel,density,2G,density,2Gb
+Eon,EN27LN parallel,density,4G,density,4Gb
+Eon,EN27LN parallel,width,08,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F31G08SA,vcc_min_v,2.7
+Alliance Memory,AS9F ordering table,part,AS9F31G08SA,vcc_max_v,3.6
+Alliance Memory,AS9F ordering table,part,AS9F31G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F31G08SA,density,1Gb
+Alliance Memory,AS9F ordering table,part,AS9F32G08SA,vcc_min_v,2.7
+Alliance Memory,AS9F ordering table,part,AS9F32G08SA,vcc_max_v,3.6
+Alliance Memory,AS9F ordering table,part,AS9F32G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F32G08SA,density,2Gb
+Alliance Memory,AS9F ordering table,part,AS9F34G08SA,vcc_min_v,2.7
+Alliance Memory,AS9F ordering table,part,AS9F34G08SA,vcc_max_v,3.6
+Alliance Memory,AS9F ordering table,part,AS9F34G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F34G08SA,density,4Gb
+Alliance Memory,AS9F ordering table,part,AS9F38G08SA,vcc_min_v,2.7
+Alliance Memory,AS9F ordering table,part,AS9F38G08SA,vcc_max_v,3.6
+Alliance Memory,AS9F ordering table,part,AS9F38G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F38G08SA,density,8Gb
+Alliance Memory,AS9F ordering table,part,AS9F14G08SA,vcc_min_v,1.7
+Alliance Memory,AS9F ordering table,part,AS9F14G08SA,vcc_max_v,1.95
+Alliance Memory,AS9F ordering table,part,AS9F14G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F14G08SA,density,4Gb
+Alliance Memory,AS9F ordering table,part,AS9F18G08SA,vcc_min_v,1.7
+Alliance Memory,AS9F ordering table,part,AS9F18G08SA,vcc_max_v,1.95
+Alliance Memory,AS9F ordering table,part,AS9F18G08SA,bus_width,x8
+Alliance Memory,AS9F ordering table,part,AS9F18G08SA,density,8Gb
+Macronix,MX30 parallel,voltage,L,vcc_min_v,2.7
+Macronix,MX30 parallel,voltage,L,vcc_max_v,3.6
+Macronix,MX30 parallel,voltage,U,vcc_min_v,1.7
+Macronix,MX30 parallel,voltage,U,vcc_max_v,1.95
+Macronix,MX30 parallel,classification,F,cell_type,SLC
+Macronix,MX30 parallel,classification,F,interface,parallel
+Macronix,MX30 parallel,option,18A,bus_width,x8
+Macronix,MX30 parallel,option,18A,ce_count,1
+Macronix,MX30 parallel,option,18A,dies,1
+Macronix,MX30 parallel,option,16A,bus_width,x16
+Macronix,MX30 parallel,option,16A,ce_count,1
+Macronix,MX30 parallel,option,16A,dies,1
+Macronix,MX30 parallel,option,28A,bus_width,x8
+Macronix,MX30 parallel,option,28A,ce_count,1
+Macronix,MX30 parallel,option,28A,dies,1
+Macronix,MX30 parallel,option,E8A,bus_width,x8
+Macronix,MX30 parallel,option,E8A,ce_count,1
+Macronix,MX30 parallel,option,E8A,dies,1
+Macronix,MX60 parallel,voltage,L,vcc_min_v,2.7
+Macronix,MX60 parallel,voltage,L,vcc_max_v,3.6
+Macronix,MX60 parallel,voltage,U,vcc_min_v,1.7
+Macronix,MX60 parallel,voltage,U,vcc_max_v,1.95
+Macronix,MX60 parallel,classification,F,cell_type,SLC
+Macronix,MX60 parallel,classification,F,interface,parallel
+Macronix,MX60 parallel,option,18A,bus_width,x8
+Macronix,MX60 parallel,option,18A,ce_count,1
+Macronix,MX60 parallel,option,18A,dies,2
+Macronix,MX35 SPI,voltage,L,vcc_min_v,2.7
+Macronix,MX35 SPI,voltage,L,vcc_max_v,3.6
+Macronix,MX35 SPI,voltage,U,vcc_min_v,1.7
+Macronix,MX35 SPI,voltage,U,vcc_max_v,1.95
+Macronix,MX35 SPI,classification,F,cell_type,SLC
+Macronix,MX35 SPI,classification,F,interface,SPI
+Winbond,W25N SPI,voltage,V,vcc_min_v,2.7
+Winbond,W25N SPI,voltage,V,vcc_max_v,3.6
+Winbond,W25N SPI,voltage,V,cell_type,SLC
+Winbond,W25N SPI,voltage,V,interface,SPI
+Winbond,W25N SPI,voltage,W,vcc_min_v,1.7
+Winbond,W25N SPI,voltage,W,vcc_max_v,1.95
+Winbond,W25N SPI,voltage,W,cell_type,SLC
+Winbond,W25N SPI,voltage,W,interface,SPI
+Winbond,W25N SPI,density,512G,density,512Mb
+Winbond,W25N SPI,density,01G,density,1Gb
+Winbond,W25N SPI,density,01J,density,1Gb
+Winbond,W25N SPI,density,01K,density,1Gb
+Winbond,W25N SPI,density,01L,density,1Gb
+Winbond,W25N SPI,density,02G,density,2Gb
+Winbond,W25N SPI,density,02J,density,2Gb
+Winbond,W25N SPI,density,02K,density,2Gb
+Winbond,W25N SPI,density,02L,density,2Gb
+Winbond,W25N SPI,density,04G,density,4Gb
+Winbond,W25N SPI,density,04J,density,4Gb
+Winbond,W25N SPI,density,04K,density,4Gb
+Winbond,W25N SPI,density,04L,density,4Gb
+Winbond,W25N SPI,density,08G,density,8Gb
+Winbond,W25N SPI,density,08J,density,8Gb
+Winbond,W25N SPI,density,08K,density,8Gb
+Winbond,W25N SPI,density,08L,density,8Gb
+Winbond,W29N parallel,supply,V,vcc_min_v,2.7
+Winbond,W29N parallel,supply,V,vcc_max_v,3.6
+Winbond,W29N parallel,supply,V,bus_width,x8
+Winbond,W29N parallel,supply,Z,vcc_min_v,1.7
+Winbond,W29N parallel,supply,Z,vcc_max_v,1.95
+Winbond,W29N parallel,supply,Z,bus_width,x8
+Winbond,W29N parallel,supply,W,vcc_min_v,1.7
+Winbond,W29N parallel,supply,W,vcc_max_v,1.95
+Winbond,W29N parallel,supply,W,bus_width,x16
+Winbond,W29N parallel,density,01,density,1Gb
+Winbond,W29N parallel,density,02,density,2Gb
+Winbond,W29N parallel,density,04,density,4Gb
+Winbond,W29N parallel,density,08,density,8Gb
+XTX,XT26G SPI,family,26G,vcc_min_v,2.7
+XTX,XT26G SPI,family,26G,vcc_max_v,3.6
+XTX,XT26G SPI,family,26G,interface,SPI
+XTX,XT26Q SPI,family,26Q,vcc_nominal_v,1.8
+XTX,XT26Q SPI,family,26Q,interface,SPI
+Longsys,F35 SPI,type,35,cell_type,SLC
+Longsys,F35 SPI,type,35,interface,SPI
+Longsys,F35 SPI,voltage,S,vcc_min_v,2.7
+Longsys,F35 SPI,voltage,S,vcc_max_v,3.6
+Longsys,F35 SPI,voltage,U,vcc_min_v,1.7
+Longsys,F35 SPI,voltage,U,vcc_max_v,1.95
+Longsys,F35 SPI,density,001G,density,1Gb
+Longsys,F35 SPI,density,002G,density,2Gb
+Longsys,F35 SPI,density,004G,density,4Gb
+GigaDevice,GD5F SPI,family,5F,interface,SPI
+GigaDevice,GD5F SPI,voltage,U,vcc_nominal_v,3.3
+GigaDevice,GD5F SPI,voltage,R,vcc_nominal_v,1.8
+Dosilicon,DS35 SPI,family,35,interface,SPI
+Dosilicon,DS35 SPI,organization,Q,vcc_nominal_v,3.3
+Dosilicon,DS35 SPI,organization,Q,bus_width,x1/x2/x4
+Dosilicon,DS35 SPI,organization,M,vcc_nominal_v,1.8
+Dosilicon,DS35 SPI,organization,M,bus_width,x1/x2/x4
+Dosilicon,DS35 SPI,density,12,density,512Mb
+Dosilicon,DS35 SPI,density,1G,density,1Gb
+Dosilicon,DS35 SPI,density,2G,density,2Gb
+Dosilicon,DS35 SPI,density,4G,density,4Gb
+Alliance Memory,AS5F SPI,supply,1,vcc_nominal_v,1.8
+Alliance Memory,AS5F SPI,supply,3,vcc_nominal_v,3.3
+Alliance Memory,AS5F SPI,cell,S,cell_type,SLC
+Alliance Memory,AS5F SPI,cell,M,cell_type,MLC
+Alliance Memory,AS5F SPI,density,1,density,1Gb
+Alliance Memory,AS5F SPI,density,2,density,2Gb
+Alliance Memory,AS5F SPI,density,4,density,4Gb
+Alliance Memory,AS5F SPI,density,8,density,8Gb
+Micron,MT29F SPI,level,A,cell_type,SLC
+Micron,MT29F SPI,interface,D,interface,SPI
+Micron,MT29F SPI,voltage,A,vcc_min_v,2.7
+Micron,MT29F SPI,voltage,A,vcc_max_v,3.6
+Micron,MT29F SPI,voltage,B,vcc_min_v,1.7
+Micron,MT29F SPI,voltage,B,vcc_max_v,1.95
+Micron,MT29F SPI,classification,B,dies,1
+Micron,MT29F SPI,classification,B,ce_count,1
+Micron,MT29F SPI,classification,D,dies,2
+Micron,MT29F SPI,classification,D,ce_count,1
+Micron,MT29F parallel (level),voltage,C,vcc_min_v,2.7
+Micron,MT29F parallel (level),voltage,C,vcc_max_v,3.6
+Micron,MT29F parallel (level),voltage,C,vccq_min_v,1.7
+Micron,MT29F parallel (level),voltage,C,vccq_max_v,1.95
