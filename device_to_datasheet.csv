@@ -336,19 +336,23 @@ Macronix,MX35LF1G24AD,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,
 Macronix,MX35LF1GE4AB,datasheets/Macronix__MX35LF2GE4AB3V2Gbv18__dd51ce.pdf,,part number named in the datasheet
 Macronix,MX35LF1GE4AB Z4IG,datasheets/Macronix__MX35LF1GE4ABZ4IG3V1Gbv10__a3d9e6.pdf,,part number named in the datasheet
 Macronix,MX35LF2G14AC,datasheets/Macronix__mx35lf2g14ac203v202gb20v1.0__62ad40.pdf,,part number named in the datasheet
-Macronix,MX35LF2G24AD,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,part number named in the datasheet
+Macronix,MX35LF2G24AD-Z4I,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,split from base part MX35LF2G24AD (its datasheet lists the orderable with its own device ID)
+Macronix,MX35LF2G24AD-Z4I8,datasheets/Macronix__MX35LF2G24AD_3V_2Gb_v1.4__a7a41c.pdf,,split from base part MX35LF2G24AD (its datasheet lists the orderable with its own device ID)
 Macronix,MX35LF2GE4AD,datasheets/Macronix__MX35LF4GE4AD3V4Gbv13__712b0b.pdf,,part number named in the datasheet
-Macronix,MX35LF4G24AD,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,,part number named in the datasheet
+Macronix,MX35LF4G24AD-Z4I,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,,split from base part MX35LF4G24AD (its datasheet lists the orderable with its own device ID)
+Macronix,MX35LF4G24AD-Z4I8,datasheets/Macronix__MX35LF4G24AD_3V_4Gb_v1.4__b396d9.pdf,,split from base part MX35LF4G24AD (its datasheet lists the orderable with its own device ID)
 Macronix,MX35LF4GE4AD,datasheets/Macronix__MX35LF4GE4AD_3V_4Gb_v1.6__df3444.pdf,,part number named in the datasheet
 Macronix,MX35UF1G14AC,datasheets/Macronix__MX35UF1G14AC_1.8V_1Gb_v1.1__d4758e.pdf,,part number named in the datasheet
 Macronix,MX35UF1G24AD,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,part number named in the datasheet
 Macronix,MX35UF1GE4AC,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,part number named in the datasheet
 Macronix,MX35UF1GE4AD,datasheets/Macronix__MX35UF1GE4AD_1.8V_1Gb_v1.7__eddea6.pdf,,part number named in the datasheet
 Macronix,MX35UF2G14AC,datasheets/Macronix__MX35UF2G14AC_1.8V_2Gb_v1.1__2fcbd3.pdf,,part number named in the datasheet
-Macronix,MX35UF2G24AD,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,part number named in the datasheet
+Macronix,MX35UF2G24AD-Z4I,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,split from base part MX35UF2G24AD (its datasheet lists the orderable with its own device ID)
+Macronix,MX35UF2G24AD-Z4I8,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,split from base part MX35UF2G24AD (its datasheet lists the orderable with its own device ID)
 Macronix,MX35UF2GE4AC,datasheets/Macronix__MX35UF1GE4AC_1.8V_1Gb_v1.3__d90ce4.pdf,,part number named in the datasheet
 Macronix,MX35UF2GE4AD,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,part number named in the datasheet
-Macronix,MX35UF4G24AD,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,part number named in the datasheet
+Macronix,MX35UF4G24AD-Z4I,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,split from base part MX35UF4G24AD (its datasheet lists the orderable with its own device ID)
+Macronix,MX35UF4G24AD-Z4I8,datasheets/Macronix__MX35UF4G24AD_1.8V_4Gb_v1.4__721a09.pdf,,split from base part MX35UF4G24AD (its datasheet lists the orderable with its own device ID)
 Macronix,MX35UF4GE4AD,datasheets/Macronix__MX35UF2GE4AD_1.8V_2Gb_v1.7__66093e.pdf,,part number named in the datasheet
 Macronix,MX60LF8G18AC,datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,,part number named in the datasheet
 Macronix,MX60LF8G28AD,datasheets/Macronix__MX60LF8G28AD_3V_8Gb_v1.1__7ad865.pdf,,part number named in the datasheet

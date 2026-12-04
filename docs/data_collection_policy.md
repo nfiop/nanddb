@@ -47,6 +47,11 @@ vendor files together.
    orderable part numbers (with package, temperature and packing codes; Micron, Winbond,
    Spansion). Others list only the base part number for several packages (GigaDevice,
    ISSI). Rows are not expanded or merged across these two styles.
+   - **One exception: different IDs** (user's decision, 5.12.2026). A base part number
+     whose datasheet lists its orderable numbers with different device IDs (Macronix
+     `MX35UF4G24AD`: `-Z4I` `B5h`, `-Z4I8` `F5h`) becomes one row per orderable, each
+     with its own ID, since one row can't hold both. Orderables with the same ID stay
+     one row.
 3. **Only stated values are filled in.** If a source doesn't give a value, the column
    stays empty, to be filled later from the datasheet (begun: see **Filling empty columns
    from datasheets**).
@@ -1953,6 +1958,23 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Macronix SPI orderables with their own device IDs (user's decision, 5.12.2026).**
+  Macronix's product pages list base part numbers (`MX35UF4G24AD`). Their datasheets'
+  Read ID tables give the device ID per orderable number ("MX35UF4G24AD-Z4I … B5h",
+  "MX35UF4G24AD-Z4I8 … F5h"), with the maker code `C2h` and byte 2 `03h` shared.
+  - **Split** (principle 2): a base part whose orderables have different device IDs
+    becomes one row per orderable. Each row:
+    - copies the base row's values;
+    - is linked to the same datasheet (`how_matched` names the base part);
+    - gets its own ID, read from its labelled row.
+  - **Not split:** a base part with a single orderable listed (`MX35LF1G24AD`,
+    `MX35UF1G24AD`, only `-Z4I`) keeps its row and takes that orderable's ID.
+  - **Result:**
+    - `MX35LF2G24AD`, `MX35LF4G24AD`, `MX35UF2G24AD` and `MX35UF4G24AD` became `-Z4I` and
+      `-Z4I8` rows (8 rows for 4; the database has 1,150 parts);
+    - 10 IDs filled (`C2 14 03` … `C2 F5 03`);
+    - no other value changed;
+    - `vendors.csv` counts 45 Macronix parts.
 - **Core data, step 2: the other core columns (5.12.2026).** Each rule below was
   checked against the values already stored before it filled any:
   - **Density from the title:** where neither the source nor the datasheet's body gave
