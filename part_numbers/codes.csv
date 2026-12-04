@@ -358,3 +358,6 @@ Samsung,K9 NAND,mode,5,ce_count,4
 Samsung,K9 NAND,mode,6,ce_count,6
 Samsung,K9 NAND,mode,7,ce_count,8
 Samsung,K9 NAND,mode,8,ce_count,8
+Samsung,K9 NAND,classification,F,dies,1
+Samsung,K9 NAND,classification,G,dies,1
+Samsung,K9 NAND,classification,T,dies,1

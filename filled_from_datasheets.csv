@@ -10396,97 +10396,148 @@ Micron,MT29F64G08AFAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCA
 Micron,MT29F8G08FABWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Samsung,K9F1208D0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208D0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0A-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208D0B-D,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0B-D,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0B-D,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208D0B-H,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0B-H,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0B-H,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208D0B-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0B-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0B-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208D0B-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0B-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208D0B-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208Q0A-D,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208Q0A-D,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208Q0A-D,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208Q0A-H,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208Q0A-H,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208Q0A-H,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208Q0B-D,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208Q0B-D,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208Q0B-D,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208Q0B-H,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208Q0B-H,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208Q0B-H,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0A,bus_width,x8,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0A,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0A,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F1208U0A-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0A-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0A-F,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208U0A-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0A-V,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0A-V,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208U0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0A-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1208U0B,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F1208U0B-D,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-D,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-D,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0B-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-F,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0B-H,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-H,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-H,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0B-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0B-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-V,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-V,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
 Samsung,K9F1208U0B-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0B-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: dies / chip enables
+Samsung,K9F1208U0M,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F1208U0M-YCB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0M-YCB0,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: dies / chip enables
 Samsung,K9F1208U0M-YIB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
+Samsung,K9F1208U0M-YIB0,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: dies / chip enables
 Samsung,K9F1216D0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216D0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1216D0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1216D0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216D0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1216D0A-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1216U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1216U0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1216U0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216U0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
+Samsung,K9F1216U0A-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
 Samsung,K9F1G08R0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08R0A-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
+Samsung,K9F1G08R0A-J,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: dies / chip enables
+Samsung,K9F1G08U0A,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F1G08U0A-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0A-F,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: dies / chip enables
 Samsung,K9F1G08U0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0A-J,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: dies / chip enables
 Samsung,K9F1G08U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: dies / chip enables
 Samsung,K9F1G08U0A-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0A-V,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: dies / chip enables
 Samsung,K9F1G08U0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0A-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: dies / chip enables
+Samsung,K9F1G08U0B,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F1G08U0B-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Sep. 27. 2006, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0D-B,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0D-B,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: dies / chip enables
 Samsung,K9F1G08U0D-S,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: K9 NAND numbering chart
+Samsung,K9F1G08U0D-S,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: dies / chip enables
 Samsung,K9F2G08Q0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08Q0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G08Q0M-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G08Q0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08Q0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G08Q0M-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G08R0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
+Samsung,K9F2G08U0A,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F2G08U0A-I,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M,bus_width,x8,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F2G08U0M,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F2G08U0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G08U0M-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G08U0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G08U0M-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G16Q0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G16Q0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G16Q0M-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G16Q0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G16Q0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G16Q0M-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G16U0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G16U0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G16U0M-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F2G16U0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G16U0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9F2G16U0M-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: dies / chip enables
 Samsung,K9F4G08U0A,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F4G08U0A,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F4G08U0A-I,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Jan. 10. 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0A-I,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Jan. 10. 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Jan. 10. 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Jan. 10. 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F4G08U0M,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F4G08U0M-I,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Nov. 15. 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0M-I,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Nov. 15. 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F4G08U0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Nov. 15. 2004, Advance)",1,part number: K9 NAND numbering chart
@@ -10495,21 +10546,30 @@ Samsung,K9F4G08U0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,
 Samsung,K9F4G08U0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Nov. 15. 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F5608D0D-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608D0D-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608D0D-J,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9F5608D0D-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608D0D-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608D0D-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9F5608R0D-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608R0D-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608R0D-J,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9F5608U0D,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9F5608U0D,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9F5608U0D-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608U0D-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608U0D-F,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9F5608U0D-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608U0D-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608U0D-J,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9F5608U0D-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
 Samsung,K9F5608U0D-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: K9 NAND numbering chart
+Samsung,K9F5608U0D-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Dec. 30th 2005),1,part number: dies / chip enables
 Samsung,K9G4G08U0A,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9G4G08U0A,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9G4G08U0A-I,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Sep. 25st 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9G4G08U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.1 (Sep. 25st 2006, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9G8G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9G8G08U0M,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9HAG08U1M,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9HAG08U1M,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9HAG08U1M-P,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",1,part number: K9 NAND numbering chart
@@ -10616,14 +10676,19 @@ Samsung,K9NBG08U5A-P,ce_count,4,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev
 Samsung,K9NBG08U5M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9NBG08U5M-P,ce_count,4,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9T1G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
+Samsung,K9T1G08U0M,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
 Samsung,K9T1G08U0M-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9T1G08U0M-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9T1G08U0M-F,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9T1G08U0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9T1G08U0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9T1G08U0M-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9T1G08U0M-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9T1G08U0M-V,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9T1G08U0M-V,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9T1G08U0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9T1G08U0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: K9 NAND numbering chart
+Samsung,K9T1G08U0M-Y,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",1,part number: dies / chip enables
 Samsung,K9W8G08U1M,bus_width,x8,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9W8G08U1M,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9W8G08U1M,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: dies / chip enables
@@ -11095,6 +11160,40 @@ XTX,XT26Q04DWSIGT-B,ce_count,1,,calculated,,,calculated: SPI parts have one chip
 XTX,XT26Q12DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 XTX,XT26Q14DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 XTX,XT26Q18DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
+Samsung,K9F1208D0A-P,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208D0A-Y,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208D0B-D,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208D0B-H,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208D0B-P,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208D0B-Y,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208Q0A-D,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208Q0A-H,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208Q0B-D,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208Q0B-H,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0A,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,,11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0A-F,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0A-P,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0A-V,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0A-Y,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,,9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-D,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-F,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-H,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-P,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-V,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0B-Y,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0M,planes_per_lun,4,,datasheets/K9F1208U0M-.PDF,,8,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0M-YCB0,planes_per_lun,4,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),8,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1208U0M-YIB0,planes_per_lun,4,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),8,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1216D0A-P,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1216D0A-Y,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1216U0A-P,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9F1216U0A-Y,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
+Samsung,K9T1G08U0M,planes_per_lun,4,,datasheets/K9T1G08U0M.pdf,,7,"array statement: planes x plane size = density, per LUN"
+Samsung,K9T1G08U0M-F,planes_per_lun,4,,datasheets/K9T1G08U0M.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",7,"array statement: planes x plane size = density, per LUN"
+Samsung,K9T1G08U0M-P,planes_per_lun,4,,datasheets/K9T1G08U0M.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",7,"array statement: planes x plane size = density, per LUN"
+Samsung,K9T1G08U0M-V,planes_per_lun,4,,datasheets/K9T1G08U0M.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",7,"array statement: planes x plane size = density, per LUN"
+Samsung,K9T1G08U0M-Y,planes_per_lun,4,,datasheets/K9T1G08U0M.pdf,"Rev 0.5 (Oct. 25th 2004, Preliminary)",7,"array statement: planes x plane size = density, per LUN"
 Alliance Memory,AS5F11G04SNDC,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Alliance Memory,AS5F11G04SNDC,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Alliance Memory,AS5F11G04SNDC,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes

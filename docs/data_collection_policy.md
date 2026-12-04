@@ -1928,6 +1928,29 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Samsung: one die for "Normal" parts, and planes from the array statement
+  (5.12.2026).**
+  - **One die.** Samsung's code information lists small classifications `F` ("SLC
+    Normal"), `G` ("MLC Normal") and `T` ("SLC SINGLE") beside the die-stack codes
+    (`K` "SLC Die Stack", `L` DDP, `H` QDP, `W` 4-die stack, …). Like mode `0`
+    ("Normal") for the CE count, these are read as one die (`part_numbers/codes.csv`).
+    - **Tested:** all 11 `F`/`G` parts whose LUN count was already known have 1, and
+      all `F`/`G`/`T` parts have one CE, so the part-number check finds no conflict.
+  - **Planes.** Older Samsung datasheets describe the array as a whole: "dividing the
+    memory array into four 128Mbit separate planes". A new rule reads that statement
+    when the datasheet makes exactly one:
+    - the planes times their size must be the part's density;
+    - the planes are divided by the part's LUNs × CEs, so both must be known;
+    - it runs after the part-number step, which now supplies those for `F`/`G`/`T`
+      parts.
+    - **Not read:** mentions of planes in other senses. "Two planes are programmed
+      simultaneously" describes an operation; the pointer areas "00h plane / 50h
+      plane" aren't planes.
+    - **Not filled:** `K9K1G08U0B`'s "eight 128Mbit separate planes" fits its 1 Gb,
+      but `K` is a die stack with an unknown die count, so it stays empty.
+  - **Result:** no value changed:
+    - 65 `luns_per_ce` (1) for Samsung `F`/`G`/`T` parts;
+    - 34 `planes_per_lun` (4) for `K9F1208`, `K9F1216` and `K9T1G08` parts.
 - **Wording that kept rules from firing, mostly Winbond's (5.12.2026).** Four readers
   missed values because of how datasheets phrase them:
   - **Planes:** Winbond's parameter pages call byte 113 "Number of plane address bits",
