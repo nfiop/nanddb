@@ -1953,6 +1953,32 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **More ID bytes: core data, step 1 (5.12.2026).** Of 264 parts without ID bytes, the
+  text of the datasheet shows an ID for at most about 127. For the others it is in a
+  figure, written in binary, or the text is garbled (Winbond `W25N02KW`).
+  - **Micron READ ID tables, second layout** (`m60a`: no "Byte Options" heading). Where a
+    page break cuts a byte's row, the bytes up to it are taken (at least two).
+  - **Electronic signature tables** (ST, Numonyx: "NAND128W3A 73h"; x16 codes written
+    as `0043h`): the maker code and the part's code.
+  - **ID read timing figures** whose bytes are directly followed by the labels
+    "Address, Maker code, Device code" (Toshiba: "90h 00h 98h 76h").
+    - **Labels required:** Samsung's figures name the device code instead of giving
+      it, and show the reserved byte `A5h` there. The first version read that byte for
+      7 parts; checking it against their stored IDs caught it before use.
+  - **ID rows with `x` wildcards** (Winbond: "W29N08GVxxAA EFh D3h 91h 95h 58h").
+  - **The exact-fit choice among ID candidates** now runs after the part-number step.
+    It needs the part's bus width, so an x16 code no longer also fits an x8 part
+    (`S34ML01G200…`).
+  - **Not added: Macronix SPI tables by orderable suffix.** The base part `MX35UF4G24AD`
+    covers `-Z4I` (`B5h`) and `-Z4I8` (`F5h`), so its device ID isn't one value.
+  - **Tested:** the readers agree with every stored ID they overlap (Micron 34, Winbond
+    26, ST 2, Toshiba 1).
+  - **Result:**
+    - 40 ID cells filled: Micron 22, Numonyx 8, Spansion 4, Winbond 4, Toshiba 2.
+    - 21 Micron IDs from the vendor source had two bytes; the datasheet tables give
+      more, and replace them.
+    - Two Spansion plane counts follow from the new IDs.
+    - Parts without ID bytes went from 264 to 224.
 - **Four more ID table layouts (5.12.2026).** New readers come after every existing
   one, for parts still without an ID:
   - **A column per density** (Macronix: "ID Codes 1Gb 2Gb 4Gb, Byte0-Manufacturer C2h C2h

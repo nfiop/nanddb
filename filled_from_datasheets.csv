@@ -3757,6 +3757,7 @@ Micron,MT29F16G08AJADAWP,pages_per_block,64,,datasheets/MT29F8G08ADADAH4D.PDF,Re
 Micron,MT29F16G08AJADAWP,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,40,"ONFI parameter page, bytes 4-5 (revision)"
 Micron,MT29F16G08AJADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F16G08AJADAWP,block_count,16384,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F16G08AJADAWP,id_bytes,2C D3 D1 95 5A,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F16G08AJADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F16G08AJADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F16G08AJADAWP,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -3851,7 +3852,7 @@ Micron,MT29F1G08ABAFAH4-AAT:F,vcc_min_v,2.7,,datasheets/Micron__m78a__cfa328.pdf
 Micron,MT29F1G08ABAFAH4-AAT:F,vcc_max_v,3.6,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
-Micron,MT29F1G08ABAFAH4-AAT:F,id_bytes,2C D1,,datasheets/Micron__m78a__cfa328.pdf,,34,Read ID table: byte rows
+Micron,MT29F1G08ABAFAH4-AAT:F,id_bytes,2C D1 80 95 02,,datasheets/Micron__m78a__cfa328.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABAFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
 Micron,MT29F1G08ABAFAH4-AAT:F,t_rc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -3866,7 +3867,7 @@ Micron,MT29F1G08ABAFAH4-ITE:F,planes_per_lun,2,,datasheets/m78a-1gb-embedded.pdf
 Micron,MT29F1G08ABAFAH4-ITE:F,onfi_timing_mode,5,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAH4-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAH4-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,stated number of blocks matching the geometry
-Micron,MT29F1G08ABAFAH4-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
+Micron,MT29F1G08ABAFAH4-ITE:F,id_bytes,2C D1 80 95 82,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABAFAH4-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAH4-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: block erase time (typical)
 Micron,MT29F1G08ABAFAH4-ITE:F,t_rc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
@@ -3883,7 +3884,7 @@ Micron,MT29F1G08ABAFAWP-AAT:F,vcc_min_v,2.7,,datasheets/Micron__m78a__cfa328.pdf
 Micron,MT29F1G08ABAFAWP-AAT:F,vcc_max_v,3.6,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABAFAWP-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAWP-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
-Micron,MT29F1G08ABAFAWP-AAT:F,id_bytes,2C D1,,datasheets/Micron__m78a__cfa328.pdf,,34,Read ID table: byte rows
+Micron,MT29F1G08ABAFAWP-AAT:F,id_bytes,2C D1 80 95 02,,datasheets/Micron__m78a__cfa328.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABAFAWP-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAWP-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
 Micron,MT29F1G08ABAFAWP-AAT:F,t_rc_ns,20,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -3898,7 +3899,7 @@ Micron,MT29F1G08ABAFAWP-ITE:F,planes_per_lun,2,,datasheets/m78a-1gb-embedded.pdf
 Micron,MT29F1G08ABAFAWP-ITE:F,onfi_timing_mode,5,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F1G08ABAFAWP-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABAFAWP-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,stated number of blocks matching the geometry
-Micron,MT29F1G08ABAFAWP-ITE:F,id_bytes,2C D1,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,32,Read ID table: byte rows
+Micron,MT29F1G08ABAFAWP-ITE:F,id_bytes,2C D1 80 95 82,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABAFAWP-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: page program time (typical)
 Micron,MT29F1G08ABAFAWP-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,79,timing table: block erase time (typical)
 Micron,MT29F1G08ABAFAWP-ITE:F,t_rc_ns,20,,datasheets/m78a-1gb-embedded.pdf,Rev. F 10/2021,1,"features: tRC/tWC line, the part's voltage"
@@ -3915,6 +3916,7 @@ Micron,MT29F1G08ABBFAH4-AAT:F,vcc_min_v,1.7,,datasheets/Micron__m78a__cfa328.pdf
 Micron,MT29F1G08ABBFAH4-AAT:F,vcc_max_v,1.95,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABBFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
+Micron,MT29F1G08ABBFAH4-AAT:F,id_bytes,2C A1 80 15 02,,datasheets/Micron__m78a__cfa328.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABBFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G08ABBFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
 Micron,MT29F1G08ABBFAH4-AAT:F,t_rc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -3931,6 +3933,7 @@ Micron,MT29F1G08ABBFAH4-ITE:F,vcc_min_v,1.7,,datasheets/m78a-1gb-embedded.pdf,,2
 Micron,MT29F1G08ABBFAH4-ITE:F,vcc_max_v,1.95,,datasheets/m78a-1gb-embedded.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G08ABBFAH4-ITE:F,ce_count,1,,datasheets/m78a-1gb-embedded.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G08ABBFAH4-ITE:F,block_count,1024,,datasheets/m78a-1gb-embedded.pdf,,1,stated number of blocks matching the geometry
+Micron,MT29F1G08ABBFAH4-ITE:F,id_bytes,2C A1 80 15 82,,datasheets/m78a-1gb-embedded.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G08ABBFAH4-ITE:F,t_prog_us,220,,datasheets/m78a-1gb-embedded.pdf,,79,timing table: page program time (typical)
 Micron,MT29F1G08ABBFAH4-ITE:F,t_bers_ms,2,,datasheets/m78a-1gb-embedded.pdf,,79,timing table: block erase time (typical)
 Micron,MT29F1G08ABBFAH4-ITE:F,t_rc_ns,30,,datasheets/m78a-1gb-embedded.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -3947,6 +3950,7 @@ Micron,MT29F1G16ABBFAH4-AAT:F,vcc_min_v,1.7,,datasheets/Micron__m78a__cfa328.pdf
 Micron,MT29F1G16ABBFAH4-AAT:F,vcc_max_v,1.95,,datasheets/Micron__m78a__cfa328.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F1G16ABBFAH4-AAT:F,ce_count,1,,datasheets/Micron__m78a__cfa328.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F1G16ABBFAH4-AAT:F,block_count,1024,,datasheets/Micron__m78a__cfa328.pdf,,1,stated number of blocks matching the geometry
+Micron,MT29F1G16ABBFAH4-AAT:F,id_bytes,2C B1 80 55 02,,datasheets/Micron__m78a__cfa328.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F1G16ABBFAH4-AAT:F,t_prog_us,220,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: page program time (typical)
 Micron,MT29F1G16ABBFAH4-AAT:F,t_bers_ms,2,,datasheets/Micron__m78a__cfa328.pdf,,84,timing table: block erase time (typical)
 Micron,MT29F1G16ABBFAH4-AAT:F,t_rc_ns,30,,datasheets/Micron__m78a__cfa328.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -4164,6 +4168,7 @@ Micron,MT29F2G08ABAEAH4-IT:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev.
 Micron,MT29F2G08ABAEAH4-IT:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAEAH4-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAEAH4-IT:E,id_bytes,2C DA 90 95 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAEAH4-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAH4-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABAEAH4-IT:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4180,6 +4185,7 @@ Micron,MT29F2G08ABAEAH4:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 
 Micron,MT29F2G08ABAEAH4:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAH4:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAEAH4:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAEAH4:E,id_bytes,2C DA 90 95 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAEAH4:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAH4:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABAEAH4:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4196,6 +4202,7 @@ Micron,MT29F2G08ABAEAWP-IT:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev.
 Micron,MT29F2G08ABAEAWP-IT:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAEAWP-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAEAWP-IT:E,id_bytes,2C DA 90 95 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAEAWP-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAWP-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABAEAWP-IT:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4212,6 +4219,7 @@ Micron,MT29F2G08ABAEAWP:E,vcc_min_v,2.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 
 Micron,MT29F2G08ABAEAWP:E,vcc_max_v,3.6,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAEAWP:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAEAWP:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAEAWP:E,id_bytes,2C DA 90 95 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAEAWP:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABAEAWP:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABAEAWP:E,t_rc_ns,20,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4262,7 +4270,7 @@ Micron,MT29F2G08ABAGAH4-IT:G,vcc_min_v,2.7,,datasheets/m79a_2gb_embedded_nand_ec
 Micron,MT29F2G08ABAGAH4-IT:G,vcc_max_v,3.6,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAH4-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,stated number of blocks matching the geometry
-Micron,MT29F2G08ABAGAH4-IT:G,id_bytes,2C DA,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,39,Read ID table: byte rows
+Micron,MT29F2G08ABAGAH4-IT:G,id_bytes,2C DA 90 95 06,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAH4-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAH4-IT:G,t_rc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -4330,7 +4338,7 @@ Micron,MT29F2G08ABAGAWP-IT:G,vcc_min_v,2.7,,datasheets/m79a_2gb_embedded_nand_ec
 Micron,MT29F2G08ABAGAWP-IT:G,vcc_max_v,3.6,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAWP-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,stated number of blocks matching the geometry
-Micron,MT29F2G08ABAGAWP-IT:G,id_bytes,2C DA,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,39,Read ID table: byte rows
+Micron,MT29F2G08ABAGAWP-IT:G,id_bytes,2C DA 90 95 06,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAWP-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAWP-IT:G,t_rc_ns,20,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -4364,7 +4372,7 @@ Micron,MT29F2G08ABBEAH4-IT:E,vcc_min_v,1.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev.
 Micron,MT29F2G08ABBEAH4-IT:E,vcc_max_v,1.95,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAH4-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABBEAH4-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
-Micron,MT29F2G08ABBEAH4-IT:E,id_bytes,2C AA,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),34,Read ID table: byte rows
+Micron,MT29F2G08ABBEAH4-IT:E,id_bytes,2C AA 90 15 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABBEAH4-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABBEAH4-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABBEAH4-IT:E,t_rc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4381,7 +4389,7 @@ Micron,MT29F2G08ABBEAHC-IT:E,vcc_min_v,1.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev.
 Micron,MT29F2G08ABBEAHC-IT:E,vcc_max_v,1.95,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBEAHC-IT:E,ce_count,1,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABBEAHC-IT:E,block_count,2048,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,stated number of blocks matching the geometry
-Micron,MT29F2G08ABBEAHC-IT:E,id_bytes,2C AA,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),34,Read ID table: byte rows
+Micron,MT29F2G08ABBEAHC-IT:E,id_bytes,2C AA 90 15 06,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABBEAHC-IT:E,t_prog_us,200,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: page program time (typical)
 Micron,MT29F2G08ABBEAHC-IT:E,t_bers_ms,0.7,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),111,timing table: block erase time (typical)
 Micron,MT29F2G08ABBEAHC-IT:E,t_rc_ns,25,,datasheets/MT29F2G16ABBEAHC.pdf,Rev. H 09/10 (M69A),1,"features: tRC/tWC line, the part's voltage"
@@ -4413,6 +4421,7 @@ Micron,MT29F2G08ABBGAH4-IT:G,vcc_min_v,1.7,,datasheets/m79a_2gb_embedded_nand_ec
 Micron,MT29F2G08ABBGAH4-IT:G,vcc_max_v,1.95,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-IT:G,ce_count,1,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABBGAH4-IT:G,block_count,2048,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABBGAH4-IT:G,id_bytes,2C AA 90 15 06,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABBGAH4-IT:G,t_prog_us,200,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: page program time (typical)
 Micron,MT29F2G08ABBGAH4-IT:G,t_bers_ms,2,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,109,timing table: block erase time (typical)
 Micron,MT29F2G08ABBGAH4-IT:G,t_rc_ns,30,,datasheets/m79a_2gb_embedded_nand_ecc_off.pdf,,1,"features: tRC/tWC line, the part's voltage"
@@ -4665,7 +4674,7 @@ Micron,MT29F4G08ABADAH4-AATX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q
 Micron,MT29F4G08ABADAH4-AATX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AATX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAH4-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAH4-AATX:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAH4-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-AATX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAH4-AATX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4682,7 +4691,7 @@ Micron,MT29F4G08ABADAH4-AITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q
 Micron,MT29F4G08ABADAH4-AITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-AITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAH4-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAH4-AITX:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAH4-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-AITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAH4-AITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4699,7 +4708,7 @@ Micron,MT29F4G08ABADAH4-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAH4-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAH4-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAH4-IT:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAH4-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4716,7 +4725,7 @@ Micron,MT29F4G08ABADAH4:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G08ABADAH4:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAH4:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAH4:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAH4:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAH4:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAH4:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4733,7 +4742,7 @@ Micron,MT29F4G08ABADAWP-AATX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q
 Micron,MT29F4G08ABADAWP-AATX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AATX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-AATX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAWP-AATX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAWP-AATX:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAWP-AATX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-AATX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAWP-AATX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4750,7 +4759,7 @@ Micron,MT29F4G08ABADAWP-AITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q
 Micron,MT29F4G08ABADAWP-AITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-AITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-AITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAWP-AITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAWP-AITX:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAWP-AITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-AITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAWP-AITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4767,7 +4776,7 @@ Micron,MT29F4G08ABADAWP-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABADAWP-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAWP-IT:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAWP-IT:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAWP-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAWP-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4784,7 +4793,7 @@ Micron,MT29F4G08ABADAWP-ITX:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 
 Micron,MT29F4G08ABADAWP-ITX:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP-ITX:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP-ITX:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAWP-ITX:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAWP-ITX:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAWP-ITX:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP-ITX:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAWP-ITX:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4801,7 +4810,7 @@ Micron,MT29F4G08ABADAWP:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G08ABADAWP:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABADAWP:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABADAWP:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
-Micron,MT29F4G08ABADAWP:D,id_bytes,2C DC,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,36,Read ID table: byte rows
+Micron,MT29F4G08ABADAWP:D,id_bytes,2C DC 90 95 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABADAWP:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABADAWP:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABADAWP:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4818,7 +4827,7 @@ Micron,MT29F4G08ABAFAH4-AAT:F,vcc_min_v,2.7,,datasheets/MICT-S-A0030147335-1.pdf
 Micron,MT29F4G08ABAFAH4-AAT:F,vcc_max_v,3.6,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABAFAH4-AAT:F,ce_count,1,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABAFAH4-AAT:F,block_count,2048,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,stated number of blocks matching the geometry
-Micron,MT29F4G08ABAFAH4-AAT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,29,Read ID table: byte rows
+Micron,MT29F4G08ABAFAH4-AAT:F,id_bytes,2C DC 80,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABAFAH4-AAT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAH4-AAT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAH4-AAT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
@@ -4836,7 +4845,7 @@ Micron,MT29F4G08ABAFAH4-IT:F,vcc_min_v,2.7,,datasheets/MICT-S-A0030147335-1.pdf,
 Micron,MT29F4G08ABAFAH4-IT:F,vcc_max_v,3.6,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABAFAH4-IT:F,ce_count,1,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABAFAH4-IT:F,block_count,2048,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,stated number of blocks matching the geometry
-Micron,MT29F4G08ABAFAH4-IT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,29,Read ID table: byte rows
+Micron,MT29F4G08ABAFAH4-IT:F,id_bytes,2C DC 80,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABAFAH4-IT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAH4-IT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAH4-IT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
@@ -4854,7 +4863,7 @@ Micron,MT29F4G08ABAFAWP-AAT:F,vcc_min_v,2.7,,datasheets/MICT-S-A0030147335-1.pdf
 Micron,MT29F4G08ABAFAWP-AAT:F,vcc_max_v,3.6,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABAFAWP-AAT:F,ce_count,1,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABAFAWP-AAT:F,block_count,2048,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,stated number of blocks matching the geometry
-Micron,MT29F4G08ABAFAWP-AAT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,29,Read ID table: byte rows
+Micron,MT29F4G08ABAFAWP-AAT:F,id_bytes,2C DC 80,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABAFAWP-AAT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAWP-AAT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAWP-AAT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
@@ -4872,7 +4881,7 @@ Micron,MT29F4G08ABAFAWP-IT:F,vcc_min_v,2.7,,datasheets/MICT-S-A0030147335-1.pdf,
 Micron,MT29F4G08ABAFAWP-IT:F,vcc_max_v,3.6,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABAFAWP-IT:F,ce_count,1,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABAFAWP-IT:F,block_count,2048,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,15,stated number of blocks matching the geometry
-Micron,MT29F4G08ABAFAWP-IT:F,id_bytes,2C DC,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,29,Read ID table: byte rows
+Micron,MT29F4G08ABAFAWP-IT:F,id_bytes,2C DC 80,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABAFAWP-IT:F,t_r_us,25;115,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABAFAWP-IT:F,t_prog_us,200,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: page program time (typical)
 Micron,MT29F4G08ABAFAWP-IT:F,t_bers_ms,2,,datasheets/MICT-S-A0030147335-1.pdf,Rev. F 04/23,77,timing table: block erase time (typical)
@@ -4890,6 +4899,7 @@ Micron,MT29F4G08ABBDAH4-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABBDAH4-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
+Micron,MT29F4G08ABBDAH4-IT:D,id_bytes,2C AC 90 15 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABBDAH4-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4906,6 +4916,7 @@ Micron,MT29F4G08ABBDAH4:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/1
 Micron,MT29F4G08ABBDAH4:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAH4:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAH4:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
+Micron,MT29F4G08ABBDAH4:D,id_bytes,2C AC 90 15 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABBDAH4:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAH4:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABBDAH4:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4922,6 +4933,7 @@ Micron,MT29F4G08ABBDAHC-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G08ABBDAHC-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBDAHC-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBDAHC-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
+Micron,MT29F4G08ABBDAHC-IT:D,id_bytes,2C AC 90 15 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABBDAHC-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G08ABBDAHC-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G08ABBDAHC-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -4975,6 +4987,7 @@ Micron,MT29F4G16ABADAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F4G16ABADAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F4G16ABADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABADAH4,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F4G16ABADAH4,id_bytes,2C CC 90 D5 56,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G16ABADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F4G16ABADAH4,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -4987,6 +5000,7 @@ Micron,MT29F4G16ABADAWP,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F4G16ABADAWP,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F4G16ABADAWP,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABADAWP,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F4G16ABADAWP,id_bytes,2C CC 90 D5 56,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G16ABADAWP,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABADAWP,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F4G16ABADAWP,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -5003,6 +5017,7 @@ Micron,MT29F4G16ABBDAH4-IT:D,vcc_min_v,1.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F4G16ABBDAH4-IT:D,vcc_max_v,1.95,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G16ABBDAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G16ABBDAH4-IT:D,block_count,4096,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
+Micron,MT29F4G16ABBDAH4-IT:D,id_bytes,2C BC 90 55 56,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G16ABBDAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F4G16ABBDAH4-IT:D,t_rc_ns,25,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -5015,6 +5030,7 @@ Micron,MT29F4G16ABBDAHC,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F4G16ABBDAHC,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F4G16ABBDAHC,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F4G16ABBDAHC,block_count,4096,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F4G16ABBDAHC,id_bytes,2C BC 90 55 56,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G16ABBDAHC,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F4G16ABBDAHC,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F4G16ABBDAHC,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -5233,6 +5249,7 @@ Micron,MT29F8G08ABACAH4-IT:C,vcc_min_v,2.7,,datasheets/Micron__Micron-8Gb-RevC-N
 Micron,MT29F8G08ABACAH4-IT:C,vcc_max_v,3.6,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAH4-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABACAH4-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
+Micron,MT29F8G08ABACAH4-IT:C,id_bytes,2C D3,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G08ABACAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAH4-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABACAH4-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
@@ -5250,6 +5267,7 @@ Micron,MT29F8G08ABACAWP-IT:C,vcc_min_v,2.7,,datasheets/Micron__Micron-8Gb-RevC-N
 Micron,MT29F8G08ABACAWP-IT:C,vcc_max_v,3.6,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABACAWP-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABACAWP-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
+Micron,MT29F8G08ABACAWP-IT:C,id_bytes,2C D3,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G08ABACAWP-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABACAWP-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABACAWP-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
@@ -5267,7 +5285,7 @@ Micron,MT29F8G08ABBCAH4-IT:C,vcc_min_v,1.7,,datasheets/Micron__Micron-8Gb-RevC-N
 Micron,MT29F8G08ABBCAH4-IT:C,vcc_max_v,1.95,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ABBCAH4-IT:C,ce_count,1,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ABBCAH4-IT:C,block_count,4096,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,1,stated number of blocks matching the geometry
-Micron,MT29F8G08ABBCAH4-IT:C,id_bytes,2C A3,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,36,Read ID table: byte rows
+Micron,MT29F8G08ABBCAH4-IT:C,id_bytes,2C A3,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G08ABBCAH4-IT:C,t_prog_us,200,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page program time (typical)
 Micron,MT29F8G08ABBCAH4-IT:C,t_bers_ms,2,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: block erase time (typical)
 Micron,MT29F8G08ABBCAH4-IT:C,t_r_us,25,,datasheets/Micron__Micron-8Gb-RevC-NAND-Flash__014b27.pdf,Rev. L 1/12,109,timing table: page read time (max)
@@ -5285,6 +5303,7 @@ Micron,MT29F8G08ADADAH4-IT:D,vcc_min_v,2.7,,datasheets/MICTS06228-1.pdf,Rev. Q 0
 Micron,MT29F8G08ADADAH4-IT:D,vcc_max_v,3.6,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F8G08ADADAH4-IT:D,ce_count,1,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,2,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F8G08ADADAH4-IT:D,block_count,8192,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,stated number of blocks matching the geometry
+Micron,MT29F8G08ADADAH4-IT:D,id_bytes,2C D3 D1 95 5A,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G08ADADAH4-IT:D,t_prog_us,200,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: page program time (typical)
 Micron,MT29F8G08ADADAH4-IT:D,t_bers_ms,0.7,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,118,timing table: block erase time (typical)
 Micron,MT29F8G08ADADAH4-IT:D,t_rc_ns,20,,datasheets/MICTS06228-1.pdf,Rev. Q 04/14,1,"features: tRC/tWC line, the part's voltage"
@@ -5297,6 +5316,7 @@ Micron,MT29F8G08ADBDAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G08ADBDAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F8G08ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G08ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F8G08ADBDAH4,id_bytes,2C A3 D1 15 5A,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G08ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G08ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F8G08ADBDAH4,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -5328,6 +5348,7 @@ Micron,MT29F8G16ADADAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G16ADADAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F8G16ADADAH4,onfi_timing_mode,5,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G16ADADAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F8G16ADADAH4,id_bytes,2C C3 D1 D5 5A,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G16ADADAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADADAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F8G16ADADAH4,t_rc_ns,20,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -5340,6 +5361,7 @@ Micron,MT29F8G16ADBDAH4,onfi_version,1.0,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. 
 Micron,MT29F8G16ADBDAH4,planes_per_lun,2,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,42,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Micron,MT29F8G16ADBDAH4,onfi_timing_mode,4,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,"ONFI parameter page, bytes 129-130 (timing modes; highest), value labelled with the part number"
 Micron,MT29F8G16ADBDAH4,block_count,8192,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,stated number of blocks matching the geometry
+Micron,MT29F8G16ADBDAH4,id_bytes,2C B3 D1 55 5A,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F8G16ADBDAH4,t_prog_us,200,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: page program time (typical)
 Micron,MT29F8G16ADBDAH4,t_bers_ms,0.7,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,118,timing table: block erase time (typical)
 Micron,MT29F8G16ADBDAH4,t_rc_ns,25,,datasheets/MT29F8G08ADADAH4D.PDF,Rev. N 10/12,1,"features: tRC/tWC line, the part's voltage"
@@ -5348,18 +5370,21 @@ Micron,MT29F8G16ADBDAH4,total_size_with_oob_b,1107296256,,calculated,,,calculate
 Numonyx,NAND01GR3B2CZA6E,pages_per_block,64,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,15,features / organization: block size in pages
 Numonyx,NAND01GR3B2CZA6E,vcc_min_v,1.7,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
 Numonyx,NAND01GR3B2CZA6E,vcc_max_v,1.95,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
+Numonyx,NAND01GR3B2CZA6E,id_bytes,20 A1,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,,electronic signature table: code of the part
 Numonyx,NAND01GR3B2CZA6E,t_r_us,25,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND01GR3B2CZA6E,t_prog_us,300,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND01GR3B2CZA6E,t_bers_ms,2,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: block erase time (typical), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CN6E,pages_per_block,64,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,15,features / organization: block size in pages
 Numonyx,NAND01GW3B2CN6E,vcc_min_v,2.7,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
 Numonyx,NAND01GW3B2CN6E,vcc_max_v,3.6,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
+Numonyx,NAND01GW3B2CN6E,id_bytes,20 F1,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,,electronic signature table: code of the part
 Numonyx,NAND01GW3B2CN6E,t_r_us,25,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CN6E,t_prog_us,300,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CN6E,t_bers_ms,2,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: block erase time (typical), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CZA6E,pages_per_block,64,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,15,features / organization: block size in pages
 Numonyx,NAND01GW3B2CZA6E,vcc_min_v,2.7,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
 Numonyx,NAND01GW3B2CZA6E,vcc_max_v,3.6,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,62,"numbering chart: voltage code of the part, with its range"
+Numonyx,NAND01GW3B2CZA6E,id_bytes,20 F1,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,,electronic signature table: code of the part
 Numonyx,NAND01GW3B2CZA6E,t_r_us,25,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CZA6E,t_prog_us,300,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND01GW3B2CZA6E,t_bers_ms,2,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,,1,"features: block erase time (typical), the only value the datasheet gives"
@@ -5423,12 +5448,14 @@ Numonyx,NAND08GW3F2AN6E,block_count,4096,,calculated,,,calculated: size / (page 
 Numonyx,NAND128W3A0BN6E,pages_per_block,32,,datasheets/NAND128-A.PDF,,15,features / organization: block size in pages
 Numonyx,NAND128W3A0BN6E,vcc_min_v,2.7,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
 Numonyx,NAND128W3A0BN6E,vcc_max_v,3.6,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
+Numonyx,NAND128W3A0BN6E,id_bytes,20 73,,datasheets/NAND128-A.PDF,,,electronic signature table: code of the part
 Numonyx,NAND128W3A0BN6E,t_r_us,12,,datasheets/NAND128-A.PDF,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND128W3A0BN6E,t_prog_us,200,,datasheets/NAND128-A.PDF,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND128W3A0BN6E,t_bers_ms,2,,datasheets/NAND128-A.PDF,,1,"features: block erase time (typical), the only value the datasheet gives"
 Numonyx,NAND128W3A2BN6E,pages_per_block,32,,datasheets/NAND128-A.PDF,,15,features / organization: block size in pages
 Numonyx,NAND128W3A2BN6E,vcc_min_v,2.7,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
 Numonyx,NAND128W3A2BN6E,vcc_max_v,3.6,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
+Numonyx,NAND128W3A2BN6E,id_bytes,20 73,,datasheets/NAND128-A.PDF,,,electronic signature table: code of the part
 Numonyx,NAND128W3A2BN6E,t_r_us,12,,datasheets/NAND128-A.PDF,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND128W3A2BN6E,t_prog_us,200,,datasheets/NAND128-A.PDF,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND128W3A2BN6E,t_bers_ms,2,,datasheets/NAND128-A.PDF,,1,"features: block erase time (typical), the only value the datasheet gives"
@@ -5443,18 +5470,21 @@ Numonyx,NAND16GW3F2AN6E,block_count,8192,,calculated,,,calculated: size / (page 
 Numonyx,NAND256W3A0BZA6E,pages_per_block,32,,datasheets/NAND128-A.PDF,,15,features / organization: block size in pages
 Numonyx,NAND256W3A0BZA6E,vcc_min_v,2.7,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
 Numonyx,NAND256W3A0BZA6E,vcc_max_v,3.6,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
+Numonyx,NAND256W3A0BZA6E,id_bytes,20 75,,datasheets/NAND128-A.PDF,,,electronic signature table: code of the part
 Numonyx,NAND256W3A0BZA6E,t_r_us,12,,datasheets/NAND128-A.PDF,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND256W3A0BZA6E,t_prog_us,200,,datasheets/NAND128-A.PDF,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND256W3A0BZA6E,t_bers_ms,2,,datasheets/NAND128-A.PDF,,1,"features: block erase time (typical), the only value the datasheet gives"
 Numonyx,NAND256W3A2BN6E,pages_per_block,32,,datasheets/NAND128-A.PDF,,15,features / organization: block size in pages
 Numonyx,NAND256W3A2BN6E,vcc_min_v,2.7,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
 Numonyx,NAND256W3A2BN6E,vcc_max_v,3.6,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
+Numonyx,NAND256W3A2BN6E,id_bytes,20 75,,datasheets/NAND128-A.PDF,,,electronic signature table: code of the part
 Numonyx,NAND256W3A2BN6E,t_r_us,12,,datasheets/NAND128-A.PDF,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND256W3A2BN6E,t_prog_us,200,,datasheets/NAND128-A.PDF,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND256W3A2BN6E,t_bers_ms,2,,datasheets/NAND128-A.PDF,,1,"features: block erase time (typical), the only value the datasheet gives"
 Numonyx,NAND256W3A2BZA6E,pages_per_block,32,,datasheets/NAND128-A.PDF,,15,features / organization: block size in pages
 Numonyx,NAND256W3A2BZA6E,vcc_min_v,2.7,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
 Numonyx,NAND256W3A2BZA6E,vcc_max_v,3.6,,datasheets/NAND128-A.PDF,,8,product list: supply range in the row of the part
+Numonyx,NAND256W3A2BZA6E,id_bytes,20 75,,datasheets/NAND128-A.PDF,,,electronic signature table: code of the part
 Numonyx,NAND256W3A2BZA6E,t_r_us,12,,datasheets/NAND128-A.PDF,,1,"features: page read time (max), the only value the datasheet gives"
 Numonyx,NAND256W3A2BZA6E,t_prog_us,200,,datasheets/NAND128-A.PDF,,1,"features: page program time (typical), the only value the datasheet gives"
 Numonyx,NAND256W3A2BZA6E,t_bers_ms,2,,datasheets/NAND128-A.PDF,,1,"features: block erase time (typical), the only value the datasheet gives"
@@ -6273,9 +6303,11 @@ Toshiba,TC58DVG02D5TA00,block_count,1024,,datasheets/Toshiba-TC58DVG02D5TA00-dat
 Toshiba,TC58DVG02D5TA00,id_bytes,98 F1,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,24,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58DVG02D5TA00,t_r_us,25,,datasheets/Toshiba-TC58DVG02D5TA00-datasheet.pdf,,5,timing table: page read time (max)
 Toshiba,TC58DVM92A5TA00,block_count,4096,,datasheets/TC58DVM92A5TA00.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58DVM92A5TA00,id_bytes,98 76,,datasheets/TC58DVM92A5TA00.pdf,,,ID read timing figure: maker and device code
 Toshiba,TC58DVM92A5TA00,t_rc_ns,40,,datasheets/TC58DVM92A5TA00.pdf,,1,features: read cycle time (min)
 Toshiba,TC58DVM92A5TA00,t_r_us,25,,datasheets/TC58DVM92A5TA00.pdf,,5,timing table: page read time (max)
 Toshiba,TC58DVM92A5TAI0,block_count,4096,,datasheets/TC58DVM92A5TAI0.pdf,,1,stated number of blocks matching the geometry
+Toshiba,TC58DVM92A5TAI0,id_bytes,98 76,,datasheets/TC58DVM92A5TAI0.pdf,,,ID read timing figure: maker and device code
 Toshiba,TC58DVM92A5TAI0,t_rc_ns,40,,datasheets/TC58DVM92A5TAI0.pdf,,1,features: read cycle time (min)
 Toshiba,TC58DVM92A5TAI0,t_r_us,25,,datasheets/TC58DVM92A5TAI0.pdf,,5,timing table: page read time (max)
 Toshiba,TC58NVG1S3ETAI0,vcc_min_v,2.7,,datasheets/Kioxia__TC58NVG1S3ETAI0__481a56.pdf,,1,supply voltage range (the only one stated)
@@ -9215,6 +9247,7 @@ Winbond,W29N08GVBIAA,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe4
 Winbond,W29N08GVBIAA,planes_per_lun,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Winbond,W29N08GVBIAA,onfi_timing_mode,4,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,30,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Winbond,W29N08GVBIAA,block_count,8192,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,74,stated number of blocks matching the geometry
+Winbond,W29N08GVBIAA,id_bytes,EF D3 91 95 58,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,Read ID table: row of the part (x as wildcard)
 Winbond,W29N08GVBIAA,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: page program time (typical)
 Winbond,W29N08GVBIAA,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVBIAA,t_r_us,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,timing table: page read time (max)
@@ -9227,6 +9260,7 @@ Winbond,W29N08GVBIAAG,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe
 Winbond,W29N08GVBIAAG,planes_per_lun,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Winbond,W29N08GVBIAAG,onfi_timing_mode,4,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,30,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Winbond,W29N08GVBIAAG,block_count,8192,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,74,stated number of blocks matching the geometry
+Winbond,W29N08GVBIAAG,id_bytes,EF D3 91 95 58,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,Read ID table: row of the part (x as wildcard)
 Winbond,W29N08GVBIAAG,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: page program time (typical)
 Winbond,W29N08GVBIAAG,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVBIAAG,t_r_us,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,timing table: page read time (max)
@@ -9239,6 +9273,7 @@ Winbond,W29N08GVSIAA,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe4
 Winbond,W29N08GVSIAA,planes_per_lun,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Winbond,W29N08GVSIAA,onfi_timing_mode,4,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,30,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Winbond,W29N08GVSIAA,block_count,8192,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,74,stated number of blocks matching the geometry
+Winbond,W29N08GVSIAA,id_bytes,EF D3 91 95 58,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,Read ID table: row of the part (x as wildcard)
 Winbond,W29N08GVSIAA,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: page program time (typical)
 Winbond,W29N08GVSIAA,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVSIAA,t_r_us,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,timing table: page read time (max)
@@ -9251,6 +9286,7 @@ Winbond,W29N08GVSIAAG,cell_type,SLC,,datasheets/Winbond__w29n08gvxxax_revd__2ffe
 Winbond,W29N08GVSIAAG,planes_per_lun,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,29,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
 Winbond,W29N08GVSIAAG,onfi_timing_mode,4,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,30,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 Winbond,W29N08GVSIAAG,block_count,8192,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,74,stated number of blocks matching the geometry
+Winbond,W29N08GVSIAAG,id_bytes,EF D3 91 95 58,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,,Read ID table: row of the part (x as wildcard)
 Winbond,W29N08GVSIAAG,t_prog_us,250,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: page program time (typical)
 Winbond,W29N08GVSIAAG,t_bers_ms,2,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,7,features: block erase time (typical)
 Winbond,W29N08GVSIAAG,t_r_us,25,,datasheets/Winbond__w29n08gvxxax_revd__2ffe45.pdf,,62,timing table: page read time (max)
@@ -10094,10 +10130,6 @@ XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Re
 XTX,XT27Q08ABSIGA,ce_count,1,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 SkyHigh,S34ML08G3,notes,"LUN count: the parameter page gives 1 LUN; SkyHigh's numbering chart (Dual Die, 1CE) and the ID bytes (3rd byte: 2 dies) give 2 dies on one chip enable. The parameter page may describe one die.",,datasheets/SkyHigh 002_23046-1669745.pdf,,,set by hand (TODO/stage2/manual_values.csv)
-Dosilicon,DSND8G08S3Q-IA,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
-Dosilicon,DSND8G08S3Q-ID,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
-Dosilicon,DSND8G08S3Q-JD,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
-Numonyx,NAND16GW3C4A,id_bytes,20 D3 14 A5 6C,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),29,Read ID table: the candidate whose device code fits the part exactly
 Dosilicon,DSND4G08S3D-A2D,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND4G08S3D-A2D,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND4G08S3D-IA,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
@@ -10115,9 +10147,6 @@ Dosilicon,DSND8G08S3M-ID,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07
 Dosilicon,DSND8G08S3M-JD,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3N-JD,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3Q-JD,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3M,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3N-IA,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
@@ -10230,7 +10259,6 @@ Numonyx,NAND08GW3B2CN6E,luns_per_ce,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4
 Numonyx,NAND08GW3C2A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3F2AN6E,luns_per_ce,1,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3F2AN6E,planes_per_lun,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
-Numonyx,NAND16GW3C4A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND16GW3F2AN6E,luns_per_ce,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F1G08U0B-P,luns_per_ce,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F1G08U0B-P,planes_per_lun,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
@@ -11209,6 +11237,20 @@ XTX,XT26Q04DWSIGT-B,ce_count,1,,calculated,,,calculated: SPI parts have one chip
 XTX,XT26Q12DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 XTX,XT26Q14DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 XTX,XT26Q18DWSIGA,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
+Dosilicon,DSND8G08S3Q-IA,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Dosilicon,DSND8G08S3Q-ID,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Dosilicon,DSND8G08S3Q-JD,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Numonyx,NAND16GW3C4A,id_bytes,20 D3 14 A5 6C,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),29,Read ID table: the candidate whose device code fits the part exactly
+Spansion,S34ML01G200BHI000,id_bytes,01 F1 80 1D,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),26,Read ID table: the candidate whose device code fits the part exactly
+Spansion,S34ML01G200TFI000,id_bytes,01 F1 80 1D,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),26,Read ID table: the candidate whose device code fits the part exactly
+Spansion,S34ML04G200BHI000,id_bytes,01 DC 90 95 56,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),26,Read ID table: the candidate whose device code fits the part exactly
+Spansion,S34ML04G200TFI000,id_bytes,01 DC 90 95 56,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),26,Read ID table: the candidate whose device code fits the part exactly
+Dosilicon,DSND8G08S3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3Q-JD,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND16GW3C4A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML04G200BHI000,planes_per_lun,2,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,ID bytes decoded with the datasheet's ID definition
+Spansion,S34ML04G200TFI000,planes_per_lun,2,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F1208D0A-P,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
 Samsung,K9F1208D0A-Y,planes_per_lun,4,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),11,"array statement: planes x plane size = density, per LUN"
 Samsung,K9F1208D0B-D,planes_per_lun,4,,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",9,"array statement: planes x plane size = density, per LUN"
