@@ -103,6 +103,7 @@ column. The main rules:
 | `vendors.csv` | Part counts and sources per vendor |
 | `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
 | `utils/check_ids.py` | Checks each part's ID bytes against its geometry, width and voltage, as Linux decodes them |
+| `utils/check_consistency.py` | Checks each part's columns against each other: density, geometry, size with spare, voltage ranges, read-time pairs, bus width |
 | `part_numbers/` | The vendors' part-numbering charts as tables: what each code in a part number means, with the datasheet page of the chart |
 | `utils/decode_part.py` | Decodes a part number with those tables; `--check` compares every part's columns with its decoded values |
 | `utils/nandsim_cmd.py` | Prints the command that loads Linux's NAND simulator (nandsim) as a part from the database |

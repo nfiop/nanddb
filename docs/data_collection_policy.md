@@ -1923,6 +1923,27 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Consistency check (5.12.2026).** `utils/check_consistency.py` checks each part's
+  columns against each other. It runs on every push and at the end of each build.
+  - **Errors:**
+    - density against `datasheet_capacity`;
+    - geometry: blocks × pages × page size equals the density, or for TLC/QLC up to
+      20 % more;
+    - size with spare;
+    - spare per 512 bytes;
+    - voltage ranges;
+    - the order of an ECC pair in `t_r_us`;
+    - bus width against interface;
+    - plane, LUN and CE counts.
+  - **Results:** the database passes all of them. Planting one error per check showed
+    each one catching it. The one TLC part whose array is larger than its density
+    (`MT29F512G08EBLKEB47`: 2224 blocks × 2112 pages × 16 KiB for 64 GiB, 12 % more) is
+    within the TLC allowance.
+  - **Warnings only: ONFI timing mode against `t_rc_ns`.** 43 parts state a timing
+    mode whose read cycle is shorter than the datasheet's tRC (Winbond `W29N02GZ` and
+    other 1.8 V `W29N` parts: mode 4, tRC 35 ns; ESMT: mode 3 with 45 ns, mode 5 with
+    25 ns). Both values are as the datasheets state them, so this is reported, not
+    failed.
 - **One chip enable, from the pin list (5.12.2026).** A parallel part's `ce_count` is
   1 when its datasheet describes the chip-enable pin (CE#, /CE, nCE: "Chip Enable") and
   names no second chip enable anywhere (CE2, CE#2, CE1#, nCE2, /CE1, …). A device with

@@ -152,4 +152,17 @@ wrong vendor's folder, a part is listed twice, or a number column holds somethin
 isn't a number (for `t_r_us`, a number or a pair as above). `utils/check_ids.py` checks
 each part's ID bytes against its geometry, bus width and voltage, and
 `utils/decode_part.py --check` its part number against its density, width, voltage, cell
-type and dies. All three run on every push (`.github/workflows/check.yml`).
+type and dies. `utils/check_consistency.py` checks the columns against each other:
+- the density written in `datasheet_capacity` is `total_size_b`;
+- blocks × pages per block × page size is `total_size_b` (TLC and QLC arrays may be up
+  to 20 % larger);
+- `total_size_with_oob_b` follows from the page and spare sizes;
+- 8 to 64 spare bytes per 512;
+- each voltage range has its minimum below its maximum;
+- an ECC pair in `t_r_us` has the shorter time first;
+- the bus width fits the interface;
+- plane, LUN and CE counts are 1 to 16.
+
+An ONFI timing mode that allows a shorter read cycle than `t_rc_ns` is reported as a
+warning only, since some datasheets state both. All four checks run on every push
+(`.github/workflows/check.yml`).
