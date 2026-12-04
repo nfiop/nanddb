@@ -14,7 +14,7 @@ Errors (exit status 1): values that can't all be right.
   read time      a t_r_us pair (ECC off;on) has the ECC-off time first and shorter
   bus width      parallel parts are x8, x16 or x8/x16; quad SPI parts x1/x2/x4 or x1;
                  octal SPI parts x8
-  counts         planes_per_lun, luns_per_ce and ce_count are 1 to 16
+  counts         planes_per_lun is 1 to 8; luns_per_ce and ce_count are 1 to 16
 
 Warnings (reported, not an error): values that disagree in the vendors' own
 datasheets.
@@ -92,8 +92,8 @@ def check(r):
     want = WIDTHS.get(r.get("interface"))
     if want and r.get("bus_width") and r["bus_width"] not in want:
         err("bus width", f"{r['bus_width']} for an {r['interface']} part")
-    for c in ("planes_per_lun", "luns_per_ce", "ce_count"):
-        if g[c] is not None and not (g[c] == int(g[c]) and 1 <= g[c] <= 16):
+    for c, most in (("planes_per_lun", 8), ("luns_per_ce", 16), ("ce_count", 16)):
+        if g[c] is not None and not (g[c] == int(g[c]) and 1 <= g[c] <= most):
             err("counts", f"{c} is {r[c]}")
     if g["onfi_timing_mode"] is not None and g["t_rc_ns"]:
         lim = MODE_TRC.get(int(g["onfi_timing_mode"]))

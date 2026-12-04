@@ -1990,6 +1990,16 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - **Tested:** of the 138 stage-2 questions about such pages, 31 were resolved
       this way before the rule went in, every one with the value that had been
       asked.
+    - **Found after commit (fixed 5.12.2026):** in SkyHigh's `S34SL01G2_02_04`
+      datasheet, the extracted text of row 113 (interleaved address bits) runs into
+      row 114, so `S34SL02G2:` stands before row 114's `04h`. The reader took that as
+      2^4 = 16 planes. Its siblings' rows (`S34SL04G2: 01h`, and `S34ML02G2: 01h` in
+      the ML datasheet) and the part's ID give 2.
+      - **The fix:** interleaved address bits are plausible only up to 2 (4 planes) in
+        any parameter-page row, and the consistency check allows at most 8 planes
+        per LUN (it allowed 16).
+      - **Result:** the cell is empty again. No other value had been read from such a
+        row.
   - **Timing tables with a column per device.** Samsung's AC tables have a column per
     device under Min and under Max. The header names the devices twice ("Min Max
     Parameter Symbol Unit K9F1G08Q0A K9F1G08U0A K9F1G08Q0A K9F1G08U0A", or

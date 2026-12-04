@@ -161,7 +161,7 @@ type and dies. `utils/check_consistency.py` checks the columns against each othe
 - each voltage range has its minimum below its maximum;
 - an ECC pair in `t_r_us` has the shorter time first;
 - the bus width fits the interface;
-- plane, LUN and CE counts are 1 to 16.
+- planes per LUN are 1 to 8, LUN and CE counts 1 to 16.
 
 An ONFI timing mode that allows a shorter read cycle than `t_rc_ns` is reported as a
 warning only, since some datasheets state both. All four checks run on every push
