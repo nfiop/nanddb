@@ -1953,6 +1953,41 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Core data, step 2: the other core columns (5.12.2026).** Each rule below was
+  checked against the values already stored before it filled any:
+  - **Density from the title:** where neither the source nor the datasheet's body gave
+    the density, the one density stated in the first 600 characters ("4 Gigabit (512M
+    x 8)", "1 GBIT (128M × 8 BIT)") fills `total_size_b`, and its words
+    `datasheet_capacity`. Agreed with all 183 stored densities.
+  - **Pages per block from the block and page sizes:** "Page size: (2048+64) byte …
+    Block size: (128K+4K) byte" gives 64 when data and spare give the same ratio.
+    Statements labelled with densities ("1Gb/2Gb: … 4Gb: …") count for the part's
+    density only. Agreed with all 26 stored values. The block count then follows
+    (calculated).
+  - **Cell type:**
+    - The features are searched in the first 16,000 characters (XTX's "Single-level
+      cell (SLC) technology" stands at 12,600), and "1bit/cell" counts. Agreed with
+      all 457 stored cell types.
+    - Where the datasheet defines the 3rd ID byte as "Internal chip number, Cell type",
+      its cell-type bits are decoded like the dies.
+  - **Only large-page IDs are decoded:** dies, planes and cell type now come from the
+    3rd and 5th ID bytes only for large-page parts (page 2048 or more, or a 4th byte
+    saying so). In small-page parts the 3rd byte is a fixed value: Hynix
+    `HY27US081G1M`'s `A5h` decoded as 2 dies and MLC for a single-die 1 Gb SLC part.
+    - **Correction:** the LUN count of 2 that `HY27US081G1M` got this way in an earlier
+      commit is empty again.
+  - **`x8/x16` for base part numbers sold in both widths:** where the datasheet's
+    organization gives x8 and x16 (an open stage-2 question) and the part number matches
+    a numbering scheme without its width code (SkyHigh `S34ML01G2`, base of
+    `S34ML01G200…` and `S34ML01G204…`), the width is `x8/x16`, the database's value for
+    such parts.
+  - **Result:** no other value changed:
+    - 19 densities (Toshiba 16, Eon 3), with their capacity text and size with spare;
+    - 20 block counts;
+    - 11 pages per block (Macronix);
+    - 11 cell types (XTX 8, ESMT 3);
+    - 7 bus widths (SkyHigh).
+    Parts with all core columns: 816 → 833 (72.7%). Stage 2: 498 rows.
 - **More ID bytes: core data, step 1 (5.12.2026).** Of 264 parts without ID bytes, the
   text of the datasheet shows an ID for at most about 127. For the others it is in a
   figure, written in binary, or the text is garbled (Winbond `W25N02KW`).

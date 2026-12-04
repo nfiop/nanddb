@@ -94,6 +94,18 @@ def decode(schemes, vendor, part):
     return {c: (v, h, s["datasheet_file"], s["page"]) for c, (v, h) in out.items()}
 
 
+def fields(schemes, vendor, part):
+    """(scheme name, {field: code or None}) of the scheme that matches the part number
+    (the longest match), or None. A field the pattern allows but the part number
+    lacks is None (a base part number without its width code, say)."""
+    best = None
+    for s in schemes.get(vendor, []):
+        m = s["rx"].match(part)
+        if m and (best is None or m.end() > best[1].end()):
+            best = (s, m)
+    return (best[0]["scheme"], best[1].groupdict()) if best else None
+
+
 def _bytes(density):
     m = re.fullmatch(r"(\d+)\s*([MGT])b", density)
     return int(m.group(1)) << {"M": 20, "G": 30, "T": 40}[m.group(2)] >> 3 if m else None
