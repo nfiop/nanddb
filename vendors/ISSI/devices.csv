@@ -38,16 +38,16 @@ ISSI,IS35MW04G168,parallel,x16,SLC,"48-TSOP, 63-BGA",1.7,1.95,n/a,n/a,,1.0,4096,
 ISSI,IS35MW08G088,parallel,x8,SLC,"48-TSOP, 63-BGA",1.7,1.95,n/a,n/a,,1.0,4096,256,64,4096,,2,1,1073741824,1140850688,8Gb,,25,25,25,300,3.5,n/a,
 ISSI,IS35MW08G168,parallel,x16,SLC,"48-TSOP, 63-BGA",1.7,1.95,n/a,n/a,,1.0,4096,256,64,4096,,2,1,1073741824,1140850688,8Gb,,25,25,25,300,3.5,n/a,
 ISSI,IS37SML01G1,SPI,x1/x2/x4,SLC,"16-SOIC, 8-WSON",2.7,3.6,n/a,n/a,C8 21 7F 7F 7F,,2048,64,64,1024,,,1,134217728,138412032,1Gb,n/a,n/a,n/a,,400,4,104,
-ISSI,IS37SML01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,,,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,4,133,
-ISSI,IS37SML02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,4,133,
-ISSI,IS37SML04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,9D 34,,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,2,133,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-ISSI,IS37SMW01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,,,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,,104,
-ISSI,IS37SMW02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,
-ISSI,IS37SMW04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,9D 35,,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,,104,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+ISSI,IS37SML01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,,n/a,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,4,133,
+ISSI,IS37SML02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,,n/a,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,4,133,
+ISSI,IS37SML04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,9D 34,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,2,133,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+ISSI,IS37SMW01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,,n/a,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,,104,
+ISSI,IS37SMW02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,,n/a,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,
+ISSI,IS37SMW04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,9D 35,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,,104,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 ISSI,IS38SML01G1,SPI,x1/x2/x4,SLC,"16-SOIC, 8-WSON",2.7,3.6,n/a,n/a,C8 21 7F 7F 7F,,2048,64,64,1024,,,1,134217728,138412032,1Gb,n/a,n/a,n/a,,400,4,104,
-ISSI,IS38SML01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,,,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,4,133,
-ISSI,IS38SML02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,4,133,
-ISSI,IS38SML04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,,,9D 34,,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,2,133,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-ISSI,IS38SMW01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,,,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,,104,
-ISSI,IS38SMW02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,
-ISSI,IS38SMW04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,,,9D 35,,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,,104,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+ISSI,IS38SML01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,,n/a,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,4,133,
+ISSI,IS38SML02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,,n/a,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,4,133,
+ISSI,IS38SML04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",2.7,3.6,n/a,n/a,9D 34,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,2,133,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+ISSI,IS38SMW01G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,,n/a,2048,128,64,1024,,,1,134217728,142606336,1Gb,n/a,n/a,n/a,,,,104,
+ISSI,IS38SMW02G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,,n/a,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,
+ISSI,IS38SMW04G8B,SPI,x1/x2/x4,SLC,"8-WSON, TFBGA",1.7,1.95,n/a,n/a,9D 35,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,,300,,104,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"

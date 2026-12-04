@@ -1928,6 +1928,28 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Wording that kept rules from firing, mostly Winbond's (5.12.2026).** Four readers
+  missed values because of how datasheets phrase them:
+  - **Planes:** Winbond's parameter pages call byte 113 "Number of plane address bits",
+    not "interleaved address bits". Both are read now. Before use, the wider wording
+    agreed with all 325 stored plane counts it overlaps.
+  - **Chip enable pin:** Winbond's pin lists write "#CE I Chip Enable". The single-CE
+    rule now accepts `#CE`, and "I" or "Input" before "Chip Enable". It agreed with all
+    201 stored CE counts.
+  - **VccQ:** the "n/a" rule took `VIO` for a separate I/O supply. In these datasheets
+    it is the absolute-maximum "Voltage Applied to Any Pin", so it no longer counts.
+  - **ONFI version:** a parameter page whose revision field is `00h, 00h` claims no
+    ONFI version, so `onfi_version` is `n/a` there. No part with a stored ONFI version
+    has such a page.
+  - **Result:** no value changed:
+    - 120 `ce_count` (Winbond `W29N`);
+    - 150 `planes_per_lun` (Winbond);
+    - 309 `onfi_version` `n/a` (Winbond 166, Dosilicon 33, XTX 29, Etron 22, Alliance
+      21, Macronix 18, …);
+    - 348 parts with VccQ `n/a` (Winbond 150, Dosilicon 82, Longsys 24, Hynix 21, …).
+    Stage 2 grew from 506 to 522 rows: plane rows that are now readable in datasheets
+    for several densities (Winbond `W35N`, Micron, Alliance, ISSI, Etron) are asked, as
+    for other per-device parameter-page values.
 - **Columns that don't apply: `n/a` (user's decision, 5.12.2026).** An empty cell
   meant both "not known" and "doesn't apply". Cells where a column can't have a value
   for the part now hold `n/a`. The build sets them last, only in cells every other rule
