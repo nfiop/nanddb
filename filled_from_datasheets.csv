@@ -307,6 +307,7 @@ Dosilicon,DS35M2GBS-A1B,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35M2GBS-A1B,vcc_min_v,1.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A1B,vcc_max_v,1.95,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A1B,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35M2GBS-A1B,id_bytes,E5 62,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35M2GBS-A1B,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A1B,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A1B,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -320,6 +321,7 @@ Dosilicon,DS35M2GBS-A1E,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35M2GBS-A1E,vcc_min_v,1.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A1E,vcc_max_v,1.95,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A1E,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35M2GBS-A1E,id_bytes,E5 62,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35M2GBS-A1E,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A1E,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A1E,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -333,6 +335,7 @@ Dosilicon,DS35M2GBS-A2B,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35M2GBS-A2B,vcc_min_v,1.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A2B,vcc_max_v,1.95,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A2B,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35M2GBS-A2B,id_bytes,E5 62,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35M2GBS-A2B,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A2B,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A2B,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -346,6 +349,7 @@ Dosilicon,DS35M2GBS-A2E,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35M2GBS-A2E,vcc_min_v,1.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A2E,vcc_max_v,1.95,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-A2E,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35M2GBS-A2E,id_bytes,E5 62,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35M2GBS-A2E,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A2E,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-A2E,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -359,6 +363,7 @@ Dosilicon,DS35M2GBS-IB,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.
 Dosilicon,DS35M2GBS-IB,vcc_min_v,1.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-IB,vcc_max_v,1.95,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35M2GBS-IB,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35M2GBS-IB,id_bytes,E5 62,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35M2GBS-IB,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-IB,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35M2GBS-IB,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -540,6 +545,7 @@ Dosilicon,DS35Q2GBS-A1B,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35Q2GBS-A1B,vcc_min_v,2.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A1B,vcc_max_v,3.6,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A1B,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35Q2GBS-A1B,id_bytes,E5 B2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35Q2GBS-A1B,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A1B,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A1B,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -553,6 +559,7 @@ Dosilicon,DS35Q2GBS-A1E,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35Q2GBS-A1E,vcc_min_v,2.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A1E,vcc_max_v,3.6,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A1E,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35Q2GBS-A1E,id_bytes,E5 B2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35Q2GBS-A1E,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A1E,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A1E,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -566,6 +573,7 @@ Dosilicon,DS35Q2GBS-A2B,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35Q2GBS-A2B,vcc_min_v,2.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A2B,vcc_max_v,3.6,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A2B,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35Q2GBS-A2B,id_bytes,E5 B2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35Q2GBS-A2B,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A2B,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A2B,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -579,6 +587,7 @@ Dosilicon,DS35Q2GBS-A2E,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev
 Dosilicon,DS35Q2GBS-A2E,vcc_min_v,2.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A2E,vcc_max_v,3.6,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-A2E,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35Q2GBS-A2E,id_bytes,E5 B2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35Q2GBS-A2E,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A2E,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-A2E,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -592,6 +601,7 @@ Dosilicon,DS35Q2GBS-IB,planes_per_lun,1,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.
 Dosilicon,DS35Q2GBS-IB,vcc_min_v,2.7,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-IB,vcc_max_v,3.6,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",9,product list: supply range in the row of the part
 Dosilicon,DS35Q2GBS-IB,block_count,2048,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,stated number of blocks matching the geometry
+Dosilicon,DS35Q2GBS-IB,id_bytes,E5 B2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",,Read ID table: row of the part's voltage
 Dosilicon,DS35Q2GBS-IB,t_prog_us,300,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: page program time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-IB,t_bers_ms,2,,datasheets/DS35X2GBSXXX_rev02.pdf,"Rev.02 (Feb. 14, 2025)",6,"features: block erase time (typical), the only value the datasheet gives"
 Dosilicon,DS35Q2GBS-IB,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -2162,6 +2172,7 @@ GigaDevice,GD9FS1G8F2D,vcc_max_v,1.95,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12
 GigaDevice,GD9FS1G8F2D,ce_count,1,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,62,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS1G8F2D,luns_per_ce,1,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,62,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FS1G8F2D,block_count,1024,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FS1G8F2D,id_bytes,C8 A1 80 15 43 31,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,,Read ID table: row of the part (bytes without h)
 GigaDevice,GD9FS1G8F2D,t_r_us,25,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FS1G8F2D,t_prog_us,300,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FS1G8F2D,t_bers_ms,3,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -2233,6 +2244,7 @@ GigaDevice,GD9FU1G8F2D,vcc_max_v,3.6,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2
 GigaDevice,GD9FU1G8F2D,ce_count,1,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,62,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU1G8F2D,luns_per_ce,1,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,62,"numbering chart: classification code of the part (dies, CE#)"
 GigaDevice,GD9FU1G8F2D,block_count,1024,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,4,stated number of blocks matching the geometry
+GigaDevice,GD9FU1G8F2D,id_bytes,C8 F1 80 95 43,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,,Read ID table: row of the part (bytes without h)
 GigaDevice,GD9FU1G8F2D,t_r_us,25,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,4,"features: page read time (max), confirmed by the timing table"
 GigaDevice,GD9FU1G8F2D,t_prog_us,300,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 GigaDevice,GD9FU1G8F2D,t_bers_ms,3,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
@@ -3390,6 +3402,7 @@ Macronix,MX30UF1G18AC,total_size_with_oob_b,138412032,,calculated,,,calculated: 
 Macronix,MX30UF1G18AC,block_count,1024,,calculated,,,calculated: size / (page x pages per block)
 Macronix,MX30UF1G28AD,pages_per_block,64,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,7,features / organization: block size in pages
 Macronix,MX30UF1G28AD,onfi_version,1.0,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,46,"ONFI parameter page, bytes 4-5 (revision)"
+Macronix,MX30UF1G28AD,id_bytes,C2 A1 80 11 03 03,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,,ID table: column of the part's density
 Macronix,MX30UF1G28AD,t_prog_us,320,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: page program time (typical), the only value the datasheet gives"
 Macronix,MX30UF1G28AD,t_bers_ms,4,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: block erase time (typical), the only value the datasheet gives"
 Macronix,MX30UF1G28AD,t_r_us,25,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,80,timing table: page read time (max)
@@ -3414,6 +3427,7 @@ Macronix,MX30UF2G18AC,total_size_with_oob_b,276824064,,calculated,,,calculated: 
 Macronix,MX30UF2G18AC,block_count,2048,,calculated,,,calculated: size / (page x pages per block)
 Macronix,MX30UF2G28AD,pages_per_block,64,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,7,features / organization: block size in pages
 Macronix,MX30UF2G28AD,onfi_version,1.0,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,46,"ONFI parameter page, bytes 4-5 (revision)"
+Macronix,MX30UF2G28AD,id_bytes,C2 AA 90 11 07 03,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,,ID table: column of the part's density
 Macronix,MX30UF2G28AD,t_prog_us,320,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: page program time (typical), the only value the datasheet gives"
 Macronix,MX30UF2G28AD,t_bers_ms,4,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: block erase time (typical), the only value the datasheet gives"
 Macronix,MX30UF2G28AD,t_r_us,25,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,80,timing table: page read time (max)
@@ -3448,6 +3462,7 @@ Macronix,MX30UF4G28AC,total_size_with_oob_b,570425344,,calculated,,,calculated: 
 Macronix,MX30UF4G28AC,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
 Macronix,MX30UF4G28AD,pages_per_block,64,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,7,features / organization: block size in pages
 Macronix,MX30UF4G28AD,onfi_version,1.0,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,46,"ONFI parameter page, bytes 4-5 (revision)"
+Macronix,MX30UF4G28AD,id_bytes,C2 AC 90 22 57 03,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,,ID table: column of the part's density
 Macronix,MX30UF4G28AD,t_prog_us,320,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: page program time (typical), the only value the datasheet gives"
 Macronix,MX30UF4G28AD,t_bers_ms,4,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,6,"features: block erase time (typical), the only value the datasheet gives"
 Macronix,MX30UF4G28AD,t_r_us,25,,datasheets/Macronix__MX30UF4G28AD_1.8V_4Gb_v1.3__d767df.pdf,,80,timing table: page read time (max)
@@ -5450,21 +5465,43 @@ Numonyx,NAND32GW3F4AN6E,block_count,16384,,datasheets/Micron__NAND32GW3F4AN6E__5
 Numonyx,NAND32GW3F4AN6E,t_r_us,25,,datasheets/Micron__NAND32GW3F4AN6E__51f245.pdf,,1,features: page read time (max)
 Numonyx,NAND32GW3F4AN6E,t_bers_ms,1.5,,datasheets/Micron__NAND32GW3F4AN6E__51f245.pdf,,1,features: block erase time (typical)
 Numonyx,NAND32GW3F4AN6E,t_rc_ns,25,,datasheets/Micron__NAND32GW3F4AN6E__51f245.pdf,,1,features: read cycle time (min)
+Samsung,K9F1208D0A-P,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208D0A-Y,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208D0B-D,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208D0B-H,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208D0B-P,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208D0B-Y,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208Q0A-D,id_bytes,EC 36 A5 C0,EC 36,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208Q0A-H,id_bytes,EC 36 A5 C0,EC 36,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208Q0B-D,id_bytes,EC 36 A5 C0,EC 36,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208Q0B-H,id_bytes,EC 36 A5 C0,EC 36,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
 Samsung,K9F1208U0A,package,TSOP1 / WSOP1,,datasheets/K9F1208U0A.pdf,,,product list: package cell of the part
 Samsung,K9F1208U0A,block_count,4096,,datasheets/K9F1208U0A.pdf,,9,stated number of blocks matching the geometry
+Samsung,K9F1208U0A,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,,,device code list: code of the part
 Samsung,K9F1208U0A,t_r_us,12,,datasheets/K9F1208U0A.pdf,,3,"features: page read time (max), the only value the datasheet gives"
 Samsung,K9F1208U0A,t_prog_us,200,,datasheets/K9F1208U0A.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1208U0A,t_bers_ms,2,,datasheets/K9F1208U0A.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
 Samsung,K9F1208U0A,t_rc_ns,50,,datasheets/K9F1208U0A.pdf,,,"timing table: read cycle time (min), the part's column"
 Samsung,K9F1208U0A,t_wc_ns,50,,datasheets/K9F1208U0A.pdf,,,"timing table: write cycle time (min), the part's column"
+Samsung,K9F1208U0A-F,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208U0A-P,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208U0A-V,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1208U0A-Y,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
 Samsung,K9F1208U0B,bus_width,x8,,datasheets/K9F1208Q0B.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1208U0B,package,TSOP1 / FBGA / WSOP1,,datasheets/K9F1208Q0B.PDF,,,product list: package cell of the part
 Samsung,K9F1208U0B,block_count,4096,,datasheets/K9F1208Q0B.PDF,,8,stated number of blocks matching the geometry
+Samsung,K9F1208U0B,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,,,device code list: code of the part
 Samsung,K9F1208U0B,t_r_us,15,,datasheets/K9F1208Q0B.PDF,,2,"features: page read time (max), the only value the datasheet gives"
 Samsung,K9F1208U0B,t_prog_us,200,,datasheets/K9F1208Q0B.PDF,,2,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1208U0B,t_bers_ms,2,,datasheets/K9F1208Q0B.PDF,,2,"features: block erase time (typical), confirmed by the timing table"
 Samsung,K9F1208U0B,t_rc_ns,50,,datasheets/K9F1208Q0B.PDF,,,"timing table: read cycle time (min), the part's column"
 Samsung,K9F1208U0B,t_wc_ns,45,,datasheets/K9F1208Q0B.PDF,,14,AC table: write cycle time (min)
+Samsung,K9F1208U0B-D,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208U0B-F,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208U0B-H,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208U0B-P,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208U0B-V,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
+Samsung,K9F1208U0B-Y,id_bytes,EC 76 A5 C0,EC 76,datasheets/K9F1208Q0B.PDF,"Rev 0.0 (Apr. 24th 2004, Advance)",,device code list: code of the part
 Samsung,K9F1208U0M,bus_width,x8,,datasheets/K9F1208U0M-.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1208U0M,block_count,4096,,datasheets/K9F1208U0M-.PDF,,7,stated number of blocks matching the geometry
 Samsung,K9F1208U0M,t_r_us,12,,datasheets/K9F1208U0M-.PDF,,6,"features: page read time (max), confirmed by the timing table"
@@ -5475,6 +5512,10 @@ Samsung,K9F1208U0M,t_rc_ns,50,,datasheets/K9F1208U0M-.PDF,,13,AC table: read cyc
 Samsung,K9F1208U0M,t_wc_ns,50,,datasheets/K9F1208U0M-.PDF,,13,AC table: write cycle time (min)
 Samsung,K9F1208U0M-YCB0,ce_count,1,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F1208U0M-YIB0,ce_count,1,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F1216D0A-P,id_bytes,EC 56 A5 C0,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1216D0A-Y,id_bytes,EC 56 A5 C0,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1216U0A-P,id_bytes,EC 56 A5 C0,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
+Samsung,K9F1216U0A-Y,id_bytes,EC 56 A5 C0,,datasheets/K9F1208U0A.pdf,Rev 1.2 (Oct. 14th 2003),,device code list: code of the part
 Samsung,K9F1G08U0A,bus_width,x8,,datasheets/K9F1G08Q0A.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1G08U0A,package,TSOP1 / WSOP1,,datasheets/K9F1G08Q0A.PDF,,,product list: package cell of the part
 Samsung,K9F1G08U0A,block_count,1024,,datasheets/K9F1G08Q0A.PDF,,6,stated number of blocks matching the geometry
@@ -5566,6 +5607,12 @@ Samsung,K9K1208U0C,block_count,4096,,datasheets/K9K1208Q0C.PDF,,6,stated number 
 Samsung,K9K1208U0C,t_r_us,10,,datasheets/K9K1208Q0C.PDF,,3,"features: page read time (max), confirmed by the timing table"
 Samsung,K9K1208U0C,t_prog_us,200,,datasheets/K9K1208Q0C.PDF,,3,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9K1208U0C,t_bers_ms,2,,datasheets/K9K1208Q0C.PDF,,3,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9K1216D0C-G,id_bytes,EC 56,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
+Samsung,K9K1216D0C-J,id_bytes,EC 56,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
+Samsung,K9K1216Q0C-G,id_bytes,EC 46,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
+Samsung,K9K1216Q0C-J,id_bytes,EC 46,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
+Samsung,K9K1216U0C-G,id_bytes,EC 56,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
+Samsung,K9K1216U0C-J,id_bytes,EC 56,,datasheets/K9K1208Q0C.PDF,Rev 3.0 (Oct. 25th. 2004),,device code list: code of the part
 Samsung,K9K1G08U0B,bus_width,x8,,datasheets/K9K1G08U0B.pdf,,1,memory organization (e.g. 128M x 8)
 Samsung,K9K1G08U0B,package,FBGA,,datasheets/K9K1G08U0B.pdf,,,product list: package cell of the part
 Samsung,K9K1G08U0B,block_count,8192,,datasheets/K9K1G08U0B.pdf,,6,stated number of blocks matching the geometry
@@ -10099,11 +10146,13 @@ GigaDevice,GD9AS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4G
 GigaDevice,GD9AU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AU2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AU4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FS1G8F2D,planes_per_lun,1,,datasheets/GigaDevice__GD9FS1G8F2DDGI__12e1ea.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,,ID bytes decoded with the datasheet's ID definition
+GigaDevice,GD9FU1G8F2D,planes_per_lun,1,,datasheets/GigaDevice__DS-00798-GD9FU1G8F2D-Rev1.1__c35936.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,,ID bytes decoded with the datasheet's ID definition

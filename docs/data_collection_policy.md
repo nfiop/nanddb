@@ -1928,6 +1928,30 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Four more ID table layouts (5.12.2026).** New readers come after every existing
+  one, for parts still without an ID:
+  - **A column per density** (Macronix: "ID Codes 1Gb 2Gb 4Gb, Byte0-Manufacturer C2h C2h
+    C2h, Byte1: Device ID A1h AAh ACh, …"): the column of the part's density. The
+    existing column reader required a width in each header label.
+  - **A device code per part number** (older Samsung: "Device Code K9K1208Q0C 36h
+    K9K1208D0C 76h … K9K1216Q0C XX46h").
+    - **x16 parts:** "XX" is the undefined upper byte of an x16 part, so the code is
+      the low byte.
+    - **Further bytes:** those the text names are added ("output the manufacture
+      code(ECh), and the device code, Reserved(A5h), Multi plane operation code(C0h)").
+  - **A row per supply voltage** in SPI Read ID tables (Dosilicon: "3.3V E5h B2 / 1.8V
+    E5h 62"): the row of the part's voltage class.
+  - **A row per part number with bare bytes** (GigaDevice: "GD9FU1G8F2D 3.3v x8 C8 F1 80
+    95 43").
+  - **Not added: byte sections labelled by part number** (Macronix SPI). They took bytes
+    of the parameter page's ASCII model name (`4Dh` "M", `4Eh` "N") for ID bytes in 4
+    parts.
+  - **Tested:** the four readers agree with all 66 stored IDs they overlap.
+  - **Result:** 25 empty ID cells filled (Samsung x16 10, Dosilicon 10, Macronix 3,
+    GigaDevice 2); two GigaDevice plane counts follow from the new IDs.
+    - **Longer Samsung IDs:** 22 `K9F1208` IDs from Samsung's support list had two
+      bytes (`EC 76`). The datasheet gives four (`EC 76 A5 C0`), and replaces them, as a
+      datasheet does a vendor source's value.
 - **Samsung: one die for "Normal" parts, and planes from the array statement
   (5.12.2026).**
   - **One die.** Samsung's code information lists small classifications `F` ("SLC
