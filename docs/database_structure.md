@@ -81,7 +81,7 @@ All sizes are in bytes. Spare bytes (also called OOB) are not part of a page's d
 | `block_count` | number | Erase blocks in the whole part. |
 | `planes_per_lun` | number | Planes per LUN (die). |
 | `luns_per_ce` | number | LUNs (dies) per chip enable. |
-| `ce_count` | number | Chip enables (CE#) of the part. |
+| `ce_count` | number | Chip enables (CE#) of the part. For SPI parts it is 1: the SPI interface has a single chip select (CS#), and a part with several dies selects them by command (marked `calculated`). |
 | `total_size_b` | number | The part's data capacity, without spare bytes (`134217728` for 1 Gbit). |
 | `total_size_with_oob_b` | number | The capacity including spare bytes. |
 | `datasheet_capacity` | string | The density exactly as the source writes it (`1Gb`, `512Mbit`, `64GB`). |
@@ -129,7 +129,7 @@ here. In C, with QCBOR, the value's type is `QCBOR_TYPE_ARRAY` for a pair; see
 
 | Column | Type | Meaning |
 |---|---|---|
-| `notes` | string | Free text. |
+| `notes` | string | Free text. An SPI part with several dies says here that they share its one CS# line. |
 
 ## Files beside the database
 

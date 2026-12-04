@@ -66,6 +66,10 @@ vendor files together.
    - `block_count`: when the datasheet doesn't state the number of blocks but states
      density, page size and pages per block (`total / (page × pages per block)`).
      Decided by the user on 30.11.2026; before, these went to the stage-2 review list.
+   - `ce_count` of SPI parts: 1, since the SPI interface has a single chip select (CS#).
+     A part with several dies (`luns_per_ce` above 1) selects the die by command, and
+     its `notes` say that the dies share the one CS# line. Decided by the user on
+     4.12.2026.
    Calculated values have `calculated` as their datasheet in `filled_from_datasheets.csv`.
 5. **Not recorded (for now):** part status (production, EOL, NRND), temperature range,
    ECC requirement, automotive grade, read modes and similar properties.
@@ -1913,6 +1917,60 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **A time a datasheet for several devices gives once (user's decision, 4.12.2026).**
+  A feature-list time (program, erase, read or read cycle) in a datasheet covering several
+  voltages or densities was left for review, since it might be one device's. It now applies
+  to all of them when it is the only value given:
+  - the feature list states one value for it, not tied to a device;
+  - no timing-table row of its symbol, anywhere in the datasheet, says otherwise. Read
+    and cycle times: every number in such a row must be the value. Typical times: the
+    value must be in the row, and every other number at least as large. A row labelled
+    Max only doesn't contradict a typical time;
+  - a read time also agrees with the parameter page's tR, when there is one;
+  - the feature line doesn't go on to say "with ECC enabled / disabled". Such a value is
+    one side of a pair, not a plain time.
+  - **Tested before use:** of the 380 times held back this way, 298 are now filled, or
+    credited to this rule; the checks keep 82 back (some of those are filled by a later
+    rule, from the timing table).
+    Among them:
+    - Samsung `K9K2G08U0A`: features 300 µs, AC table typ 200 µs.
+    - GigaDevice `GD5F…M7`: 320 µs, which is the ECC-on program time; the table gives
+      300 µs without ECC.
+    - Micron SPI: 25 µs, against the parameter page's 70 or 80 µs.
+    - Tables with a column per device (`tRC 50 30`).
+  - **Caught in review, first version:**
+    - **Digits in row labels:** a row label with digits wasn't read ("tR Read Busy time,
+      512Mb, 1Gb Max 12 15 us"), so the feature value 12 µs went to both Hynix
+      `HY27US08121M` (512 Mb) and `HY27UA081G1M` (1 Gb).
+    - **Similar symbols:** `tPROG_ECC` rows and conditions ("tRC < 30 ns") were read as
+      rows of `tPROG` / `tRC`.
+    - **ECC wording:** "25 µs with on-die ECC disabled; 70 µs with ECC enabled" (ISSI, three
+      Micron SPI datasheets) was stored as a plain 25.
+    - All were fixed before anything was committed.
+  - **An older error found on the way:** the timing-table read-time rule took the last
+    number of "Max 12 15 us", 15 µs, for both Hynix parts above. Two different numbers
+    after a "Max" label are a column per device, so that row now gives nothing. The two
+    parts' read times went back to stage 2 (their datasheets give 12 µs for 512 Mb and
+    15 µs for the 1 Gb dual-die part).
+  - **Result:** 212 empty cells filled:
+    - `t_prog_us` 97 (Dosilicon 33, Spansion 16, Numonyx 15, SkyHigh 10);
+    - `t_bers_ms` 80;
+    - `t_rc_ns` 21;
+    - `t_r_us` 14.
+    86 more cells already held the same value from a later rule; they now name this
+    rule. No other value changed. Stage 2 went from 914 to 589 rows.
+- **`ce_count` of SPI parts (user's decision, 4.12.2026).** The SPI interface has a single
+  chip select (CS#), so every SPI part has `ce_count` 1, marked `calculated` (principle 4).
+  This filled 381 cells; the 16 already filled were 1.
+  - **Multi-die parts:** a part with several dies on that one CS# line selects the die
+    by command. Its `notes` say that the dies share one CS# line.
+  - **Which parts:** the multi-die parts are those whose `luns_per_ce` is above 1, all
+    from ONFI parameter pages or Micron's numbering chart. That is 44 parts: Winbond
+    `W25N02JW`, `W25N04KV`/`KW`, `W25N08LV`/`LW` (38), ISSI `IS37/38SM*04G8B` (4) and
+    Micron `MT29F8G01AD*` (2). Their datasheets describe a stack of dies with die
+    selection by command; the kernel also drives `W25N02JW` and `W25N04KV` as two dies.
+  - **Not multi-die:** ESMT's 2 Gb `F50L2G41KA` mentions "Dual Die Stacked Operation"
+    only for its stacked variants; the part itself is one die.
 - **`oob_size_b` is the physical spare (user's decision, 1.12.2026).** For parts with
   on-chip ECC, the spare including the ECC's parity bytes, as seen with the ECC disabled;
   this is what the ONFI parameter page and Linux give.
