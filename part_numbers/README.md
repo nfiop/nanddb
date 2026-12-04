@@ -41,5 +41,12 @@ not inferred from the vendor's other families.
 - A nominal voltage picks, among the supply ranges a datasheet for several devices
   states, the one range that contains it.
 
-Vendors whose datasheets have no numbering chart (Samsung, Hynix, Toshiba and Kioxia
-parallel parts, ESMT) aren't covered.
+Samsung's datasheets have no chart; its `K9` scheme comes from Samsung's own *NAND Flash
+Code Information* (a three-page part-number decoder, last updated August 2009), which
+the user provided (`datasheets/K9F2G08U0B-PIB0-name-decoder.pdf`). Its mode digit `0`
+("Normal", beside "Dual nCE", "Quad nCE"...) is read as one CE#. That reading was
+checked against every Samsung datasheet in the collection: none of the mode-0 parts has
+a second chip enable, and every mode-1 and mode-5 part has.
+
+Vendors whose datasheets have no numbering chart, and for which no other vendor document
+is at hand (Hynix, Toshiba and Kioxia parallel parts, ESMT), aren't covered.

@@ -1944,13 +1944,32 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
     - Micron's charts differ by generation (2004–2007: classification, voltage,
       generation; later: level, classification, voltage, interface), so each has its own
       scheme. Voltage `C` gives Vcc 2.7–3.6 V with a separate 1.8 V VccQ.
-  - **Covered:** 749 of 1146 parts, from 24 schemes (Alliance, Dosilicon/Fidelix, Eon,
+  - **Covered:** 894 of 1146 parts, from 25 schemes (Alliance, Dosilicon/Fidelix, Eon,
     Etron, GigaDevice, ISSI, Longsys, Macronix, Micron, SkyHigh/Spansion/Cypress,
-    ST/Numonyx, Winbond, XTX).
-  - **Not covered:** Samsung, Hynix, Toshiba/Kioxia and ESMT, whose datasheets have no
-    numbering chart. Samsung printed its scheme in separate product selection guides; the
-    copies found are third-party hosted and the codes changed between years, so they
-    aren't used (not decided).
+    Samsung, ST/Numonyx, Winbond, XTX).
+  - **Not covered:** Hynix, Toshiba/Kioxia and ESMT, whose datasheets have no numbering
+    chart.
+  - **Samsung (added 4.12.2026):** its datasheets have no chart either, but the user
+    provided Samsung's *NAND Flash Code Information*, a three-page part-number decoder
+    last updated August 2009 (`datasheets/K9F2G08U0B-PIB0-name-decoder.pdf`; the PDF
+    was saved in April 2010). It gives the `K9` scheme:
+    - **Cell type:** small classification, `F` = SLC, `G` = MLC, … "3bit MLC" and
+      "4bit MLC" aren't entered, since they would need translating to TLC/QLC; no
+      Samsung part in the database uses them.
+    - **Dies:** only where the code gives a number (DDP 2, QDP 4, ODP 8, "4 Die Stack"
+      4); "Die Stack" alone and "DSP" give none.
+    - **Width, Vcc range** (VccQ for code `S`), and **CE count** from the mode digit:
+      `1` dual nCE, `4`/`5` quad nCE, and so on.
+    - **Mode `0`:** the decoder calls it "Normal", beside the multi-CE modes; it is read
+      as one CE#. That reading was checked against all 145 Samsung datasheets in the
+      collection: none of the 116 mode-0 parts has a second chip enable of its own, and
+      all 29 mode-1 and mode-5 parts have one.
+    - **Agreement with the stored values:** the decoded values match everywhere the
+      database already had them: Vcc range and density for all 145 parts, width for
+      139, cell type for 45.
+    - **Result:** 272 empty Samsung cells filled, none changed: `ce_count` 145,
+      `cell_type` 100, `luns_per_ce` 21 (DDP, QDP and 4-die-stack parts, dies divided by
+      CEs), `bus_width` 6. Stage 2 went from 557 to 551 rows (the 6 width questions).
   - **Checked first:** where the database already had the value, the decoded value agrees
     in every case, about 3,000 comparisons: width, cell type, Vcc, density, dies and CE
     count, interface. `decode_part.py --check` repeats this on every push.

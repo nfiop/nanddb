@@ -23,3 +23,4 @@ GigaDevice,GD5F SPI,GD(?P<family>5F)(?P<density>\d+G)(?P<series>[A-Z]\d)(?P<volt
 Dosilicon,DS35 SPI,DS(?P<family>35)(?P<organization>[QM])(?P<density>12|1G|2G|4G),datasheets/DS35X1GAXXX_rev09.pdf,7
 Alliance Memory,AS5F SPI,AS5F(?P<supply>[13])(?P<density>[1248])G(?P<width>0[124])(?P<cell>[SM])ND,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,3
 Micron,MT29F SPI,MT29F(?P<density>\d+G)(?P<width>01)(?P<level>A)(?P<classification>[BD])(?P<voltage>[ABC])(?P<generation>[A-Z])(?P<interface>D),datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,2
+Samsung,K9 NAND,K9(?P<classification>[0-9A-Z])(?P<density>[0-9A-Z]{2})(?P<technology>[01CDMNPTZ])(?P<organization>[086])(?P<vcc>[A-Z0])(?P<mode>[0-9AL])(?P<generation>[A-Z]),datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,1
