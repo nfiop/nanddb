@@ -4207,6 +4207,7 @@ Micron,MT29F2G08ABAGAH4-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAH4-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAH4-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAH4-AAT:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAH4-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAH4-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4223,6 +4224,7 @@ Micron,MT29F2G08ABAGAH4-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAH4-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAH4-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAH4-AIT:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAH4-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAH4-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4256,6 +4258,7 @@ Micron,MT29F2G08ABAGAH4-ITE:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAH4-ITE:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAH4-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAH4-ITE:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAH4-ITE:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAH4-ITE:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAH4-ITE:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAH4-ITE:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4272,6 +4275,7 @@ Micron,MT29F2G08ABAGAWP-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAWP-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAWP-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAWP-AAT:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAWP-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAWP-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4288,6 +4292,7 @@ Micron,MT29F2G08ABAGAWP-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAWP-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAWP-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAWP-AIT:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAWP-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAWP-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4321,6 +4326,7 @@ Micron,MT29F2G08ABAGAWP-ITE:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABAGAWP-ITE:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABAGAWP-ITE:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABAGAWP-ITE:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G08ABAGAWP-ITE:G,id_bytes,2C DA 90 95 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABAGAWP-ITE:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABAGAWP-ITE:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABAGAWP-ITE:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4371,7 +4377,7 @@ Micron,MT29F2G08ABBGAH4-AAT:G,vcc_min_v,1.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G08ABBGAH4-AAT:G,vcc_max_v,1.95,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G08ABBGAH4-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G08ABBGAH4-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
-Micron,MT29F2G08ABBGAH4-AAT:G,id_bytes,2C AA,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,34,Read ID table: byte rows
+Micron,MT29F2G08ABBGAH4-AAT:G,id_bytes,2C AA 90 15 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G08ABBGAH4-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G08ABBGAH4-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G08ABBGAH4-AAT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -4429,6 +4435,7 @@ Micron,MT29F2G16ABAGAWP-AAT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G16ABAGAWP-AAT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AAT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G16ABAGAWP-AAT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G16ABAGAWP-AAT:G,id_bytes,2C CA 90 D5 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G16ABAGAWP-AAT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G16ABAGAWP-AAT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G16ABAGAWP-AAT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4445,6 +4452,7 @@ Micron,MT29F2G16ABAGAWP-AIT:G,vcc_min_v,2.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G16ABAGAWP-AIT:G,vcc_max_v,3.6,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABAGAWP-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G16ABAGAWP-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G16ABAGAWP-AIT:G,id_bytes,2C CA 90 D5 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G16ABAGAWP-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G16ABAGAWP-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G16ABAGAWP-AIT:G,t_rc_ns,20,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"features: tRC/tWC line, the part's voltage"
@@ -4461,6 +4469,7 @@ Micron,MT29F2G16ABBGAH4-AIT:G,vcc_min_v,1.7,,datasheets/MT29F2G08ABAGAH4.pdf,Rev
 Micron,MT29F2G16ABBGAH4-AIT:G,vcc_max_v,1.95,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F2G16ABBGAH4-AIT:G,ce_count,1,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F2G16ABBGAH4-AIT:G,block_count,2048,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,1,stated number of blocks matching the geometry
+Micron,MT29F2G16ABBGAH4-AIT:G,id_bytes,2C BA 90 55 86,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F2G16ABBGAH4-AIT:G,t_prog_us,220,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: page program time (typical)
 Micron,MT29F2G16ABBGAH4-AIT:G,t_bers_ms,2,,datasheets/MT29F2G08ABAGAH4.pdf,Rev. F 03/20,88,timing table: block erase time (typical)
 Micron,MT29F2G16ABBGAH4-AIT:G,total_size_with_oob_b,285212672,,calculated,,,calculated: size x (page + spare) / page
@@ -4908,7 +4917,7 @@ Micron,MT29F4G08ABBFAH4-AAT:F,vcc_min_v,1.7,,datasheets/mict_s_a0011488948_1-229
 Micron,MT29F4G08ABBFAH4-AAT:F,vcc_max_v,1.95,,datasheets/mict_s_a0011488948_1-2291054.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBFAH4-AAT:F,ce_count,1,,datasheets/mict_s_a0011488948_1-2291054.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBFAH4-AAT:F,block_count,2048,,datasheets/mict_s_a0011488948_1-2291054.pdf,,14,stated number of blocks matching the geometry
-Micron,MT29F4G08ABBFAH4-AAT:F,id_bytes,2C AC,,datasheets/mict_s_a0011488948_1-2291054.pdf,,30,Read ID table: byte rows
+Micron,MT29F4G08ABBFAH4-AAT:F,id_bytes,2C AC 80 26 62,,datasheets/mict_s_a0011488948_1-2291054.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABBFAH4-AAT:F,t_r_us,25;170,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABBFAH4-AAT:F,t_prog_us,200,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,timing table: page program time (typical)
 Micron,MT29F4G08ABBFAH4-AAT:F,t_bers_ms,2,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,timing table: block erase time (typical)
@@ -4926,7 +4935,7 @@ Micron,MT29F4G08ABBFAH4-AIT:F,vcc_min_v,1.7,,datasheets/mict_s_a0011488948_1-229
 Micron,MT29F4G08ABBFAH4-AIT:F,vcc_max_v,1.95,,datasheets/mict_s_a0011488948_1-2291054.pdf,,2,"numbering chart: voltage code of the part, with its range"
 Micron,MT29F4G08ABBFAH4-AIT:F,ce_count,1,,datasheets/mict_s_a0011488948_1-2291054.pdf,,1,"numbering chart: classification code of the part (dies, CE#)"
 Micron,MT29F4G08ABBFAH4-AIT:F,block_count,2048,,datasheets/mict_s_a0011488948_1-2291054.pdf,,14,stated number of blocks matching the geometry
-Micron,MT29F4G08ABBFAH4-AIT:F,id_bytes,2C AC,,datasheets/mict_s_a0011488948_1-2291054.pdf,,30,Read ID table: byte rows
+Micron,MT29F4G08ABBFAH4-AIT:F,id_bytes,2C AC 80 26 62,,datasheets/mict_s_a0011488948_1-2291054.pdf,,,READ ID table: bytes 0-4 for the part's number or density
 Micron,MT29F4G08ABBFAH4-AIT:F,t_r_us,25;170,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Micron,MT29F4G08ABBFAH4-AIT:F,t_prog_us,200,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,timing table: page program time (typical)
 Micron,MT29F4G08ABBFAH4-AIT:F,t_bers_ms,2,,datasheets/mict_s_a0011488948_1-2291054.pdf,,80,timing table: block erase time (typical)
@@ -9761,6 +9770,10 @@ XTX,XT27Q08ABSIGA,t_rc_ns,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"R
 XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",11,timing table: page read time (max)
 XTX,XT27Q08ABSIGA,ce_count,1,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
+Dosilicon,DSND8G08S3Q-IA,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Dosilicon,DSND8G08S3Q-ID,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Dosilicon,DSND8G08S3Q-JD,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
+Numonyx,NAND16GW3C4A,id_bytes,20 D3 14 A5 6C,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),29,Read ID table: the candidate whose device code fits the part exactly
 Dosilicon,DSND4G08S3D-A2D,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND4G08S3D-A2D,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND4G08S3D-IA,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
@@ -9774,31 +9787,21 @@ Dosilicon,DSND4G08U3D-IA,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.
 Dosilicon,DSND4G08U3D-ID,luns_per_ce,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND4G08U3D-ID,planes_per_lun,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08L3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08L3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3M-ID,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3M-ID,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3M-JD,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3M-JD,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3N-ID,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3N-JD,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08S3N-JD,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
+Dosilicon,DSND8G08S3Q-JD,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3M,luns_per_ce,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08U3M,planes_per_lun,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3N-IA,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08U3N-IA,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3N-ID,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08U3N-ID,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08U3Q-IA,planes_per_lun,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08U3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G08U3Q-ID,planes_per_lun,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G16L3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G16L3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G16S3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G16S3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G16U3N,luns_per_ce,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
-Dosilicon,DSND8G16U3N,planes_per_lun,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,ID bytes decoded with the datasheet's ID definition
 ESMT,F59D1G161LB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,ID bytes decoded with the datasheet's ID definition
 ESMT,F59D1G161MB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161MB.pdf,,,ID bytes decoded with the datasheet's ID definition
 ESMT,F59D1G81LB(2M),planes_per_lun,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,ID bytes decoded with the datasheet's ID definition
@@ -9816,23 +9819,19 @@ Fidelix,FMND1G16U3D,luns_per_ce,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Se
 GigaDevice,GD9AS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AS2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,,ID bytes decoded with the datasheet's ID definition
-GigaDevice,GD9AS8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AU2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9AU4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00660-GD9Ax4GxF3A-Rev1.2__9da5eb.pdf,,,ID bytes decoded with the datasheet's ID definition
-GigaDevice,GD9AU8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00661-GD9Ax8GxE3A-Rev1.2__46d8c7.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00882-GD9FS2G8F3A-Rev1.1__96522c.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FS4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,,ID bytes decoded with the datasheet's ID definition
-GigaDevice,GD9FS8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00886-GD9FS4G8F3A-Rev1.2__d3b4c0.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F2A,luns_per_ce,1,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F2A,planes_per_lun,2,,datasheets/GigaDevice__DS-00880-GD9FS2G8F2A-Rev1.1__e2bfae.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F3A,luns_per_ce,1,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU2G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00881-GD9FU2G8F3A-Rev1.1__6ed660.pdf,,,ID bytes decoded with the datasheet's ID definition
 GigaDevice,GD9FU4G8F3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,,ID bytes decoded with the datasheet's ID definition
-GigaDevice,GD9FU8G8E3A,planes_per_lun,2,,datasheets/GigaDevice__DS-00885-GD9FU4G8F3A-Rev1.2__ecc823.pdf,,,ID bytes decoded with the datasheet's ID definition
 Hynix,HY27UF081G2A,luns_per_ce,1,,datasheets/HY27UF081G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
 Hynix,HY27UF082G2A,luns_per_ce,1,,datasheets/HY27UF082G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
 Hynix,HY27UF082G2A,planes_per_lun,1,,datasheets/HY27UF082G2A.PDF,,,ID bytes decoded with the datasheet's ID definition
@@ -9902,13 +9901,11 @@ Numonyx,NAND04GR3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC
 Numonyx,NAND04GW3B2DN6E,luns_per_ce,1,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND04GW3B2DN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3B2CN6E,luns_per_ce,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
-Numonyx,NAND08GW3B2CN6E,planes_per_lun,2,,datasheets/Micron__NAND04G-B2D_08G-BxC__4e1478.pdf,,,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3C2A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
-Numonyx,NAND08GW3C2A,planes_per_lun,8,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3F2AN6E,luns_per_ce,1,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND08GW3F2AN6E,planes_per_lun,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
+Numonyx,NAND16GW3C4A,luns_per_ce,1,,datasheets/NAND08GW3C2A.PDF,Rev 2 (January 2008),,ID bytes decoded with the datasheet's ID definition
 Numonyx,NAND16GW3F2AN6E,luns_per_ce,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
-Numonyx,NAND16GW3F2AN6E,planes_per_lun,2,,datasheets/Micron__NAND08_16GW3F2A__e209a5.pdf,,,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F1G08U0B-P,luns_per_ce,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F1G08U0B-P,planes_per_lun,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9F2G08R0A-J,luns_per_ce,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,ID bytes decoded with the datasheet's ID definition
@@ -9929,20 +9926,13 @@ Samsung,K9G4G08U0A-I,planes_per_lun,2,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 
 Samsung,K9G4G08U0A-P,luns_per_ce,1,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9G4G08U0A-P,planes_per_lun,2,,datasheets/K9L8G08U1A.PDF,"Rev 0.1 (Sep. 25st 2006, Preliminary)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9K8G08U0A-Y,luns_per_ce,2,,datasheets/K9WAG08U1A.pdf,Rev 1.1 (July 18th 2006),,ID bytes decoded with the datasheet's ID definition
-Samsung,K9K8G08U0A-Y,planes_per_lun,2,,datasheets/K9WAG08U1A.pdf,Rev 1.1 (July 18th 2006),,ID bytes decoded with the datasheet's ID definition
 Samsung,K9K8G08U0M-P,luns_per_ce,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
-Samsung,K9K8G08U0M-P,planes_per_lun,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9K8G08U0M-Y,luns_per_ce,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
-Samsung,K9K8G08U0M-Y,planes_per_lun,2,,datasheets/K9WAG08U1M.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9L8G08U0M-P,luns_per_ce,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
-Samsung,K9L8G08U0M-P,planes_per_lun,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9L8G08U0M-Y,luns_per_ce,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
-Samsung,K9L8G08U0M-Y,planes_per_lun,2,,datasheets/K9HAG08U1M.pdf,"Rev 0.5 (Aug. 22. 2005, Preliminary)",,ID bytes decoded with the datasheet's ID definition
 Samsung,K9LAG08U0M-P,luns_per_ce,2,,datasheets/K9LAG08U0M.pdf,"Rev 0.7 (June 24th 2006, Advance)",,ID bytes decoded with the datasheet's ID definition
-Samsung,K9LAG08U0M-P,planes_per_lun,2,,datasheets/K9LAG08U0M.pdf,"Rev 0.7 (June 24th 2006, Advance)",,ID bytes decoded with the datasheet's ID definition
 SkyHigh,S34ML02G3,planes_per_lun,2,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,,ID bytes decoded with the datasheet's ID definition
 SkyHigh,S34ML04G3,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34ML04G3_Page_2KB_002_19204.pdf,,,ID bytes decoded with the datasheet's ID definition
-SkyHigh,S34ML08G3,planes_per_lun,1,,datasheets/SkyHigh 002_23046-1669745.pdf,,,ID bytes decoded with the datasheet's ID definition
 SkyHigh,S34SL01G2,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
 SkyHigh,S34SL02G2,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
 SkyHigh,S34SL04G2,planes_per_lun,2,,datasheets/SkyHigh ONFI_S34SL01G2_02_04_Page_2KB_002_99252.pdf,,,ID bytes decoded with the datasheet's ID definition
@@ -10005,19 +9995,14 @@ Toshiba,TC58NYG1S3HBAI6,planes_per_lun,2,,datasheets/TC58NYG1S3HBAI6.pdf,,,ID by
 Toshiba,TC58NYG2S0HBAI4,luns_per_ce,1,,datasheets/TC58NYG2S0HBAI4.PDF,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TC58NYG2S0HBAI6,luns_per_ce,1,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58BVG2S3HBAI4,luns_per_ce,2,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,,ID bytes decoded with the datasheet's ID definition
-Toshiba,TH58BVG2S3HBAI4,planes_per_lun,1,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7cd7.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58BVG3S0HTA00,luns_per_ce,2,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58BYG3S0HBAI6,luns_per_ce,2,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NVG3S0HBAI4,luns_per_ce,2,,datasheets/datasheet_en_20181214-1484051.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NVG3S0HTA00,luns_per_ce,2,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,,ID bytes decoded with the datasheet's ID definition
-Toshiba,TH58NVG3S0HTA00,planes_per_lun,1,,datasheets/TH58NVG3S0HTA00_datasheet_en_20130920-1149053.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NVG3S0HTAI0,luns_per_ce,2,,datasheets/Kioxia__KIOXIA_TH58NVG3S0HTAI0_Rev2.00_E191001C__40cb70.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NVG4S0HTA20,luns_per_ce,2,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,,ID bytes decoded with the datasheet's ID definition
-Toshiba,TH58NVG4S0HTA20,planes_per_lun,1,,datasheets/tosc_s_a0003313261_1-2295607.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NVG4S0HTAK0,luns_per_ce,2,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,,ID bytes decoded with the datasheet's ID definition
-Toshiba,TH58NVG4S0HTAK0,planes_per_lun,1,,datasheets/tosc_s_a0003313286_1-2295659.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NYG2S3HBAI4,luns_per_ce,2,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,,ID bytes decoded with the datasheet's ID definition
-Toshiba,TH58NYG2S3HBAI4,planes_per_lun,1,,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NYG3S0HBAI4,luns_per_ce,2,,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,,ID bytes decoded with the datasheet's ID definition
 Toshiba,TH58NYG3S0HBAI6,luns_per_ce,2,,datasheets/TH58NYG3S0HBAI6.PDF,,,ID bytes decoded with the datasheet's ID definition
 Alliance Memory,AS9F14G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart

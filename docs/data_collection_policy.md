@@ -1923,13 +1923,38 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **More ID bytes (5.12.2026).**
+  - **Micron READ ID tables.** Micron prints its ID as a table, "READ ID Parameters
+    for Address 00h", with a section per byte. Each section ends in hex values
+    labelled by part number ("MT29F2G08ABAGA x8, 3.3V … 95h"), by density ("Byte
+    value 2Gb … 90h"), or by nothing.
+    - **Reading:** the value whose label fits the part is taken for each of bytes
+      0–4. All five must be found, the first being Micron's maker code.
+    - **Order:** this reader comes first, so its full ID wins over a shorter reading
+      from the same datasheet.
+    - **Tested:** where an ID was already stored, it agrees in every case. Three
+      Micron IDs had only two bytes stored (`2C AA`, `2C AC`); the table gives all
+      five.
+  - **The one candidate that fits exactly.** Stage-2 ID questions list the ID rows a
+    datasheet gives for several devices. With the CE count now known for more parts,
+    the rule takes the one candidate that fits the part exactly:
+    - its device code gives exactly the part's size per chip enable;
+    - its width, voltage and 4th byte agree with the part (`utils/check_ids.py`).
+  - **Still asked:** the base part numbers (`S34ML02G1`), whose x8 and x16 IDs both
+    fit, and parts without a CE count.
+  - **Result:**
+    - 13 empty ID cells filled: Micron 9; Dosilicon `DSND8G08S3Q` 3 and Numonyx
+      `NAND16GW3C4A` 1, both by exact fit.
+    - 3 Micron IDs lengthened to five bytes.
+    - The new IDs gave 4 LUN counts.
+    - Stage 2 has 506 rows, 29 of them ID questions.
 - **Dies and planes from the ID bytes; cycle times from "tRC/tWC" lines (user's
   decision, 5.12.2026).**
   - **ID bytes.** Samsung-style ID definitions, used by Samsung, Hynix, Toshiba, ISSI,
     Dosilicon and others, give the dies per chip enable in the 3rd byte (bits 1-0,
     "Internal Chip Number": 1, 2, 4, 8). They give the planes per chip enable in the 5th
     byte (bits 3-2, "Plane Number"). The stored ID bytes are decoded this way, to fill
-    empty `luns_per_ce` and `planes_per_lun` (planes ÷ dies):
+    empty `luns_per_ce` and `planes_per_lun`:
     - only where the part's own datasheet defines these fields by those names;
     - only for parallel parts.
     - **Not used elsewhere:** Micron's and Winbond's 5th bytes don't follow this layout
@@ -1939,6 +1964,16 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
       two were stored errors:
       - `S34SL02G2`'s 16 planes, fixed in the previous commit; the ID now gives 2;
       - `S34ML08G3` (below).
+    - **Corrected in the next commit (planes):** the first version divided the plane
+      number by the dies.
+      - **Multi-die parts:** for multi-die parts the plane number means planes per die
+        in some datasheets and planes per chip enable in others. For Dosilicon's
+        two-die parts, plane count × plane size is one die. So planes are now decoded
+        for single-die parts only.
+      - **Limit:** at most 4 planes, as for parameter pages. ST's `NAND08GW3C2A` byte
+        gives 8 planes of 4 Gb for an 8 Gb part.
+      - **Result:** 32 plane counts filled by the first version are empty again
+        (Dosilicon 13, Samsung 6, Toshiba 5, GigaDevice 4, Numonyx 3, SkyHigh 1).
     - **Open: `S34ML08G3`.** Its parameter page gives 1 LUN, but SkyHigh's numbering
       chart ("Dual Die, 1CE") and its ID (2 dies) say 2 dies on one CE. A parameter
       page of a two-die part likely describes one die. The stored 1 is kept until the
