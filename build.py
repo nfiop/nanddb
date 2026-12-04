@@ -8,7 +8,8 @@ Reads every vendors/<vendor>/devices.csv and writes, into build/:
   database.cborbin   the same array as database.json, encoded as CBOR (RFC 8949)
 
 In the JSON and CBOR files, number columns (sizes, counts, voltages, timings) are
-numbers, empty cells are null, and every other column is a string. t_r_us holds one
+numbers, empty cells (not known) are null, cells marked "n/a" (the column doesn't apply
+to the part) are the string "n/a", and every other column is a string. t_r_us holds one
 read time ("25") or the read times with on-chip ECC disabled and enabled ("25;60",
 ";280" when only one is stated); in JSON and CBOR a pair is an array [off, on], with
 null for a side not stated. See docs/database_structure.md. Needs only
@@ -18,7 +19,9 @@ Checks, and stops with an error if any fails:
   - every devices.csv has the same header;
   - every row's `vendor` matches the folder it is in;
   - no part number appears twice for the same vendor;
-  - every value of a number column is a number (t_r_us: a number or a pair "off;on").
+  - every value of a number column is a number (t_r_us: a number or a pair "off;on"),
+    or "n/a";
+  - vendor, device_name and interface are never "n/a".
 
   python3 build.py                 write build/database.{csv,json,cborbin}
   python3 build.py -o other/dir    write them somewhere else
@@ -75,6 +78,8 @@ def read_vendor_files():
 # Columns that may hold a pair "a;b" instead of one number: t_r_us, the read time with
 # on-chip ECC disabled;enabled.
 PAIR_COLUMNS = {"t_r_us"}
+NA = "n/a"                      # the column doesn't apply to the part
+NEVER_NA = {"vendor", "device_name", "interface"}
 
 
 def number(text):
@@ -83,13 +88,19 @@ def number(text):
 
 
 def as_objects(header, rows):
-    """One dict per part: numbers for number columns, None for empty cells."""
+    """One dict per part: numbers for number columns, None for empty cells, "n/a" for
+    columns that don't apply."""
     out, errors = [], []
     for row in rows:
         obj = {}
         for col, val in zip(header, row):
             if val == "":
                 obj[col] = None
+            elif val == NA:
+                if col in NEVER_NA:
+                    errors.append(f"{row[1]}: {col} can't be {NA}")
+                    continue
+                obj[col] = NA
             elif col in PAIR_COLUMNS and ";" in val:
                 sides = val.split(";")
                 try:

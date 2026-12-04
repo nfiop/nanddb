@@ -20,16 +20,31 @@ assets of the latest release.
 ### CSV
 
 UTF-8, comma-separated, with a header row. Fields are quoted only where needed (a comma
-or a quote in the value). **An empty field means the value isn't known**: the part's
-sources don't state it, or it doesn't apply to the part (VccQ for a part without a
-separate I/O supply, the ONFI version of a part that predates ONFI).
+or a quote in the value). Two values mean "no value":
+
+- **An empty field: not known.** The part's datasheet and sources don't state it (or
+  not in a way that could be tied to the part).
+- **`n/a`: doesn't apply to the part.** The column has no meaning for it:
+
+  | Column | `n/a` for |
+  |---|---|
+  | `t_rc_ns`, `t_wc_ns` | SPI parts (no RE#/WE# read and write cycles) |
+  | `onfi_timing_mode` | SPI parts, and parallel parts whose datasheet never mentions ONFI or a parameter page |
+  | `onfi_version` | parts whose datasheet never mentions ONFI or a parameter page |
+  | `spi_max_clock_mhz` | parallel parts |
+  | `vccq_min_v`, `vccq_max_v` | parts whose datasheet never mentions a separate I/O supply (VccQ, VDDQ) |
+
+  These are marked `calculated` in `filled_from_datasheets.csv` (by interface), or name
+  the datasheet that never mentions the feature. Any other empty cell stays empty.
 
 ### JSON and CBOR
 
 An array of objects (CBOR: an array of maps with text-string keys). Each object has
 every column as a key, in the CSV's column order:
 
-- **Empty cells** are `null`.
+- **Empty cells** (not known) are `null`; **`n/a`** cells (doesn't apply) are the string
+  `"n/a"`, in number columns too. A program reading a number column should accept a
+  number, `null` or `"n/a"`.
 - **Number columns** (marked *number* below) are numbers: an integer when the value
   is a whole number, otherwise a floating-point number (in CBOR, a 64-bit float).
 - **`t_r_us`** is a number, or an array of two numbers for a pair (see below).
@@ -117,6 +132,7 @@ time **with on-chip ECC disabled first, then with it enabled**.
 | `;280` | Only the time with on-chip ECC enabled is stated | `[null, 280]` |
 | `25;` | Only the time with on-chip ECC disabled is stated | `[25, null]` |
 | (empty) | Not known | `null` |
+| `n/a` | Doesn't apply (not used for `t_r_us` today) | `"n/a"` |
 
 A single value is the read time the datasheet gives without telling ECC on from off.
 For a part without on-chip ECC, that is simply its read time.
@@ -149,7 +165,7 @@ comes from the vendor's own source (product list, catalog or selection guide).
 
 `build.py` refuses to build when the vendor files disagree on columns, a row is in the
 wrong vendor's folder, a part is listed twice, or a number column holds something that
-isn't a number (for `t_r_us`, a number or a pair as above). `utils/check_ids.py` checks
+isn't a number (for `t_r_us`, a number or a pair as above), other than `n/a`. `utils/check_ids.py` checks
 each part's ID bytes against its geometry, bus width and voltage, and
 `utils/decode_part.py --check` its part number against its density, width, voltage, cell
 type and dies. `utils/check_consistency.py` checks the columns against each other:

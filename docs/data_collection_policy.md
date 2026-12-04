@@ -50,6 +50,11 @@ vendor files together.
 3. **Only stated values are filled in.** If a source doesn't give a value, the column
    stays empty, to be filled later from the datasheet (begun: see **Filling empty columns
    from datasheets**).
+   - **`n/a`, not empty, where a column doesn't apply** (user's decision, 5.12.2026):
+     SPI cycle times and ONFI timing modes of SPI parts, the SPI clock of parallel parts,
+     ONFI fields where the datasheet never mentions ONFI, VccQ where it never mentions a
+     separate I/O supply. An empty cell now always means "not known". See the entry
+     **Columns that don't apply: `n/a`** below.
    - **The datasheet wins** (user's rule). Where a vendor source (website, catalog,
      support list) and the part's datasheet state different values, the datasheet's
      value is used. The replaced value is kept in `filled_from_datasheets.csv`
@@ -1923,6 +1928,32 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Columns that don't apply: `n/a` (user's decision, 5.12.2026).** An empty cell
+  meant both "not known" and "doesn't apply". Cells where a column can't have a value
+  for the part now hold `n/a`. The build sets them last, only in cells every other rule
+  (and every hand-set value) left empty:
+
+  | Column | `n/a` for | Evidence | Cells |
+  |---|---|---|---|
+  | `t_rc_ns`, `t_wc_ns` | SPI parts | interface: no RE#/WE# cycles (`calculated`) | 397 each |
+  | `onfi_timing_mode` | SPI parts | interface: ONFI timing modes are parallel-bus timings (`calculated`) | 397 |
+  | `onfi_timing_mode`, `onfi_version` | parallel parts whose datasheet never mentions ONFI or a parameter page | the datasheet | 96 each |
+  | `spi_max_clock_mhz` | parallel parts | interface (`calculated`) | 749 |
+  | `vccq_min_v`, `vccq_max_v` | parts whose datasheet never mentions VccQ, VDDQ or a separate I/O supply | the datasheet | 549 each |
+
+  - **Result:** 3,230 cells; no value changed.
+  - **Left empty:** cells where the column may apply but nothing states a value, for
+    example VccQ of a part whose datasheet names a VccQ pin without a separate range.
+  - **Formats:**
+    - In the CSV it is the text `n/a`.
+    - In JSON and CBOR it is the string `"n/a"`, in number columns too.
+    - `build.py` accepts it in every column except `vendor`, `device_name` and
+      `interface`. The review program accepts it as a value.
+    - The tools treat it as "no number".
+    - The demo parser reads all parts as before.
+  - **Not changed:** 10 parallel parts have `onfi_version` 1.0 from their vendor
+    source although their datasheet never mentions ONFI. Those values stay as they
+    were (a source value is never replaced by `n/a`).
 - **More ID bytes (5.12.2026).**
   - **Micron READ ID tables.** Micron prints its ID as a table, "READ ID Parameters
     for Address 00h", with a section per byte. Each section ends in hex values

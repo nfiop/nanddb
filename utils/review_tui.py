@@ -102,6 +102,8 @@ def check(column, value):
     v = value.strip()
     if not v:
         return None
+    if v == "n/a":                      # the column doesn't apply to the part
+        return None if column not in ("vendor", "device_name", "interface") else "can't be n/a"
     if column == "vcc":
         return None if re.fullmatch(r"\d+(\.\d+)?\s*-\s*\d+(\.\d+)?", v) else "write min-max, e.g. 2.7-3.6"
     if column == "page_size_b+oob_size_b":

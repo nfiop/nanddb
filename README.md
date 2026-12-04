@@ -14,7 +14,9 @@ Download it from the latest release, in the format you need:
 - CBOR (the same array as the JSON):
   <https://github.com/nfiop/nanddb/releases/latest/download/database.cborbin>
 
-In JSON and CBOR, number columns are numbers and empty cells are `null`. The columns,
+An empty cell means the value isn't known; `n/a` means the column doesn't apply to the
+part (an SPI clock for a parallel part, for example). In JSON and CBOR, number columns
+are numbers, empty cells are `null` and `n/a` cells are the string `"n/a"`. The columns,
 units and formats are described in [docs/database_structure.md](docs/database_structure.md). A GitHub
 workflow rebuilds all three on every change to the data.
 
