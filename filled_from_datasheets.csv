@@ -129,14 +129,20 @@ Alliance Memory,AS5F38G04SNDC,id_bytes,52 4D,,datasheets/AllianceMemory_3V3_AS5F
 Alliance Memory,AS5F38G04SNDC,t_bers_ms,3,,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,,46,timing table: block erase time (typical)
 Alliance Memory,AS9F14G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
 Alliance Memory,AS9F14G08SA,t_bers_ms,3.5,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,2,"features: block erase time (typical), labelled for the part"
+Alliance Memory,AS9F14G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Alliance Memory,AS9F18G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
+Alliance Memory,AS9F18G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Alliance Memory,AS9F31G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
 Alliance Memory,AS9F31G08SA,t_bers_ms,3,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,2,"features: block erase time (typical), labelled for the part"
+Alliance Memory,AS9F31G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Alliance Memory,AS9F32G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
 Alliance Memory,AS9F32G08SA,t_bers_ms,3.5,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,2,"features: block erase time (typical), labelled for the part"
+Alliance Memory,AS9F32G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Alliance Memory,AS9F34G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
 Alliance Memory,AS9F34G08SA,t_bers_ms,3.5,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,2,"features: block erase time (typical), labelled for the part"
+Alliance Memory,AS9F34G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Alliance Memory,AS9F38G08SA,cell_type,SLC,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,3,title / features: cell type stated
+Alliance Memory,AS9F38G08SA,ce_count,1,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DS35M12B-IB,page_size_b,2048,,datasheets/Dosilicon_DS35X12BXXX_rev04.pdf,"Rev.04 (Oct. 17, 2024)",6,features: page size statement
 Dosilicon,DS35M12B-IB,oob_size_b,128,,datasheets/Dosilicon_DS35X12BXXX_rev04.pdf,"Rev.04 (Oct. 17, 2024)",6,features: page size statement
 Dosilicon,DS35M12B-IB,pages_per_block,64,,datasheets/Dosilicon_DS35X12BXXX_rev04.pdf,"Rev.04 (Oct. 17, 2024)",6,features / organization: block size in pages
@@ -601,6 +607,7 @@ Dosilicon,DSND4G08S3D-A2D,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.
 Dosilicon,DSND4G08S3D-A2D,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-A2D,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-A2D,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08S3D-A2D,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08S3D-A2D,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND4G08S3D-IA,cell_type,SLC,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND4G08S3D-IA,page_size_b,2048,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,features: page size statement
@@ -614,6 +621,7 @@ Dosilicon,DSND4G08S3D-IA,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.p
 Dosilicon,DSND4G08S3D-IA,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-IA,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-IA,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08S3D-IA,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08S3D-IA,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND4G08S3D-ID,cell_type,SLC,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND4G08S3D-ID,page_size_b,2048,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,features: page size statement
@@ -627,6 +635,7 @@ Dosilicon,DSND4G08S3D-ID,id_bytes,E5 AC 90 15 47,,datasheets/DSND4GXXX3D_rev05.p
 Dosilicon,DSND4G08S3D-ID,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-ID,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08S3D-ID,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08S3D-ID,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08S3D-ID,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND4G08U3D-A2D,cell_type,SLC,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND4G08U3D-A2D,page_size_b,2048,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,features: page size statement
@@ -640,6 +649,7 @@ Dosilicon,DSND4G08U3D-A2D,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.
 Dosilicon,DSND4G08U3D-A2D,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-A2D,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-A2D,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08U3D-A2D,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08U3D-A2D,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND4G08U3D-IA,cell_type,SLC,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND4G08U3D-IA,page_size_b,2048,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,features: page size statement
@@ -653,6 +663,7 @@ Dosilicon,DSND4G08U3D-IA,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.p
 Dosilicon,DSND4G08U3D-IA,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-IA,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-IA,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08U3D-IA,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08U3D-IA,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND4G08U3D-ID,cell_type,SLC,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND4G08U3D-ID,page_size_b,2048,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,features: page size statement
@@ -666,6 +677,7 @@ Dosilicon,DSND4G08U3D-ID,id_bytes,E5 DC 90 95 47,,datasheets/DSND4GXXX3D_rev05.p
 Dosilicon,DSND4G08U3D-ID,t_r_us,25,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-ID,t_prog_us,200,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND4G08U3D-ID,t_bers_ms,2,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND4G08U3D-ID,ce_count,1,,datasheets/DSND4GXXX3D_rev05.pdf,Rev.05 (Jun.30.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND4G08U3D-ID,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08L3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G08L3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -675,6 +687,7 @@ Dosilicon,DSND8G08L3N,id_bytes,E5 D3 C1 A6 66,,datasheets/1682234541613188.pdf,"
 Dosilicon,DSND8G08L3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08L3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08L3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08L3N,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08L3N,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3M-ID,cell_type,SLC,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3M-ID,page_size_b,2048,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,features: page size statement
@@ -688,6 +701,7 @@ Dosilicon,DSND8G08S3M-ID,id_bytes,E5 A3 D1 15 5A,,datasheets/DSND8GXXX3M_rev07.p
 Dosilicon,DSND8G08S3M-ID,t_r_us,25,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3M-ID,t_prog_us,200,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3M-ID,t_bers_ms,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3M-ID,ce_count,1,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3M-ID,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3M-JD,cell_type,SLC,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3M-JD,page_size_b,2048,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,features: page size statement
@@ -701,6 +715,7 @@ Dosilicon,DSND8G08S3M-JD,id_bytes,E5 A3 D1 15 5A,,datasheets/DSND8GXXX3M_rev07.p
 Dosilicon,DSND8G08S3M-JD,t_r_us,25,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3M-JD,t_prog_us,200,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3M-JD,t_bers_ms,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3M-JD,ce_count,1,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3M-JD,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3N-ID,cell_type,SLC,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3N-ID,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -714,6 +729,7 @@ Dosilicon,DSND8G08S3N-ID,id_bytes,E5 A3 C1 26 66,,datasheets/1682234541613188.pd
 Dosilicon,DSND8G08S3N-ID,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3N-ID,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3N-ID,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3N-ID,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3N-ID,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3N-JD,cell_type,SLC,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3N-JD,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -727,6 +743,7 @@ Dosilicon,DSND8G08S3N-JD,id_bytes,E5 A3 C1 26 66,,datasheets/1682234541613188.pd
 Dosilicon,DSND8G08S3N-JD,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3N-JD,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3N-JD,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3N-JD,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3N-JD,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3Q-IA,cell_type,SLC,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3Q-IA,page_size_b,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,features: page size statement
@@ -739,6 +756,7 @@ Dosilicon,DSND8G08S3Q-IA,block_count,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.
 Dosilicon,DSND8G08S3Q-IA,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-IA,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-IA,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3Q-IA,ce_count,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3Q-IA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3Q-ID,cell_type,SLC,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3Q-ID,page_size_b,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,features: page size statement
@@ -751,6 +769,7 @@ Dosilicon,DSND8G08S3Q-ID,block_count,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.
 Dosilicon,DSND8G08S3Q-ID,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-ID,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-ID,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3Q-ID,ce_count,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3Q-ID,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08S3Q-JD,cell_type,SLC,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND8G08S3Q-JD,page_size_b,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,features: page size statement
@@ -763,6 +782,7 @@ Dosilicon,DSND8G08S3Q-JD,block_count,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.
 Dosilicon,DSND8G08S3Q-JD,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-JD,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08S3Q-JD,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08S3Q-JD,ce_count,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08S3Q-JD,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08U3M,page_size_b,2048,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,features: page size statement
 Dosilicon,DSND8G08U3M,oob_size_b,64,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,features: page size statement
@@ -772,6 +792,7 @@ Dosilicon,DSND8G08U3M,id_bytes,E5 D3 D1 95 5A,,datasheets/DSND8GXXX3M_rev07.pdf,
 Dosilicon,DSND8G08U3M,t_r_us,25,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3M,t_prog_us,200,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3M,t_bers_ms,2,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08U3M,ce_count,1,,datasheets/DSND8GXXX3M_rev07.pdf,"Rev.07 (Sep 16, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08U3M,total_size_with_oob_b,1107296256,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08U3N-IA,cell_type,SLC,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08U3N-IA,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -785,6 +806,7 @@ Dosilicon,DSND8G08U3N-IA,id_bytes,E5 D3 C1 A6 66,,datasheets/1682234541613188.pd
 Dosilicon,DSND8G08U3N-IA,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3N-IA,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3N-IA,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08U3N-IA,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08U3N-IA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08U3N-ID,cell_type,SLC,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",4,numbering chart: classification code of the part
 Dosilicon,DSND8G08U3N-ID,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -798,6 +820,7 @@ Dosilicon,DSND8G08U3N-ID,id_bytes,E5 D3 C1 A6 66,,datasheets/1682234541613188.pd
 Dosilicon,DSND8G08U3N-ID,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3N-ID,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3N-ID,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08U3N-ID,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08U3N-ID,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08U3Q-IA,cell_type,SLC,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND8G08U3Q-IA,page_size_b,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,features: page size statement
@@ -811,6 +834,7 @@ Dosilicon,DSND8G08U3Q-IA,id_bytes,E5 D3 C1 A6 57,,datasheets/DSND8GXXX3Q_rev03.p
 Dosilicon,DSND8G08U3Q-IA,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-IA,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-IA,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08U3Q-IA,ce_count,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08U3Q-IA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G08U3Q-ID,cell_type,SLC,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),4,numbering chart: classification code of the part
 Dosilicon,DSND8G08U3Q-ID,page_size_b,4096,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,features: page size statement
@@ -824,6 +848,7 @@ Dosilicon,DSND8G08U3Q-ID,id_bytes,E5 D3 C1 A6 57,,datasheets/DSND8GXXX3Q_rev03.p
 Dosilicon,DSND8G08U3Q-ID,t_r_us,25,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-ID,t_prog_us,200,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G08U3Q-ID,t_bers_ms,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G08U3Q-ID,ce_count,1,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G08U3Q-ID,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G16L3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16L3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -833,6 +858,7 @@ Dosilicon,DSND8G16L3N,id_bytes,E5 C3 C1 E6 66,,datasheets/1682234541613188.pdf,"
 Dosilicon,DSND8G16L3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16L3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16L3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G16L3N,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G16L3N,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G16S3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16S3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -842,6 +868,7 @@ Dosilicon,DSND8G16S3N,id_bytes,E5 B3 C1 66 66,,datasheets/1682234541613188.pdf,"
 Dosilicon,DSND8G16S3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16S3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16S3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G16S3N,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G16S3N,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,DSND8G16U3N,page_size_b,4096,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
 Dosilicon,DSND8G16U3N,oob_size_b,256,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,features: page size statement
@@ -851,6 +878,7 @@ Dosilicon,DSND8G16U3N,id_bytes,E5 C3 C1 E6 66,,datasheets/1682234541613188.pdf,"
 Dosilicon,DSND8G16U3N,t_r_us,25,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,DSND8G16U3N,t_prog_us,200,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,DSND8G16U3N,t_bers_ms,2,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,DSND8G16U3N,ce_count,1,,datasheets/1682234541613188.pdf,"Rev.05 (Jun 03, 2021)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,DSND8G16U3N,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08S3D-IA,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08S3D-IA,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -863,6 +891,7 @@ Dosilicon,FMND1G08S3D-IA,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08S3D-IA,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-IA,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-IA,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08S3D-IA,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08S3D-IA,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08S3D-ID,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08S3D-ID,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -875,6 +904,7 @@ Dosilicon,FMND1G08S3D-ID,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08S3D-ID,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-ID,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-ID,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08S3D-ID,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08S3D-ID,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08S3D-IF,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08S3D-IF,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -887,6 +917,7 @@ Dosilicon,FMND1G08S3D-IF,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08S3D-IF,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-IF,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08S3D-IF,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08S3D-IF,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08S3D-IF,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08U3D-IA,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08U3D-IA,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -899,6 +930,7 @@ Dosilicon,FMND1G08U3D-IA,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08U3D-IA,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-IA,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-IA,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08U3D-IA,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08U3D-IA,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08U3D-ID,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08U3D-ID,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -911,6 +943,7 @@ Dosilicon,FMND1G08U3D-ID,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08U3D-ID,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-ID,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-ID,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08U3D-ID,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08U3D-ID,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08U3D-IF,cell_type,SLC,,datasheets/1692081930715871.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND1G08U3D-IF,page_size_b,2048,,datasheets/1692081930715871.pdf,,3,features: page size statement
@@ -923,6 +956,7 @@ Dosilicon,FMND1G08U3D-IF,block_count,1024,,datasheets/1692081930715871.pdf,,3,st
 Dosilicon,FMND1G08U3D-IF,t_r_us,25,,datasheets/1692081930715871.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-IF,t_prog_us,200,,datasheets/1692081930715871.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-IF,t_bers_ms,2,,datasheets/1692081930715871.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08U3D-IF,ce_count,1,,datasheets/1692081930715871.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08U3D-IF,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND1G08U3D-JA,cell_type,SLC,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",4,numbering chart: classification code of the part
 Dosilicon,FMND1G08U3D-JA,page_size_b,2048,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",3,features: page size statement
@@ -932,6 +966,7 @@ Dosilicon,FMND1G08U3D-JA,block_count,1024,,datasheets/1692081930715871.pdf,"Rev.
 Dosilicon,FMND1G08U3D-JA,t_r_us,25,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-JA,t_prog_us,200,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND1G08U3D-JA,t_bers_ms,2,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND1G08U3D-JA,ce_count,1,,datasheets/1692081930715871.pdf,"Rev.06 (Oct 23, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND1G08U3D-JA,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08S3D-IA,cell_type,SLC,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08S3D-IA,page_size_b,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,features: page size statement
@@ -944,6 +979,7 @@ Dosilicon,FMND2G08S3D-IA,block_count,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf
 Dosilicon,FMND2G08S3D-IA,t_r_us,25,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-IA,t_prog_us,200,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-IA,t_bers_ms,2,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08S3D-IA,ce_count,1,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08S3D-IA,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08S3D-ID,cell_type,SLC,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08S3D-ID,page_size_b,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,features: page size statement
@@ -956,6 +992,7 @@ Dosilicon,FMND2G08S3D-ID,block_count,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf
 Dosilicon,FMND2G08S3D-ID,t_r_us,25,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-ID,t_prog_us,200,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-ID,t_bers_ms,2,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08S3D-ID,ce_count,1,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08S3D-ID,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08S3D-IF,cell_type,SLC,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08S3D-IF,page_size_b,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,features: page size statement
@@ -968,6 +1005,7 @@ Dosilicon,FMND2G08S3D-IF,block_count,2048,,datasheets/Fidelix FMND2G08S3D-ID.pdf
 Dosilicon,FMND2G08S3D-IF,t_r_us,25,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-IF,t_prog_us,200,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08S3D-IF,t_bers_ms,2,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08S3D-IF,ce_count,1,,datasheets/Fidelix FMND2G08S3D-ID.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08S3D-IF,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08U3D-IA,cell_type,SLC,,datasheets/FMND2G08U3D-IA.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08U3D-IA,page_size_b,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,features: page size statement
@@ -980,6 +1018,7 @@ Dosilicon,FMND2G08U3D-IA,block_count,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,stat
 Dosilicon,FMND2G08U3D-IA,t_r_us,25,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-IA,t_prog_us,200,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-IA,t_bers_ms,2,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08U3D-IA,ce_count,1,,datasheets/FMND2G08U3D-IA.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08U3D-IA,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08U3D-ID,cell_type,SLC,,datasheets/FMND2G08U3D-IA.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08U3D-ID,page_size_b,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,features: page size statement
@@ -992,6 +1031,7 @@ Dosilicon,FMND2G08U3D-ID,block_count,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,stat
 Dosilicon,FMND2G08U3D-ID,t_r_us,25,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-ID,t_prog_us,200,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-ID,t_bers_ms,2,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08U3D-ID,ce_count,1,,datasheets/FMND2G08U3D-IA.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08U3D-ID,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND2G08U3D-IF,cell_type,SLC,,datasheets/FMND2G08U3D-IA.pdf,,4,numbering chart: classification code of the part
 Dosilicon,FMND2G08U3D-IF,page_size_b,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,features: page size statement
@@ -1004,6 +1044,7 @@ Dosilicon,FMND2G08U3D-IF,block_count,2048,,datasheets/FMND2G08U3D-IA.pdf,,3,stat
 Dosilicon,FMND2G08U3D-IF,t_r_us,25,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-IF,t_prog_us,200,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND2G08U3D-IF,t_bers_ms,2,,datasheets/FMND2G08U3D-IA.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND2G08U3D-IF,ce_count,1,,datasheets/FMND2G08U3D-IA.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND2G08U3D-IF,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08L3C,page_size_b,2048,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
 Dosilicon,FMND4G08L3C,oob_size_b,128,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
@@ -1012,6 +1053,7 @@ Dosilicon,FMND4G08L3C,block_count,4096,,datasheets/1681798392704230.pdf,"Rev.03 
 Dosilicon,FMND4G08L3C,t_r_us,25,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08L3C,t_prog_us,200,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08L3C,t_bers_ms,2,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08L3C,ce_count,1,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08L3C,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3B-IA,cell_type,SLC,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3B-IA,page_size_b,2048,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,features: page size statement
@@ -1024,6 +1066,7 @@ Dosilicon,FMND4G08S3B-IA,block_count,4096,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev
 Dosilicon,FMND4G08S3B-IA,t_r_us,25,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3B-IA,t_prog_us,200,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3B-IA,t_bers_ms,2,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3B-IA,ce_count,1,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3B-IA,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3B-ID,cell_type,SLC,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3B-ID,page_size_b,2048,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,features: page size statement
@@ -1036,6 +1079,7 @@ Dosilicon,FMND4G08S3B-ID,block_count,4096,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev
 Dosilicon,FMND4G08S3B-ID,t_r_us,25,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3B-ID,t_prog_us,200,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3B-ID,t_bers_ms,2,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3B-ID,ce_count,1,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3B-ID,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3C-IA,cell_type,SLC,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3C-IA,page_size_b,2048,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,features: page size statement
@@ -1048,6 +1092,7 @@ Dosilicon,FMND4G08S3C-IA,block_count,4096,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev
 Dosilicon,FMND4G08S3C-IA,t_r_us,25,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-IA,t_prog_us,200,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-IA,t_bers_ms,2,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3C-IA,ce_count,1,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3C-IA,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3C-ID,cell_type,SLC,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3C-ID,page_size_b,2048,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,features: page size statement
@@ -1060,6 +1105,7 @@ Dosilicon,FMND4G08S3C-ID,block_count,4096,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev
 Dosilicon,FMND4G08S3C-ID,t_r_us,25,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-ID,t_prog_us,200,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-ID,t_bers_ms,2,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3C-ID,ce_count,1,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3C-ID,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3C-JD,cell_type,SLC,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3C-JD,page_size_b,2048,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,features: page size statement
@@ -1072,6 +1118,7 @@ Dosilicon,FMND4G08S3C-JD,block_count,4096,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev
 Dosilicon,FMND4G08S3C-JD,t_r_us,25,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-JD,t_prog_us,200,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3C-JD,t_bers_ms,2,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3C-JD,ce_count,1,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3C-JD,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08S3F-ID,cell_type,SLC,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08S3F-ID,page_size_b,4096,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",3,features: page size statement
@@ -1084,6 +1131,7 @@ Dosilicon,FMND4G08S3F-ID,block_count,2048,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev
 Dosilicon,FMND4G08S3F-ID,t_r_us,25,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08S3F-ID,t_prog_us,200,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08S3F-ID,t_bers_ms,2,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08S3F-ID,ce_count,1,,datasheets/FMND4GXXX3F_rev05.pdf,"Rev.05 (Jul 05, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08S3F-ID,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08U3B-IA,cell_type,SLC,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08U3B-IA,page_size_b,2048,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,features: page size statement
@@ -1096,6 +1144,7 @@ Dosilicon,FMND4G08U3B-IA,block_count,4096,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev
 Dosilicon,FMND4G08U3B-IA,t_r_us,25,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08U3B-IA,t_prog_us,200,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08U3B-IA,t_bers_ms,2,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08U3B-IA,ce_count,1,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08U3B-IA,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08U3B-ID,cell_type,SLC,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08U3B-ID,page_size_b,2048,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,features: page size statement
@@ -1108,6 +1157,7 @@ Dosilicon,FMND4G08U3B-ID,block_count,4096,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev
 Dosilicon,FMND4G08U3B-ID,t_r_us,25,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08U3B-ID,t_prog_us,200,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08U3B-ID,t_bers_ms,2,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08U3B-ID,ce_count,1,,datasheets/FMND4GXXX3B_rev06.pdf,"Rev.06 (Sep 17, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08U3B-ID,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08U3C-IA,cell_type,SLC,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08U3C-IA,page_size_b,2048,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,features: page size statement
@@ -1120,6 +1170,7 @@ Dosilicon,FMND4G08U3C-IA,block_count,4096,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev
 Dosilicon,FMND4G08U3C-IA,t_r_us,25,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08U3C-IA,t_prog_us,200,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08U3C-IA,t_bers_ms,2,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08U3C-IA,ce_count,1,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08U3C-IA,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G08U3C-ID,cell_type,SLC,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",4,numbering chart: classification code of the part
 Dosilicon,FMND4G08U3C-ID,page_size_b,2048,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,features: page size statement
@@ -1132,6 +1183,7 @@ Dosilicon,FMND4G08U3C-ID,block_count,4096,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev
 Dosilicon,FMND4G08U3C-ID,t_r_us,25,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G08U3C-ID,t_prog_us,200,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G08U3C-ID,t_bers_ms,2,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G08U3C-ID,ce_count,1,,datasheets/FMND4GXXX3C_rev05.pdf,"Rev.05 (Jun 22, 2026)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G08U3C-ID,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G16L3C,page_size_b,2048,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
 Dosilicon,FMND4G16L3C,oob_size_b,128,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
@@ -1140,6 +1192,7 @@ Dosilicon,FMND4G16L3C,block_count,4096,,datasheets/1681798392704230.pdf,"Rev.03 
 Dosilicon,FMND4G16L3C,t_r_us,25,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G16L3C,t_prog_us,200,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G16L3C,t_bers_ms,2,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G16L3C,ce_count,1,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G16L3C,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G16S3C,page_size_b,2048,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
 Dosilicon,FMND4G16S3C,oob_size_b,128,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
@@ -1148,6 +1201,7 @@ Dosilicon,FMND4G16S3C,block_count,4096,,datasheets/1681798392704230.pdf,"Rev.03 
 Dosilicon,FMND4G16S3C,t_r_us,25,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G16S3C,t_prog_us,200,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G16S3C,t_bers_ms,2,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G16S3C,ce_count,1,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G16S3C,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Dosilicon,FMND4G16U3C,page_size_b,2048,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
 Dosilicon,FMND4G16U3C,oob_size_b,128,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,features: page size statement
@@ -1156,6 +1210,7 @@ Dosilicon,FMND4G16U3C,block_count,4096,,datasheets/1681798392704230.pdf,"Rev.03 
 Dosilicon,FMND4G16U3C,t_r_us,25,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page read time (max), confirmed by the timing table"
 Dosilicon,FMND4G16U3C,t_prog_us,200,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: page program time (typical), confirmed by the timing table"
 Dosilicon,FMND4G16U3C,t_bers_ms,2,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",3,"features: block erase time (typical), confirmed by the timing table"
+Dosilicon,FMND4G16U3C,ce_count,1,,datasheets/1681798392704230.pdf,"Rev.03 (Jan 17, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Dosilicon,FMND4G16U3C,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 Eon,EN27LN2G08,page_size_b,2048,,datasheets/Eon_EN27LN2G08.pdf,,1,features: page size statement
 Eon,EN27LN2G08,oob_size_b,64,,datasheets/Eon_EN27LN2G08.pdf,,1,features: page size statement
@@ -1166,6 +1221,7 @@ Eon,EN27LN2G08,t_r_us,25,,datasheets/Eon_EN27LN2G08.pdf,,1,features: page read t
 Eon,EN27LN2G08,t_prog_us,250,,datasheets/Eon_EN27LN2G08.pdf,,1,features: page program time (typical)
 Eon,EN27LN2G08,t_bers_ms,2,,datasheets/Eon_EN27LN2G08.pdf,,1,features: block erase time (typical)
 Eon,EN27LN2G08,t_rc_ns,25,,datasheets/Eon_EN27LN2G08.pdf,,1,features: read cycle time (min)
+Eon,EN27LN2G08,ce_count,1,,datasheets/Eon_EN27LN2G08.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Eon,EN27LN4G08,page_size_b,2048,,datasheets/Eon_EN27LN4G08.pdf,,1,features: page size statement
 Eon,EN27LN4G08,oob_size_b,64,,datasheets/Eon_EN27LN4G08.pdf,,1,features: page size statement
 Eon,EN27LN4G08,pages_per_block,64,,datasheets/Eon_EN27LN4G08.pdf,,2,features / organization: block size in pages
@@ -1175,6 +1231,7 @@ Eon,EN27LN4G08,t_r_us,25,,datasheets/Eon_EN27LN4G08.pdf,,1,features: page read t
 Eon,EN27LN4G08,t_prog_us,250,,datasheets/Eon_EN27LN4G08.pdf,,1,features: page program time (typical)
 Eon,EN27LN4G08,t_bers_ms,2,,datasheets/Eon_EN27LN4G08.pdf,,1,features: block erase time (typical)
 Eon,EN27LN4G08,t_rc_ns,25,,datasheets/Eon_EN27LN4G08.pdf,,1,features: read cycle time (min)
+Eon,EN27LN4G08,ce_count,1,,datasheets/Eon_EN27LN4G08.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Eon,EN27LN51208,page_size_b,2048,,datasheets/Eon_EN27LN51208.pdf,,1,features: page size statement
 Eon,EN27LN51208,oob_size_b,64,,datasheets/Eon_EN27LN51208.pdf,,1,features: page size statement
 Eon,EN27LN51208,pages_per_block,64,,datasheets/Eon_EN27LN51208.pdf,,2,features / organization: block size in pages
@@ -1184,6 +1241,7 @@ Eon,EN27LN51208,t_r_us,25,,datasheets/Eon_EN27LN51208.pdf,,1,features: page read
 Eon,EN27LN51208,t_prog_us,300,,datasheets/Eon_EN27LN51208.pdf,,1,features: page program time (typical)
 Eon,EN27LN51208,t_bers_ms,3,,datasheets/Eon_EN27LN51208.pdf,,1,features: block erase time (typical)
 Eon,EN27LN51208,t_rc_ns,25,,datasheets/Eon_EN27LN51208.pdf,,1,features: read cycle time (min)
+Eon,EN27LN51208,ce_count,1,,datasheets/Eon_EN27LN51208.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F50D1G41LB(2M),page_size_b,2048,,datasheets/ESMT F50D1G41LB.pdf,,1,features: page size statement
 ESMT,F50D1G41LB(2M),oob_size_b,64,,datasheets/ESMT F50D1G41LB.pdf,,1,features: page size statement
 ESMT,F50D1G41LB(2M),pages_per_block,64,,datasheets/ESMT F50D1G41LB.pdf,,45,"ONFI parameter page, bytes 92-95 (pages per block)"
@@ -1360,6 +1418,7 @@ ESMT,F59D1G161LB(2M),id_bytes,C8 71 80 55 42,,datasheets/ESMT F59D1G161LB-45TG2M
 ESMT,F59D1G161LB(2M),t_r_us,25,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: page read time (max)
 ESMT,F59D1G161LB(2M),t_prog_us,300,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: page program time (typical)
 ESMT,F59D1G161LB(2M),t_bers_ms,4,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: block erase time (typical)
+ESMT,F59D1G161LB(2M),ce_count,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59D1G161LB(2M),t_wc_ns,45,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,12,AC table: write cycle time (min)
 ESMT,F59D1G161LB(2M),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D1G161MB(2M),page_size_b,2048,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page size statement
@@ -1375,6 +1434,7 @@ ESMT,F59D1G161MB(2M),id_bytes,C8 71 80 55 40,,datasheets/ESMT F59D1G161MB.pdf,,3
 ESMT,F59D1G161MB(2M),t_r_us,25,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page read time (max)
 ESMT,F59D1G161MB(2M),t_prog_us,300,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page program time (typical)
 ESMT,F59D1G161MB(2M),t_bers_ms,4,,datasheets/ESMT F59D1G161MB.pdf,,1,features: block erase time (typical)
+ESMT,F59D1G161MB(2M),ce_count,1,,datasheets/ESMT F59D1G161MB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59D1G161MB(2M),t_wc_ns,45,,datasheets/ESMT F59D1G161MB.pdf,,13,AC table: write cycle time (min)
 ESMT,F59D1G161MB(2M),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D1G81LB(2M),page_size_b,2048,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: page size statement
@@ -1390,6 +1450,7 @@ ESMT,F59D1G81LB(2M),id_bytes,C8 61 80 15 42,,datasheets/ESMT F59D1G161LB-45TG2M.
 ESMT,F59D1G81LB(2M),t_r_us,25,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: page read time (max)
 ESMT,F59D1G81LB(2M),t_prog_us,300,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: page program time (typical)
 ESMT,F59D1G81LB(2M),t_bers_ms,4,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,1,features: block erase time (typical)
+ESMT,F59D1G81LB(2M),ce_count,1,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59D1G81LB(2M),t_wc_ns,45,,datasheets/ESMT F59D1G161LB-45TG2M.pdf,,12,AC table: write cycle time (min)
 ESMT,F59D1G81LB(2M),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D1G81MB(2M),page_size_b,2048,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page size statement
@@ -1405,6 +1466,7 @@ ESMT,F59D1G81MB(2M),id_bytes,C8 61 80 15 40,,datasheets/ESMT F59D1G161MB.pdf,,38
 ESMT,F59D1G81MB(2M),t_r_us,25,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page read time (max)
 ESMT,F59D1G81MB(2M),t_prog_us,300,,datasheets/ESMT F59D1G161MB.pdf,,1,features: page program time (typical)
 ESMT,F59D1G81MB(2M),t_bers_ms,4,,datasheets/ESMT F59D1G161MB.pdf,,1,features: block erase time (typical)
+ESMT,F59D1G81MB(2M),ce_count,1,,datasheets/ESMT F59D1G161MB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59D1G81MB(2M),t_wc_ns,45,,datasheets/ESMT F59D1G161MB.pdf,,13,AC table: write cycle time (min)
 ESMT,F59D1G81MB(2M),total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D2G81KA(2N),page_size_b,2048,,datasheets/F59D2G81KA.pdf,,1,features: page size statement
@@ -1461,6 +1523,7 @@ ESMT,F59D4G81XB(2X),planes_per_lun,2,,datasheets/F59D4G81XB.pdf,,25,"ONFI parame
 ESMT,F59D4G81XB(2X),onfi_timing_mode,3,,datasheets/F59D4G81XB.pdf,,25,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 ESMT,F59D4G81XB(2X),vcc_min_v,1.7,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D4G81XB(2X),vcc_max_v,1.95,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
+ESMT,F59D4G81XB(2X),ce_count,1,,datasheets/F59D4G81XB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59D4G81XB(2X),total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59D4G81XB(2X),block_count,2048,,calculated,,,calculated: size / (page x pages per block)
 ESMT,F59D8G81KSA(2R),cell_type,SLC,,datasheets/ESMT-F59D8G81KSA_2R.pdf,,1,title / features: cell type stated
@@ -1492,6 +1555,7 @@ ESMT,F59D8G81XA(2Y),total_size_with_oob_b,1132462080,,calculated,,,calculated: s
 ESMT,F59L1G81A,t_r_us,25,,datasheets/F59L1G81A.PDF,,1,features: page read time (max)
 ESMT,F59L1G81A,t_prog_us,200,,datasheets/F59L1G81A.PDF,,1,features: page program time (typical)
 ESMT,F59L1G81A,t_bers_ms,1.5,,datasheets/F59L1G81A.PDF,,1,features: block erase time (typical)
+ESMT,F59L1G81A,ce_count,1,,datasheets/F59L1G81A.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59L1G81A,t_wc_ns,25,,datasheets/F59L1G81A.PDF,,8,AC table: write cycle time (min)
 ESMT,F59L1G81A,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59L1G81LA(2Y),pages_per_block,64,,datasheets/F59L1G81LA.pdf,,1,features / organization: block size in pages
@@ -1621,6 +1685,7 @@ ESMT,F59L4G81XB(2X),planes_per_lun,2,,datasheets/F59L4G81XB.pdf,,25,"ONFI parame
 ESMT,F59L4G81XB(2X),onfi_timing_mode,5,,datasheets/F59L4G81XB.pdf,,25,"ONFI parameter page, bytes 129-130 (timing modes; highest)"
 ESMT,F59L4G81XB(2X),vcc_min_v,2.7,,datasheets/F59L4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59L4G81XB(2X),vcc_max_v,3.6,,datasheets/F59L4G81XB.pdf,,1,supply voltage range (the only one stated)
+ESMT,F59L4G81XB(2X),ce_count,1,,datasheets/F59L4G81XB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ESMT,F59L4G81XB(2X),total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ESMT,F59L4G81XB(2X),block_count,2048,,calculated,,,calculated: size / (page x pages per block)
 ESMT,F59L8G81XA(2Y),cell_type,SLC,,datasheets/F59L8G81XA(2Y).pdf,,1,title / features: cell type stated
@@ -1922,6 +1987,7 @@ Fidelix,FMND1G08L3D,id_bytes,F8 F1 80 95,,datasheets/Fidelix FMND1G08S3D.pdf,Rev
 Fidelix,FMND1G08L3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G08L3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G08L3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
+Fidelix,FMND1G08L3D,ce_count,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Fidelix,FMND1G08L3D,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Fidelix,FMND1G16L3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16L3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
@@ -1931,6 +1997,7 @@ Fidelix,FMND1G16L3D,id_bytes,F8 C1 80 D5,,datasheets/Fidelix FMND1G08S3D.pdf,Rev
 Fidelix,FMND1G16L3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16L3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16L3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
+Fidelix,FMND1G16L3D,ce_count,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Fidelix,FMND1G16L3D,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Fidelix,FMND1G16S3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16S3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
@@ -1940,6 +2007,7 @@ Fidelix,FMND1G16S3D,id_bytes,F8 B1 80 55,,datasheets/Fidelix FMND1G08S3D.pdf,Rev
 Fidelix,FMND1G16S3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16S3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16S3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
+Fidelix,FMND1G16S3D,ce_count,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Fidelix,FMND1G16S3D,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Fidelix,FMND1G16U3D,page_size_b,2048,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
 Fidelix,FMND1G16U3D,oob_size_b,64,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,features: page size statement
@@ -1949,6 +2017,7 @@ Fidelix,FMND1G16U3D,id_bytes,F8 C1 80 D5,,datasheets/Fidelix FMND1G08S3D.pdf,Rev
 Fidelix,FMND1G16U3D,t_r_us,25,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page read time (max), confirmed by the timing table"
 Fidelix,FMND1G16U3D,t_prog_us,300,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: page program time (typical), confirmed by the timing table"
 Fidelix,FMND1G16U3D,t_bers_ms,2,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),3,"features: block erase time (typical), confirmed by the timing table"
+Fidelix,FMND1G16U3D,ce_count,1,,datasheets/Fidelix FMND1G08S3D.pdf,Rev.09 (Sep. 8. 2016),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Fidelix,FMND1G16U3D,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 GigaDevice,GD5F1GM7RE,oob_size_b,128,,datasheets/GigaDevice__DS-00860-GD5F1GM7RE-Rev1.5__bfb0c8.pdf,,28,"ONFI parameter page, bytes 84-85 (spare size)"
 GigaDevice,GD5F1GM7RE,pages_per_block,64,,datasheets/GigaDevice__DS-00860-GD5F1GM7RE-Rev1.5__bfb0c8.pdf,,28,"ONFI parameter page, bytes 92-95 (pages per block)"
@@ -2225,6 +2294,7 @@ GigaDevice,GD9FU8G8E4D,t_bers_ms,3,,datasheets/GigaDevice__DS-01161-GD9FU8G8E4D-
 Hynix,HY27UA081G1M,block_count,8192,,datasheets/HY27UA081G1M.PDF,Rev 0.5 (Oct. 2004),2,stated number of blocks matching the geometry
 Hynix,HY27UA081G1M,t_prog_us,200,,datasheets/HY27UA081G1M.PDF,Rev 0.5 (Oct. 2004),2,"features: page program time (typical), the only value the datasheet gives"
 Hynix,HY27UA081G1M,t_bers_ms,2,,datasheets/HY27UA081G1M.PDF,Rev 0.5 (Oct. 2004),2,"features: block erase time (typical), the only value the datasheet gives"
+Hynix,HY27UA081G1M,ce_count,1,,datasheets/HY27UA081G1M.PDF,Rev 0.5 (Oct. 2004),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF081G2A,bus_width,x8,,datasheets/HY27UF081G2A.PDF,,4,product list / ID table: width in the row of the part
 Hynix,HY27UF081G2A,package,63FBGA / 48TSOP1 / 48USOP1,,datasheets/HY27UF081G2A.PDF,,4,product list: package cell of the part
 Hynix,HY27UF081G2A,block_count,1024,,datasheets/HY27UF081G2A.PDF,,3,stated number of blocks matching the geometry
@@ -2233,12 +2303,14 @@ Hynix,HY27UF081G2A,t_r_us,25,,datasheets/HY27UF081G2A.PDF,,3,features: page read
 Hynix,HY27UF081G2A,t_prog_us,200,,datasheets/HY27UF081G2A.PDF,,3,features: page program time (typical)
 Hynix,HY27UF081G2A,t_bers_ms,2,,datasheets/HY27UF081G2A.PDF,,3,features: block erase time (typical)
 Hynix,HY27UF081G2A,t_rc_ns,30,,datasheets/HY27UF081G2A.PDF,,3,features: read cycle time (min)
+Hynix,HY27UF081G2A,ce_count,1,,datasheets/HY27UF081G2A.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF081G2A,t_wc_ns,30,,datasheets/HY27UF081G2A.PDF,,22,AC table: write cycle time (min)
 Hynix,HY27UF081G2M,bus_width,x8,,datasheets/HY27UF081G2M.PDF,,4,product list / ID table: width in the row of the part
 Hynix,HY27UF081G2M,package,63FBGA / 48TSOP1 / 48WSOP1,,datasheets/HY27UF081G2M.PDF,,4,product list: package cell of the part
 Hynix,HY27UF081G2M,block_count,1024,,datasheets/HY27UF081G2M.PDF,,3,stated number of blocks matching the geometry
 Hynix,HY27UF081G2M,t_prog_us,300,,datasheets/HY27UF081G2M.PDF,,3,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27UF081G2M,t_bers_ms,2,,datasheets/HY27UF081G2M.PDF,,3,"features: block erase time (typical), confirmed by the timing table"
+Hynix,HY27UF081G2M,ce_count,1,,datasheets/HY27UF081G2M.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF082G2A,bus_width,x8,,datasheets/HY27UF082G2A.PDF,,4,product list / ID table: width in the row of the part
 Hynix,HY27UF082G2A,package,48TSOP1 / 52-ULGA,,datasheets/HY27UF082G2A.PDF,,4,product list: package cell of the part
 Hynix,HY27UF082G2A,block_count,2048,,datasheets/HY27UF082G2A.PDF,,3,stated number of blocks matching the geometry
@@ -2247,6 +2319,7 @@ Hynix,HY27UF082G2A,t_r_us,25,,datasheets/HY27UF082G2A.PDF,,3,features: page read
 Hynix,HY27UF082G2A,t_prog_us,200,,datasheets/HY27UF082G2A.PDF,,3,features: page program time (typical)
 Hynix,HY27UF082G2A,t_bers_ms,2,,datasheets/HY27UF082G2A.PDF,,3,features: block erase time (typical)
 Hynix,HY27UF082G2A,t_rc_ns,30,,datasheets/HY27UF082G2A.PDF,,3,features: read cycle time (min)
+Hynix,HY27UF082G2A,ce_count,1,,datasheets/HY27UF082G2A.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF082G2A,t_wc_ns,30,,datasheets/HY27UF082G2A.PDF,,22,AC table: write cycle time (min)
 Hynix,HY27UF082G2M,bus_width,x8,,datasheets/HY27UF082G2M.pdf,,4,product list / ID table: width in the row of the part
 Hynix,HY27UF082G2M,package,48TSOP1 / 52-ULGA,,datasheets/HY27UF082G2M.pdf,,4,product list: package cell of the part
@@ -2255,6 +2328,7 @@ Hynix,HY27UF082G2M,t_r_us,30,,datasheets/HY27UF082G2M.pdf,,3,"features: page rea
 Hynix,HY27UF082G2M,t_prog_us,200,,datasheets/HY27UF082G2M.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27UF082G2M,t_bers_ms,2,,datasheets/HY27UF082G2M.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27UF082G2M,t_rc_ns,50,,datasheets/HY27UF082G2M.pdf,,3,"features: read cycle time (min), confirmed by the timing table"
+Hynix,HY27UF082G2M,ce_count,1,,datasheets/HY27UF082G2M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF082G2M,t_wc_ns,50,,datasheets/HY27UF082G2M.pdf,,22,AC table: write cycle time (min)
 Hynix,HY27UF084G2M,bus_width,x8,,datasheets/HY27UF084G2M.PDF,,5,product list / ID table: width in the row of the part
 Hynix,HY27UF084G2M,package,48TSOP1 / 52-ULGA,,datasheets/HY27UF084G2M.PDF,,5,product list: package cell of the part
@@ -2264,6 +2338,7 @@ Hynix,HY27UF084G2M,t_r_us,25,,datasheets/HY27UF084G2M.PDF,,4,"features: page rea
 Hynix,HY27UF084G2M,t_prog_us,200,,datasheets/HY27UF084G2M.PDF,,4,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27UF084G2M,t_bers_ms,2,,datasheets/HY27UF084G2M.PDF,,4,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27UF084G2M,t_rc_ns,30,,datasheets/HY27UF084G2M.PDF,,4,"features: read cycle time (min), confirmed by the timing table"
+Hynix,HY27UF084G2M,ce_count,1,,datasheets/HY27UF084G2M.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UF084G2M,t_wc_ns,30,,datasheets/HY27UF084G2M.PDF,,23,AC table: write cycle time (min)
 Hynix,HY27UG082G2M,bus_width,x8,,datasheets/HY27UG082G2M.pdf,,3,product list / ID table: width in the row of the part
 Hynix,HY27UG082G2M,package,63FBGA / 48TSOP1 / 48WSOP1,,datasheets/HY27UG082G2M.pdf,,3,product list: package cell of the part
@@ -2272,6 +2347,7 @@ Hynix,HY27UG082G2M,t_r_us,25,,datasheets/HY27UG082G2M.pdf,,2,"features: page rea
 Hynix,HY27UG082G2M,t_prog_us,300,,datasheets/HY27UG082G2M.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27UG082G2M,t_bers_ms,2,,datasheets/HY27UG082G2M.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27UG082G2M,t_rc_ns,50,,datasheets/HY27UG082G2M.pdf,,2,"features: read cycle time (min), the only value the datasheet gives"
+Hynix,HY27UG082G2M,ce_count,1,,datasheets/HY27UG082G2M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UG082G2M,t_wc_ns,50,,datasheets/HY27UG082G2M.pdf,,20,AC table: write cycle time (min)
 Hynix,HY27UG084G2M,bus_width,x8,,datasheets/HY27UG084G2M.pdf,,24,product list / ID table: width in the row of the part
 Hynix,HY27UG084G2M,package,48TSOP1 / 52-ULGA,,datasheets/HY27UG084G2M.pdf,,,product list: package cell of the part
@@ -2280,23 +2356,29 @@ Hynix,HY27UG084G2M,t_r_us,30,,datasheets/HY27UG084G2M.pdf,,3,"features: page rea
 Hynix,HY27UG084G2M,t_prog_us,200,,datasheets/HY27UG084G2M.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27UG084G2M,t_bers_ms,2,,datasheets/HY27UG084G2M.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27UG084G2M,t_rc_ns,50,,datasheets/HY27UG084G2M.pdf,,3,"features: read cycle time (min), confirmed by the timing table"
+Hynix,HY27UG084G2M,ce_count,1,,datasheets/HY27UG084G2M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UG084G2M,t_wc_ns,50,,datasheets/HY27UG084G2M.pdf,,22,AC table: write cycle time (min)
+Hynix,HY27UH088G2M,ce_count,1,,datasheets/HY27UH088G2M.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",,"pin list: one chip enable (CE#), no second one in the datasheet"
+Hynix,HY27UH088GDM,ce_count,1,,datasheets/HY27UH088G2M.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27US08121A,bus_width,x8,,datasheets/HY27US08121A.pdf,,5,product list / ID table: width in the row of the part
 Hynix,HY27US08121A,package,63FBGA / 48TSOP1 / 48USOP1,,datasheets/HY27US08121A.pdf,,5,product list: package cell of the part
 Hynix,HY27US08121A,block_count,4096,,datasheets/HY27US08121A.pdf,,4,stated number of blocks matching the geometry
 Hynix,HY27US08121A,t_prog_us,200,,datasheets/HY27US08121A.pdf,,4,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27US08121A,t_bers_ms,2,,datasheets/HY27US08121A.pdf,,4,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27US08121A,t_r_us,12,,datasheets/HY27US08121A.pdf,,22,timing table: page read time (max)
+Hynix,HY27US08121A,ce_count,1,,datasheets/HY27US08121A.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27US08121B,package,48TSOP1 / 48USOP1 / 63FBGA,,datasheets/HY27US08121B.pdf,,,product list: package cell of the part
 Hynix,HY27US08121B,block_count,4096,,datasheets/HY27US08121B.pdf,,3,stated number of blocks matching the geometry
 Hynix,HY27US08121B,t_r_us,12,,datasheets/HY27US08121B.pdf,,3,features: page read time (max)
 Hynix,HY27US08121B,t_prog_us,200,,datasheets/HY27US08121B.pdf,,3,features: page program time (typical)
 Hynix,HY27US08121B,t_bers_ms,2,,datasheets/HY27US08121B.pdf,,3,features: block erase time (typical)
 Hynix,HY27US08121B,t_rc_ns,30,,datasheets/HY27US08121B.pdf,,3,features: read cycle time (min)
+Hynix,HY27US08121B,ce_count,1,,datasheets/HY27US08121B.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27US08121B,t_wc_ns,30,,datasheets/HY27US08121B.pdf,,20,AC table: write cycle time (min)
 Hynix,HY27US08121M,block_count,4096,,datasheets/HY27US08121M.pdf,,2,stated number of blocks matching the geometry
 Hynix,HY27US08121M,t_prog_us,200,,datasheets/HY27US08121M.pdf,,2,"features: page program time (typical), the only value the datasheet gives"
 Hynix,HY27US08121M,t_bers_ms,2,,datasheets/HY27US08121M.pdf,,2,"features: block erase time (typical), the only value the datasheet gives"
+Hynix,HY27US08121M,ce_count,1,,datasheets/HY27US08121M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27US081G1M,bus_width,x8,,datasheets/HY27US081G1M.pdf,,3,product list / ID table: width in the row of the part
 Hynix,HY27US081G1M,package,48TSOP1 / 48USOP1,,datasheets/HY27US081G1M.pdf,,3,product list: package cell of the part
 Hynix,HY27US081G1M,block_count,8192,,datasheets/HY27US081G1M.pdf,,2,stated number of blocks matching the geometry
@@ -2305,6 +2387,7 @@ Hynix,HY27US081G1M,t_r_us,15,,datasheets/HY27US081G1M.pdf,,2,"features: page rea
 Hynix,HY27US081G1M,t_prog_us,200,,datasheets/HY27US081G1M.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27US081G1M,t_bers_ms,2,,datasheets/HY27US081G1M.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27US081G1M,t_rc_ns,50,,datasheets/HY27US081G1M.pdf,,2,"features: read cycle time (min), confirmed by the timing table"
+Hynix,HY27US081G1M,ce_count,1,,datasheets/HY27US081G1M.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27US081G1M,t_wc_ns,50,,datasheets/HY27US081G1M.pdf,,18,AC table: write cycle time (min)
 Hynix,HY27US08561A,bus_width,x8,,datasheets/HY27US08561A.pdf,,4,product list / ID table: width in the row of the part
 Hynix,HY27US08561A,package,63FBGA / 48TSOP1 / 48USOP1,,datasheets/HY27US08561A.pdf,,4,product list: package cell of the part
@@ -2312,6 +2395,7 @@ Hynix,HY27US08561A,block_count,2048,,datasheets/HY27US08561A.pdf,,3,stated numbe
 Hynix,HY27US08561A,t_prog_us,200,,datasheets/HY27US08561A.pdf,,3,"features: page program time (typical), confirmed by the timing table"
 Hynix,HY27US08561A,t_bers_ms,2,,datasheets/HY27US08561A.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
 Hynix,HY27US08561A,t_r_us,12,,datasheets/HY27US08561A.pdf,,21,timing table: page read time (max)
+Hynix,HY27US08561A,ce_count,1,,datasheets/HY27US08561A.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UT088G2M,bus_width,x8,,datasheets/5b3f0e96aabf4.pdf,,5,product list / ID table: width in the row of the part
 Hynix,HY27UT088G2M,package,48TSOP1,,datasheets/5b3f0e96aabf4.pdf,,,product list: package cell of the part
 Hynix,HY27UT088G2M,block_count,4096,,datasheets/5b3f0e96aabf4.pdf,,4,stated number of blocks matching the geometry
@@ -2319,6 +2403,7 @@ Hynix,HY27UT088G2M,id_bytes,AD D3 14 A5 64,AD D3,datasheets/5b3f0e96aabf4.pdf,,2
 Hynix,HY27UT088G2M,t_r_us,60,,datasheets/5b3f0e96aabf4.pdf,,4,features: page read time (max)
 Hynix,HY27UT088G2M,t_prog_us,800,,datasheets/5b3f0e96aabf4.pdf,,4,features: page program time (typical)
 Hynix,HY27UT088G2M,t_bers_ms,2.5,,datasheets/5b3f0e96aabf4.pdf,,4,features: block erase time (typical)
+Hynix,HY27UT088G2M,ce_count,1,,datasheets/5b3f0e96aabf4.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Hynix,HY27UT088G2M,t_rc_ns,25,,datasheets/5b3f0e96aabf4.pdf,,20,AC table: read cycle time (min)
 Hynix,HY27UT088G2M,t_wc_ns,25,,datasheets/5b3f0e96aabf4.pdf,,20,AC table: write cycle time (min)
 Hynix,HY27UV08BG5M,bus_width,x8,,datasheets/HY27UV08BG5M.pdf,,1,memory organization (e.g. 128M x 8)
@@ -2340,6 +2425,7 @@ ISSI,IS34ML01G081,id_bytes,C8 D1 80 95 42,,datasheets/ISSI__IS34-35ML01G081__2f5
 ISSI,IS34ML01G081,t_r_us,25,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,2,features: page read time (max)
 ISSI,IS34ML01G081,t_prog_us,400,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,timing table: page program time (typical)
 ISSI,IS34ML01G081,t_bers_ms,2,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,timing table: block erase time (typical)
+ISSI,IS34ML01G081,ce_count,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML01G081,t_wc_ns,25,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,AC table: write cycle time (min)
 ISSI,IS34ML01G081,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML01G084,cell_type,SLC,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,1,title / features: cell type stated
@@ -2353,6 +2439,7 @@ ISSI,IS34ML01G084,id_bytes,C8 D1 80 95 40,,datasheets/ISSI__IS34_35ML01G084__525
 ISSI,IS34ML01G084,t_r_us,25,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,2,features: page read time (max)
 ISSI,IS34ML01G084,t_prog_us,300,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,timing table: page program time (typical)
 ISSI,IS34ML01G084,t_bers_ms,3,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,timing table: block erase time (typical)
+ISSI,IS34ML01G084,ce_count,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML01G084,t_wc_ns,25,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,AC table: write cycle time (min)
 ISSI,IS34ML01G084,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML02G081,cell_type,SLC,,datasheets/ISSI 34-35ML02G081.pdf,,1,title / features: cell type stated
@@ -2366,6 +2453,7 @@ ISSI,IS34ML02G081,id_bytes,C8 DA 90 95 46,,datasheets/ISSI 34-35ML02G081.pdf,,32
 ISSI,IS34ML02G081,t_r_us,25,,datasheets/ISSI 34-35ML02G081.pdf,,2,features: page read time (max)
 ISSI,IS34ML02G081,t_prog_us,400,,datasheets/ISSI 34-35ML02G081.pdf,,16,timing table: page program time (typical)
 ISSI,IS34ML02G081,t_bers_ms,2,,datasheets/ISSI 34-35ML02G081.pdf,,16,timing table: block erase time (typical)
+ISSI,IS34ML02G081,ce_count,1,,datasheets/ISSI 34-35ML02G081.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML02G081,t_wc_ns,25,,datasheets/ISSI 34-35ML02G081.pdf,,16,AC table: write cycle time (min)
 ISSI,IS34ML02G081,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML02G084,cell_type,SLC,,datasheets/ISSI 34-35ML02G084.pdf,,1,title / features: cell type stated
@@ -2379,6 +2467,7 @@ ISSI,IS34ML02G084,id_bytes,C8 DA 90 95 44,,datasheets/ISSI 34-35ML02G084.pdf,,33
 ISSI,IS34ML02G084,t_r_us,25,,datasheets/ISSI 34-35ML02G084.pdf,,2,features: page read time (max)
 ISSI,IS34ML02G084,t_prog_us,300,,datasheets/ISSI 34-35ML02G084.pdf,,16,timing table: page program time (typical)
 ISSI,IS34ML02G084,t_bers_ms,3,,datasheets/ISSI 34-35ML02G084.pdf,,16,timing table: block erase time (typical)
+ISSI,IS34ML02G084,ce_count,1,,datasheets/ISSI 34-35ML02G084.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML02G084,t_wc_ns,25,,datasheets/ISSI 34-35ML02G084.pdf,,16,AC table: write cycle time (min)
 ISSI,IS34ML02G084,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML04G081,cell_type,SLC,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,1,title / features: cell type stated
@@ -2392,6 +2481,7 @@ ISSI,IS34ML04G081,id_bytes,C8 DC 90 95 56,,datasheets/ISSI__IS34_35ML04G081__8c6
 ISSI,IS34ML04G081,t_r_us,25,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,2,features: page read time (max)
 ISSI,IS34ML04G081,t_prog_us,400,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,timing table: page program time (typical)
 ISSI,IS34ML04G081,t_bers_ms,2,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,timing table: block erase time (typical)
+ISSI,IS34ML04G081,ce_count,1,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML04G081,t_wc_ns,25,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,AC table: write cycle time (min)
 ISSI,IS34ML04G081,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML04G084,cell_type,SLC,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,1,title / features: cell type stated
@@ -2405,6 +2495,7 @@ ISSI,IS34ML04G084,id_bytes,C8 DC 90 95 54,,datasheets/ISSI__IS34_35ML04G084__921
 ISSI,IS34ML04G084,t_r_us,25,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,2,features: page read time (max)
 ISSI,IS34ML04G084,t_prog_us,300,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,timing table: page program time (typical)
 ISSI,IS34ML04G084,t_bers_ms,3,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,timing table: block erase time (typical)
+ISSI,IS34ML04G084,ce_count,1,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML04G084,t_wc_ns,25,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,AC table: write cycle time (min)
 ISSI,IS34ML04G084,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML04G088,cell_type,SLC,,datasheets/ISSI 34-35ML04G088-168.pdf,,1,title / features: cell type stated
@@ -2419,6 +2510,7 @@ ISSI,IS34ML04G088,block_count,2048,,datasheets/ISSI 34-35ML04G088-168.pdf,,11,st
 ISSI,IS34ML04G088,t_r_us,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS34ML04G088,t_prog_us,300,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS34ML04G088,t_bers_ms,3.5,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS34ML04G088,ce_count,1,,datasheets/ISSI 34-35ML04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML04G088,t_wc_ns,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34ML04G088,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML04G168,cell_type,SLC,,datasheets/ISSI 34-35ML04G088-168.pdf,,1,title / features: cell type stated
@@ -2433,6 +2525,7 @@ ISSI,IS34ML04G168,block_count,2048,,datasheets/ISSI 34-35ML04G088-168.pdf,,11,st
 ISSI,IS34ML04G168,t_r_us,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS34ML04G168,t_prog_us,300,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS34ML04G168,t_bers_ms,3.5,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS34ML04G168,ce_count,1,,datasheets/ISSI 34-35ML04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML04G168,t_wc_ns,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34ML04G168,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML08G088,cell_type,SLC,,datasheets/IS35MW08G088.pdf,,1,title / features: cell type stated
@@ -2444,6 +2537,7 @@ ISSI,IS34ML08G088,luns_per_ce,2,,datasheets/IS35MW08G088.pdf,,36,"ONFI parameter
 ISSI,IS34ML08G088,t_r_us,25,,datasheets/IS35MW08G088.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS34ML08G088,t_prog_us,300,,datasheets/IS35MW08G088.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS34ML08G088,t_bers_ms,3.5,,datasheets/IS35MW08G088.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS34ML08G088,ce_count,1,,datasheets/IS35MW08G088.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML08G088,t_wc_ns,25,,datasheets/IS35MW08G088.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34ML08G088,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML08G088,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2456,6 +2550,7 @@ ISSI,IS34ML08G168,luns_per_ce,2,,datasheets/IS35MW08G168.pdf,,36,"ONFI parameter
 ISSI,IS34ML08G168,t_r_us,25,,datasheets/IS35MW08G168.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS34ML08G168,t_prog_us,300,,datasheets/IS35MW08G168.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS34ML08G168,t_bers_ms,3.5,,datasheets/IS35MW08G168.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS34ML08G168,ce_count,1,,datasheets/IS35MW08G168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34ML08G168,t_wc_ns,25,,datasheets/IS35MW08G168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34ML08G168,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34ML08G168,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2470,6 +2565,7 @@ ISSI,IS34MW01G084,id_bytes,C8 81 80 15 40,,datasheets/ISSI__34-35MW01G084-164__2
 ISSI,IS34MW01G084,t_r_us,25,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,2,features: page read time (max)
 ISSI,IS34MW01G084,t_prog_us,300,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: page program time (typical)
 ISSI,IS34MW01G084,t_bers_ms,3,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: block erase time (typical)
+ISSI,IS34MW01G084,ce_count,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW01G084,t_rc_ns,45,25,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,20,AC table: read cycle time (min)
 ISSI,IS34MW01G084,t_wc_ns,45,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,AC table: write cycle time (min)
 ISSI,IS34MW01G084,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -2484,6 +2580,7 @@ ISSI,IS34MW01G164,id_bytes,C8 91 80 55 40,,datasheets/ISSI__34-35MW01G084-164__2
 ISSI,IS34MW01G164,t_r_us,25,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,2,features: page read time (max)
 ISSI,IS34MW01G164,t_prog_us,300,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: page program time (typical)
 ISSI,IS34MW01G164,t_bers_ms,3,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: block erase time (typical)
+ISSI,IS34MW01G164,ce_count,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW01G164,t_rc_ns,45,25,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,20,AC table: read cycle time (min)
 ISSI,IS34MW01G164,t_wc_ns,45,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,AC table: write cycle time (min)
 ISSI,IS34MW01G164,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -2495,6 +2592,7 @@ ISSI,IS34MW02G084,id_bytes,C8 AA 90 15 44,,datasheets/34-35MW02G084-164.pdf,,45,
 ISSI,IS34MW02G084,t_r_us,25,,datasheets/34-35MW02G084-164.pdf,,2,features: page read time (max)
 ISSI,IS34MW02G084,t_prog_us,300,,datasheets/34-35MW02G084-164.pdf,,19,timing table: page program time (typical)
 ISSI,IS34MW02G084,t_bers_ms,3,,datasheets/34-35MW02G084-164.pdf,,19,timing table: block erase time (typical)
+ISSI,IS34MW02G084,ce_count,1,,datasheets/34-35MW02G084-164.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW02G084,t_wc_ns,45,,datasheets/34-35MW02G084-164.pdf,,19,AC table: write cycle time (min)
 ISSI,IS34MW02G164,cell_type,SLC,,datasheets/IS35MW02G164.pdf,,1,title / features: cell type stated
 ISSI,IS34MW02G164,pages_per_block,64,,datasheets/IS35MW02G164.pdf,,3,features / organization: block size in pages
@@ -2504,6 +2602,7 @@ ISSI,IS34MW02G164,id_bytes,C8 BA 90 55 44,,datasheets/IS35MW02G164.pdf,,45,Read 
 ISSI,IS34MW02G164,t_r_us,25,,datasheets/IS35MW02G164.pdf,,2,features: page read time (max)
 ISSI,IS34MW02G164,t_prog_us,300,,datasheets/IS35MW02G164.pdf,,19,timing table: page program time (typical)
 ISSI,IS34MW02G164,t_bers_ms,3,,datasheets/IS35MW02G164.pdf,,19,timing table: block erase time (typical)
+ISSI,IS34MW02G164,ce_count,1,,datasheets/IS35MW02G164.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW02G164,t_wc_ns,45,,datasheets/IS35MW02G164.pdf,,19,AC table: write cycle time (min)
 ISSI,IS34MW04G084,cell_type,SLC,,datasheets/IS35MW04G084.pdf,,1,title / features: cell type stated
 ISSI,IS34MW04G084,pages_per_block,64,,datasheets/IS35MW04G084.pdf,,3,features / organization: block size in pages
@@ -2513,6 +2612,7 @@ ISSI,IS34MW04G084,id_bytes,C8 AC 90 15 54,,datasheets/IS35MW04G084.pdf,,43,Read 
 ISSI,IS34MW04G084,t_r_us,25,,datasheets/IS35MW04G084.pdf,,2,features: page read time (max)
 ISSI,IS34MW04G084,t_prog_us,300,,datasheets/IS35MW04G084.pdf,,17,timing table: page program time (typical)
 ISSI,IS34MW04G084,t_bers_ms,3,,datasheets/IS35MW04G084.pdf,,17,timing table: block erase time (typical)
+ISSI,IS34MW04G084,ce_count,1,,datasheets/IS35MW04G084.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW04G084,t_wc_ns,45,,datasheets/IS35MW04G084.pdf,,17,AC table: write cycle time (min)
 ISSI,IS34MW04G088,cell_type,SLC,,datasheets/ISSI 34-35MW04G088-168.pdf,,1,title / features: cell type stated
 ISSI,IS34MW04G088,pages_per_block,64,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,features / organization: block size in pages
@@ -2526,6 +2626,7 @@ ISSI,IS34MW04G088,block_count,2048,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,st
 ISSI,IS34MW04G088,t_r_us,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS34MW04G088,t_prog_us,300,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS34MW04G088,t_bers_ms,3.5,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS34MW04G088,ce_count,1,,datasheets/ISSI 34-35MW04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW04G088,t_wc_ns,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34MW04G088,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34MW04G168,cell_type,SLC,,datasheets/ISSI 34-35MW04G088-168.pdf,,1,title / features: cell type stated
@@ -2540,6 +2641,7 @@ ISSI,IS34MW04G168,block_count,2048,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,st
 ISSI,IS34MW04G168,t_r_us,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS34MW04G168,t_prog_us,300,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS34MW04G168,t_bers_ms,3.5,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS34MW04G168,ce_count,1,,datasheets/ISSI 34-35MW04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW04G168,t_wc_ns,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34MW04G168,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34MW08G088,cell_type,SLC,,datasheets/IS35MW08G088.pdf,,1,title / features: cell type stated
@@ -2551,6 +2653,7 @@ ISSI,IS34MW08G088,luns_per_ce,2,,datasheets/IS35MW08G088.pdf,,36,"ONFI parameter
 ISSI,IS34MW08G088,t_r_us,25,,datasheets/IS35MW08G088.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS34MW08G088,t_prog_us,300,,datasheets/IS35MW08G088.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS34MW08G088,t_bers_ms,3.5,,datasheets/IS35MW08G088.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS34MW08G088,ce_count,1,,datasheets/IS35MW08G088.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW08G088,t_wc_ns,25,,datasheets/IS35MW08G088.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34MW08G088,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34MW08G088,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2563,6 +2666,7 @@ ISSI,IS34MW08G168,luns_per_ce,2,,datasheets/IS35MW08G168.pdf,,36,"ONFI parameter
 ISSI,IS34MW08G168,t_r_us,25,,datasheets/IS35MW08G168.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS34MW08G168,t_prog_us,300,,datasheets/IS35MW08G168.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS34MW08G168,t_bers_ms,3.5,,datasheets/IS35MW08G168.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS34MW08G168,ce_count,1,,datasheets/IS35MW08G168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS34MW08G168,t_wc_ns,25,,datasheets/IS35MW08G168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS34MW08G168,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS34MW08G168,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2577,6 +2681,7 @@ ISSI,IS35ML01G081,id_bytes,C8 D1 80 95 42,,datasheets/ISSI__IS34-35ML01G081__2f5
 ISSI,IS35ML01G081,t_r_us,25,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,2,features: page read time (max)
 ISSI,IS35ML01G081,t_prog_us,400,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,timing table: page program time (typical)
 ISSI,IS35ML01G081,t_bers_ms,2,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,timing table: block erase time (typical)
+ISSI,IS35ML01G081,ce_count,1,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML01G081,t_wc_ns,25,,datasheets/ISSI__IS34-35ML01G081__2f5596.pdf,,16,AC table: write cycle time (min)
 ISSI,IS35ML01G081,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML01G084,cell_type,SLC,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,1,title / features: cell type stated
@@ -2590,6 +2695,7 @@ ISSI,IS35ML01G084,id_bytes,C8 D1 80 95 40,,datasheets/ISSI__IS34_35ML01G084__525
 ISSI,IS35ML01G084,t_r_us,25,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,2,features: page read time (max)
 ISSI,IS35ML01G084,t_prog_us,300,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,timing table: page program time (typical)
 ISSI,IS35ML01G084,t_bers_ms,3,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,timing table: block erase time (typical)
+ISSI,IS35ML01G084,ce_count,1,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML01G084,t_wc_ns,25,,datasheets/ISSI__IS34_35ML01G084__525d0e.pdf,,16,AC table: write cycle time (min)
 ISSI,IS35ML01G084,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML02G081,cell_type,SLC,,datasheets/ISSI 34-35ML02G081.pdf,,1,title / features: cell type stated
@@ -2603,6 +2709,7 @@ ISSI,IS35ML02G081,id_bytes,C8 DA 90 95 46,,datasheets/ISSI 34-35ML02G081.pdf,,32
 ISSI,IS35ML02G081,t_r_us,25,,datasheets/ISSI 34-35ML02G081.pdf,,2,features: page read time (max)
 ISSI,IS35ML02G081,t_prog_us,400,,datasheets/ISSI 34-35ML02G081.pdf,,16,timing table: page program time (typical)
 ISSI,IS35ML02G081,t_bers_ms,2,,datasheets/ISSI 34-35ML02G081.pdf,,16,timing table: block erase time (typical)
+ISSI,IS35ML02G081,ce_count,1,,datasheets/ISSI 34-35ML02G081.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML02G081,t_wc_ns,25,,datasheets/ISSI 34-35ML02G081.pdf,,16,AC table: write cycle time (min)
 ISSI,IS35ML02G081,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML02G084,cell_type,SLC,,datasheets/ISSI 34-35ML02G084.pdf,,1,title / features: cell type stated
@@ -2616,6 +2723,7 @@ ISSI,IS35ML02G084,id_bytes,C8 DA 90 95 44,,datasheets/ISSI 34-35ML02G084.pdf,,33
 ISSI,IS35ML02G084,t_r_us,25,,datasheets/ISSI 34-35ML02G084.pdf,,2,features: page read time (max)
 ISSI,IS35ML02G084,t_prog_us,300,,datasheets/ISSI 34-35ML02G084.pdf,,16,timing table: page program time (typical)
 ISSI,IS35ML02G084,t_bers_ms,3,,datasheets/ISSI 34-35ML02G084.pdf,,16,timing table: block erase time (typical)
+ISSI,IS35ML02G084,ce_count,1,,datasheets/ISSI 34-35ML02G084.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML02G084,t_wc_ns,25,,datasheets/ISSI 34-35ML02G084.pdf,,16,AC table: write cycle time (min)
 ISSI,IS35ML02G084,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML04G081,cell_type,SLC,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,1,title / features: cell type stated
@@ -2629,6 +2737,7 @@ ISSI,IS35ML04G081,id_bytes,C8 DC 90 95 56,,datasheets/ISSI__IS34_35ML04G081__8c6
 ISSI,IS35ML04G081,t_r_us,25,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,2,features: page read time (max)
 ISSI,IS35ML04G081,t_prog_us,400,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,timing table: page program time (typical)
 ISSI,IS35ML04G081,t_bers_ms,2,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,timing table: block erase time (typical)
+ISSI,IS35ML04G081,ce_count,1,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML04G081,t_wc_ns,25,,datasheets/ISSI__IS34_35ML04G081__8c63c4.pdf,,15,AC table: write cycle time (min)
 ISSI,IS35ML04G081,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML04G084,cell_type,SLC,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,1,title / features: cell type stated
@@ -2642,6 +2751,7 @@ ISSI,IS35ML04G084,id_bytes,C8 DC 90 95 54,,datasheets/ISSI__IS34_35ML04G084__921
 ISSI,IS35ML04G084,t_r_us,25,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,2,features: page read time (max)
 ISSI,IS35ML04G084,t_prog_us,300,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,timing table: page program time (typical)
 ISSI,IS35ML04G084,t_bers_ms,3,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,timing table: block erase time (typical)
+ISSI,IS35ML04G084,ce_count,1,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML04G084,t_wc_ns,25,,datasheets/ISSI__IS34_35ML04G084__921522.pdf,,15,AC table: write cycle time (min)
 ISSI,IS35ML04G084,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML04G088,cell_type,SLC,,datasheets/ISSI 34-35ML04G088-168.pdf,,1,title / features: cell type stated
@@ -2656,6 +2766,7 @@ ISSI,IS35ML04G088,block_count,2048,,datasheets/ISSI 34-35ML04G088-168.pdf,,11,st
 ISSI,IS35ML04G088,t_r_us,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS35ML04G088,t_prog_us,300,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS35ML04G088,t_bers_ms,3.5,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS35ML04G088,ce_count,1,,datasheets/ISSI 34-35ML04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML04G088,t_wc_ns,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35ML04G088,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML04G168,cell_type,SLC,,datasheets/ISSI 34-35ML04G088-168.pdf,,1,title / features: cell type stated
@@ -2670,6 +2781,7 @@ ISSI,IS35ML04G168,block_count,2048,,datasheets/ISSI 34-35ML04G088-168.pdf,,11,st
 ISSI,IS35ML04G168,t_r_us,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS35ML04G168,t_prog_us,300,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS35ML04G168,t_bers_ms,3.5,,datasheets/ISSI 34-35ML04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS35ML04G168,ce_count,1,,datasheets/ISSI 34-35ML04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML04G168,t_wc_ns,25,,datasheets/ISSI 34-35ML04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35ML04G168,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML08G088,cell_type,SLC,,datasheets/IS35MW08G088.pdf,,1,title / features: cell type stated
@@ -2681,6 +2793,7 @@ ISSI,IS35ML08G088,luns_per_ce,2,,datasheets/IS35MW08G088.pdf,,36,"ONFI parameter
 ISSI,IS35ML08G088,t_r_us,25,,datasheets/IS35MW08G088.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS35ML08G088,t_prog_us,300,,datasheets/IS35MW08G088.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS35ML08G088,t_bers_ms,3.5,,datasheets/IS35MW08G088.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS35ML08G088,ce_count,1,,datasheets/IS35MW08G088.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML08G088,t_wc_ns,25,,datasheets/IS35MW08G088.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35ML08G088,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML08G088,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2693,6 +2806,7 @@ ISSI,IS35ML08G168,luns_per_ce,2,,datasheets/IS35MW08G168.pdf,,36,"ONFI parameter
 ISSI,IS35ML08G168,t_r_us,25,,datasheets/IS35MW08G168.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS35ML08G168,t_prog_us,300,,datasheets/IS35MW08G168.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS35ML08G168,t_bers_ms,3.5,,datasheets/IS35MW08G168.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS35ML08G168,ce_count,1,,datasheets/IS35MW08G168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35ML08G168,t_wc_ns,25,,datasheets/IS35MW08G168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35ML08G168,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35ML08G168,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2707,6 +2821,7 @@ ISSI,IS35MW01G084,id_bytes,C8 81 80 15 40,,datasheets/ISSI__34-35MW01G084-164__2
 ISSI,IS35MW01G084,t_r_us,25,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,2,features: page read time (max)
 ISSI,IS35MW01G084,t_prog_us,300,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: page program time (typical)
 ISSI,IS35MW01G084,t_bers_ms,3,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: block erase time (typical)
+ISSI,IS35MW01G084,ce_count,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW01G084,t_rc_ns,45,25,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,20,AC table: read cycle time (min)
 ISSI,IS35MW01G084,t_wc_ns,45,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,AC table: write cycle time (min)
 ISSI,IS35MW01G084,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -2721,6 +2836,7 @@ ISSI,IS35MW01G164,id_bytes,C8 91 80 55 40,,datasheets/ISSI__34-35MW01G084-164__2
 ISSI,IS35MW01G164,t_r_us,25,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,2,features: page read time (max)
 ISSI,IS35MW01G164,t_prog_us,300,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: page program time (typical)
 ISSI,IS35MW01G164,t_bers_ms,3,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,timing table: block erase time (typical)
+ISSI,IS35MW01G164,ce_count,1,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW01G164,t_rc_ns,45,25,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,20,AC table: read cycle time (min)
 ISSI,IS35MW01G164,t_wc_ns,45,,datasheets/ISSI__34-35MW01G084-164__223b90.pdf,,19,AC table: write cycle time (min)
 ISSI,IS35MW01G164,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
@@ -2732,6 +2848,7 @@ ISSI,IS35MW02G084,id_bytes,C8 AA 90 15 44,,datasheets/34-35MW02G084-164.pdf,,45,
 ISSI,IS35MW02G084,t_r_us,25,,datasheets/34-35MW02G084-164.pdf,,2,features: page read time (max)
 ISSI,IS35MW02G084,t_prog_us,300,,datasheets/34-35MW02G084-164.pdf,,19,timing table: page program time (typical)
 ISSI,IS35MW02G084,t_bers_ms,3,,datasheets/34-35MW02G084-164.pdf,,19,timing table: block erase time (typical)
+ISSI,IS35MW02G084,ce_count,1,,datasheets/34-35MW02G084-164.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW02G084,t_wc_ns,45,,datasheets/34-35MW02G084-164.pdf,,19,AC table: write cycle time (min)
 ISSI,IS35MW02G164,cell_type,SLC,,datasheets/IS35MW02G164.pdf,,1,title / features: cell type stated
 ISSI,IS35MW02G164,pages_per_block,64,,datasheets/IS35MW02G164.pdf,,3,features / organization: block size in pages
@@ -2741,6 +2858,7 @@ ISSI,IS35MW02G164,id_bytes,C8 BA 90 55 44,,datasheets/IS35MW02G164.pdf,,45,Read 
 ISSI,IS35MW02G164,t_r_us,25,,datasheets/IS35MW02G164.pdf,,2,features: page read time (max)
 ISSI,IS35MW02G164,t_prog_us,300,,datasheets/IS35MW02G164.pdf,,19,timing table: page program time (typical)
 ISSI,IS35MW02G164,t_bers_ms,3,,datasheets/IS35MW02G164.pdf,,19,timing table: block erase time (typical)
+ISSI,IS35MW02G164,ce_count,1,,datasheets/IS35MW02G164.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW02G164,t_wc_ns,45,,datasheets/IS35MW02G164.pdf,,19,AC table: write cycle time (min)
 ISSI,IS35MW04G084,cell_type,SLC,,datasheets/IS35MW04G084.pdf,,1,title / features: cell type stated
 ISSI,IS35MW04G084,pages_per_block,64,,datasheets/IS35MW04G084.pdf,,3,features / organization: block size in pages
@@ -2750,6 +2868,7 @@ ISSI,IS35MW04G084,id_bytes,C8 AC 90 15 54,,datasheets/IS35MW04G084.pdf,,43,Read 
 ISSI,IS35MW04G084,t_r_us,25,,datasheets/IS35MW04G084.pdf,,2,features: page read time (max)
 ISSI,IS35MW04G084,t_prog_us,300,,datasheets/IS35MW04G084.pdf,,17,timing table: page program time (typical)
 ISSI,IS35MW04G084,t_bers_ms,3,,datasheets/IS35MW04G084.pdf,,17,timing table: block erase time (typical)
+ISSI,IS35MW04G084,ce_count,1,,datasheets/IS35MW04G084.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW04G084,t_wc_ns,45,,datasheets/IS35MW04G084.pdf,,17,AC table: write cycle time (min)
 ISSI,IS35MW04G088,cell_type,SLC,,datasheets/ISSI 34-35MW04G088-168.pdf,,1,title / features: cell type stated
 ISSI,IS35MW04G088,pages_per_block,64,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,features / organization: block size in pages
@@ -2763,6 +2882,7 @@ ISSI,IS35MW04G088,block_count,2048,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,st
 ISSI,IS35MW04G088,t_r_us,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS35MW04G088,t_prog_us,300,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS35MW04G088,t_bers_ms,3.5,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS35MW04G088,ce_count,1,,datasheets/ISSI 34-35MW04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW04G088,t_wc_ns,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35MW04G088,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35MW04G168,cell_type,SLC,,datasheets/ISSI 34-35MW04G088-168.pdf,,1,title / features: cell type stated
@@ -2777,6 +2897,7 @@ ISSI,IS35MW04G168,block_count,2048,,datasheets/ISSI 34-35MW04G088-168.pdf,,11,st
 ISSI,IS35MW04G168,t_r_us,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page read time (max)
 ISSI,IS35MW04G168,t_prog_us,300,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: page program time (typical)
 ISSI,IS35MW04G168,t_bers_ms,3.5,,datasheets/ISSI 34-35MW04G088-168.pdf,,2,features: block erase time (typical)
+ISSI,IS35MW04G168,ce_count,1,,datasheets/ISSI 34-35MW04G088-168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW04G168,t_wc_ns,25,,datasheets/ISSI 34-35MW04G088-168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35MW04G168,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35MW08G088,cell_type,SLC,,datasheets/IS35MW08G088.pdf,,1,title / features: cell type stated
@@ -2788,6 +2909,7 @@ ISSI,IS35MW08G088,luns_per_ce,2,,datasheets/IS35MW08G088.pdf,,36,"ONFI parameter
 ISSI,IS35MW08G088,t_r_us,25,,datasheets/IS35MW08G088.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS35MW08G088,t_prog_us,300,,datasheets/IS35MW08G088.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS35MW08G088,t_bers_ms,3.5,,datasheets/IS35MW08G088.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS35MW08G088,ce_count,1,,datasheets/IS35MW08G088.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW08G088,t_wc_ns,25,,datasheets/IS35MW08G088.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35MW08G088,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35MW08G088,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -2800,6 +2922,7 @@ ISSI,IS35MW08G168,luns_per_ce,2,,datasheets/IS35MW08G168.pdf,,36,"ONFI parameter
 ISSI,IS35MW08G168,t_r_us,25,,datasheets/IS35MW08G168.pdf,,2,"features: page read time (max), confirmed by the timing table"
 ISSI,IS35MW08G168,t_prog_us,300,,datasheets/IS35MW08G168.pdf,,2,"features: page program time (typical), confirmed by the timing table"
 ISSI,IS35MW08G168,t_bers_ms,3.5,,datasheets/IS35MW08G168.pdf,,2,"features: block erase time (typical), confirmed by the timing table"
+ISSI,IS35MW08G168,ce_count,1,,datasheets/IS35MW08G168.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 ISSI,IS35MW08G168,t_wc_ns,25,,datasheets/IS35MW08G168.pdf,,21,AC table: write cycle time (min)
 ISSI,IS35MW08G168,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS35MW08G168,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
@@ -5161,8 +5284,11 @@ Samsung,K9F1208U0M,block_count,4096,,datasheets/K9F1208U0M-.PDF,,7,stated number
 Samsung,K9F1208U0M,t_r_us,12,,datasheets/K9F1208U0M-.PDF,,6,"features: page read time (max), confirmed by the timing table"
 Samsung,K9F1208U0M,t_prog_us,200,,datasheets/K9F1208U0M-.PDF,,6,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1208U0M,t_bers_ms,2,,datasheets/K9F1208U0M-.PDF,,6,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9F1208U0M,ce_count,1,,datasheets/K9F1208U0M-.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F1208U0M,t_rc_ns,50,,datasheets/K9F1208U0M-.PDF,,13,AC table: read cycle time (min)
 Samsung,K9F1208U0M,t_wc_ns,50,,datasheets/K9F1208U0M-.PDF,,13,AC table: write cycle time (min)
+Samsung,K9F1208U0M-YCB0,ce_count,1,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F1208U0M-YIB0,ce_count,1,,datasheets/K9F1208U0M-.PDF,Rev 0.9 (Apr. 20th 2002),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F1G08U0A,bus_width,x8,,datasheets/K9F1G08Q0A.PDF,,1,memory organization (e.g. 128M x 8)
 Samsung,K9F1G08U0A,package,TSOP1 / WSOP1,,datasheets/K9F1G08Q0A.PDF,,,product list: package cell of the part
 Samsung,K9F1G08U0A,block_count,1024,,datasheets/K9F1G08Q0A.PDF,,6,stated number of blocks matching the geometry
@@ -5171,6 +5297,9 @@ Samsung,K9F1G08U0A,t_prog_us,300,,datasheets/K9F1G08Q0A.PDF,,2,"features: page p
 Samsung,K9F1G08U0A,t_bers_ms,2,,datasheets/K9F1G08Q0A.PDF,,2,"features: block erase time (typical), confirmed by the timing table"
 Samsung,K9F1G08U0A,t_rc_ns,30,,datasheets/K9F1G08Q0A.PDF,,,"timing table: read cycle time (min), the part's column"
 Samsung,K9F1G08U0A,t_wc_ns,30,,datasheets/K9F1G08Q0A.PDF,,,"timing table: write cycle time (min), the part's column"
+Samsung,K9F1G08U0A,ce_count,1,,datasheets/K9F1G08Q0A.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F1G08U0A-V,ce_count,1,,datasheets/K9F1G08Q0A.PDF,Rev 0.3 (May. 19. 2004),,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F1G08U0A-Y,ce_count,1,,datasheets/K9F1G08Q0A.PDF,Rev 0.3 (May. 19. 2004),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F1G08U0B,bus_width,x8,,datasheets/K9F1G08U0B.PDF,,2,memory organization (e.g. 128M x 8)
 Samsung,K9F1G08U0B,package,TSOP1,,datasheets/K9F1G08U0B.PDF,,,product list: package cell of the part
 Samsung,K9F1G08U0B,block_count,1024,,datasheets/K9F1G08U0B.PDF,,6,stated number of blocks matching the geometry
@@ -5178,7 +5307,10 @@ Samsung,K9F1G08U0B,t_r_us,25,,datasheets/K9F1G08U0B.PDF,,3,"features: page read 
 Samsung,K9F1G08U0B,t_prog_us,200,,datasheets/K9F1G08U0B.PDF,,3,"features: page program time (typical), confirmed by the timing table"
 Samsung,K9F1G08U0B,t_bers_ms,1.5,,datasheets/K9F1G08U0B.PDF,,3,"features: block erase time (typical), confirmed by the timing table"
 Samsung,K9F1G08U0B,t_rc_ns,25,,datasheets/K9F1G08U0B.PDF,,3,"features: read cycle time (min), confirmed by the timing table"
+Samsung,K9F1G08U0B,ce_count,1,,datasheets/K9F1G08U0B.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F1G08U0B,t_wc_ns,25,,datasheets/K9F1G08U0B.PDF,,10,AC table: write cycle time (min)
+Samsung,K9F1G08U0B-P,ce_count,1,,datasheets/K9F1G08U0B.PDF,"Rev 1.0 (Sep. 27. 2006, Final)",,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F2G08R0A-J,ce_count,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F2G08U0A,bus_width,x8,,datasheets/K9F2G08UXA.PDF,,2,memory organization (e.g. 128M x 8)
 Samsung,K9F2G08U0A,package,TSOP1 / 52ULGA,,datasheets/K9F2G08UXA.PDF,,,product list: package cell of the part
 Samsung,K9F2G08U0A,block_count,2048,,datasheets/K9F2G08UXA.PDF,,9,stated number of blocks matching the geometry
@@ -5187,6 +5319,9 @@ Samsung,K9F2G08U0A,t_prog_us,200,,datasheets/K9F2G08UXA.PDF,,3,"features: page p
 Samsung,K9F2G08U0A,t_bers_ms,1.5,,datasheets/K9F2G08UXA.PDF,,3,"features: block erase time (typical), confirmed by the timing table"
 Samsung,K9F2G08U0A,t_rc_ns,25,,datasheets/K9F2G08UXA.PDF,,,"timing table: read cycle time (min), the part's column"
 Samsung,K9F2G08U0A,t_wc_ns,25,,datasheets/K9F2G08UXA.PDF,,,"timing table: write cycle time (min), the part's column"
+Samsung,K9F2G08U0A,ce_count,1,,datasheets/K9F2G08UXA.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F2G08U0A-I,ce_count,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9F2G08U0A-P,ce_count,1,,datasheets/K9F2G08UXA.PDF,Rev 1.3 (June 4th 2007),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9F2G08U0M,block_count,2048,,datasheets/K9K4G08U1M.PDF,,8,stated number of blocks matching the geometry
 Samsung,K9F2G08U0M,t_r_us,25,,datasheets/K9K4G08U1M.PDF,,4,"features: page read time (max), confirmed by the timing table"
 Samsung,K9F2G08U0M,t_prog_us,200,,datasheets/K9K4G08U1M.PDF,,4,"features: page program time (typical), the only value the datasheet gives"
@@ -5238,6 +5373,8 @@ Samsung,K9HBG08U1M,block_count,16384,,datasheets/K9LAG08U0M.pdf,,13,stated numbe
 Samsung,K9HBG08U1M,t_r_us,60,,datasheets/K9LAG08U0M.pdf,,3,"features: page read time (max), confirmed by the timing table"
 Samsung,K9HBG08U1M,t_prog_us,800,,datasheets/K9LAG08U0M.pdf,,3,"features: page program time (typical), the only value the datasheet gives"
 Samsung,K9HBG08U1M,t_bers_ms,1.5,,datasheets/K9LAG08U0M.pdf,,3,"features: block erase time (typical), confirmed by the timing table"
+Samsung,K9K1208U0A-YCB0,ce_count,1,,datasheets/K9K1208U0C.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",,"pin list: one chip enable (CE#), no second one in the datasheet"
+Samsung,K9K1208U0A-YIB0,ce_count,1,,datasheets/K9K1208U0C.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Samsung,K9K1208U0C,package,FBGA,,datasheets/K9K1208Q0C.PDF,,,product list: package cell of the part
 Samsung,K9K1208U0C,block_count,4096,,datasheets/K9K1208Q0C.PDF,,6,stated number of blocks matching the geometry
 Samsung,K9K1208U0C,t_r_us,10,,datasheets/K9K1208Q0C.PDF,,3,"features: page read time (max), confirmed by the timing table"
@@ -5345,6 +5482,7 @@ SkyHigh,S34ML01G2,vcc_max_v,3.6,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-
 SkyHigh,S34ML01G2,block_count,1024,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,9,stated number of blocks matching the geometry
 SkyHigh,S34ML01G2,t_r_us,25,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page read time (max), labelled for the part"
 SkyHigh,S34ML01G2,t_prog_us,300,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
+SkyHigh,S34ML01G2,ce_count,1,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34ML01G3,pages_per_block,64,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML01G3,bus_width,x8,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,3,memory organization (e.g. 128M x 8)
 SkyHigh,S34ML01G3,vcc_min_v,2.7,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,supply voltage range (the only one stated)
@@ -5369,6 +5507,7 @@ SkyHigh,S34ML02G2,vcc_max_v,3.6,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-
 SkyHigh,S34ML02G2,block_count,2048,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,10,stated number of blocks matching the geometry
 SkyHigh,S34ML02G2,t_r_us,30,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page read time (max), labelled for the part"
 SkyHigh,S34ML02G2,t_prog_us,300,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
+SkyHigh,S34ML02G2,ce_count,1,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34ML02G3,pages_per_block,64,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML02G3,bus_width,x8,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,3,memory organization (e.g. 128M x 8)
 SkyHigh,S34ML02G3,luns_per_ce,1,,datasheets/Sky High ONFI_S34ML01G3_02_Page_2KB_002-19206.pdf,,22,"ONFI parameter page, byte 100 (LUNs)"
@@ -5395,6 +5534,7 @@ SkyHigh,S34ML04G2,vcc_max_v,3.6,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-
 SkyHigh,S34ML04G2,block_count,4096,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,10,stated number of blocks matching the geometry
 SkyHigh,S34ML04G2,t_r_us,30,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page read time (max), labelled for the part"
 SkyHigh,S34ML04G2,t_prog_us,300,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
+SkyHigh,S34ML04G2,ce_count,1,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34ML04G3,pages_per_block,64,,datasheets/SkyHigh ONFI_S34ML04G3_Page_2KB_002_19204.pdf,,1,features / organization: block size in pages
 SkyHigh,S34ML04G3,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML04G3_Page_2KB_002_19204.pdf,,3,memory organization (e.g. 128M x 8)
 SkyHigh,S34ML04G3,page_size_b,2048,,datasheets/SkyHigh ONFI_S34ML04G3_Page_2KB_002_19204.pdf,,20,"ONFI parameter page, bytes 80-83 (page size)"
@@ -5460,6 +5600,7 @@ SkyHigh,S34MS02G1,block_count,2048,,datasheets/skyh-s-a0009360095-1.pdf,,33,stat
 SkyHigh,S34MS02G1,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: page read time (max), the only value the datasheet gives"
 SkyHigh,S34MS02G1,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 SkyHigh,S34MS02G1,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: block erase time (typical), labelled for the part"
+SkyHigh,S34MS02G1,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34MS02G1,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 SkyHigh,S34MS04G1,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS04G1,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
@@ -5471,6 +5612,7 @@ SkyHigh,S34MS04G1,block_count,4096,,datasheets/skyh-s-a0009360095-1.pdf,,33,stat
 SkyHigh,S34MS04G1,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: page read time (max), the only value the datasheet gives"
 SkyHigh,S34MS04G1,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: page program time (typical), the only value the datasheet gives"
 SkyHigh,S34MS04G1,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: block erase time (typical), labelled for the part"
+SkyHigh,S34MS04G1,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34MS04G1,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 SkyHigh,S34MS08G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page size statement
 SkyHigh,S34MS08G2,oob_size_b,128,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page size statement
@@ -5579,12 +5721,14 @@ Spansion,S34ML01G200BHI000,block_count,1024,,datasheets/SkyHigh__ONFI_S34ML01G2_
 Spansion,S34ML01G200BHI000,t_r_us,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML01G200BHI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34ML01G200BHI000,t_rc_ns,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34ML01G200BHI000,ce_count,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34ML01G200TFI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML01G200TFI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
 Spansion,S34ML01G200TFI000,block_count,1024,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),9,stated number of blocks matching the geometry
 Spansion,S34ML01G200TFI000,t_r_us,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML01G200TFI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34ML01G200TFI000,t_rc_ns,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34ML01G200TFI000,ce_count,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34ML02G100BHI000,page_size_b,2048,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G100BHI000,oob_size_b,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",9,features: page size statement
 Spansion,S34ML02G100BHI000,pages_per_block,64,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,"Rev *V (March 20, 2018)",1,features / organization: block size in pages
@@ -5658,6 +5802,7 @@ Spansion,S34ML04G200BHI000,block_count,4096,,datasheets/SkyHigh__ONFI_S34ML01G2_
 Spansion,S34ML04G200BHI000,t_r_us,30,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML04G200BHI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34ML04G200BHI000,t_rc_ns,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34ML04G200BHI000,ce_count,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34ML04G200TFI000,pages_per_block,64,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,features / organization: block size in pages
 Spansion,S34ML04G200TFI000,page_size_b,2048,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),29,"ONFI parameter page, bytes 80-83 (page size)"
 Spansion,S34ML04G200TFI000,luns_per_ce,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),30,"ONFI parameter page, byte 100 (LUNs)"
@@ -5665,6 +5810,7 @@ Spansion,S34ML04G200TFI000,block_count,4096,,datasheets/SkyHigh__ONFI_S34ML01G2_
 Spansion,S34ML04G200TFI000,t_r_us,30,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page read time (max), labelled for the part"
 Spansion,S34ML04G200TFI000,t_prog_us,300,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34ML04G200TFI000,t_rc_ns,25,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34ML04G200TFI000,ce_count,1,,datasheets/SkyHigh__ONFI_S34ML01G2_02_04_Page_2KB_002_00499__8cc69c.pdf,Rev. T (002-00499),,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34ML08G101BHI000,page_size_b,2048,,datasheets/Cypress__S34ML08G1__1590ae.pdf,"Rev *H (January 12, 2016)",1,features: page size statement
 Spansion,S34ML08G101BHI000,oob_size_b,64,,datasheets/Cypress__S34ML08G1__1590ae.pdf,"Rev *H (January 12, 2016)",1,features: page size statement
 Spansion,S34ML08G101BHI000,pages_per_block,64,,datasheets/Cypress__S34ML08G1__1590ae.pdf,"Rev *H (January 12, 2016)",1,features / organization: block size in pages
@@ -5695,6 +5841,7 @@ Spansion,S34MS01G100BHI000,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *
 Spansion,S34MS01G100BHI000,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34MS01G100BHI000,t_bers_ms,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS01G100BHI000,t_rc_ns,45,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34MS01G100BHI000,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34MS01G100BHI000,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34MS01G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS01G104BHI010,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
@@ -5706,6 +5853,7 @@ Spansion,S34MS01G104BHI010,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *
 Spansion,S34MS01G104BHI010,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34MS01G104BHI010,t_bers_ms,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS01G104BHI010,t_rc_ns,45,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34MS01G104BHI010,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34MS01G104BHI010,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34MS02G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS02G104BHI010,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
@@ -5718,6 +5866,7 @@ Spansion,S34MS02G104BHI010,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *
 Spansion,S34MS02G104BHI010,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34MS02G104BHI010,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS02G104BHI010,t_rc_ns,45,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34MS02G104BHI010,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34MS02G104BHI010,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 Spansion,S34MS04G100TFI000,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS04G100TFI000,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
@@ -5730,6 +5879,7 @@ Spansion,S34MS04G100TFI000,t_r_us,25,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *
 Spansion,S34MS04G100TFI000,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: page program time (typical), the only value the datasheet gives"
 Spansion,S34MS04G100TFI000,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: block erase time (typical), labelled for the part"
 Spansion,S34MS04G100TFI000,t_rc_ns,45,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: read cycle time (min), the only value the datasheet gives"
+Spansion,S34MS04G100TFI000,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34MS04G100TFI000,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
 STMicroelectronics,NAND01GW3B2A,t_r_us,25,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,Rev 4.0 (February 2006),1,"features: page read time (max), the only value the datasheet gives"
 STMicroelectronics,NAND01GW3B2A,t_prog_us,300,,datasheets/ST__NAND01G-B_NAND02G-B__81ad8c.pdf,Rev 4.0 (February 2006),1,"features: page program time (typical), the only value the datasheet gives"
@@ -5768,67 +5918,85 @@ STMicroelectronics,NAND08GW3B2A,t_rc_ns,30,,datasheets/ST NAND04GW3B2B NAND08GW3
 Toshiba,TC58BVG0S3HBAI4,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG0S3HBAI4,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG0S3HBAI4,ce_count,1,,datasheets/KIOXIA_TC58BVG0S3HBAI4_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG0S3HBAI6,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG0S3HBAI6,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HBAI6,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG0S3HBAI6,ce_count,1,,datasheets/KIOXIA_TC58BVG0S3HBAI6_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG0S3HTA00,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG0S3HTA00,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HTA00,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG0S3HTA00,ce_count,1,,datasheets/KIOXIA_TC58BVG0S3HTA00_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG0S3HTAI0,block_count,1024,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG0S3HTAI0,id_bytes,98 F1 80 15 F2,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG0S3HTAI0,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG0S3HTAI0,ce_count,1,,datasheets/KIOXIA_TC58BVG0S3HTAI0_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG1S3HBAI4,block_count,2048,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG1S3HBAI4,id_bytes,98 DA 90 15 F6,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG1S3HBAI4,ce_count,1,,datasheets/KIOXIA_TC58BVG1S3HBAI4_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG1S3HBAI6,block_count,2048,,datasheets/TC58BVG1S3HBAI6.PDF,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG1S3HBAI6,id_bytes,98 DA 90 15 F6,,datasheets/TC58BVG1S3HBAI6.PDF,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HBAI6,t_rc_ns,25,,datasheets/TC58BVG1S3HBAI6.PDF,,1,features: read cycle time (min)
+Toshiba,TC58BVG1S3HBAI6,ce_count,1,,datasheets/TC58BVG1S3HBAI6.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG1S3HTA00,block_count,2048,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG1S3HTA00,id_bytes,98 DA 90 15 F6,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HTA00,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG1S3HTA00,ce_count,1,,datasheets/KIOXIA_TC58BVG1S3HTA00_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG1S3HTAI0,block_count,2048,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG1S3HTAI0,id_bytes,98 DA 90 15 F6,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG1S3HTAI0,t_rc_ns,25,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG1S3HTAI0,ce_count,1,,datasheets/DST_TC58BVG1S3HTAI0-TDE_EN_31468-765575.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG2S0HBAI4,block_count,2048,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG2S0HBAI4,id_bytes,98 DC 90 26 F6,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG2S0HBAI4,ce_count,1,,datasheets/KIOXIA_TC58BVG2S0HBAI4_REV2.00_E191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG2S0HBAI6,block_count,2048,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG2S0HBAI6,id_bytes,98 DC 90 26 F6,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HBAI6,t_rc_ns,25,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG2S0HBAI6,ce_count,1,,datasheets/Kioxia-TC58BVG2S0HBAI6-datasheet.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG2S0HTA00,block_count,2048,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG2S0HTA00,id_bytes,98 DC 90 26 F6,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HTA00,t_rc_ns,25,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG2S0HTA00,ce_count,1,,datasheets/TC58BVG2S0HTA00_datasheet_en_20130705-769025.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BVG2S0HTAI0,block_count,2048,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58BVG2S0HTAI0,id_bytes,98 DC 90 26 F6,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BVG2S0HTAI0,t_rc_ns,25,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BVG2S0HTAI0,ce_count,1,,datasheets/DST_TC58BVG2S0HTAI0-TDE_EN_31475-765577.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG0S3HBAI4,pages_per_block,64,,datasheets/DOC043429011.pdf,,1,features / organization: block size in pages
 Toshiba,TC58BYG0S3HBAI4,vcc_min_v,1.7,,datasheets/DOC043429011.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI4,vcc_max_v,1.95,,datasheets/DOC043429011.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI4,id_bytes,98 A1 80 15 F2,,datasheets/DOC043429011.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG0S3HBAI4,t_rc_ns,25,,datasheets/DOC043429011.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG0S3HBAI4,t_r_us,120,,datasheets/DOC043429011.pdf,,6,timing table: page read time (max)
+Toshiba,TC58BYG0S3HBAI4,ce_count,1,,datasheets/DOC043429011.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG0S3HBAI6,pages_per_block,64,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,features / organization: block size in pages
 Toshiba,TC58BYG0S3HBAI6,vcc_min_v,1.7,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI6,vcc_max_v,1.95,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG0S3HBAI6,id_bytes,98 A1 80 15 F2,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,28,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG0S3HBAI6,t_rc_ns,25,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,1,features: read cycle time (min)
 Toshiba,TC58BYG0S3HBAI6,t_r_us,120,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,6,timing table: page read time (max)
+Toshiba,TC58BYG0S3HBAI6,ce_count,1,,datasheets/TC58BYG0S3HBAI6_datasheet_en_20120831-1283738.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG1S3HBAI4,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI4,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI4,id_bytes,98 AA 90 15 F6,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG1S3HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BYG1S3HBAI4,ce_count,1,,datasheets/KIOXIA_TC58BYG1S3HBAI4_REV2.00_E20191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG1S3HBAI6,vcc_min_v,1.7,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI6,vcc_max_v,1.95,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG1S3HBAI6,id_bytes,98 AA 90 15 F6,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG1S3HBAI6,t_rc_ns,25,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BYG1S3HBAI6,ce_count,1,,datasheets/DST_TC58BYG1S3HBAI6_TDE_EN_31474.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG2S0HBAI4,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI4,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI4,id_bytes,98 AC 90 26 F6,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG2S0HBAI4,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BYG2S0HBAI4,ce_count,1,,datasheets/KIOXIA_TC58BYG2S0HBAI4_REV2.00_E191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58BYG2S0HBAI6,vcc_min_v,1.7,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI6,vcc_max_v,1.95,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58BYG2S0HBAI6,id_bytes,98 AC 90 26 F6,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,35,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58BYG2S0HBAI6,t_rc_ns,25,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,1,features: read cycle time (min)
+Toshiba,TC58BYG2S0HBAI6,ce_count,1,,datasheets/KIOXIA_TC58BYG2S0HBAI6_REV2.00_E191001C.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58CVG0S3HQAIE,oob_size_b,64,,datasheets/Toshiba_Memory_America_Inc_10242017_TC58CVG0S3HxAI-1673761.pdf,,5,features: page size statement
 Toshiba,TC58CVG0S3HQAIE,luns_per_ce,1,,datasheets/Toshiba_Memory_America_Inc_10242017_TC58CVG0S3HxAI-1673761.pdf,,31,"ONFI parameter page, byte 100 (LUNs)"
 Toshiba,TC58CVG0S3HQAIE,block_count,1024,,datasheets/Toshiba_Memory_America_Inc_10242017_TC58CVG0S3HxAI-1673761.pdf,,5,stated number of blocks matching the geometry
@@ -5897,11 +6065,13 @@ Toshiba,TC58NVG2S0FBAI4,vcc_min_v,2.7,,datasheets/TC58NVG2S0FBAI4.pdf,,1,supply 
 Toshiba,TC58NVG2S0FBAI4,vcc_max_v,3.6,,datasheets/TC58NVG2S0FBAI4.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FBAI4,block_count,2048,,datasheets/TC58NVG2S0FBAI4.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58NVG2S0FBAI4,id_bytes,98 DC,,datasheets/TC58NVG2S0FBAI4.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
+Toshiba,TC58NVG2S0FBAI4,ce_count,1,,datasheets/TC58NVG2S0FBAI4.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58NVG2S0FTA00,vcc_min_v,2.7,,datasheets/TC58NVG2S0FTA00.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FTA00,vcc_max_v,3.6,,datasheets/TC58NVG2S0FTA00.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TC58NVG2S0FTA00,block_count,2048,,datasheets/TC58NVG2S0FTA00.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58NVG2S0FTA00,id_bytes,98 DC,,datasheets/TC58NVG2S0FTA00.pdf,,56,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0FTA00,t_r_us,30,,datasheets/TC58NVG2S0FTA00.pdf,,5,timing table: page read time (max)
+Toshiba,TC58NVG2S0FTA00,ce_count,1,,datasheets/TC58NVG2S0FTA00.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58NVG2S0HBAI4,block_count,2048,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TC58NVG2S0HBAI4,id_bytes,98 DC 90 26 76,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,49,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TC58NVG2S0HBAI4,t_rc_ns,25,,datasheets/TC58NVG2S0HBAI4_datasheet_en_20130705-768933.pdf,,1,features: read cycle time (min)
@@ -5958,6 +6128,7 @@ Toshiba,TC58NYG2S0FBAI4,vcc_min_v,1.7,,datasheets/TC58NYG2S0FBAI4.PDF,,1,supply 
 Toshiba,TC58NYG2S0FBAI4,vcc_max_v,1.95,,datasheets/TC58NYG2S0FBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0FBAI4,block_count,2048,,datasheets/TC58NYG2S0FBAI4.PDF,,1,stated number of blocks matching the geometry
 Toshiba,TC58NYG2S0FBAI4,id_bytes,98 AC,,datasheets/TC58NYG2S0FBAI4.PDF,,56,"Read ID table: byte rows (1st, 2nd ...)"
+Toshiba,TC58NYG2S0FBAI4,ce_count,1,,datasheets/TC58NYG2S0FBAI4.PDF,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TC58NYG2S0HBAI4,vcc_min_v,1.7,,datasheets/TC58NYG2S0HBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0HBAI4,vcc_max_v,1.95,,datasheets/TC58NYG2S0HBAI4.PDF,,1,supply voltage range (the only one stated)
 Toshiba,TC58NYG2S0HBAI4,id_bytes,98 AC 90 26 76,,datasheets/TC58NYG2S0HBAI4.PDF,,49,"Read ID table: byte rows (1st, 2nd ...)"
@@ -5977,11 +6148,13 @@ Toshiba,TH58BVG2S3HBAI4,t_rc_ns,25,,datasheets/Kioxia__TH58BVG2S3HBAI4_Web__2e7c
 Toshiba,TH58BVG3S0HTA00,block_count,4096,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TH58BVG3S0HTA00,id_bytes,98 D3 91 26 F6,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,36,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BVG3S0HTA00,t_rc_ns,25,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,1,features: read cycle time (min)
+Toshiba,TH58BVG3S0HTA00,ce_count,1,,datasheets/tosc_s_a0007398814_1-2295673.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TH58BYG3S0HBAI6,pages_per_block,64,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,features / organization: block size in pages
 Toshiba,TH58BYG3S0HBAI6,vcc_min_v,1.7,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58BYG3S0HBAI6,vcc_max_v,1.95,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,supply voltage range (the only one stated)
 Toshiba,TH58BYG3S0HBAI6,id_bytes,98 A3 91 26 F6,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,36,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58BYG3S0HBAI6,t_rc_ns,25,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,1,features: read cycle time (min)
+Toshiba,TH58BYG3S0HBAI6,ce_count,1,,datasheets/tosc_s_a0007398948_1-2295676.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 Toshiba,TH58NVG3S0HBAI4,block_count,4096,,datasheets/datasheet_en_20181214-1484051.pdf,,1,stated number of blocks matching the geometry
 Toshiba,TH58NVG3S0HBAI4,id_bytes,98 D3 91 26 76,,datasheets/datasheet_en_20181214-1484051.pdf,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NVG3S0HBAI4,t_rc_ns,25,,datasheets/datasheet_en_20181214-1484051.pdf,,1,features: read cycle time (min)
@@ -8845,6 +9018,7 @@ XTX,PN27G01ABGITG,bus_width,x8,,datasheets/a0c6f0b431174a968d70422ee4f75f9b.pdf,
 XTX,PN27G01ABGITG,block_count,1024,,datasheets/a0c6f0b431174a968d70422ee4f75f9b.pdf,"Rev V0.4 (Dec 4, 2019)",3,stated number of blocks matching the geometry
 XTX,PN27G01ABGITG,t_rc_ns,25,,datasheets/a0c6f0b431174a968d70422ee4f75f9b.pdf,"Rev V0.4 (Dec 4, 2019)",3,features: read cycle time (min)
 XTX,PN27G01ABGITG,t_r_us,25,,datasheets/a0c6f0b431174a968d70422ee4f75f9b.pdf,"Rev V0.4 (Dec 4, 2019)",13,timing table: page read time (max)
+XTX,PN27G01ABGITG,ce_count,1,,datasheets/a0c6f0b431174a968d70422ee4f75f9b.pdf,"Rev V0.4 (Dec 4, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,PN27G01ABGITG,total_size_with_oob_b,142606336,,calculated,,,calculated: size x (page + spare) / page
 XTX,PN27G01BBGITG,cell_type,SLC,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",3,title / features: cell type stated
 XTX,PN27G01BBGITG,page_size_b,2048,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",3,features: page size statement
@@ -8854,6 +9028,7 @@ XTX,PN27G01BBGITG,bus_width,x8,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf
 XTX,PN27G01BBGITG,block_count,1024,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",3,stated number of blocks matching the geometry
 XTX,PN27G01BBGITG,t_rc_ns,25,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",3,features: read cycle time (min)
 XTX,PN27G01BBGITG,t_r_us,120,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",15,timing table: page read time (max)
+XTX,PN27G01BBGITG,ce_count,1,,datasheets/XTX_BGA24_Nand_PN27G01BBGITG_V0.6.pdf,"Rev V0.6 (Nov 1, 2023)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,PN27G01BBGITG,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
 XTX,PN27G02BBGITG,cell_type,SLC,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",3,title / features: cell type stated
 XTX,PN27G02BBGITG,page_size_b,2048,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",3,features: page size statement
@@ -8862,6 +9037,7 @@ XTX,PN27G02BBGITG,pages_per_block,64,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2
 XTX,PN27G02BBGITG,bus_width,x8,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",1,memory organization (e.g. 128M x 8)
 XTX,PN27G02BBGITG,block_count,2048,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",3,stated number of blocks matching the geometry
 XTX,PN27G02BBGITG,t_rc_ns,25,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",3,features: read cycle time (min)
+XTX,PN27G02BBGITG,ce_count,1,,datasheets/C558836.pdf,"Rev V0.4 (Dec 4, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,PN27G02BBGITG,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
 XTX,PN27G04ABGITG,cell_type,SLC,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",1,title / features: cell type stated
 XTX,PN27G04ABGITG,page_size_b,4096,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",3,features: page size statement
@@ -8873,6 +9049,7 @@ XTX,PN27G04ABGITG,t_r_us,25,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Re
 XTX,PN27G04ABGITG,t_prog_us,300,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",3,features: page program time (typical)
 XTX,PN27G04ABGITG,t_bers_ms,3.5,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",3,features: block erase time (typical)
 XTX,PN27G04ABGITG,t_rc_ns,25,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",3,features: read cycle time (min)
+XTX,PN27G04ABGITG,ce_count,1,,datasheets/99506643fb0aee3b1f8c3ccfeb9c8564.pdf,"Rev 0.6 (Apr 18, 2020)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,PN27G04ABGITG,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 XTX,XT26G01CBGIGA,page_size_b,2048,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features: page size statement
 XTX,XT26G01CBGIGA,oob_size_b,128,,datasheets/fd99c23857c2f49ee014d2c7801aa0c9.pdf,"Rev A1.0 (Apr 18, 2020)",4,features: page size statement
@@ -9412,6 +9589,7 @@ XTX,XT27Q08ABSIGA,vcc_max_v,1.95,1.9,datasheets/61d046cddaeaefabcd6ff5b192edd57a
 XTX,XT27Q08ABSIGA,block_count,4096,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",3,stated number of blocks matching the geometry
 XTX,XT27Q08ABSIGA,t_rc_ns,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",3,features: read cycle time (min)
 XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",11,timing table: page read time (max)
+XTX,XT27Q08ABSIGA,ce_count,1,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
 Alliance Memory,AS9F14G08SA,vcc_min_v,1.7,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
 Alliance Memory,AS9F14G08SA,vcc_max_v,1.95,,datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,,4,part number: AS9F ordering table numbering chart
@@ -9580,11 +9758,8 @@ Samsung,K9F1208U0B-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,
 Samsung,K9F1208U0B-V,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0B-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.0 (Apr. 24th 2004, Advance)",1,part number: K9 NAND numbering chart
-Samsung,K9F1208U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0M-YCB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
-Samsung,K9F1208U0M-YCB0,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
 Samsung,K9F1208U0M-YIB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
-Samsung,K9F1208U0M-YIB0,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.9 (Apr. 20th 2002),1,part number: K9 NAND numbering chart
 Samsung,K9F1216D0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216D0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1216D0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
@@ -9595,7 +9770,6 @@ Samsung,K9F1216U0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,
 Samsung,K9F1216U0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1G08R0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08R0A-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
-Samsung,K9F1G08U0A,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-F,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-F,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
@@ -9603,12 +9777,8 @@ Samsung,K9F1G08U0A-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Re
 Samsung,K9F1G08U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Jan. 27, 2006)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-V,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
-Samsung,K9F1G08U0A-V,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0A-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
-Samsung,K9F1G08U0A-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 0.3 (May. 19. 2004),1,part number: K9 NAND numbering chart
-Samsung,K9F1G08U0B,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0B-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Sep. 27. 2006, Final)",1,part number: K9 NAND numbering chart
-Samsung,K9F1G08U0B-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Sep. 27. 2006, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0D-B,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: K9 NAND numbering chart
 Samsung,K9F1G08U0D-S,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.1 (Nov. 2010),1,part number: K9 NAND numbering chart
 Samsung,K9F2G08Q0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
@@ -9616,12 +9786,8 @@ Samsung,K9F2G08Q0M-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Re
 Samsung,K9F2G08Q0M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08Q0M-Y,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.6 (May. 19. 2004, Preliminary)",1,part number: K9 NAND numbering chart
 Samsung,K9F2G08R0A-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
-Samsung,K9F2G08R0A-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
-Samsung,K9F2G08U0A,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0A-I,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
-Samsung,K9F2G08U0A-I,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
-Samsung,K9F2G08U0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.3 (June 4th 2007),1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M,bus_width,x8,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9F2G08U0M-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.8 (Feb. 14. 2005, Preliminary)",1,part number: K9 NAND numbering chart
@@ -9686,9 +9852,7 @@ Samsung,K9K1208Q0C-G,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev
 Samsung,K9K1208Q0C-J,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 3.0 (Oct. 25th. 2004),1,part number: K9 NAND numbering chart
 Samsung,K9K1208Q0C-J,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 3.0 (Oct. 25th. 2004),1,part number: K9 NAND numbering chart
 Samsung,K9K1208U0A-YCB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",1,part number: K9 NAND numbering chart
-Samsung,K9K1208U0A-YCB0,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9K1208U0A-YIB0,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",1,part number: K9 NAND numbering chart
-Samsung,K9K1208U0A-YIB0,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 0.2 (Jan. 17th 2001, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9K1208U0C,bus_width,x8,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9K1208U0C,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,,1,part number: K9 NAND numbering chart
 Samsung,K9K1208U0C-G,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 3.0 (Oct. 25th. 2004),1,part number: K9 NAND numbering chart
@@ -9810,11 +9974,15 @@ Samsung,K9WAG08U1M-Y,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,
 Samsung,K9WAG08U1M-Y,ce_count,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",1,part number: K9 NAND numbering chart
 Samsung,K9WAG08U1M-Y,luns_per_ce,2,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,"Rev 1.0 (Nov. 4th 2005, Final)",1,part number: dies / chip enables
 Spansion,S34ML01G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML01G200BHI000,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: dies / chip enables
 Spansion,S34ML01G200TFI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
+Spansion,S34ML01G200TFI000,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: dies / chip enables
 Spansion,S34ML04G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
 Spansion,S34ML04G200TFI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,Rev. T (002-00499),16,part number: S34 parallel numbering chart
 Spansion,S34ML08G101BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
 Spansion,S34ML08G101TFI200,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *H (January 12, 2016)",16,part number: S34 parallel numbering chart
+Spansion,S34MS01G100BHI000,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *M (May 03, 2019)",16,part number: dies / chip enables
+Spansion,S34MS01G104BHI010,luns_per_ce,1,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *M (May 03, 2019)",16,part number: dies / chip enables
 Spansion,S34MS01G200BHI000,bus_width,x8,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,"Rev *E (June 9, 2017)",16,part number: S34 parallel numbering chart
 STMicroelectronics,NAND01GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,Rev 4.0 (February 2006),53,part number: NAND A/B/F numbering chart
 STMicroelectronics,NAND01GW3B2B,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart

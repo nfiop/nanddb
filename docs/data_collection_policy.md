@@ -1923,6 +1923,28 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **One chip enable, from the pin list (5.12.2026).** A parallel part's `ce_count` is
+  1 when its datasheet describes the chip-enable pin (CE#, /CE, nCE: "Chip Enable") and
+  names no second chip enable anywhere (CE2, CE#2, CE1#, nCE2, /CE1, …). A device with
+  two would show the second pin in its pin list, as every multi-CE datasheet in the
+  collection does. The rule fills only cells still empty after the other rules (Micron's
+  numbering chart, part numbers).
+  - **Tested before use:**
+    - It agrees with all 31 CE counts already stored for the parts it covers (Micron 17,
+      Samsung 14).
+    - None of the parts known to have several CEs passes it: their datasheets all name
+      CE2.
+    - Stacked devices with one pinout are single-CE, as their datasheets describe: Hynix
+      `HY27UG…`/`HY27UH…` (each die decides from the top address bits whether it is
+      addressed) and ISSI's 8 Gb DDPs (die selection by address).
+  - **Order in the build:** the rule applies to parts that aren't SPI, rather than to
+    parts marked parallel, since an interface may be filled later from the part number
+    (Eon's three parts). The first build caught this before commit.
+  - **Result:** 164 empty `ce_count` cells filled:
+    - Dosilicon 49, ISSI 38, Toshiba 23, Hynix 16, Spansion 8, ESMT 7, Alliance 6,
+      SkyHigh 5, XTX 5, Fidelix 4, Eon 3.
+    - With the CE count known, Spansion's part numbers (dies) gave 4 `luns_per_ce`.
+    - No value changed.
 - **Parameter-page rows per device, and timing tables with a column per device
   (5.12.2026).**
   - **Rows labelled with part numbers.** Some parameter pages give a value per device
