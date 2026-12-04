@@ -9770,6 +9770,7 @@ XTX,XT27Q08ABSIGA,t_rc_ns,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"R
 XTX,XT27Q08ABSIGA,t_r_us,25,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",11,timing table: page read time (max)
 XTX,XT27Q08ABSIGA,ce_count,1,,datasheets/61d046cddaeaefabcd6ff5b192edd57a.pdf,"Rev 0.1 (Oct 11, 2022)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 XTX,XT27Q08ABSIGA,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
+SkyHigh,S34ML08G3,notes,"LUN count: the parameter page gives 1 LUN; SkyHigh's numbering chart (Dual Die, 1CE) and the ID bytes (3rd byte: 2 dies) give 2 dies on one chip enable. The parameter page may describe one die.",,datasheets/SkyHigh 002_23046-1669745.pdf,,,set by hand (TODO/stage2/manual_values.csv)
 Dosilicon,DSND8G08S3Q-IA,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
 Dosilicon,DSND8G08S3Q-ID,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly
 Dosilicon,DSND8G08S3Q-JD,id_bytes,E5 A3 C1 26 57,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),17,Read ID table: the candidate whose device code fits the part exactly

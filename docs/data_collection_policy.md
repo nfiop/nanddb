@@ -2005,10 +2005,11 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         gives 8 planes of 4 Gb for an 8 Gb part.
       - **Result:** 32 plane counts filled by the first version are empty again
         (Dosilicon 13, Samsung 6, Toshiba 5, GigaDevice 4, Numonyx 3, SkyHigh 1).
-    - **Open: `S34ML08G3`.** Its parameter page gives 1 LUN, but SkyHigh's numbering
-      chart ("Dual Die, 1CE") and its ID (2 dies) say 2 dies on one CE. A parameter
-      page of a two-die part likely describes one die. The stored 1 is kept until the
-      user decides which source wins.
+    - **`S34ML08G3` (user's decision, 5.12.2026):** its parameter page gives 1 LUN,
+      but SkyHigh's numbering chart ("Dual Die, 1CE") and its ID (2 dies) say 2 dies on
+      one CE. A parameter page of a two-die part likely describes one die. The stored
+      1 is kept, and the part's `notes` record the conflict (set by hand,
+      `TODO/stage2/manual_values.csv`).
   - **"tRC/tWC" feature lines.** Micron's feature lists give both cycle times in one
     line: "tRC/tWC: 20ns (3.3V), 25ns (1.8V)", "20ns/20ns (3.3V), 30ns/30ns (1.8V)",
     or "25ns (MIN)".
