@@ -5991,6 +5991,10 @@ SkyHigh,S34ML16G2,t_r_us,30,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_9852
 SkyHigh,S34ML16G2,t_prog_us,300,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,,1,features: page program time (typical)
 SkyHigh,S34ML16G2,t_bers_ms,3.5,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,,1,features: block erase time (typical)
 SkyHigh,S34ML16G2,total_size_with_oob_b,2281701376,,calculated,,,calculated: size x (page + spare) / page
+SkyHigh,S34MS01G2,pages_per_block,64,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",29,"ONFI parameter page, bytes 92-95 (pages per block) [OCR]"
+SkyHigh,S34MS01G2,vcc_min_v,1.7,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS01G2,vcc_max_v,1.95,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS01G2,t_prog_us,300,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,"features: page program time (typical), the only value the datasheet gives [OCR]"
 SkyHigh,S34MS02G1,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS02G1,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS02G1,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,,1,features / organization: block size in pages
@@ -6003,6 +6007,10 @@ SkyHigh,S34MS02G1,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,,1,"feature
 SkyHigh,S34MS02G1,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: block erase time (typical), labelled for the part"
 SkyHigh,S34MS02G1,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34MS02G1,total_size_with_oob_b,276824064,,calculated,,,calculated: size x (page + spare) / page
+SkyHigh,S34MS02G2,pages_per_block,64,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",29,"ONFI parameter page, bytes 92-95 (pages per block) [OCR]"
+SkyHigh,S34MS02G2,vcc_min_v,1.7,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS02G2,vcc_max_v,1.95,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS02G2,t_prog_us,300,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,"features: page program time (typical), the only value the datasheet gives [OCR]"
 SkyHigh,S34MS04G1,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS04G1,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,,8,features: page size statement
 SkyHigh,S34MS04G1,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,,1,features / organization: block size in pages
@@ -6015,6 +6023,10 @@ SkyHigh,S34MS04G1,t_prog_us,250,,datasheets/skyh-s-a0009360095-1.pdf,,1,"feature
 SkyHigh,S34MS04G1,t_bers_ms,3.5,,datasheets/skyh-s-a0009360095-1.pdf,,1,"features: block erase time (typical), labelled for the part"
 SkyHigh,S34MS04G1,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
 SkyHigh,S34MS04G1,total_size_with_oob_b,553648128,,calculated,,,calculated: size x (page + spare) / page
+SkyHigh,S34MS04G2,pages_per_block,64,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",29,"ONFI parameter page, bytes 92-95 (pages per block) [OCR]"
+SkyHigh,S34MS04G2,vcc_min_v,1.7,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS04G2,vcc_max_v,1.95,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,supply voltage range (the only one stated) [OCR]
+SkyHigh,S34MS04G2,t_prog_us,300,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,"features: page program time (typical), the only value the datasheet gives [OCR]"
 SkyHigh,S34MS08G2,page_size_b,2048,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page size statement
 SkyHigh,S34MS08G2,oob_size_b,128,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features: page size statement
 SkyHigh,S34MS08G2,pages_per_block,64,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,1,features / organization: block size in pages
@@ -6255,6 +6267,9 @@ Spansion,S34MS01G104BHI010,t_bers_ms,2,,datasheets/skyh-s-a0009360095-1.pdf,"Rev
 Spansion,S34MS01G104BHI010,t_rc_ns,45,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,"features: read cycle time (min), the only value the datasheet gives"
 Spansion,S34MS01G104BHI010,ce_count,1,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",,"pin list: one chip enable (CE#), no second one in the datasheet"
 Spansion,S34MS01G104BHI010,total_size_with_oob_b,138412032,,calculated,,,calculated: size x (page + spare) / page
+Spansion,S34MS01G200BHI000,pages_per_block,64,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",29,"ONFI parameter page, bytes 92-95 (pages per block) [OCR]"
+Spansion,S34MS01G200BHI000,t_prog_us,300,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,"features: page program time (typical), the only value the datasheet gives [OCR]"
+Spansion,S34MS01G200BHI000,t_rc_ns,45,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",1,"features: read cycle time (min), the only value the datasheet gives [OCR]"
 Spansion,S34MS02G104BHI010,page_size_b,2048,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS02G104BHI010,oob_size_b,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",8,features: page size statement
 Spansion,S34MS02G104BHI010,pages_per_block,64,,datasheets/skyh-s-a0009360095-1.pdf,"Rev *M (May 03, 2019)",1,features / organization: block size in pages
@@ -7352,6 +7367,26 @@ Winbond,W25N02KVZEIUG,id_bytes,EF AA 22,,datasheets/Winbond__W25N02KVxxIRU_Datas
 Winbond,W25N02KVZEIUG,t_r_us,25;60,,datasheets/Winbond__W25N02KVxxIRU_Datasheet_20210625_G__5f7793.pdf,,64,"timing table: page read time (max), with on-chip ECC disabled;enabled"
 Winbond,W25N02KVZEIUG,t_prog_us,250,,datasheets/Winbond__W25N02KVxxIRU_Datasheet_20210625_G__5f7793.pdf,,64,timing table: page program time (typical)
 Winbond,W25N02KVZEIUG,t_bers_ms,2,,datasheets/Winbond__W25N02KVxxIRU_Datasheet_20210625_G__5f7793.pdf,,64,timing table: block erase time (typical)
+Winbond,W25N02KWTBIR,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWTBIR,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWTBIRG,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWTBIRG,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWTBIU,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWTBIU,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWTBIUG,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWTBIUG,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEIR,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEIR,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEIRG,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEIRG,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEIU,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEIU,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEIUG,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEIUG,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEJR,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEJR,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
+Winbond,W25N02KWZEJRG,pages_per_block,64,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,features / organization: block size in pages [OCR]
+Winbond,W25N02KWZEJRG,block_count,2048,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",11,stated number of blocks matching the geometry [OCR]
 Winbond,W25N02LVCBIG,pages_per_block,64,,datasheets/Winbond__W25N02LVxxxx_RevA_2026-03-24__852e8c.pdf,,7,features / organization: block size in pages
 Winbond,W25N02LVCBIG,cell_type,SLC,,datasheets/Winbond__W25N02LVxxxx_RevA_2026-03-24__852e8c.pdf,,64,"ONFI parameter page, byte 102 (bits per cell)"
 Winbond,W25N02LVCBIG,luns_per_ce,1,,datasheets/Winbond__W25N02LVxxxx_RevA_2026-03-24__852e8c.pdf,,64,"ONFI parameter page, byte 100 (LUNs)"
@@ -11500,8 +11535,11 @@ SkyHigh,S34ML02G1,bus_width,x8/x16,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-2
 SkyHigh,S34ML02G2,bus_width,x8/x16,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,4,"organization: x8 and x16, base part number"
 SkyHigh,S34ML04G1,bus_width,x8/x16,,datasheets/Cypress__S34ML01_02_04G1_RevV_3-20-18__f1e6c8.pdf,,5,"organization: x8 and x16, base part number"
 SkyHigh,S34ML04G2,bus_width,x8/x16,,datasheets/Infineon__S34ML01_02_04G2_RevN_8-30-16__efd766.pdf,,4,"organization: x8 and x16, base part number"
+SkyHigh,S34MS01G2,bus_width,x8/x16,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",4,"organization: x8 and x16, base part number [OCR]"
 SkyHigh,S34MS02G1,bus_width,x8/x16,,datasheets/skyh-s-a0009360095-1.pdf,,4,"organization: x8 and x16, base part number"
+SkyHigh,S34MS02G2,bus_width,x8/x16,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",4,"organization: x8 and x16, base part number [OCR]"
 SkyHigh,S34MS04G1,bus_width,x8/x16,,datasheets/skyh-s-a0009360095-1.pdf,,4,"organization: x8 and x16, base part number"
+SkyHigh,S34MS04G2,bus_width,x8/x16,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",4,"organization: x8 and x16, base part number [OCR]"
 Dosilicon,DSND8G08S3Q-IA,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3Q-ID,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
 Dosilicon,DSND8G08S3Q-JD,luns_per_ce,2,,datasheets/DSND8GXXX3Q_rev03.pdf,Rev.03 (Jul.09.2026),,ID bytes decoded with the datasheet's ID definition
@@ -13712,22 +13750,10 @@ SkyHigh,S34ML16G2,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel
 SkyHigh,S34ML16G2,vccq_min_v,n/a,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34ML16G2,vccq_max_v,n/a,,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34MS01G2,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
-SkyHigh,S34MS01G2,onfi_version,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS01G2,onfi_timing_mode,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS01G2,vccq_min_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-SkyHigh,S34MS01G2,vccq_max_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34MS02G1,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 SkyHigh,S34MS02G2,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
-SkyHigh,S34MS02G2,onfi_version,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS02G2,onfi_timing_mode,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS02G2,vccq_min_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-SkyHigh,S34MS02G2,vccq_max_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34MS04G1,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 SkyHigh,S34MS04G2,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
-SkyHigh,S34MS04G2,onfi_version,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS04G2,onfi_timing_mode,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-SkyHigh,S34MS04G2,vccq_min_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-SkyHigh,S34MS04G2,vccq_max_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34MS08G2,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 SkyHigh,S34MS08G2,vccq_min_v,n/a,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 SkyHigh,S34MS08G2,vccq_max_v,n/a,,datasheets/SkyHigh ONFI_S34MS08G2_Page_2KB_002_00515.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
@@ -13799,10 +13825,6 @@ Spansion,S34ML08G101TFI200,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a
 Spansion,S34MS01G100BHI000,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Spansion,S34MS01G104BHI010,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Spansion,S34MS01G200BHI000,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
-Spansion,S34MS01G200BHI000,onfi_version,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Spansion,S34MS01G200BHI000,onfi_timing_mode,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Spansion,S34MS01G200BHI000,vccq_min_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Spansion,S34MS01G200BHI000,vccq_max_v,n/a,,datasheets/Cypress__S34MS01G2_2G2_4G2_RevE_6-9-17__760212.pdf,"Rev *E (June 9, 2017)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Spansion,S34MS02G104BHI010,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Spansion,S34MS04G100TFI000,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 STMicroelectronics,NAND01GR3A,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
@@ -14099,6 +14121,7 @@ Toshiba,TC58NYG2S0HBAI6,onfi_timing_mode,n/a,,datasheets/DST_TC58NYG2S0HBAI6_TDE
 Toshiba,TC58NYG2S0HBAI6,vccq_min_v,n/a,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Toshiba,TC58NYG2S0HBAI6,vccq_max_v,n/a,,datasheets/DST_TC58NYG2S0HBAI6_TDE_EN_31447.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Toshiba,TC58NYG2S3EBAI5,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
+Toshiba,TC58V64FT,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Toshiba,TH58BVG2S3HBAI4,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Toshiba,TH58BVG3S0HBAI4,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Toshiba,TH58BVG3S0HBAI4,onfi_version,n/a,,Toshiba Kioxia/TH58BVG3S0HBAI4.PDF,2018-06-01C,,does not apply: the datasheet never mentions ONFI or a parameter page
@@ -14667,63 +14690,53 @@ Winbond,W25N02KVZEIUG,vccq_max_v,n/a,,datasheets/Winbond__W25N02KVxxIRU_Datashee
 Winbond,W25N02KWTBIR,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWTBIR,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWTBIR,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWTBIR,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWTBIR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWTBIR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWTBIR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWTBIR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWTBIRG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWTBIRG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWTBIRG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWTBIRG,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWTBIRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWTBIRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWTBIRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWTBIRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWTBIU,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWTBIU,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWTBIU,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWTBIU,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWTBIU,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWTBIU,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWTBIU,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWTBIU,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWTBIUG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWTBIUG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWTBIUG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWTBIUG,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWTBIUG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWTBIUG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWTBIUG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWTBIUG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEIR,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEIR,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEIR,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEIR,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEIR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEIR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEIR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEIR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEIRG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEIRG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEIRG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEIRG,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEIRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEIRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEIRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEIRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEIU,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEIU,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEIU,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEIU,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEIU,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEIU,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEIU,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEIU,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEIUG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEIUG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEIUG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEIUG,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEIUG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEIUG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEIUG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEIUG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEJR,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEJR,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEJR,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEJR,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEJR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEJR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEJR,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEJR,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02KWZEJRG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02KWZEJRG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02KWZEJRG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N02KWZEJRG,onfi_version,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions ONFI or a parameter page
-Winbond,W25N02KWZEJRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N02KWZEJRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N02KWZEJRG,vccq_min_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
+Winbond,W25N02KWZEJRG,vccq_max_v,n/a,,datasheets/W25N02KW_Ver.C_8-12-22.pdf,"Revision C (August 12, 2022)",,does not apply: the datasheet never mentions a separate I/O supply (VccQ) [OCR]
 Winbond,W25N02LVCBIG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N02LVCBIG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N02LVCBIG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes

@@ -1958,6 +1958,41 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **OCR for PDFs without usable text (user's request, 5.12.2026).** With `tesseract` installed:
+  - **The fallback:** the build reads a PDF whose text layer is missing (a scan) or
+    garbled (font encodings that come out as symbols) by OCR instead: each page at
+    300 dpi, in `text_cache/`, with a marker file. Values read from such text have
+    `[OCR]` in their rule in `filled_from_datasheets.csv`.
+  - **Opened this way:** the 5 PDFs of the stage-1 list "open the unreadable PDFs"
+    (Cypress `S34MS01G2_2G2_4G2`, two Micron files, two copies of Winbond `W25N02KW`).
+  - **Their results**, checked against the parts' other values:
+    - `S34MS…`: Vcc 1.7–1.95 V, 64 pages per block, t_PROG 300 µs, t_RC 45 ns;
+    - `W25N02KW`: 64 pages per block and 2048 blocks, which give its 2 Gb.
+  - **`n/a` undone where the readable text says otherwise:** cells set to `n/a` because
+    the garbled text "never mentioned" ONFI or VccQ are empty again where the OCR text
+    does mention them (`S34MS…`, `W25N02KW`'s ONFI version).
+  - **A new part from a scanned datasheet:** `TC58V64FT` (Toshiba, 64 Mbit, 1998), from
+    the user, joins like `TC58DVM92A3TA00`, as a part known from its datasheet only.
+    - **Only cross-checked values** are taken (`build_database.py`,
+      `toshiba_scanned_datasheets()`):
+      - each is read exactly once;
+      - "528 bytes × 16 pages × 1024 blocks" must give the stated 69,206,016 bits;
+      - the block size "(8K + 256) bytes" must give the spare;
+      - the supply "3.3V ±0.3V" and VccQ "3.0 V to 5.5 V" both stand in the AC
+        table's heading twice;
+      - the ID `98 E6` stands in the ID read waveform with its labels.
+    - **Left out:** values the OCR garbled (the features' supply line, the timing
+      tables).
+  - **Not used: OCR of ID tables in PDFs that have text.** Their IDs are drawn as
+    tables with a column per bit. At 300 and 450 dpi, OCR read `C8h` as `2h` and broke
+    the rows, so the IDs of XTX, Longsys, ESMT SPI and Micron SPI parts stay empty
+    rather than risk wrong bytes.
+  - **Result:**
+    - 1 new part (1,151 parts);
+    - 35 empty cells filled from OCR text (pages per block 14, block count 10, Vcc 6,
+      t_PROG 4, t_RC 1), with 3 `x8/x16` widths following;
+    - 26 `n/a` cells empty again;
+    - no stored value otherwise changed.
 - **More ID bytes from the text: other maker codes and two layouts (5.12.2026).** Many
   datasheets thought to lack an ID in their text did have one:
   - **Other maker codes.** Dosilicon's FMND parts use `F8h` (Fidelix's code); Eon's
