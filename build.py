@@ -45,7 +45,7 @@ NUMBER_COLUMNS = {
     "vcc_min_v", "vcc_max_v", "vccq_min_v", "vccq_max_v", "page_size_b", "oob_size_b",
     "pages_per_block", "block_count", "planes_per_lun", "luns_per_ce", "ce_count",
     "total_size_b", "total_size_with_oob_b", "onfi_timing_mode", "t_rc_ns", "t_wc_ns",
-    "t_r_us", "t_prog_us", "t_bers_ms", "spi_max_clock_mhz",
+    "t_r_us", "t_prog_us", "t_bers_ms", "spi_max_clock_mhz", "ecc_bits", "ecc_step_b",
 }
 
 

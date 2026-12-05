@@ -141,6 +141,14 @@ A program reading the JSON or CBOR file should accept a number or a two-element 
 here. In C, with QCBOR, the value's type is `QCBOR_TYPE_ARRAY` for a pair; see
 [`parser/nanddb_parse.c`](../parser/nanddb_parse.c) for how to step over it.
 
+### ECC
+
+| Column | Type | Meaning |
+|---|---|---|
+| `on_chip_ecc` | string | `yes` where the datasheet describes an ECC the part runs itself (internal, on-chip or on-die ECC, or an ECC enable bit); `no` for a parallel part whose datasheet states an ECC requirement for the host and never describes an on-chip ECC. |
+| `ecc_bits` | number | The ECC strength the datasheet states for the part's data: bits corrected per `ecc_step_b` bytes. The host's minimum requirement, or for a part with on-chip ECC, the strength of that ECC (`8`). |
+| `ecc_step_b` | number | The data bytes `ecc_bits` applies to (`512`). A sector stated with its spare bytes ("4bit/528Byte", "per 540 bytes") counts its data bytes only: 528 = 512 + 16. Empty where the datasheet gives a strength without a size ("On chip 8-Bit ECC"). |
+
 ### Other
 
 | Column | Type | Meaning |

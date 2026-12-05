@@ -15,6 +15,9 @@ Errors (exit status 1): values that can't all be right.
   bus width      parallel parts are x8, x16 or x8/x16; quad SPI parts x1/x2/x4 or x1;
                  octal SPI parts x8
   counts         planes_per_lun is 1 to 8; luns_per_ce and ce_count are 1 to 16
+  ecc            ecc_bits is a whole number from 1 to 72; ecc_step_b is 256 to 4096
+                 bytes, a power of two, and given only with ecc_bits; on_chip_ecc is
+                 yes or no
 
 Warnings (reported, not an error): values that disagree in the vendors' own
 datasheets.
@@ -95,6 +98,13 @@ def check(r):
     for c, most in (("planes_per_lun", 8), ("luns_per_ce", 16), ("ce_count", 16)):
         if g[c] is not None and not (g[c] == int(g[c]) and 1 <= g[c] <= most):
             err("counts", f"{c} is {r[c]}")
+    bits, step = num(r.get("ecc_bits")), num(r.get("ecc_step_b"))
+    if bits is not None and not (bits == int(bits) and 1 <= bits <= 72):
+        err("ecc", f"ecc_bits is {r['ecc_bits']}")
+    if step is not None and (step not in (256, 512, 1024, 2048, 4096) or bits is None):
+        err("ecc", f"ecc_step_b is {r['ecc_step_b']}" + ("" if bits is not None else " without ecc_bits"))
+    if r.get("on_chip_ecc") not in (None, "", "yes", "no"):
+        err("ecc", f"on_chip_ecc is {r['on_chip_ecc']}")
     if g["onfi_timing_mode"] is not None and g["t_rc_ns"]:
         lim = MODE_TRC.get(int(g["onfi_timing_mode"]))
         if lim and g["t_rc_ns"] > lim:

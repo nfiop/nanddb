@@ -35,6 +35,13 @@ function pair(a, b, sep) {
 
 const num = (v) => (blank(v) || isNA(v) ? null : +v);
 
+// "8 / 512 · on-chip": the ECC strength, and whether the part runs it itself
+function ecc(r) {
+  const on = r.on_chip_ecc === "yes" ? ` <span class="muted">on-chip</span>` : "";
+  if (blank(r.ecc_bits)) return on ? `<span class="muted">on-chip</span>` : "";
+  return `${esc(r.ecc_bits)} / ${blank(r.ecc_step_b) ? "?" : esc(r.ecc_step_b)}${on}`;
+}
+
 // The compact view's columns: label, how to show a part's value, what to sort by.
 const COMPACT = [
   { key: "vendor", label: "Vendor" },
@@ -47,6 +54,7 @@ const COMPACT = [
   { key: "page", label: "Page + spare", show: (r) => pair(r.page_size_b, r.oob_size_b, " + "), sortv: (r) => num(r.page_size_b), cls: "num", title: "page_size_b + oob_size_b, in bytes" },
   { key: "pages_per_block", label: "Pages/block", cls: "num" },
   { key: "block_count", label: "Blocks", cls: "num" },
+  { key: "ecc", label: "ECC", show: (r) => ecc(r), sortv: (r) => num(r.ecc_bits), cls: "num", title: "ecc_bits / ecc_step_b, and on_chip_ecc" },
   { key: "id_bytes", label: "ID bytes", cls: "mono" },
   { key: "package", label: "Package", cls: "wrap" },
 ];

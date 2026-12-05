@@ -1975,6 +1975,41 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **ECC columns (user's request, 5.12.2026).** Three new columns (described in
+  `database_structure.md`, "ECC"): `on_chip_ecc`, `ecc_bits`, `ecc_step_b`.
+  - **What is read:** statements of an ECC strength, "N bit(s) per/for each S bytes" in
+    its forms ("4bit/528Byte", "8-bit ECC per (512+28)B", "8bit ECC for each sector
+    (512bytes + 32bytes)", "8 bit correction per 512 Bytes is necessary"), and the ONFI
+    parameter page's byte 112 (bits of ECC correctability per 512 bytes; 00h and FFh
+    give nothing). "On chip 8-Bit ECC" gives the strength without a step.
+  - **Not read:** an ID byte's "ECC Level" key (it lists every level with its code),
+    block-0 guarantees ("valid block up to 1K cycles with 1-bit ECC"), revision-history
+    lines, statements for one temperature grade, and steps in words (x16 parts'
+    "4bit/256Word").
+  - **Which statement counts:** a stated requirement ("ECC Requirement", "minimum
+    required ECC", "is required", the parameter page) before the ECC an endurance or
+    retention figure assumes, before any other mention. Within that tier the datasheet
+    must state one strength; several go to stage 2 (none did).
+  - **The step** is in data bytes: a sector given with its spare ("528 bytes", "540
+    bytes") counts the largest power of two within it, as 528 = 512 + 16 data + spare.
+  - **`on_chip_ecc`:** `yes` where the datasheet describes an internal, on-chip, on-die,
+    built-in or embedded ECC, "ECC logic on the chip", or an ECC enable bit (`ECC-E`,
+    `ECC_EN`); a row of an ID-byte table ("Internal ECC: ECC Disabled") doesn't count.
+    `no` only for a parallel part whose datasheet states an ECC requirement and never
+    describes an on-chip ECC. An SPI part is never set to `no` by this rule.
+  - **Result:** filled `ecc_bits` for 885 parts (840 with `ecc_step_b`) and
+    `on_chip_ecc` for 898 (495 `yes`, 403 `no`); no other value changed.
+  - **Checked against Linux:** 208 SPI parts match an entry of Linux's SPI NAND tables
+    (`NAND_ECCREQ`, Linux 7.4-rc5). 197 agree. 11 differ, each on the datasheet's own
+    statement, which wins (principle 1):
+    - Alliance `AS5F34G04SND…` (4 parts): the C-die datasheet's parameter page gives
+      08h, 8 bits; Linux has 4. These parts' IDs also differ from the Linux entry (see
+      `linux_spi_nand_missing.md`).
+    - XTX `XT26G04D-B` and its family (7 parts): the datasheets base their endurance on
+      "14bit/520bytes ECC"; Linux has 8 bits per 512.
+  - **Checks:** `check_consistency.py` checks the values (`ecc_bits` 1 to 72,
+    `ecc_step_b` a power of two from 256 to 4096 given only with `ecc_bits`,
+    `on_chip_ecc` yes or no). The website's table has an ECC column.
 - **New files from the user (5.12.2026).**
   - **Kioxia's product list:** two pages of a Kioxia brochure ("SPECIFICATIONS, Product
     List", downloaded from Arrow.com), now a source (`Kioxia/kioxia-product-list.pdf`,
