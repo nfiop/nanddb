@@ -123,4 +123,32 @@ policy above, and anything uncertain is left for a person to check.
 
 ## License
 
-See [LICENSE.md](LICENSE.md). The demo parser in `parser/` is under the MIT License.
+This is NOT a fully open-source project per the OSI, as it's a custom license that
+does restrict commerical usage somewhat.
+
+Currently, this is the only exception in nfiop project, as all other projects are
+licensed under an OSI-approved license.
+
+For more details, please see [LICENSE.md](LICENSE.md).
+
+Generally speaking, you're allowed to incorporate this into your own project, either
+open source or not, and sell that project of yours with database being integrated.
+
+You're not required to give any changes back, but you must retain proper attribution.
+
+The demo parser in `parser/` is licensed under the MIT License.
+
+### Why this is not using an open-source license for the database?
+
+I worked quite hard on finding datasheets, write a generally comprehensive database
+schema and taking care of many manual hard-work tasks around this repository.
+
+Even with Claude Code, the hard part is still manually reviewing changes and ensuring
+the database stays consistent and accurate as much as possible.
+
+Therefore, I didn't want someone to take this database and start selling it without
+doing any useful innovation around this database.
+
+Regardless of that, I'd like to see this database being adopted in commerical and non
+commercial products that do something useful for the world related the NAND flash memories.
+
