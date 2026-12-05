@@ -132,6 +132,12 @@ def draft(group, entries):
     idb = [int(x, 16) for x in r["id_bytes"].split()]
     maker, dev = idb[0], idb[1:]
     drivers = sorted({e["file"] for e in entries if maker in e["makers"]})
+    if len(drivers) > 1:
+        # a maker code shared by several drivers (C8h: GigaDevice and ESMT): the driver
+        # named after the part's vendor
+        vendor = re.sub(r"[^a-z]", "", r["vendor"].lower())
+        named = [d for d in drivers if d[:-2] in vendor or vendor.startswith(d[:-2])]
+        drivers = named or drivers
     mine = [e for e in entries if e["file"] in drivers]
     notes = []
     # read-ID method: the driver's, or a TODO where it uses several

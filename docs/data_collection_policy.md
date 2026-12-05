@@ -1975,6 +1975,25 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Kernel patches from the drafts (user's request, 6.12.2026).** The SPI drafts were
+  turned into ten Linux patches, each entry checked against its datasheet; they are kept
+  outside the repository (not sent). Checking them found errors in the drafts, which
+  came from the database, so they are listed here to fix:
+  - `W25N01KW`: 96 spare bytes (64 + 32 of ECC parity, "(2048+64 Byte) + 32 Byte"), not
+    64.
+  - Alliance `AS5F31G04SND`: 4-bit ECC (its datasheet gives 4-bit for the 2048+64 part,
+    8-bit for the others), not 8; rev B `AS5F32G04SNDB`/`AS5F34G04SNDB`: 2048+64 pages
+    and 4-bit ECC, not 2048+128.
+  - Etron `EM73D044VCR`, `EM73E044VCG`: 4-bit ECC, not 8 (the datasheets cover an 8-bit
+    and a 4-bit part each).
+  - Dosilicon `DS35x2GA`, `DS35x2GB`: two planes (a plane-select bit in the column
+    address), although their parameter pages say 00h for the interleaved address bits.
+  - XTX `XT26G0xC`: the minimum valid blocks ("Minimum number of valid blocks (NVB) 1004
+    Total available blocks per die 1024") and the ECC ("8 bit ECC option, per 512
+    bytes") are stated in forms the readers don't read yet.
+  The drafts generator also put the two GigaDevice IDs under "no driver": maker code
+  C8h is shared by `gigadevice.c` and `esmt.c`, and it now takes the driver named after
+  the part's vendor.
 - **The consistency warnings checked (user's request, 6.12.2026).**
   `check_consistency.py` warned for 44 parts whose ONFI timing mode allows a shorter read
   cycle than their `t_rc_ns`. Each was checked in its datasheet:
