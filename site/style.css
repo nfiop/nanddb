@@ -137,6 +137,24 @@ button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(
 #parts tbody tr:hover td { background: var(--hover); }
 .empty { padding: 32px; text-align: center; color: var(--muted); }
 
+/* ------------------------------------------------------------ ID lookup */
+.lookup { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.lookup summary { cursor: pointer; padding: 8px 12px; font-size: 14px; font-weight: 600; }
+.lookup[open] summary { border-bottom: 1px solid var(--line); }
+.lookup-body { padding: 10px 12px 12px; display: grid; gap: 8px; font-size: 14px; }
+.lookup-body label { color: var(--muted); font-size: 13px; }
+.lookup-body input { font: 15px var(--mono); padding: 7px 10px; border: 1px solid var(--line-strong); border-radius: 6px;
+  background: var(--bg); color: var(--fg); max-width: 420px; }
+#lk-out .lk-note { color: var(--muted); font-size: 13px; margin: 2px 0; }
+#lk-out .lk-table { max-height: 320px; overflow: auto; }
+#lk-out table { border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+#lk-out th, #lk-out td { text-align: left; padding: 4px 12px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+#lk-out th { color: var(--muted); font-weight: 600; font-size: 12px; }
+#lk-out .hit { background: var(--accent-soft); border-radius: 3px; }
+#lk-out .lin-ok { color: var(--accent); }
+#lk-out .lin-no { color: #b4532a; }
+@media (prefers-color-scheme: dark) { #lk-out .lin-no { color: #e39a6f; } }
+
 /* ------------------------------------------------------------ part detail */
 dialog#detail {
   width: min(920px, calc(100vw - 32px));

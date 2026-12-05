@@ -194,6 +194,10 @@ push to `master`. It has:
     from `device_to_datasheet.csv`. The datasheets are named, not linked.
   - **Links:** the filters, sort order and open part are kept in the address, so a view
     or a part can be linked to.
+  - **ID lookup:** paste the bytes a READ ID returns, and see every part whose ID matches
+    (in full, or as far as the shorter of the two goes), with its status in the Linux
+    reports; and the maker code's vendors and, for a parallel chip, what the classic
+    device code means.
   - **Downloads:** the whole database (CSV, JSON, CBOR), `ic_packages.csv`, and the
     parts currently shown, as CSV.
 - **The documents**, rendered from Markdown: this one, the data collection policy,

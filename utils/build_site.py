@@ -16,6 +16,10 @@ which loads these files, written here beside it:
                                   device_to_datasheet.csv and filled_from_datasheets.csv
                                   (file names and pages only, as in those files)
   meta.json                       part and vendor counts, build date and commit
+  lookup.json                     for the ID lookup: the vendors of each maker code
+                                  and the classic device-code rule (utils/check_ids.py),
+                                  and each part's status in the Linux reports
+                                  (docs/linux_spi_status.csv, docs/linux_parallel_status.csv)
 
 and these documents, rendered from Markdown (the package markdown-it-py):
 
@@ -235,6 +239,23 @@ def main():
           "built": datetime.date.today().isoformat(),
           "commit": (os.environ.get("GITHUB_SHA") or git("rev-parse", "HEAD"))[:7],
           "repo": REPO, "branch": BRANCH}, "meta.json")
+
+    sys.path.insert(0, str(ROOT / "utils"))
+    import check_ids
+    makers = {}
+    for vendor, codes in check_ids.MAKERS.items():
+        for c in codes:
+            makers.setdefault(c, []).append(vendor)
+    linux = {}
+    for name in ("linux_spi_status.csv", "linux_parallel_status.csv"):
+        f = ROOT / "docs" / name
+        if f.exists():
+            with open(f, encoding="utf-8", newline="") as fh:
+                for r in csv.DictReader(fh):
+                    linux[r["vendor"] + "\t" + r["device_name"]] = [r["status"], r["linux_entries"]]
+    dump({"makers": {c: sorted(v) for c, v in sorted(makers.items())}, "own_codes": sorted(check_ids.OWN_CODES),
+          "size": check_ids._SIZE, "kind": {k: list(v) for k, v in check_ids._KIND.items()}, "linux": linux},
+         "lookup.json")
 
     for src, (name, _) in DOCS.items():
         title, body, toc = render((ROOT / src).read_text(encoding="utf-8"), src)

@@ -149,6 +149,7 @@ function saveURL(part) {
   const u = new URLSearchParams();
   for (const [k, v] of Object.entries(f)) if (v) u.set(k, v === true ? "1" : v);
   if (S.all) u.set("cols", "all");
+  if ($("lk-id").value.trim()) u.set("id_lookup", $("lk-id").value.trim());
   if (S.sort.key !== "vendor" || S.sort.dir !== 1) u.set("sort", (S.sort.dir < 0 ? "-" : "") + S.sort.key);
   const open = part !== undefined ? part : new URLSearchParams(location.search).get("part");
   if (open) u.set("part", open);
@@ -163,6 +164,7 @@ function loadURL() {
     $(id).value = u.get(k) || "";
   }
   $("f-id").checked = u.get("id") === "1";
+  if (u.get("id_lookup")) { $("lk-id").value = u.get("id_lookup"); $("lookup").open = true; }
   S.all = u.get("cols") === "all";
   const s = u.get("sort");
   if (s) S.sort = { key: s.replace(/^-/, ""), dir: s.startsWith("-") ? -1 : 1 };
@@ -244,6 +246,82 @@ function findPart(key) {
   return S.rows.find((r) => r.vendor === v && r.device_name === d) || null;
 }
 
+// ------------------------------------------------------------------ ID lookup
+// lookup.json (utils/build_site.py): maker codes, the classic device-code rule, and each
+// part's status in the Linux reports.
+const LINUX = {
+  "supported": ["ok", "Linux: supported"], "name-only": ["ok", "Linux: probably supported (by name)"],
+  "missing-id": ["no", "Linux: missing"], "id-differs": ["no", "Linux: missing (its entry is another die)"],
+  "missing-noid": ["no", "Linux: probably missing"], "misdetected": ["no", "Linux: detected as another device"],
+  "detected": ["ok", "Linux: detected (ID table)"], "detected-differently": ["no", "Linux: detected, other geometry"],
+};
+
+function parseId(s) {
+  const t = s.replace(/0x/gi, " ").replace(/[^0-9a-f]/gi, " ").trim();
+  if (!t) return [];
+  const parts = t.split(/\s+/);
+  const bytes = parts.length === 1 && parts[0].length > 2 ? parts[0].match(/../g) || [] : parts;
+  return bytes.every((b) => /^[0-9a-f]{1,2}$/i.test(b)) ? bytes.map((b) => b.toUpperCase().padStart(2, "0")) : null;
+}
+
+function linuxText(r) {
+  const st = S.lookup && S.lookup.linux[`${r.vendor}\t${r.device_name}`];
+  if (st && LINUX[st[0]]) {
+    const [cls, txt] = LINUX[st[0]];
+    return `<span class="lin-${cls}">${txt}</span>${st[1] ? ` <span class="muted">(${esc(st[1])})</span>` : ""}`;
+  }
+  if (r.interface === "parallel" && !blank(r.onfi_version) && !isNA(r.onfi_version)) return `<span class="lin-ok">Linux: reads its ONFI parameter page</span>`;
+  return "";
+}
+
+function classic(code) {
+  const L = S.lookup;
+  const hi = code >> 4, lo = code & 15;
+  if (!(hi in L.kind) || !(lo in L.size) || (hi === 15 && lo !== 1 && lo !== 2) || (hi === 13 && (lo === 1 || lo === 2))) return null;
+  const [v, w] = L.kind[hi];
+  return `${L.size[lo]} MiB per chip enable, ${v} V, ${w}`;
+}
+
+function renderLookup() {
+  const out = $("lk-out");
+  const id = parseId($("lk-id").value);
+  if (id === null) { out.innerHTML = `<p class="lk-note">Type hex bytes, e.g. <code>EF AA 21</code>.</p>`; return; }
+  if (id.length < 2) { out.innerHTML = id.length ? `<p class="lk-note">Add the device byte (at least two bytes).</p>` : ""; return; }
+  const hits = [];
+  for (const r of S.rows) {
+    if (blank(r.id_bytes) || isNA(r.id_bytes)) continue;
+    const db = r.id_bytes.split(" ");
+    const n = Math.min(db.length, id.length);
+    if (n < 2 || db.slice(0, n).join(" ") !== id.slice(0, n).join(" ")) continue;
+    hits.push({ r, n, kind: db.length === id.length ? "the same ID" : db.length < id.length ? `the first ${n} bytes (the database has ${db.length})` : `the ${n} bytes typed (the database has ${db.length})` });
+  }
+  hits.sort((a, b) => b.n - a.n || a.r.vendor.localeCompare(b.r.vendor) || a.r.device_name.localeCompare(b.r.device_name, undefined, { numeric: true }));
+  let h = "";
+  const makers = (S.lookup && S.lookup.makers[id[0]]) || [];
+  h += `<p class="lk-note">Maker code <code>${id[0]}</code>: ${makers.length ? esc(makers.join(", ")) : "not a maker code of the database's vendors"}.`;
+  // the classic device-code table is for parallel chips: not shown when every match is SPI
+  if (S.lookup && !S.lookup.own_codes.includes(id[0]) && !(hits.length && hits.every((x) => (x.r.interface || "").startsWith("SPI")))) {
+    const c = classic(parseInt(id[1], 16));
+    if (c) h += ` If it is a parallel chip, the classic device code <code>${id[1]}</code> means ${c}.`;
+  }
+  h += "</p>";
+  if (!hits.length) {
+    h += `<p class="lk-note">No part in the database has this ID.</p>`;
+  } else {
+    h += `<p class="lk-note">${hits.length} part${hits.length > 1 ? "s" : ""} with a matching ID${hits.length > 50 ? " (the first 50 shown)" : ""}:</p>`;
+    h += `<div class="lk-table"><table><thead><tr><th>Part</th><th>ID bytes</th><th>Matches</th><th>Density</th><th>Interface</th><th>Linux</th></tr></thead><tbody>`;
+    for (const { r, n, kind } of hits.slice(0, 50)) {
+      const db = r.id_bytes.split(" ");
+      const idHtml = `<span class="hit">${db.slice(0, n).join(" ")}</span>${db.length > n ? " " + db.slice(n).join(" ") : ""}`;
+      h += `<tr><td><a href="${esc(partURL(r))}" data-lk="${esc(r.vendor + "/" + r.device_name)}"><span class="muted">${esc(r.vendor)}</span> <span class="mono">${esc(r.device_name)}</span></a></td>` +
+        `<td class="mono">${idHtml}</td><td>${kind}</td><td>${blank(r.total_size_b) ? cell(r.datasheet_capacity) : bits(r.total_size_b)}</td>` +
+        `<td>${esc(r.interface || "")}</td><td>${linuxText(r)}</td></tr>`;
+    }
+    h += "</tbody></table></div>";
+  }
+  out.innerHTML = h;
+}
+
 // ------------------------------------------------------------------ CSV of the shown parts
 function csvOf(rows) {
   const keys = Object.keys(S.rows[0]);
@@ -264,6 +342,7 @@ async function start() {
   const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); });
   try {
     [S.rows, S.cols, S.meta] = await Promise.all([get("database.json"), get("columns.json"), get("meta.json")]);
+    S.lookup = await get("lookup.json").catch(() => null);
   } catch (e) {
     $("summary").textContent = `The database couldn't be loaded (${e.message}).`;
     return;
@@ -281,6 +360,7 @@ async function start() {
 
   const part = loadURL();
   render();
+  if ($("lk-id").value) renderLookup();
   if (part) openPart(findPart(part));
 
   $("filters").addEventListener("input", render);
@@ -303,6 +383,13 @@ async function start() {
     const a = e.currentTarget;
     if (a.href.startsWith("blob:")) URL.revokeObjectURL(a.href);
     a.href = URL.createObjectURL(new Blob([csvOf(S.shown)], { type: "text/csv" }));
+  });
+  $("lk-id").addEventListener("input", () => { renderLookup(); saveURL(); });
+  $("lk-out").addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-lk]");
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    openPart(findPart(a.dataset.lk));
   });
   $("d-close").addEventListener("click", () => $("detail").close());
   $("detail").addEventListener("close", () => saveURL(""));

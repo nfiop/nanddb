@@ -30,6 +30,15 @@
     <p id="summary">Loading the database…</p>
   </div>
 
+  <details class="lookup" id="lookup">
+    <summary>Identify a chip by its ID bytes</summary>
+    <div class="lookup-body">
+      <label for="lk-id">ID bytes, as READ ID returns them (maker code first):</label>
+      <input type="text" id="lk-id" placeholder="EF AA 21, or 98 F1 80 15 72" autocomplete="off" spellcheck="false">
+      <div id="lk-out" aria-live="polite"></div>
+    </div>
+  </details>
+
   <form class="filters" id="filters" role="search" onsubmit="return false">
     <input type="search" id="q" name="q" placeholder="Part number, ID bytes or package" aria-label="Search part number, ID bytes or package" autocomplete="off" spellcheck="false">
     <select id="f-vendor" name="vendor" aria-label="Vendor"><option value="">All vendors</option></select>
