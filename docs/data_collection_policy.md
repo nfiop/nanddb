@@ -1975,6 +1975,19 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Draft Linux entries for missing SPI parts (user's request, 5.12.2026).**
+  `utils/linux_spinand_drafts.py` reads the `SPINAND_INFO()` tables of a Linux tree and
+  writes `docs/linux_spi_nand_drafts.md`: a draft entry for each SPI NAND ID the database
+  knows and Linux doesn't (70 IDs, 141 part numbers; Linux 7.4-rc5).
+  - **From the database:** the ID bytes after the maker code, `NAND_MEMORG()` (blocks per
+    LUN are the part's blocks over its LUNs; the physical spare, as Linux counts it) and
+    `NAND_ECCREQ()`.
+  - **Not from the database, marked in each draft:** the read-ID method (the driver's),
+    the operation variants, flags and ECC info (copied from the most similar entry of the
+    same driver), and the maximum bad blocks per LUN (copied only where that entry has
+    the same number of blocks, else `TODO`).
+  - **Not drafted:** an ID whose parts differ in the database (XTX `0B 15`).
+  - The drafts are a starting point for a kernel patch: nothing is sent upstream.
 - **Timings and internal layout (user's request, 5.12.2026).** More readers, and fixes
   found on the way.
   - **Fixes to how datasheets are read:**

@@ -4,6 +4,8 @@
 
 A comparison of this database's SPI NAND parts with the SPI NAND drivers of Linux 7.4-rc5 (`drivers/mtd/nand/spi/`, commit fe6ff8d5d (2026-11-29)). Database: as of 5.12.2026, 403 SPI parts (quad and octal). Linux lists 133 SPI NAND devices from 16 manufacturers.
 
+Draft Linux entries for the parts missing with a known ID, generated from the database: [linux_spi_nand_drafts.md](linux_spi_nand_drafts.md).
+
 ## How parts were matched
 
 Linux identifies an SPI NAND by its ID: it reads the ID three ways (no dummy byte, an address byte, a dummy byte), and the first manufacturer table with an entry for that maker code and those device bytes, read that way, decides the device. So a part counts as **supported** when its ID bytes in the database match a kernel entry's maker code and device bytes, whatever the kernel calls it.

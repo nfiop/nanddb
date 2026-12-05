@@ -189,8 +189,8 @@ push to `master`. It has:
   - **Downloads:** the whole database (CSV, JSON, CBOR), `ic_packages.csv`, and the
     parts currently shown, as CSV.
 - **The documents**, rendered from Markdown: this one, the data collection policy,
-  `part_numbers/README.md`, the Linux SPI NAND report, and the IC package list as a
-  table. Links between them point to their pages; links to other files point to GitHub.
+  `part_numbers/README.md`, the Linux SPI NAND report and its draft Linux entries, and the
+  IC package list as a table. Links between them point to their pages; links to other files point to GitHub.
 
 To build and look at it locally (it needs `pip install markdown-it-py`):
 
