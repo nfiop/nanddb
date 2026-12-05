@@ -1,8 +1,8 @@
 # SPI NAND parts missing from Linux
 
-**These results are true as of 30.11.2026.** Linux and the database both change, so parts listed here as missing may have been added since.
+**These results are true as of 5.12.2026.** Linux and the database both change, so parts listed here as missing may have been added since.
 
-A comparison of this database's SPI NAND parts with the SPI NAND drivers of Linux 7.4-rc5 (`drivers/mtd/nand/spi/`, commit fe6ff8d5d (2026-11-29)). Database: as of 30.11.2026, 397 SPI parts (quad and octal). Linux lists 133 SPI NAND devices from 16 manufacturers.
+A comparison of this database's SPI NAND parts with the SPI NAND drivers of Linux 7.4-rc5 (`drivers/mtd/nand/spi/`, commit fe6ff8d5d (2026-11-29)). Database: as of 5.12.2026, 403 SPI parts (quad and octal). Linux lists 133 SPI NAND devices from 16 manufacturers.
 
 ## How parts were matched
 
@@ -19,19 +19,20 @@ Linux identifies an SPI NAND by its ID: it reads the ID three ways (no dummy byt
 | Vendor | SPI parts | Supported by ID | Supported by name | Missing, ID known | Missing, ID unknown | Detected as another device |
 |---|---:|---:|---:|---:|---:|---:|
 | Alliance Memory | 21 | 1 | – | 20 | – | – |
-| Dosilicon | 33 | 7 | – | 16 | 10 | – |
+| Dosilicon | 33 | 7 | – | 26 | – | – |
 | ESMT | 13 | 4 | – | 1 | 7 | 1 |
 | Etron Technology | 24 | – | – | 22 | 2 | – |
 | GigaDevice | 6 | 4 | – | 2 | – | – |
 | ISSI | 14 | 6 | 4 | – | 4 | – |
+| Kioxia | 2 | 2 | – | – | – | – |
 | Longsys | 24 | 2 | 3 | 4 | 15 | – |
-| Macronix | 18 | 2 | 16 | – | – | – |
+| Macronix | 22 | 12 | 10 | – | – | – |
 | Micron | 21 | 12 | 8 | – | 1 | – |
 | SkyHigh | 3 | – | 3 | – | – | – |
 | Toshiba | 6 | 6 | – | – | – | – |
 | Winbond | 176 | 110 | 10 | 56 | – | – |
 | XTX | 38 | 19 | 5 | 12 | 2 | – |
-| **All** | **397** | **173** | **49** | **133** | **41** | **1** |
+| **All** | **403** | **185** | **43** | **143** | **31** | **1** |
 
 Counts are of part numbers. Many are orderable variants of one device (package, temperature grade), so the lists below group them by ID.
 
@@ -69,10 +70,12 @@ One row per device ID. Each needs a `SPINAND_INFO` entry in the vendor's driver 
 | ID | Parts | Density | Vcc | Page + spare | Note |
 |---|---|---|---|---|---|
 | `E5 22` | `DS35M2GA-A2B`, `DS35M2GA-A2E`, `DS35M2GA-IB`, `DS35M2GA-JB` | 2Gb | 1.8 V | 2048 + 64 |  |
+| `E5 62` | `DS35M2GBS-A1B`, `DS35M2GBS-A1E`, `DS35M2GBS-A2B`, `DS35M2GBS-A2E` and 1 more | 2Gb | 1.8 V | 2048 + 128 |  |
 | `E5 72` | `DS35Q2GA-A2B`, `DS35Q2GA-A2E`, `DS35Q2GA-IB`, `DS35Q2GA-JB` | 2Gb | 3.3 V | 2048 + 64 |  |
 | `E5 A1` | `DS35M1GB-IB`, `DS35M1GB-ID` | 1Gb | 1.8 V | 2048 + 128 |  |
 | `E5 A2` | `DS35M2GB-IB` | 2Gb | 1.8 V | 2048 + 128 |  |
 | `E5 A5` | `DS35M12B-IB` | 512Mb | 1.8 V | 2048 + 128 |  |
+| `E5 B2` | `DS35Q2GBS-A1B`, `DS35Q2GBS-A1E`, `DS35Q2GBS-A2B`, `DS35Q2GBS-A2E` and 1 more | 2Gb | 3.3 V | 2048 + 128 |  |
 | `E5 F1` | `DS35Q1GB-IB`, `DS35Q1GB-ID` | 1Gb | 3.3 V | 2048 + 128 |  |
 | `E5 F2` | `DS35Q2GB-IB` | 2Gb | 3.3 V | 2048 + 128 |  |
 | `E5 F5` | `DS35Q12B-IB` | 512Mb | 3.3 V | 2048 + 128 |  |
@@ -154,8 +157,6 @@ No ID in the database (the datasheet's ID table wasn't read, or isn't there) and
 
 | Vendor | Parts | Density | Vcc |
 |---|---|---|---|
-| Dosilicon | `DS35M2GBS-A1B`, `DS35M2GBS-A1E`, `DS35M2GBS-A2B`, `DS35M2GBS-A2E` and 1 more | 2Gb | 1.8 V |
-| Dosilicon | `DS35Q2GBS-A1B`, `DS35Q2GBS-A1E`, `DS35Q2GBS-A2B`, `DS35Q2GBS-A2E` and 1 more | 2Gb | 3.3 V |
 | ESMT | `F50D2G41XA(2B)`, `F50D2G41XA(2BE)` | 2Gb | 1.8 V |
 | ESMT | `F50D4G41XB(2X)`, `F50D4G41XB(2XE)` | 4Gb | 1.8 V |
 | ESMT | `F50L2G41XA(2B)`, `F50L2G41XA(2BE)` | 2Gb | 3.3 V |
@@ -189,8 +190,10 @@ Parts the kernel supports, where its entry's geometry differs from the database.
 | `TC58CVG0S3HRAIG` (toshiba.c) | `TC58CVG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CVG1S3HRAIG` (toshiba.c) | `TC58CVG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CVG2S0HRAIG` (toshiba.c) | `TC58CVG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CVG2S0HRAIJ` (toshiba.c) | `TC58CVG2S0HRAIJ` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG0S3HRAIG` (toshiba.c) | `TC58CYG0S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG1S3HRAIG` (toshiba.c) | `TC58CYG1S3HQAIE` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
+| `TC58CYG1S3HRAIJ` (toshiba.c) | `TC58CYG1S3HRAIJ` | spare 64 | spare 128 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 | `TC58CYG2S0HRAIG` (toshiba.c) | `TC58CYG2S0HQAIE` | spare 128 | spare 256 | The datasheet states the database's page + spare, and its parameter page the same spare: the database is right. The kernel matches this ID to the HRAIG die, with twice the spare. |
 
 ## Supported
@@ -227,26 +230,26 @@ For reference, the kernel entries that the database's parts matched, and how man
 | `MT29F4G01ABBFD` | `2C 35` | 2 | ID |
 | `MT29F8G01ADAFD` | `2C 46` | 1 | name |
 | `MT29F8G01ADBFD` | `2C 47` | 1 | name |
-| `MX35LF1G24AD` | `C2 14 03` | 1 | name |
+| `MX35LF1G24AD` | `C2 14 03` | 1 | ID |
 | `MX35LF1GE4AB` | `C2 12` | 2 | ID, name |
 | `MX35LF2G14AC` | `C2 20` | 1 | ID |
-| `MX35LF2G24AD` | `C2 24 03` | 1 | name |
-| `MX35LF2G24AD-Z4I8` | `C2 64 03` | 1 | name |
+| `MX35LF2G24AD` | `C2 24 03` | 2 | ID |
+| `MX35LF2G24AD-Z4I8` | `C2 64 03` | 2 | ID |
 | `MX35LF2GE4AD` | `C2 26 03` | 1 | name |
-| `MX35LF4G24AD` | `C2 35 03` | 1 | name |
-| `MX35LF4G24AD-Z4I8` | `C2 75 03` | 1 | name |
+| `MX35LF4G24AD` | `C2 35 03` | 2 | ID |
+| `MX35LF4G24AD-Z4I8` | `C2 75 03` | 2 | ID |
 | `MX35LF4GE4AD` | `C2 37 03` | 1 | name |
 | `MX35UF1G14AC` | `C2 90` | 1 | name |
-| `MX35UF1G24AD` | `C2 94 03` | 1 | name |
+| `MX35UF1G24AD` | `C2 94 03` | 1 | ID |
 | `MX35UF1GE4AC` | `C2 92 01` | 1 | name |
 | `MX35UF1GE4AD` | `C2 96 03` | 1 | name |
 | `MX35UF2G14AC` | `C2 A0` | 1 | name |
-| `MX35UF2G24AD` | `C2 A4 03` | 1 | name |
-| `MX35UF2G24AD-Z4I8` | `C2 E4 03` | 1 | name |
+| `MX35UF2G24AD` | `C2 A4 03` | 2 | ID |
+| `MX35UF2G24AD-Z4I8` | `C2 E4 03` | 2 | ID |
 | `MX35UF2GE4AC` | `C2 A2 01` | 1 | name |
 | `MX35UF2GE4AD` | `C2 A6 03` | 1 | name |
-| `MX35UF4G24AD` | `C2 B5 03` | 1 | name |
-| `MX35UF4G24AD-Z4I8` | `C2 F5 03` | 1 | name |
+| `MX35UF4G24AD` | `C2 B5 03` | 2 | ID |
+| `MX35UF4G24AD-Z4I8` | `C2 F5 03` | 2 | ID |
 | `MX35UF4GE4AD` | `C2 B7 03` | 1 | name |
 | `S35ML01G300` | `01 14` | 1 | name |
 | `S35ML01G301` | `01 15` | 1 | name |
@@ -255,8 +258,10 @@ For reference, the kernel entries that the database's parts matched, and how man
 | `TC58CVG0S3HRAIG` | `98 C2` | 1 | ID |
 | `TC58CVG1S3HRAIG` | `98 CB` | 1 | ID |
 | `TC58CVG2S0HRAIG` | `98 CD` | 1 | ID |
+| `TC58CVG2S0HRAIJ` | `98 ED` | 1 | ID |
 | `TC58CYG0S3HRAIG` | `98 B2` | 1 | ID |
 | `TC58CYG1S3HRAIG` | `98 BB` | 1 | ID |
+| `TC58CYG1S3HRAIJ` | `98 DB` | 1 | ID |
 | `TC58CYG2S0HRAIG` | `98 BD` | 1 | ID |
 | `W25N01GV` | `EF AA 21` | 18 | ID |
 | `W25N01GW` | `EF BA 21` | 6 | ID |
@@ -281,10 +286,10 @@ For reference, the kernel entries that the database's parts matched, and how man
 | `XT26Q02D` | `0B 52` | 5 | ID, name |
 | `XT26Q04D` | `0B 53` | 4 | ID, name |
 
-51 kernel entries match no part in the database (parts the database doesn't list yet, e.g. from manufacturers it doesn't cover: ATO, FORESEE, Fudan Micro, HeYangTek, Paragon).
+49 kernel entries match no part in the database (parts the database doesn't list yet, e.g. from manufacturers it doesn't cover: ATO, FORESEE, Fudan Micro, HeYangTek, Paragon).
 
 ## Limits
 
-- Only parts with ID bytes can be confirmed either way; the database has none for 90 of its 397 SPI parts.
+- Only parts with ID bytes can be confirmed either way; the database has none for 74 of its 403 SPI parts.
 - A device can need more than an ID entry to work well (ECC status, OOB layout, quad modes); this report only checks that the kernel would identify it.
 - The kernel and the database spell some vendors differently (FORESEE is Longsys' brand).
