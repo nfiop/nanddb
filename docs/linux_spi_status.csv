@@ -1,0 +1,404 @@
+vendor,device_name,status,linux_entries
+Alliance Memory,AS5F11G04SNDC,missing-id,
+Alliance Memory,AS5F12G04SND,missing-id,
+Alliance Memory,AS5F12G04SNDC,missing-id,
+Alliance Memory,AS5F14G04SND,missing-id,
+Alliance Memory,AS5F14G04SNDC,missing-id,
+Alliance Memory,AS5F18G04SND,missing-id,
+Alliance Memory,AS5F18G04SNDB,missing-id,
+Alliance Memory,AS5F18G04SNDC,missing-id,
+Alliance Memory,AS5F31G04SND,missing-id,
+Alliance Memory,AS5F31G04SNDC,missing-id,
+Alliance Memory,AS5F32G04SND-08LIN,missing-id,
+Alliance Memory,AS5F32G04SNDA,missing-id,
+Alliance Memory,AS5F32G04SNDB,missing-id,
+Alliance Memory,AS5F32G04SNDC,missing-id,
+Alliance Memory,AS5F34G04SND-08LIN,supported,AS5F34G04SND
+Alliance Memory,AS5F34G04SNDA,id-differs,AS5F34G04SND
+Alliance Memory,AS5F34G04SNDB,id-differs,AS5F34G04SND
+Alliance Memory,AS5F34G04SNDC,id-differs,AS5F34G04SND
+Alliance Memory,AS5F38G04SND,missing-id,
+Alliance Memory,AS5F38G04SNDA,missing-id,
+Alliance Memory,AS5F38G04SNDC,missing-id,
+Dosilicon,DS35M12B-IB,missing-id,
+Dosilicon,DS35M1GA-A1B,supported,DS35M1GA
+Dosilicon,DS35M1GA-A2B,supported,DS35M1GA
+Dosilicon,DS35M1GA-IB,supported,DS35M1GA
+Dosilicon,DS35M1GB-IB,missing-id,
+Dosilicon,DS35M1GB-ID,missing-id,
+Dosilicon,DS35M2GA-A2B,missing-id,
+Dosilicon,DS35M2GA-A2E,missing-id,
+Dosilicon,DS35M2GA-IB,missing-id,
+Dosilicon,DS35M2GA-JB,missing-id,
+Dosilicon,DS35M2GB-IB,missing-id,
+Dosilicon,DS35M2GBS-A1B,missing-id,
+Dosilicon,DS35M2GBS-A1E,missing-id,
+Dosilicon,DS35M2GBS-A2B,missing-id,
+Dosilicon,DS35M2GBS-A2E,missing-id,
+Dosilicon,DS35M2GBS-IB,missing-id,
+Dosilicon,DS35Q12B-IB,missing-id,
+Dosilicon,DS35Q1GA-A1B,supported,DS35Q1GA
+Dosilicon,DS35Q1GA-A2B,supported,DS35Q1GA
+Dosilicon,DS35Q1GA-IB,supported,DS35Q1GA
+Dosilicon,DS35Q1GA-JB,supported,DS35Q1GA
+Dosilicon,DS35Q1GB-IB,missing-id,
+Dosilicon,DS35Q1GB-ID,missing-id,
+Dosilicon,DS35Q2GA-A2B,missing-id,
+Dosilicon,DS35Q2GA-A2E,missing-id,
+Dosilicon,DS35Q2GA-IB,missing-id,
+Dosilicon,DS35Q2GA-JB,missing-id,
+Dosilicon,DS35Q2GB-IB,missing-id,
+Dosilicon,DS35Q2GBS-A1B,missing-id,
+Dosilicon,DS35Q2GBS-A1E,missing-id,
+Dosilicon,DS35Q2GBS-A2B,missing-id,
+Dosilicon,DS35Q2GBS-A2E,missing-id,
+Dosilicon,DS35Q2GBS-IB,missing-id,
+ESMT,F50D1G41LB(2M),supported,F50D1G41LB
+ESMT,F50D1G41LC(2P),missing-id,
+ESMT,F50D2G41KA(2V),supported,F50D2G41KA GD5F1GQ5UExxG
+ESMT,F50D2G41XA(2B),missing-noid,
+ESMT,F50D2G41XA(2BE),missing-noid,
+ESMT,F50D4G41XB(2X),missing-noid,
+ESMT,F50D4G41XB(2XE),missing-noid,
+ESMT,F50L1G41LB(2M),supported,F50L1G41LB
+ESMT,F50L1G41LC(2P),supported,F50L1G41LC
+ESMT,F50L2G41KA(2V),misdetected,GD5F1GQ5RExxG
+ESMT,F50L2G41XA(2B),missing-noid,
+ESMT,F50L2G41XA(2BE),missing-noid,
+ESMT,F50L4G41XB(2X),missing-noid,
+Etron Technology,EM73C044VCF-H,missing-id,
+Etron Technology,EM73C044VCG-H,missing-noid,
+Etron Technology,EM73C044VCH-H,missing-id,
+Etron Technology,EM73D044VCO-H,missing-id,
+Etron Technology,EM73D044VCR-H,missing-id,
+Etron Technology,EM73D044VCS-H,missing-noid,
+Etron Technology,EM73D044VCT-H,missing-id,
+Etron Technology,EM73D044VCU-H,missing-id,
+Etron Technology,EM73E044VCE-H,missing-id,
+Etron Technology,EM73E044VCG-H,missing-id,
+Etron Technology,EM73E044VCJ-H,missing-id,
+Etron Technology,EM73E044VCK-H,missing-id,
+Etron Technology,EM73F044VCA-H,missing-id,
+Etron Technology,EM73F044VCB-H,missing-id,
+Etron Technology,EM73F044VCE-H,missing-id,
+Etron Technology,EM78C044VCF-H,missing-id,
+Etron Technology,EM78C044VCG-H,missing-id,
+Etron Technology,EM78D044VCG-H,missing-id,
+Etron Technology,EM78D044VCM-H,missing-id,
+Etron Technology,EM78E044VCA-H,missing-id,
+Etron Technology,EM78E044VCD-H,missing-id,
+Etron Technology,EM78E044VCE-H,missing-id,
+Etron Technology,EM78F044VCA-H,missing-id,
+Etron Technology,EM78F044VCC-H,missing-id,
+GigaDevice,GD5F1GM7RE,supported,GD5F1GM7RExxG GD5F1GM9RExxG
+GigaDevice,GD5F1GM7UE,supported,GD5F1GM7UExxG GD5F1GM9UExxG
+GigaDevice,GD5F2GM7RE,supported,GD5F2GM7RExxG
+GigaDevice,GD5F2GM7UE,supported,GD5F2GM7UExxG
+GigaDevice,GD5F4GM7RE,missing-id,
+GigaDevice,GD5F4GM7UE,missing-id,
+ISSI,IS37SML01G1,supported,GD5F1GQ5RExxH
+ISSI,IS37SML01G8B,missing-noid,
+ISSI,IS37SML02G8B,missing-noid,
+ISSI,IS37SML04G8B,supported,IS37/38SML04G8
+ISSI,IS37SMW01G8B,name-only,IS37/38SMW01G8B
+ISSI,IS37SMW02G8B,name-only,IS37/38SMW02G8B
+ISSI,IS37SMW04G8B,supported,IS37/38SMW04G8B
+ISSI,IS38SML01G1,supported,GD5F1GQ5RExxH
+ISSI,IS38SML01G8B,missing-noid,
+ISSI,IS38SML02G8B,missing-noid,
+ISSI,IS38SML04G8B,supported,IS37/38SML04G8
+ISSI,IS38SMW01G8B,name-only,IS37/38SMW01G8B
+ISSI,IS38SMW02G8B,name-only,IS37/38SMW02G8B
+ISSI,IS38SMW04G8B,supported,IS37/38SMW04G8B
+Kioxia,TC58CVG2S0HRAIJ,supported,TC58CVG2S0HRAIJ
+Kioxia,TC58CYG1S3HRAIJ,supported,TC58CYG1S3HRAIJ
+Longsys,F35SQA001G-WAT,name-only,F35SQA001G
+Longsys,F35SQA001G-WWR,name-only,F35SQA001G
+Longsys,F35SQA001G-WWT,name-only,F35SQA001G
+Longsys,F35SQA002G-WAT,supported,F35SQA002G
+Longsys,F35SQA002G-WWT,supported,F35SQA002G
+Longsys,F35SQA512M-VAT,missing-noid,
+Longsys,F35SQA512M-VWT,missing-noid,
+Longsys,F35SQA512M-WAT,missing-noid,
+Longsys,F35SQA512M-WWR,missing-noid,
+Longsys,F35SQA512M-WWT,missing-noid,
+Longsys,F35SQB004G-WAT,missing-id,
+Longsys,F35SQB004G-WWT,missing-id,
+Longsys,F35UQA001G-W2R,missing-noid,
+Longsys,F35UQA001G-WAT,missing-noid,
+Longsys,F35UQA001G-WWR,missing-noid,
+Longsys,F35UQA001G-WWT,missing-noid,
+Longsys,F35UQA002G-WAT,missing-id,
+Longsys,F35UQA002G-WWT,missing-id,
+Longsys,F35UQA512M-VAT,missing-noid,
+Longsys,F35UQA512M-VWR,missing-noid,
+Longsys,F35UQA512M-VWT,missing-noid,
+Longsys,F35UQA512M-WAT,missing-noid,
+Longsys,F35UQA512M-WWR,missing-noid,
+Longsys,F35UQA512M-WWT,missing-noid,
+Macronix,MX35LF1G24AD,supported,MX35LF1G24AD
+Macronix,MX35LF1GE4AB,name-only,MX35LF1GE4AB
+Macronix,MX35LF1GE4AB Z4IG,supported,MX35LF1GE4AB
+Macronix,MX35LF2G14AC,supported,MX35LF2G14AC
+Macronix,MX35LF2G24AD-Z4I,supported,MX35LF2G24AD
+Macronix,MX35LF2G24AD-Z4I8,supported,MX35LF2G24AD-Z4I8
+Macronix,MX35LF2GE4AD,name-only,MX35LF2GE4AD
+Macronix,MX35LF4G24AD-Z4I,supported,MX35LF4G24AD
+Macronix,MX35LF4G24AD-Z4I8,supported,MX35LF4G24AD-Z4I8
+Macronix,MX35LF4GE4AD,name-only,MX35LF4GE4AD
+Macronix,MX35UF1G14AC,name-only,MX35UF1G14AC
+Macronix,MX35UF1G24AD,supported,MX35UF1G24AD
+Macronix,MX35UF1GE4AC,name-only,MX35UF1GE4AC
+Macronix,MX35UF1GE4AD,name-only,MX35UF1GE4AD
+Macronix,MX35UF2G14AC,name-only,MX35UF2G14AC
+Macronix,MX35UF2G24AD-Z4I,supported,MX35UF2G24AD
+Macronix,MX35UF2G24AD-Z4I8,supported,MX35UF2G24AD-Z4I8
+Macronix,MX35UF2GE4AC,name-only,MX35UF2GE4AC
+Macronix,MX35UF2GE4AD,name-only,MX35UF2GE4AD
+Macronix,MX35UF4G24AD-Z4I,supported,MX35UF4G24AD
+Macronix,MX35UF4G24AD-Z4I8,supported,MX35UF4G24AD-Z4I8
+Macronix,MX35UF4GE4AD,name-only,MX35UF4GE4AD
+Micron,MT29F1G01ABAFD12-AAT:F,supported,MT29F1G01ABAFD
+Micron,MT29F1G01ABAFDSF-AAT:F,supported,MT29F1G01ABAFD
+Micron,MT29F1G01ABAFDSF-AUT:F,supported,MT29F1G01ABAFD
+Micron,MT29F1G01ABAFDWB-IT:F,supported,MT29F1G01ABAFD
+Micron,MT29F1G01ABBFD12-AAT:F,missing-noid,
+Micron,MT29F2G01ABAGD12-AAT:G,supported,MT29F2G01ABAGD
+Micron,MT29F2G01ABAGD12-AUT:G,supported,MT29F2G01ABAGD
+Micron,MT29F2G01ABAGDSF,supported,MT29F2G01ABAGD
+Micron,MT29F2G01ABAGDSF-AAT:G,supported,MT29F2G01ABAGD
+Micron,MT29F2G01ABAGDWB-IT:G,supported,MT29F2G01ABAGD
+Micron,MT29F2G01ABBGD12-AAT:G,name-only,MT29F2G01ABBGD
+Micron,MT29F2G01ABBGD12-AUT:G,name-only,MT29F2G01ABBGD
+Micron,MT29F2G01ABBGDSF,name-only,MT29F2G01ABBGD
+Micron,MT29F2G01ABBGDWB-IT:G,name-only,MT29F2G01ABBGD
+Micron,MT29F4G01ABAFD12-AAT:F,name-only,MT29F4G01ABAFD
+Micron,MT29F4G01ABAFD12-AUT:F,name-only,MT29F4G01ABAFD
+Micron,MT29F4G01ABAFDWB-IT:F,supported,MT29F4G01ABAFD
+Micron,MT29F4G01ABBFD12-AAT:F,supported,MT29F4G01ABBFD
+Micron,MT29F4G01ABBFD12-AUT:F,supported,MT29F4G01ABBFD
+Micron,MT29F8G01ADAFD12-AAT:F,name-only,MT29F8G01ADAFD
+Micron,MT29F8G01ADBFD12-AAT:F,name-only,MT29F8G01ADBFD
+SkyHigh,S35ML01G3,name-only,S35ML01G300 S35ML01G301
+SkyHigh,S35ML02G3,name-only,S35ML02G300
+SkyHigh,S35ML04G3,name-only,S35ML04G300
+Toshiba,TC58CVG0S3HQAIE,supported,TC58CVG0S3HRAIG
+Toshiba,TC58CVG1S3HQAIE,supported,TC58CVG1S3HRAIG
+Toshiba,TC58CVG2S0HQAIE,supported,TC58CVG2S0HRAIG
+Toshiba,TC58CYG0S3HQAIE,supported,TC58CYG0S3HRAIG
+Toshiba,TC58CYG1S3HQAIE,supported,TC58CYG1S3HRAIG
+Toshiba,TC58CYG2S0HQAIE,supported,TC58CYG2S0HRAIG
+Winbond,W25N01GVSFIG,supported,W25N01GV
+Winbond,W25N01GVSFIGG,supported,W25N01GV
+Winbond,W25N01GVSFIT,supported,W25N01GV
+Winbond,W25N01GVSFITG,supported,W25N01GV
+Winbond,W25N01GVTBIG,supported,W25N01GV
+Winbond,W25N01GVTBIGG,supported,W25N01GV
+Winbond,W25N01GVTBIT,supported,W25N01GV
+Winbond,W25N01GVTBITG,supported,W25N01GV
+Winbond,W25N01GVZEIG,supported,W25N01GV
+Winbond,W25N01GVZEIGG,supported,W25N01GV
+Winbond,W25N01GVZEIR,supported,W25N01GV
+Winbond,W25N01GVZEIRG,supported,W25N01GV
+Winbond,W25N01GVZEIT,supported,W25N01GV
+Winbond,W25N01GVZEITG,supported,W25N01GV
+Winbond,W25N01GVZEJG,supported,W25N01GV
+Winbond,W25N01GVZEJGG,supported,W25N01GV
+Winbond,W25N01GVZEJR,supported,W25N01GV
+Winbond,W25N01GVZEJRG,supported,W25N01GV
+Winbond,W25N01GWZEIG,supported,W25N01GW
+Winbond,W25N01GWZEIGG,supported,W25N01GW
+Winbond,W25N01GWZEIT,supported,W25N01GW
+Winbond,W25N01GWZEITG,supported,W25N01GW
+Winbond,W25N01GWZEJG,supported,W25N01GW
+Winbond,W25N01GWZEJGG,supported,W25N01GW
+Winbond,W25N01JWTBIG,supported,W25N01JW
+Winbond,W25N01JWTBIGG,supported,W25N01JW
+Winbond,W25N01JWTBIT,supported,W25N01JW
+Winbond,W25N01JWTBITG,supported,W25N01JW
+Winbond,W25N01JWTBJG,supported,W25N01JW
+Winbond,W25N01JWTBJGG,supported,W25N01JW
+Winbond,W25N01JWZEIG,supported,W25N01JW
+Winbond,W25N01JWZEIGG,supported,W25N01JW
+Winbond,W25N01JWZEIT,supported,W25N01JW
+Winbond,W25N01JWZEITG,supported,W25N01JW
+Winbond,W25N01JWZEJG,supported,W25N01JW
+Winbond,W25N01JWZEJGG,supported,W25N01JW
+Winbond,W25N01KVZEIE,supported,W25N01KV
+Winbond,W25N01KVZEIEG,supported,W25N01KV
+Winbond,W25N01KWZEIE,missing-id,
+Winbond,W25N01KWZEIEG,missing-id,
+Winbond,W25N01KWZEIG,missing-id,
+Winbond,W25N01KWZEIGG,missing-id,
+Winbond,W25N01KWZEIR,missing-id,
+Winbond,W25N01KWZEIRG,missing-id,
+Winbond,W25N01KWZEIT,missing-id,
+Winbond,W25N01KWZEITG,missing-id,
+Winbond,W25N01KWZEIU,missing-id,
+Winbond,W25N01KWZEIUG,missing-id,
+Winbond,W25N01KWZEJE,missing-id,
+Winbond,W25N01KWZEJEG,missing-id,
+Winbond,W25N01KWZEJG,missing-id,
+Winbond,W25N01KWZEJGG,missing-id,
+Winbond,W25N01KWZPIE,missing-id,
+Winbond,W25N01KWZPIEG,missing-id,
+Winbond,W25N01KWZPIG,missing-id,
+Winbond,W25N01KWZPIGG,missing-id,
+Winbond,W25N01KWZPIR,missing-id,
+Winbond,W25N01KWZPIRG,missing-id,
+Winbond,W25N01KWZPIT,missing-id,
+Winbond,W25N01KWZPITG,missing-id,
+Winbond,W25N01KWZPIU,missing-id,
+Winbond,W25N01KWZPIUG,missing-id,
+Winbond,W25N01KWZPJE,missing-id,
+Winbond,W25N01KWZPJEG,missing-id,
+Winbond,W25N01KWZPJG,missing-id,
+Winbond,W25N01KWZPJGG,missing-id,
+Winbond,W25N02JWTBIF,supported,W25N02JW
+Winbond,W25N02JWTBIFG,supported,W25N02JW
+Winbond,W25N02JWTBJF,supported,W25N02JW
+Winbond,W25N02JWTBJFG,supported,W25N02JW
+Winbond,W25N02JWZEIF,supported,W25N02JW
+Winbond,W25N02JWZEIFG,supported,W25N02JW
+Winbond,W25N02JWZEJF,supported,W25N02JW
+Winbond,W25N02JWZEJFG,supported,W25N02JW
+Winbond,W25N02KVTBIR,supported,W25N02KV
+Winbond,W25N02KVTBIRG,supported,W25N02KV
+Winbond,W25N02KVTBIU,supported,W25N02KV
+Winbond,W25N02KVTBIUG,supported,W25N02KV
+Winbond,W25N02KVZEIE,supported,W25N02KV
+Winbond,W25N02KVZEIEG,supported,W25N02KV
+Winbond,W25N02KVZEIR,supported,W25N02KV
+Winbond,W25N02KVZEIRG,supported,W25N02KV
+Winbond,W25N02KVZEIU,supported,W25N02KV
+Winbond,W25N02KVZEIUG,supported,W25N02KV
+Winbond,W25N02KWTBIR,name-only,W25N02KW
+Winbond,W25N02KWTBIRG,name-only,W25N02KW
+Winbond,W25N02KWTBIU,name-only,W25N02KW
+Winbond,W25N02KWTBIUG,name-only,W25N02KW
+Winbond,W25N02KWZEIR,name-only,W25N02KW
+Winbond,W25N02KWZEIRG,name-only,W25N02KW
+Winbond,W25N02KWZEIU,name-only,W25N02KW
+Winbond,W25N02KWZEIUG,name-only,W25N02KW
+Winbond,W25N02KWZEJR,name-only,W25N02KW
+Winbond,W25N02KWZEJRG,name-only,W25N02KW
+Winbond,W25N02LVCBIG,missing-id,
+Winbond,W25N02LVCBIGG,missing-id,
+Winbond,W25N02LVCEIG,missing-id,
+Winbond,W25N02LVCEIGG,missing-id,
+Winbond,W25N02LVCEIT,missing-id,
+Winbond,W25N02LVCEITG,missing-id,
+Winbond,W25N02LVCEJG,missing-id,
+Winbond,W25N02LVCEJGG,missing-id,
+Winbond,W25N02LWCBIG,missing-id,
+Winbond,W25N02LWCBIGG,missing-id,
+Winbond,W25N02LWCEIG,missing-id,
+Winbond,W25N02LWCEIGG,missing-id,
+Winbond,W25N02LWCEJG,missing-id,
+Winbond,W25N02LWCEJGG,missing-id,
+Winbond,W25N04KVTBIR,supported,W25N04KV
+Winbond,W25N04KVTBIRG,supported,W25N04KV
+Winbond,W25N04KVTBIU,supported,W25N04KV
+Winbond,W25N04KVTBIUG,supported,W25N04KV
+Winbond,W25N04KVTBJR,supported,W25N04KV
+Winbond,W25N04KVTBJRG,supported,W25N04KV
+Winbond,W25N04KVZEIR,supported,W25N04KV
+Winbond,W25N04KVZEIRG,supported,W25N04KV
+Winbond,W25N04KVZEIU,supported,W25N04KV
+Winbond,W25N04KVZEIUG,supported,W25N04KV
+Winbond,W25N04KVZEJR,supported,W25N04KV
+Winbond,W25N04KVZEJRG,supported,W25N04KV
+Winbond,W25N04KWTBIR,supported,W25N04KW
+Winbond,W25N04KWTBIRG,supported,W25N04KW
+Winbond,W25N04KWTBIU,supported,W25N04KW
+Winbond,W25N04KWTBIUG,supported,W25N04KW
+Winbond,W25N04KWZEIR,supported,W25N04KW
+Winbond,W25N04KWZEIRG,supported,W25N04KW
+Winbond,W25N04KWZEIU,supported,W25N04KW
+Winbond,W25N04KWZEIUG,supported,W25N04KW
+Winbond,W25N04KWZEJR,supported,W25N04KW
+Winbond,W25N04KWZEJRG,supported,W25N04KW
+Winbond,W25N04LVCBIG,missing-id,
+Winbond,W25N04LVCBIGG,missing-id,
+Winbond,W25N04LVCEIG,missing-id,
+Winbond,W25N04LVCEIGG,missing-id,
+Winbond,W25N04LVCEIT,missing-id,
+Winbond,W25N04LVCEITG,missing-id,
+Winbond,W25N04LWTBIG,supported,W25N04LW
+Winbond,W25N04LWTBIGG,supported,W25N04LW
+Winbond,W25N04LWTBJG,supported,W25N04LW
+Winbond,W25N04LWTBJGG,supported,W25N04LW
+Winbond,W25N04LWZEIG,supported,W25N04LW
+Winbond,W25N04LWZEIGG,supported,W25N04LW
+Winbond,W25N04LWZEJG,supported,W25N04LW
+Winbond,W25N04LWZEJGG,supported,W25N04LW
+Winbond,W25N08LVTBIG,missing-id,
+Winbond,W25N08LVTBIGG,missing-id,
+Winbond,W25N08LVZEIG,missing-id,
+Winbond,W25N08LVZEIGG,missing-id,
+Winbond,W25N08LWTBIG,supported,W25N08LW
+Winbond,W25N08LWTBIGG,supported,W25N08LW
+Winbond,W25N08LWZEIG,supported,W25N08LW
+Winbond,W25N08LWZEIGG,supported,W25N08LW
+Winbond,W25N512GVEIG,missing-id,
+Winbond,W25N512GVEIGG,missing-id,
+Winbond,W25N512GVEIT,missing-id,
+Winbond,W25N512GVEITG,missing-id,
+Winbond,W25N512GWEIR,supported,W25N512GW
+Winbond,W25N512GWEIRG,supported,W25N512GW
+Winbond,W25N512GWEIT,supported,W25N512GW
+Winbond,W25N512GWEITG,supported,W25N512GW
+Winbond,W35N02JWTBAC,supported,W35N02JW
+Winbond,W35N02JWTBACG,supported,W35N02JW
+Winbond,W35N02JWTBAF,supported,W35N02JW
+Winbond,W35N02JWTBAFG,supported,W35N02JW
+Winbond,W35N02JWTBKC,supported,W35N02JW
+Winbond,W35N02JWTBKCG,supported,W35N02JW
+Winbond,W35N02JWTBKF,supported,W35N02JW
+Winbond,W35N02JWTBKFG,supported,W35N02JW
+Winbond,W35N04JWTBAC,supported,W35N04JW
+Winbond,W35N04JWTBACG,supported,W35N04JW
+Winbond,W35N04JWTBAF,supported,W35N04JW
+Winbond,W35N04JWTBAFG,supported,W35N04JW
+Winbond,W35N04JWTBKC,supported,W35N04JW
+Winbond,W35N04JWTBKCG,supported,W35N04JW
+Winbond,W35N04JWTBKF,supported,W35N04JW
+Winbond,W35N04JWTBKFG,supported,W35N04JW
+XTX,XT26G01CBGIGA,missing-id,
+XTX,XT26G01CWSIGA,missing-id,
+XTX,XT26G01CWSIGT,missing-id,
+XTX,XT26G01DBGIGA,supported,XT26G01D
+XTX,XT26G01DLAIGA,supported,XT26G01D
+XTX,XT26G01DWSIGA,supported,XT26G01D
+XTX,XT26G01FWSIGA,missing-noid,
+XTX,XT26G02CWSIGA,missing-id,
+XTX,XT26G02DBGIGA,supported,XT26G02D
+XTX,XT26G02DLAIGA,supported,XT26G02D
+XTX,XT26G02DWSIGA,supported,XT26G02D
+XTX,XT26G02ELGIGA,missing-noid,
+XTX,XT26G04CWSIGA,missing-id,
+XTX,XT26G04CWSIGA-B,missing-id,
+XTX,XT26G04DWSIGA,supported,XT26G04D
+XTX,XT26G04DWSIGA-B,supported,XT26G04D
+XTX,XT26G08DWSIGA,missing-id,
+XTX,XT26G11CWSIGA,missing-id,
+XTX,XT26G11CWSIGA-B,missing-id,
+XTX,XT26G11DWSIGA,supported,XT26G11D
+XTX,XT26G12DWSIGA,supported,XT26G12D
+XTX,XT26G12DWSIGA-B,supported,XT26G12D
+XTX,XT26Q01DLAIGA,supported,XT26Q01D
+XTX,XT26Q01DWSIGA,supported,XT26Q01D
+XTX,XT26Q01DWSIGT,supported,XT26Q01D
+XTX,XT26Q01DWSIGT-B,name-only,XT26Q01D
+XTX,XT26Q02DBGIGA,supported,XT26Q02D
+XTX,XT26Q02DLAIGA,supported,XT26Q02D
+XTX,XT26Q02DWSIGA,supported,XT26Q02D
+XTX,XT26Q02DWSIGA-B,name-only,XT26Q02D
+XTX,XT26Q02DWSIGT-B,name-only,XT26Q02D
+XTX,XT26Q04DBGIGA,supported,XT26Q04D
+XTX,XT26Q04DBGIGA-B,name-only,XT26Q04D
+XTX,XT26Q04DWSIGA,supported,XT26Q04D
+XTX,XT26Q04DWSIGT-B,name-only,XT26Q04D
+XTX,XT26Q12DWSIGA,missing-id,
+XTX,XT26Q14DWSIGA,missing-id,
+XTX,XT26Q18DWSIGA,missing-id,

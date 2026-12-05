@@ -133,6 +133,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--linux", default=str(Path.home() / "linux"))
     ap.add_argument("-o", "--output", default=str(ROOT / "docs" / "linux_parallel_nand_missing.md"))
+    ap.add_argument("--status", help="also write each part's status to this CSV file")
     a = ap.parse_args()
     full, by_code = kernel_table(a.linux)
     with open(ROOT / "build" / "database.csv", encoding="utf-8", newline="") as fh:
@@ -242,6 +243,14 @@ def main():
           "- A part with an ONFI parameter page that the datasheet doesn't mention would also be detected; the "
           "database can't tell.", ""]
     Path(a.output).write_text("\n".join(o), encoding="utf-8")
+    if a.status:
+        names = {"ok": "detected", "differs": "detected-differently", "missing": "missing-id", "noid": "missing-noid"}
+        with open(a.status, "w", encoding="utf-8", newline="") as fh:
+            wr = csv.writer(fh, lineterminator="\n")
+            wr.writerow(["vendor", "device_name", "status", "linux_entries"])
+            for k, items in res.items():
+                for r, _, name, diff in items:
+                    wr.writerow([r["vendor"], r["device_name"], names[k], name or ""])
     print(f"Wrote {a.output}: {tot['n']} parts: {tot['ok']} as described, {tot['differs']} differently, "
           f"{tot['missing']} missing, {tot['noid']} without ID")
 
