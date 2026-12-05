@@ -51,5 +51,28 @@ classifications `F` ("SLC Normal"), `G` ("MLC Normal") and `T` ("SLC SINGLE") ar
 as one die, beside the die-stack codes (`K` "SLC Die Stack", `L` DDP, `H` QDP, ...): all
 11 Samsung `F`/`G` parts whose LUN count was known have one LUN.
 
-Vendors whose datasheets have no numbering chart, and for which no other vendor document
-is at hand (Hynix, Toshiba and Kioxia parallel parts, ESMT), aren't covered.
+Hynix, Toshiba and Kioxia parallel datasheets have no chart either. The user provided their
+vendors' own decoders:
+
+- **Hynix:** *NAND Flash Part Numbering* for `HY27` part numbers (October 2005), and the
+  December 2007 *Part Number System Change Notice*, which repeats that chart with two
+  more classification codes (`K`, `W`) and adds the newer `H27` scheme. The table follows
+  the 2007 copy (`datasheets/hynix-nand-flash-part-number-decoding-2007.pdf`, page 3).
+  - Supply `L` (2.7 V) and `S` (1.8 V) are nominal voltages, used for checking only.
+  - Mode `D` ("Dual Interface") gives no CE count; mode letters the chart doesn't list
+    give none.
+- **Toshiba and Kioxia:** *Part Number Decoder for Toshiba NAND Flash*, revision 1.3 (2010),
+  for 56 nm to 24 nm raw NAND (`datasheets/Nand_Toshiba_NEW.pdf`, pages 4-6).
+  - The organization digit gives the width, page size and block size. The mode gives
+    the CE count.
+  - After the package code, the mode comes before the package-size digit
+    (`TC58NVG0S3HBAI4`: `BA`, mode `I`, size `4`). The size digits don't match these
+    parts' packages, so they aren't used.
+  - BENAND parts (`TC58BVG…`) and serial parts (`TC58CVG…`) use interface letters the
+    2010 decoder doesn't define, and aren't decoded.
+- **ISSI:** ISSI's *Flash Part Decoder* (March 2023, `datasheets/issi-flash-partdecoder.pdf`)
+  has an SLC NAND section. It gives the same codes as the charts in ISSI's datasheets,
+  which the table already holds.
+
+ESMT parts aren't covered: their datasheets have no numbering chart, and no ESMT decoder
+document is at hand.

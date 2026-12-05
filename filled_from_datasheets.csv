@@ -10700,6 +10700,27 @@ Eon,EN27LN4G08,interface,parallel,,datasheets/Eon_EN27LN4G08.pdf,,6,part number:
 Eon,EN27LN4G08,bus_width,x8,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
 Eon,EN27LN51208,interface,parallel,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
 Eon,EN27LN51208,bus_width,x8,,datasheets/Eon_EN27LN4G08.pdf,,6,part number: EN27LN parallel numbering chart
+Hynix,HY27UA081G1M,bus_width,x8,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,Rev 0.5 (Oct. 2004),3,part number: HY27 NAND numbering chart
+Hynix,HY27UA081G1M,luns_per_ce,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,Rev 0.5 (Oct. 2004),3,part number: dies / chip enables
+Hynix,HY27UF081G2M,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27UF082G2M,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27UG082G2M,luns_per_ce,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27UG084G2M,luns_per_ce,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27UG088G5M,ce_count,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,Rev 0.6 (Dec. 2006),3,part number: HY27 NAND numbering chart
+Hynix,HY27UH088G2M,cell_type,SLC,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",3,part number: HY27 NAND numbering chart
+Hynix,HY27UH088G2M,luns_per_ce,4,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",3,part number: dies / chip enables
+Hynix,HY27UH088GDM,cell_type,SLC,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",3,part number: HY27 NAND numbering chart
+Hynix,HY27UH088GDM,luns_per_ce,4,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,"Rev 0.5 (Oct. 2005, Preliminary)",3,part number: dies / chip enables
+Hynix,HY27UH08AG5M,ce_count,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,Rev 0.6 (Dec. 2006),3,part number: HY27 NAND numbering chart
+Hynix,HY27US08121A,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27US08121B,bus_width,x8,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: HY27 NAND numbering chart
+Hynix,HY27US08121B,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27US08121M,bus_width,x8,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: HY27 NAND numbering chart
+Hynix,HY27US08121M,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27US081G1M,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27US08561A,luns_per_ce,1,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
+Hynix,HY27UV08BG5M,ce_count,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: HY27 NAND numbering chart
+Hynix,HY27UV08BG5M,luns_per_ce,2,,datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,,3,part number: dies / chip enables
 ISSI,IS34ML08G088,vcc_min_v,2.7,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
 ISSI,IS34ML08G088,vcc_max_v,3.6,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
 ISSI,IS34ML08G168,vcc_min_v,2.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
@@ -10716,6 +10737,10 @@ ISSI,IS35MW08G088,vcc_min_v,1.7,,datasheets/IS35MW08G088.pdf,,2,supply range of 
 ISSI,IS35MW08G088,vcc_max_v,1.95,,datasheets/IS35MW08G088.pdf,,2,supply range of the part's voltage class (part number)
 ISSI,IS35MW08G168,vcc_min_v,1.7,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
 ISSI,IS35MW08G168,vcc_max_v,1.95,,datasheets/IS35MW08G168.pdf,,2,supply range of the part's voltage class (part number)
+Kioxia,TC58NVG0S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2019-10-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Kioxia,TC58NVG0S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2019-10-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Kioxia,TC58NVG0S3HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2019-10-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Kioxia,TC58NVG0S3HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2019-10-01C,4,part number: TC58/TH58 raw NAND numbering chart
 Macronix,MX30LF1G18AC,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
 Macronix,MX30LF1G28AD,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
 Macronix,MX30LF1GE8AB,ce_count,1,,datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,,7,part number: MX30 parallel numbering chart
@@ -11078,6 +11103,53 @@ STMicroelectronics,NAND02GW3B2C,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part 
 STMicroelectronics,NAND04GW3B2B,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
 STMicroelectronics,NAND04GW3C2A,bus_width,x8,,datasheets/NAND04GA3C2A.PDF,,49,part number: NAND C numbering chart
 STMicroelectronics,NAND08GW3B2A,bus_width,x8,,datasheets/NAND128-A.PDF,,53,part number: NAND A/B/F numbering chart
+Toshiba,TC58NVG0S3AFT05,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2003-08-20A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG0S3AFT05,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2003-08-20A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG0S3ETA00,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG0S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3BFT00,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3BFT00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2012-09-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3ETAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S8BFT00,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S8BFT00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2012-09-01,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG3S0FTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG3S0FTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVM9S3EBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG0S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG0S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG1S3EBAI5,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG1S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG1S3HBAI4,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG1S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG1S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S0HBAI4,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S0HBAI6,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S0HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG3S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG3S0HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG3S0HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG4S0FTA20,ce_count,2,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG4S0HTA20,ce_count,2,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG4S0HTAK0,ce_count,2,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NVG5S0FTA20,ce_count,2,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NYG2S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NYG3S0HBAI4,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NYG3S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NYG3S0HBAI6,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TH58NYG3S0HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Winbond,W25N02KWTBIR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
 Winbond,W25N02KWTBIRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart
 Winbond,W25N02KWTBIU,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,"Revision C (August 12, 2022)",68,part number: W25N SPI numbering chart

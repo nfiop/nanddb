@@ -361,3 +361,121 @@ Samsung,K9 NAND,mode,8,ce_count,8
 Samsung,K9 NAND,classification,F,dies,1
 Samsung,K9 NAND,classification,G,dies,1
 Samsung,K9 NAND,classification,T,dies,1
+Hynix,HY27 NAND,supply,U,vcc_min_v,2.7
+Hynix,HY27 NAND,supply,U,vcc_max_v,3.6
+Hynix,HY27 NAND,supply,L,vcc_nominal_v,2.7
+Hynix,HY27 NAND,supply,S,vcc_nominal_v,1.8
+Hynix,HY27 NAND,classification,S,cell_type,SLC
+Hynix,HY27 NAND,classification,S,dies,1
+Hynix,HY27 NAND,classification,A,cell_type,SLC
+Hynix,HY27 NAND,classification,A,dies,2
+Hynix,HY27 NAND,classification,B,cell_type,SLC
+Hynix,HY27 NAND,classification,B,dies,4
+Hynix,HY27 NAND,classification,F,cell_type,SLC
+Hynix,HY27 NAND,classification,F,dies,1
+Hynix,HY27 NAND,classification,G,cell_type,SLC
+Hynix,HY27 NAND,classification,G,dies,2
+Hynix,HY27 NAND,classification,H,cell_type,SLC
+Hynix,HY27 NAND,classification,H,dies,4
+Hynix,HY27 NAND,classification,K,cell_type,SLC
+Hynix,HY27 NAND,classification,T,cell_type,MLC
+Hynix,HY27 NAND,classification,T,dies,1
+Hynix,HY27 NAND,classification,U,cell_type,MLC
+Hynix,HY27 NAND,classification,U,dies,2
+Hynix,HY27 NAND,classification,V,cell_type,MLC
+Hynix,HY27 NAND,classification,V,dies,4
+Hynix,HY27 NAND,classification,W,cell_type,MLC
+Hynix,HY27 NAND,organization,08,bus_width,x8
+Hynix,HY27 NAND,organization,16,bus_width,x16
+Hynix,HY27 NAND,density,64,density,64Mb
+Hynix,HY27 NAND,density,28,density,128Mb
+Hynix,HY27 NAND,density,56,density,256Mb
+Hynix,HY27 NAND,density,12,density,512Mb
+Hynix,HY27 NAND,density,1G,density,1Gb
+Hynix,HY27 NAND,density,2G,density,2Gb
+Hynix,HY27 NAND,density,4G,density,4Gb
+Hynix,HY27 NAND,density,8G,density,8Gb
+Hynix,HY27 NAND,density,AG,density,16Gb
+Hynix,HY27 NAND,density,BG,density,32Gb
+Hynix,HY27 NAND,density,CG,density,64Gb
+Hynix,HY27 NAND,density,DG,density,128Gb
+Hynix,HY27 NAND,mode,1,ce_count,1
+Hynix,HY27 NAND,mode,2,ce_count,1
+Hynix,HY27 NAND,mode,6,ce_count,1
+Hynix,HY27 NAND,mode,8,ce_count,1
+Hynix,HY27 NAND,mode,4,ce_count,2
+Hynix,HY27 NAND,mode,5,ce_count,2
+Hynix,HY27 NAND,mode,7,ce_count,2
+Hynix,HY27 NAND,mode,9,ce_count,2
+Toshiba|Kioxia,TC58/TH58 raw NAND,interface,N,interface,parallel
+Toshiba|Kioxia,TC58/TH58 raw NAND,interface,D,interface,parallel
+Toshiba|Kioxia,TC58/TH58 raw NAND,interface,T,interface,parallel
+Toshiba|Kioxia,TC58/TH58 raw NAND,voltage,V,vcc_nominal_v,3.3
+Toshiba|Kioxia,TC58/TH58 raw NAND,voltage,Y,vcc_nominal_v,1.8
+Toshiba|Kioxia,TC58/TH58 raw NAND,voltage,A,vcc_nominal_v,3.3
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,M8,density,256Mb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,M9,density,512Mb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G0,density,1Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G1,density,2Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G2,density,4Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G3,density,8Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G4,density,16Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GA,density,24Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G5,density,32Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GB,density,48Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G6,density,64Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GC,density,96Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G7,density,128Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GD,density,192Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G8,density,256Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GE,density,384Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,G9,density,512Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,GF,density,768Gb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,T0,density,1Tb
+Toshiba|Kioxia,TC58/TH58 raw NAND,density,T1,density,2Tb
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,S,cell_type,SLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,H,cell_type,SLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,D,cell_type,MLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,E,cell_type,MLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,T,cell_type,TLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,cell,U,cell_type,TLC
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,0,bus_width,x8
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,0,page_size_b,4096
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,0,pages_per_block,64
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,1,bus_width,x8
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,1,page_size_b,4096
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,1,pages_per_block,128
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,3,bus_width,x8
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,3,page_size_b,2048
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,3,pages_per_block,64
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,4,bus_width,x8
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,4,page_size_b,2048
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,4,pages_per_block,128
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,5,bus_width,x16
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,5,page_size_b,4096
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,5,pages_per_block,64
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,6,bus_width,x16
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,6,page_size_b,4096
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,6,pages_per_block,128
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,8,bus_width,x16
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,8,page_size_b,2048
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,8,pages_per_block,64
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,9,bus_width,x16
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,9,page_size_b,2048
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,9,pages_per_block,128
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,2,bus_width,x8
+Toshiba|Kioxia,TC58/TH58 raw NAND,organization,7,bus_width,x16
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,0,ce_count,1
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,I,ce_count,1
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,2,ce_count,2
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,K,ce_count,2
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,4,ce_count,2
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,M,ce_count,2
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,7,ce_count,4
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,R,ce_count,4
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,8,ce_count,4
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,S,ce_count,4
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,A,ce_count,6
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,U,ce_count,6
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,B,ce_count,8
+Toshiba|Kioxia,TC58/TH58 raw NAND,mode,V,ce_count,8

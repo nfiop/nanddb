@@ -1958,6 +1958,31 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Hynix and Toshiba/Kioxia part numbers decoded (5.12.2026).** The user provided the
+  vendors' own decoders (`part_numbers/README.md` lists them):
+  - **Hynix's `HY27` chart:** 2005, repeated in the 2007 change notice with codes `K`
+    and `W`.
+  - **Toshiba's *Part Number Decoder for Toshiba NAND Flash*:** revision 1.3, 2010,
+    for 56 nm to 24 nm raw NAND.
+  - **ISSI's *Flash Part Decoder*:** its SLC NAND section confirms the ISSI codes
+    already in the table.
+  - **What they give:**
+    - Hynix: Vcc range (or a nominal voltage), cell type and dies, width, density, and
+      CE count from the mode;
+    - Toshiba: nominal Vcc, density, cell type, width with page and block size, and CE
+      count from the mode.
+  - **Not decoded:** Toshiba's BENAND (`TC58BVG…`) and serial (`TC58CVG…`) parts use
+    interface letters the 2010 decoder doesn't define.
+  - **Tested:** every decoded value agrees with the stored one:
+    - Toshiba/Kioxia: page size 44, width 44, pages per block 39, cell type 39;
+    - Hynix: width 19, cell type 20, CE count 15.
+  - **Result:** no value changed:
+    - 44 `ce_count` (Toshiba 37, Kioxia 4, Hynix 3);
+    - 13 `luns_per_ce` (Hynix: dies / CEs);
+    - 7 `cell_type`;
+    - 5 `pages_per_block`;
+    - 3 `bus_width`.
+    Part numbers now decode for 964 of 1,151 parts.
 - **OCR for PDFs without usable text (user's request, 5.12.2026).** With `tesseract` installed:
   - **The fallback:** the build reads a PDF whose text layer is missing (a scan) or
     garbled (font encodings that come out as symbols) by OCR instead: each page at

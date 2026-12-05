@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TABLES = ROOT / "part_numbers"
 CHECK_ONLY = {"density", "vcc_nominal_v", "dies"}
 COLUMNS = {"bus_width", "cell_type", "vcc_min_v", "vcc_max_v", "vccq_min_v", "vccq_max_v",
-           "interface", "ce_count", "luns_per_ce"} | CHECK_ONLY
+           "interface", "ce_count", "luns_per_ce", "page_size_b", "pages_per_block"} | CHECK_ONLY
 
 
 def _read(name):
