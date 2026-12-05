@@ -15,6 +15,9 @@ datasheet itself, the PDFs in datasheets/.
   python3 utils/review_tui.py --column t_r_us  only one column
   python3 utils/review_tui.py --vendor Micron  only one vendor
   python3 utils/review_tui.py --open           start on the first row without an answer
+  python3 utils/review_tui.py --core           only the core columns (ID, geometry, cell
+                                               type, width, Vcc), grouped by datasheet
+  python3 utils/review_tui.py --core --list    print those rows per datasheet and exit
   python3 utils/review_tui.py --overwrite      browse parts and change any value
   python3 utils/review_tui.py --overwrite --part MT29F4G   only parts starting with this
 
@@ -57,6 +60,11 @@ MANUAL_FIELDS = ["vendor", "device_name", "column", "value", "note"]
 CACHE = ROOT / "text_cache"
 PROVENANCE = ROOT / "filled_from_datasheets.csv"
 DATASHEETS = ROOT / "device_to_datasheet.csv"
+# --core: the questions on the columns that identify a part and its layout, answered
+# datasheet by datasheet. Page+spare comes first: once it is known, the build can
+# often check or calculate the block count itself.
+CORE_ORDER = ["page_size_b+oob_size_b", "pages_per_block", "block_count", "id_bytes",
+              "cell_type", "bus_width", "vcc", "total_size_b"]
 
 NUMBER_COLUMNS = {
     "vcc_min_v", "vcc_max_v", "vccq_min_v", "vccq_max_v", "page_size_b", "oob_size_b",
@@ -160,6 +168,7 @@ class App:
         self.mfields = mf or MANUAL_FIELDS
         self.parts, self.columns = read_parts()
         self.col_filter, self.vendor_filter = args.column, args.vendor
+        self.core = getattr(args, "core", False)
         self.overwrite = getattr(args, "overwrite", False)
         self.only_open = args.open
         self.msg = "? for help"
@@ -178,7 +187,11 @@ class App:
                 continue
             if self.only_open and r["value"].strip():
                 continue
+            if self.core and r["column"] not in CORE_ORDER:
+                continue
             out.append(n)
+        if self.core:
+            out.sort(key=lambda n: core_key(self.rows[n]))
         return out
 
     def row(self):
@@ -240,7 +253,8 @@ class App:
         h, w = s.getmaxyx()
         r = self.row()
         done = sum(1 for n in self.view if self.rows[n]["value"].strip())
-        flt = " ".join(x for x in (self.col_filter and f"column={self.col_filter}",
+        flt = " ".join(x for x in (self.core and "core columns, by datasheet",
+                                   self.col_filter and f"column={self.col_filter}",
                                    self.vendor_filter and f"vendor={self.vendor_filter}",
                                    self.only_open and "unanswered only") if x)
         self.put(0, 0, f" Stage 2 review   row {self.i + 1}/{len(self.view)}   answered {done}"
@@ -604,6 +618,31 @@ class PartsApp(App):
                 self.pager("help", __doc__)
 
 
+def core_key(r):
+    """Order of the --core rows: datasheet, then part, then column (page+spare first)."""
+    return (r["datasheet_file"], r["vendor"].lower(), r["device_name"], CORE_ORDER.index(r["column"]))
+
+
+def list_core(args):
+    """--core --list: the core questions per datasheet, without the screen interface."""
+    rows, _ = read_csv(STAGE2)
+    rows = [r for r in rows if r["column"] in CORE_ORDER
+            and (not args.vendor or r["vendor"].lower() == args.vendor.lower())
+            and (not args.open or not r["value"].strip())]
+    rows.sort(key=core_key)
+    last = None
+    for r in rows:
+        if r["datasheet_file"] != last:
+            last = r["datasheet_file"]
+            n = sum(1 for x in rows if x["datasheet_file"] == last)
+            print(f"\n{last}  ({n} question{'s' if n > 1 else ''})")
+        mark = "answered: " + r["value"] if r["value"].strip() else "candidates: " + r["candidates"][:60]
+        print(f"  {r['vendor']} {r['device_name']:28s} {r['column']:24s} {mark}")
+    nds = len({r["datasheet_file"] for r in rows})
+    print(f"\n{len(rows)} core questions in {nds} datasheets, "
+          f"{sum(1 for r in rows if r['value'].strip())} answered")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--column", help="only rows of this column (e.g. t_r_us, vcc)")
@@ -612,9 +651,19 @@ def main():
     ap.add_argument("--overwrite", action="store_true",
                     help="browse the parts and change any field, including values already filled")
     ap.add_argument("--part", help="with --overwrite: only parts whose number starts with this")
+    ap.add_argument("--core", action="store_true",
+                    help="only the core columns (ID, geometry, cell type, width, Vcc), grouped by datasheet")
+    ap.add_argument("--list", action="store_true", help="with --core: print the rows per datasheet and exit")
     args = ap.parse_args()
     if args.part and not args.overwrite:
         ap.error("--part is for --overwrite mode")
+    if args.list and not args.core:
+        ap.error("--list is for --core")
+    if args.core and (args.overwrite or args.column):
+        ap.error("--core can't be combined with --overwrite or --column")
+    if args.list:
+        list_core(args)
+        return
     os.environ.setdefault("ESCDELAY", "25")
     curses.wrapper(lambda scr: (PartsApp if args.overwrite else App)(scr, args).run())
 

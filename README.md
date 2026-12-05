@@ -104,7 +104,7 @@ column. The main rules:
 | `filled_from_datasheets.csv` | Where each value from a datasheet was read: datasheet, page, place on the page |
 | `vendors.csv` | Part counts and sources per vendor |
 | `ic_packages.csv` | Each IC package (normalized name, e.g. `TSOP-48 12x20mm`) and how many parts come in it; rewritten by `build.py` |
-| `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--overwrite` browses the parts and changes any value |
+| `utils/review_tui.py` | Terminal tool to review the values the build wasn't sure of; `--core` shows only the core columns (ID, geometry, cell type, width, Vcc) grouped by datasheet, `--core --list` prints them; `--overwrite` browses the parts and changes any value |
 | `utils/check_ids.py` | Checks each part's ID bytes against its geometry, width and voltage, as Linux decodes them |
 | `utils/check_consistency.py` | Checks each part's columns against each other: density, geometry, size with spare, voltage ranges, read-time pairs, bus width |
 | `part_numbers/` | The vendors' part-numbering charts as tables: what each code in a part number means, with the datasheet page of the chart |
