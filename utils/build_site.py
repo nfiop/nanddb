@@ -24,6 +24,7 @@ and these documents, rendered from Markdown (the package markdown-it-py):
   part-numbers.html  part_numbers/README.md
   linux-spi-nand.html  docs/linux_spi_nand_missing.md
   linux-spi-nand-drafts.html  docs/linux_spi_nand_drafts.md
+  linux-parallel-nand.html  docs/linux_parallel_nand_missing.md
   packages.html      ic_packages.csv, as a table
 
 Links between these documents point to their pages; links to other files in the
@@ -53,6 +54,7 @@ DOCS = {  # source (relative to ROOT) -> page, in the order of the navigation
     "part_numbers/README.md": ("part-numbers.html", "Part numbers"),
     "docs/linux_spi_nand_missing.md": ("linux-spi-nand.html", "Linux SPI NAND"),
     "docs/linux_spi_nand_drafts.md": ("linux-spi-nand-drafts.html", "SPI drafts"),
+    "docs/linux_parallel_nand_missing.md": ("linux-parallel-nand.html", "Linux parallel NAND"),
 }
 NAV = [("index.html", "Parts")] + list(DOCS.values()) + [("packages.html", "Packages")]
 

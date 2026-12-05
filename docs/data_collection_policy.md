@@ -1975,6 +1975,23 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Parallel NAND without ONFI, against Linux's ID table (user's request, 5.12.2026).**
+  `utils/linux_raw_nand_report.py` writes `docs/linux_parallel_nand_missing.md`, the
+  parallel counterpart of the SPI report. A parallel chip without a parameter page is
+  known to Linux only through `nand_flash_ids[]` (`drivers/mtd/nand/raw/nand_ids.c`): by
+  full ID, or by the device code (legacy entries with a fixed geometry; extended entries
+  with page, spare and block decoded from the 4th ID byte, as `nand_decode_ext_id()` and
+  Toshiba's and AMD's adjustments do).
+  - **Which parts:** parallel parts whose `onfi_version` is `n/a` (317). A part whose
+    datasheet mentions ONFI but whose version wasn't read is left out: it most likely has
+    a parameter page.
+  - **Compared:** page, spare, erase block, chip size per chip enable and bus width, as
+    Linux would take them from the part's ID bytes. Not compared: the spare of a Toshiba
+    SLC part with fewer than six ID bytes (Linux's 24 nm rule reads the 6th), the page
+    and block of Samsung and Hynix 6-byte MLC IDs (decoded their own way), and anything a
+    shorter ID than four bytes doesn't give.
+  - **Result (Linux 7.4-rc5):** 283 detected as described, 1 detected with another chip
+    size (Hynix `HY27UH088GDM`), none missing, 33 without ID bytes.
 - **Draft Linux entries for missing SPI parts (user's request, 5.12.2026).**
   `utils/linux_spinand_drafts.py` reads the `SPINAND_INFO()` tables of a Linux tree and
   writes `docs/linux_spi_nand_drafts.md`: a draft entry for each SPI NAND ID the database
