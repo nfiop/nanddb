@@ -189,6 +189,23 @@ packages (at commas and slashes) and each is named in one form, `family-pins siz
 A part counts once for each package it comes in. CI checks that the committed list is
 up to date.
 
+## Website (5.12.2026)
+
+The user asked for a website for the database on GitHub Pages
+(`utils/build_site.py`, `.github/workflows/pages.yml`; what it shows is in
+`database_structure.md`, "Website").
+
+- **What it publishes:** only what the repository already holds: the database files,
+  `ic_packages.csv`, the documents, and the two locator files (`device_to_datasheet.csv`,
+  `filled_from_datasheets.csv`) packed into `provenance.json` for the parts' pages. Like
+  those files, it names datasheets and pages and never quotes them.
+- **Unknown vs. not applicable:** blank cells are unknown values; `n/a` is shown greyed
+  out (the user's choice).
+- **Datasheet links:** not yet decided by the user. The datasheets aren't in the
+  repository, so the site names each part's datasheet without linking it.
+- **Built from the repository alone:** the site needs only `build.py`'s output and the
+  committed files, so the workflow can rebuild it on every push.
+
 ## Column conventions
 
 | Column | Convention |

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAND flash database</title>
+<meta name="description" content="Raw NAND flash parts: geometry, ID bytes, voltages, timings and packages, each value traced to its datasheet.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body class="parts-page">
+<header class="site-header">
+  <a class="brand" href="index.html">NAND flash database</a>
+  <nav class="site-nav">
+    <a href="index.html" aria-current="page">Parts</a>
+    <a href="structure.html">Structure</a>
+    <a href="policy.html">Policy</a>
+    <a href="part-numbers.html">Part numbers</a>
+    <a href="linux-spi-nand.html">Linux SPI NAND</a>
+    <a href="packages.html">Packages</a>
+    <a id="repo-link" href="https://github.com/">GitHub</a>
+  </nav>
+</header>
+
+<main class="parts">
+  <div class="intro">
+    <h1>NAND flash parts</h1>
+    <p id="summary">Loading the database…</p>
+  </div>
+
+  <form class="filters" id="filters" role="search" onsubmit="return false">
+    <input type="search" id="q" name="q" placeholder="Part number, ID bytes or package" aria-label="Search part number, ID bytes or package" autocomplete="off" spellcheck="false">
+    <select id="f-vendor" name="vendor" aria-label="Vendor"><option value="">All vendors</option></select>
+    <select id="f-interface" name="interface" aria-label="Interface"><option value="">Any interface</option></select>
+    <select id="f-cell" name="cell" aria-label="Cell type"><option value="">Any cell type</option></select>
+    <select id="f-density" name="density" aria-label="Density"><option value="">Any density</option></select>
+    <select id="f-width" name="width" aria-label="Bus width"><option value="">Any bus width</option></select>
+    <label class="check"><input type="checkbox" id="f-id" name="id"> With ID bytes</label>
+    <span class="spacer"></span>
+    <button type="button" id="toggle-cols" aria-pressed="false">All columns</button>
+    <button type="reset" id="clear">Clear</button>
+  </form>
+
+  <div class="resultbar">
+    <span id="count" aria-live="polite"></span>
+    <a id="dl-filtered" href="#" download="nand_parts.csv">Download these as CSV</a>
+    <span class="downloads">Whole database:
+      <a href="database.csv" download>CSV</a>
+      <a href="database.json" download>JSON</a>
+      <a href="database.cborbin" download>CBOR</a>
+      <a href="ic_packages.csv" download>packages</a>
+    </span>
+  </div>
+
+  <div class="table-wrap" tabindex="0" aria-label="Parts table">
+    <table id="parts">
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>No part matches these filters.</p>
+  </div>
+</main>
+
+<dialog id="detail" aria-labelledby="d-part">
+  <div class="d-head">
+    <div>
+      <p class="d-vendor" id="d-vendor"></p>
+      <h2 class="d-part" id="d-part"></h2>
+    </div>
+    <div class="d-actions">
+      <button type="button" id="d-copy">Copy link</button>
+      <button type="button" id="d-close" aria-label="Close">✕</button>
+    </div>
+  </div>
+  <div class="d-body" id="d-body"></div>
+</dialog>
+</body>
+</html>

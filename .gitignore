@@ -7,6 +7,10 @@
 *.png
 *.svg
 *.webp
+# ...except the website's own files (utils/build_site.py)
+!/site/*.html
+!/site/*.css
+!/site/*.js
 *.xlsx
 /vendors/**/*.csv
 !/vendors/*/devices.csv

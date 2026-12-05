@@ -1,8 +1,8 @@
 # Checks every push and pull request: the per-vendor files merge into the database
 # (build.py), each part's ID bytes and part number agree with its other columns
 # (utils/check_ids.py, utils/decode_part.py), its columns agree with each other
-# (utils/check_consistency.py), and the demo parser builds against the QCBOR submodule
-# and reads the CBOR file.
+# (utils/check_consistency.py), the website builds (utils/build_site.py), and the demo
+# parser builds against the QCBOR submodule and reads the CBOR file.
 name: Check
 
 on:
@@ -37,6 +37,11 @@ jobs:
 
       - name: Check each part's columns against each other
         run: python3 utils/check_consistency.py
+
+      - name: The website builds (utils/build_site.py)
+        run: |
+          pip install --quiet markdown-it-py
+          python3 utils/build_site.py
 
       - name: The other tools start
         run: |

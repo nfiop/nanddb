@@ -161,6 +161,37 @@ These are kept in the repository, not in the release:
 A value that is in `vendors/<vendor>/devices.csv` but not in `filled_from_datasheets.csv`
 comes from the vendor's own source (product list, catalog or selection guide).
 
+## Website
+
+`utils/build_site.py` builds a static website from the repository into `build/site/`,
+and the workflow `.github/workflows/pages.yml` publishes it with GitHub Pages on every
+push to `master`. It has:
+
+- **The parts browser** (`site/index.html`, `app.js`, `style.css`): every part in one
+  table, with a search (part number, ID bytes, package), filters (vendor, interface,
+  cell type, density, bus width, parts with ID bytes) and sorting by any column. A
+  compact view shows the main columns, combining a few (Vcc range, page + spare); the
+  full view shows all of them. Blank cells are unknown values; `n/a` is greyed out.
+  - **A part's page** lists every column with its meaning (from the tables above), its
+    value, and where the value came from: the datasheet, page and rule from
+    `filled_from_datasheets.csv`, or the vendor's own source. The part's datasheet comes
+    from `device_to_datasheet.csv`. The datasheets are named, not linked.
+  - **Links:** the filters, sort order and open part are kept in the address, so a view
+    or a part can be linked to.
+  - **Downloads:** the whole database (CSV, JSON, CBOR), `ic_packages.csv`, and the
+    parts currently shown, as CSV.
+- **The documents**, rendered from Markdown: this one, the data collection policy,
+  `part_numbers/README.md`, the Linux SPI NAND report, and the IC package list as a
+  table. Links between them point to their pages; links to other files point to GitHub.
+
+To build and look at it locally (it needs `pip install markdown-it-py`):
+
+```
+python3 build.py
+python3 utils/build_site.py
+python3 -m http.server -d build/site
+```
+
 ## Checks
 
 `build.py` refuses to build when the vendor files disagree on columns, a row is in the
