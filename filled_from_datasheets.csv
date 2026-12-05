@@ -3151,6 +3151,22 @@ ISSI,IS38SMW04G8B,id_bytes,9D 35,,datasheets/IS38SMW04G8B.pdf,,34,Read ID table:
 ISSI,IS38SMW04G8B,t_prog_us,300,,datasheets/IS38SMW04G8B.pdf,,2,features: page program time (typical)
 ISSI,IS38SMW04G8B,total_size_with_oob_b,570425344,,calculated,,,calculated: size x (page + spare) / page
 ISSI,IS38SMW04G8B,block_count,4096,,calculated,,,calculated: size / (page x pages per block)
+Kioxia,TC58CVG2S0HRAIJ,pages_per_block,64,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,5,features / organization: block size in pages
+Kioxia,TC58CVG2S0HRAIJ,cell_type,SLC,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,35,"ONFI parameter page, byte 102 (bits per cell)"
+Kioxia,TC58CVG2S0HRAIJ,luns_per_ce,1,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,35,"ONFI parameter page, byte 100 (LUNs)"
+Kioxia,TC58CVG2S0HRAIJ,vcc_min_v,2.7,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,4,supply voltage range (the only one stated)
+Kioxia,TC58CVG2S0HRAIJ,vcc_max_v,3.6,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,4,supply voltage range (the only one stated)
+Kioxia,TC58CVG2S0HRAIJ,block_count,2048,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,5,stated number of blocks matching the geometry
+Kioxia,TC58CVG2S0HRAIJ,id_bytes,98 ED 51,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,36,Read ID table: byte rows
+Kioxia,TC58CVG2S0HRAIJ,spi_max_clock_mhz,133,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,13,highest clock frequency stated
+Kioxia,TC58CYG1S3HRAIJ,pages_per_block,64,,datasheets/TC58CYG1S3HRAIJ.PDF,,5,features / organization: block size in pages
+Kioxia,TC58CYG1S3HRAIJ,cell_type,SLC,,datasheets/TC58CYG1S3HRAIJ.PDF,,35,"ONFI parameter page, byte 102 (bits per cell)"
+Kioxia,TC58CYG1S3HRAIJ,luns_per_ce,1,,datasheets/TC58CYG1S3HRAIJ.PDF,,35,"ONFI parameter page, byte 100 (LUNs)"
+Kioxia,TC58CYG1S3HRAIJ,vcc_min_v,1.7,,datasheets/TC58CYG1S3HRAIJ.PDF,,4,supply voltage range (the only one stated)
+Kioxia,TC58CYG1S3HRAIJ,vcc_max_v,1.95,,datasheets/TC58CYG1S3HRAIJ.PDF,,4,supply voltage range (the only one stated)
+Kioxia,TC58CYG1S3HRAIJ,block_count,2048,,datasheets/TC58CYG1S3HRAIJ.PDF,,5,stated number of blocks matching the geometry
+Kioxia,TC58CYG1S3HRAIJ,id_bytes,98 DB 40,,datasheets/TC58CYG1S3HRAIJ.PDF,,36,Read ID table: byte rows
+Kioxia,TC58CYG1S3HRAIJ,spi_max_clock_mhz,133,,datasheets/TC58CYG1S3HRAIJ.PDF,,13,highest clock frequency stated
 Longsys,F35SQA001G-WAT,page_size_b,2048,,datasheets/c2189d9c10b5357be5a7ec302d7141b6.pdf,Rev 1.3,5,features: page size statement
 Longsys,F35SQA001G-WAT,oob_size_b,64,,datasheets/c2189d9c10b5357be5a7ec302d7141b6.pdf,Rev 1.3,5,features: page size statement
 Longsys,F35SQA001G-WAT,pages_per_block,64,,datasheets/c2189d9c10b5357be5a7ec302d7141b6.pdf,Rev 1.3,5,features / organization: block size in pages
@@ -6675,168 +6691,168 @@ Toshiba,TH58NYG3S0HBAI6,vcc_max_v,1.95,,datasheets/TH58NYG3S0HBAI6.PDF,,1,supply
 Toshiba,TH58NYG3S0HBAI6,id_bytes,98 A3 91 26 76,,datasheets/TH58NYG3S0HBAI6.PDF,,50,"Read ID table: byte rows (1st, 2nd ...)"
 Toshiba,TH58NYG3S0HBAI6,t_rc_ns,25,,datasheets/TH58NYG3S0HBAI6.PDF,,1,features: read cycle time (min)
 Toshiba,TH58NYG3S0HBAI6,total_size_with_oob_b,1140850688,,calculated,,,calculated: size x (page + spare) / page
-Winbond,W25N01GVSFIG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVSFIG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVSFIG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVSFIG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVSFIG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVSFIG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVSFIG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVSFIG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVSFIG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVSFIGG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVSFIGG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVSFIGG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVSFIGG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVSFIGG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVSFIGG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVSFIGG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVSFIGG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVSFIGG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVSFIT,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVSFIT,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVSFIT,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVSFIT,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVSFIT,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVSFIT,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVSFIT,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVSFIT,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVSFIT,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVSFITG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVSFITG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVSFITG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVSFITG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVSFITG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVSFITG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVSFITG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVSFITG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVSFITG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVTBIG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVTBIG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVTBIG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVTBIG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVTBIG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVTBIG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVTBIG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVTBIG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVTBIG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVTBIGG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVTBIGG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVTBIGG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVTBIGG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVTBIGG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVTBIGG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVTBIGG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVTBIGG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVTBIGG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVTBIT,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVTBIT,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVTBIT,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVTBIT,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVTBIT,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVTBIT,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVTBIT,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVTBIT,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVTBIT,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVTBITG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVTBITG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVTBITG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVTBITG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVTBITG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVTBITG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVTBITG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVTBITG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVTBITG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEIG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEIG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEIG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEIG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEIG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEIG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEIG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEIG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEIG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEIGG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEIGG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEIGG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEIGG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEIGG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEIGG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEIGG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEIGG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEIGG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEIR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEIR,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEIR,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEIR,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEIR,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEIR,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEIR,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEIR,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEIR,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEIRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEIRG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEIRG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEIRG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEIRG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEIRG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEIRG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEIRG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEIRG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEIT,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEIT,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEIT,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEIT,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEIT,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEIT,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEIT,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEIT,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEIT,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEITG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEITG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEITG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEITG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEITG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEITG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEITG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEITG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEITG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEJG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEJG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEJG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEJG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEJG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEJG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEJG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEJG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEJG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEJGG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEJGG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEJGG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEJGG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEJGG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEJGG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEJGG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEJGG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEJGG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEJR,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEJR,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEJR,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEJR,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEJR,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEJR,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEJR,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEJR,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEJR,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
-Winbond,W25N01GVZEJRG,cell_type,SLC,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,1,title / features: cell type stated
-Winbond,W25N01GVZEJRG,pages_per_block,64,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,features / organization: block size in pages
-Winbond,W25N01GVZEJRG,luns_per_ce,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 100 (LUNs)"
-Winbond,W25N01GVZEJRG,planes_per_lun,1,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,55,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
-Winbond,W25N01GVZEJRG,block_count,1024,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,12,stated number of blocks matching the geometry
-Winbond,W25N01GVZEJRG,id_bytes,EF AA 21,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,24,instruction table: Read JEDEC ID (9Fh) output
-Winbond,W25N01GVZEJRG,t_r_us,25;60,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,"timing table: page read time (max), with on-chip ECC disabled;enabled"
-Winbond,W25N01GVZEJRG,t_prog_us,250,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: page program time (typical)
-Winbond,W25N01GVZEJRG,t_bers_ms,2,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,61,timing table: block erase time (typical)
+Winbond,W25N01GVSFIG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVSFIG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVSFIG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVSFIG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVSFIG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVSFIG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVSFIG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVSFIG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVSFIG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVSFIGG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVSFIGG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVSFIGG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVSFIGG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVSFIGG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVSFIGG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVSFIGG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVSFIGG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVSFIGG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVSFIT,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVSFIT,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVSFIT,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVSFIT,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVSFIT,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVSFIT,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVSFIT,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVSFIT,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVSFIT,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVSFITG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVSFITG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVSFITG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVSFITG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVSFITG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVSFITG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVSFITG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVSFITG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVSFITG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVTBIG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVTBIG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVTBIG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVTBIG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVTBIG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVTBIG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVTBIG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVTBIG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVTBIG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVTBIGG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVTBIGG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVTBIGG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVTBIGG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVTBIGG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVTBIGG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVTBIGG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVTBIGG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVTBIGG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVTBIT,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVTBIT,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVTBIT,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVTBIT,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVTBIT,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVTBIT,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVTBIT,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVTBIT,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVTBIT,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVTBITG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVTBITG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVTBITG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVTBITG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVTBITG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVTBITG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVTBITG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVTBITG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVTBITG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEIG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEIG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEIG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEIG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEIG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEIG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEIG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEIG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEIG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEIGG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEIGG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEIGG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEIGG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEIGG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEIGG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEIGG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEIGG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEIGG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEIR,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEIR,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEIR,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEIR,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEIR,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEIR,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEIR,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEIR,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEIR,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEIRG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEIRG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEIRG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEIRG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEIRG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEIRG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEIRG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEIRG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEIRG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEIT,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEIT,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEIT,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEIT,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEIT,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEIT,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEIT,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEIT,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEIT,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEITG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEITG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEITG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEITG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEITG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEITG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEITG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEITG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEITG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEJG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEJG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEJG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEJG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEJG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEJG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEJG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEJG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEJG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEJGG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEJGG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEJGG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEJGG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEJGG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEJGG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEJGG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEJGG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEJGG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEJR,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEJR,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEJR,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEJR,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEJR,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEJR,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEJR,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEJR,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEJR,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
+Winbond,W25N01GVZEJRG,cell_type,SLC,,datasheets/W25N01GV Rev R 070323.pdf,,1,title / features: cell type stated
+Winbond,W25N01GVZEJRG,pages_per_block,64,,datasheets/W25N01GV Rev R 070323.pdf,,12,features / organization: block size in pages
+Winbond,W25N01GVZEJRG,luns_per_ce,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
+Winbond,W25N01GVZEJRG,planes_per_lun,1,,datasheets/W25N01GV Rev R 070323.pdf,,56,"ONFI parameter page, byte 113 (interleaved address bits = planes)"
+Winbond,W25N01GVZEJRG,block_count,1024,,datasheets/W25N01GV Rev R 070323.pdf,,12,stated number of blocks matching the geometry
+Winbond,W25N01GVZEJRG,id_bytes,EF AA 21,,datasheets/W25N01GV Rev R 070323.pdf,,25,instruction table: Read JEDEC ID (9Fh) output
+Winbond,W25N01GVZEJRG,t_r_us,25;60,,datasheets/W25N01GV Rev R 070323.pdf,,62,"timing table: page read time (max), with on-chip ECC disabled;enabled"
+Winbond,W25N01GVZEJRG,t_prog_us,250,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: page program time (typical)
+Winbond,W25N01GVZEJRG,t_bers_ms,2,,datasheets/W25N01GV Rev R 070323.pdf,,62,timing table: block erase time (typical)
 Winbond,W25N01GWZEIG,cell_type,SLC,,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,1,title / features: cell type stated
 Winbond,W25N01GWZEIG,pages_per_block,64,,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,12,features / organization: block size in pages
 Winbond,W25N01GWZEIG,luns_per_ce,1,,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,56,"ONFI parameter page, byte 100 (LUNs)"
@@ -11275,6 +11291,8 @@ ISSI,IS38SMW01G8B,ce_count,1,,calculated,,,calculated: SPI parts have one chip s
 ISSI,IS38SMW02G8B,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 ISSI,IS38SMW04G8B,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 ISSI,IS38SMW04G8B,notes,"2 dies share one CS# line: the host selects the die with a command, not with a chip select",,calculated,,,calculated: dies of an SPI part share its one chip select
+Kioxia,TC58CVG2S0HRAIJ,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
+Kioxia,TC58CYG1S3HRAIJ,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Longsys,F35SQA001G-WAT,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Longsys,F35SQA001G-WWR,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
 Longsys,F35SQA001G-WWT,ce_count,1,,calculated,,,calculated: SPI parts have one chip select (CS#)
@@ -12780,6 +12798,16 @@ ISSI,IS38SMW04G8B,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part
 ISSI,IS38SMW04G8B,onfi_version,n/a,,datasheets/IS38SMW04G8B.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
 ISSI,IS38SMW04G8B,vccq_min_v,n/a,,datasheets/IS38SMW04G8B.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 ISSI,IS38SMW04G8B,vccq_max_v,n/a,,datasheets/IS38SMW04G8B.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Kioxia,TC58CVG2S0HRAIJ,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
+Kioxia,TC58CVG2S0HRAIJ,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
+Kioxia,TC58CVG2S0HRAIJ,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
+Kioxia,TC58CVG2S0HRAIJ,vccq_min_v,n/a,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Kioxia,TC58CVG2S0HRAIJ,vccq_max_v,n/a,,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Kioxia,TC58CYG1S3HRAIJ,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
+Kioxia,TC58CYG1S3HRAIJ,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
+Kioxia,TC58CYG1S3HRAIJ,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
+Kioxia,TC58CYG1S3HRAIJ,vccq_min_v,n/a,,datasheets/TC58CYG1S3HRAIJ.PDF,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Kioxia,TC58CYG1S3HRAIJ,vccq_max_v,n/a,,datasheets/TC58CYG1S3HRAIJ.PDF,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Kioxia,TC58NVG0S3HBAI4,spi_max_clock_mhz,n/a,,calculated,,,does not apply: a parallel part has no SPI clock
 Kioxia,TC58NVG0S3HBAI4,onfi_version,n/a,,Toshiba Kioxia/TC58NVG0S3HBAI4.PDF,2019-10-01C,,does not apply: the datasheet never mentions ONFI or a parameter page
 Kioxia,TC58NVG0S3HBAI4,onfi_timing_mode,n/a,,Toshiba Kioxia/TC58NVG0S3HBAI4.PDF,2019-10-01C,,does not apply: the datasheet never mentions ONFI or a parameter page
@@ -14258,111 +14286,111 @@ Toshiba,TH58NYG3S0HBAI6,vccq_max_v,n/a,,datasheets/TH58NYG3S0HBAI6.PDF,,,does no
 Winbond,W25N01GVSFIG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVSFIG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVSFIG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVSFIG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVSFIG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVSFIG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVSFIG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVSFIGG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVSFIGG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVSFIGG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVSFIGG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVSFIGG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVSFIGG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIGG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVSFIGG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIGG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVSFIT,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVSFIT,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVSFIT,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVSFIT,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVSFIT,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVSFIT,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIT,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVSFIT,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFIT,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVSFITG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVSFITG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVSFITG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVSFITG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVSFITG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVSFITG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFITG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVSFITG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVSFITG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVTBIG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVTBIG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVTBIG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVTBIG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVTBIG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVTBIG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVTBIG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVTBIGG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVTBIGG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVTBIGG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVTBIGG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVTBIGG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVTBIGG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIGG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVTBIGG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIGG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVTBIT,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVTBIT,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVTBIT,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVTBIT,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVTBIT,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVTBIT,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIT,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVTBIT,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBIT,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVTBITG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVTBITG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVTBITG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVTBITG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVTBITG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVTBITG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBITG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVTBITG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVTBITG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEIG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEIG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEIG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEIG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEIG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEIG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEIG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEIGG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEIGG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEIGG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEIGG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEIGG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEIGG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIGG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEIGG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIGG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEIR,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEIR,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEIR,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEIR,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEIR,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEIR,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIR,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEIR,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIR,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEIRG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEIRG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEIRG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEIRG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEIRG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEIRG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIRG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEIRG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIRG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEIT,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEIT,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEIT,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEIT,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEIT,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEIT,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIT,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEIT,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEIT,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEITG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEITG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEITG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEITG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEITG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEITG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEITG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEITG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEITG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEJG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEJG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEJG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEJG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEJG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEJG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEJG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEJGG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEJGG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEJGG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEJGG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEJGG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEJGG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJGG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEJGG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJGG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEJR,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEJR,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEJR,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEJR,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEJR,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEJR,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJR,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEJR,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJR,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GVZEJRG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GVZEJRG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GVZEJRG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes
-Winbond,W25N01GVZEJRG,onfi_version,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
-Winbond,W25N01GVZEJRG,vccq_min_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
-Winbond,W25N01GVZEJRG,vccq_max_v,n/a,,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJRG,onfi_version,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,"does not apply: the parameter page's revision field is 00h, claiming no ONFI version"
+Winbond,W25N01GVZEJRG,vccq_min_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
+Winbond,W25N01GVZEJRG,vccq_max_v,n/a,,datasheets/W25N01GV Rev R 070323.pdf,,,does not apply: the datasheet never mentions a separate I/O supply (VccQ)
 Winbond,W25N01GWZEIG,t_rc_ns,n/a,,calculated,,,does not apply: an SPI part has no RE# read cycle
 Winbond,W25N01GWZEIG,t_wc_ns,n/a,,calculated,,,does not apply: an SPI part has no WE# write cycle
 Winbond,W25N01GWZEIG,onfi_timing_mode,n/a,,calculated,,,does not apply: an SPI part has no ONFI timing modes

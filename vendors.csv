@@ -17,6 +17,6 @@ Samsung,Samsung,Samsung,yes,third party,"Google search for ""Samsung NAND pdf"";
 SkyHigh,SkyHigh,SkyHigh,yes,official website,skyhighmemory.com,25
 Spansion,Spansion,Spansion,yes,third party,defunct; Mouser catalog (305.pdf),19
 ST,STMicroelectronics,ST,yes,third party,"Google search; DigiKey-hosted datasheet PDF; one part (NAND04GA3C2A) from an uploaded datasheet (datasheets/NAND04GA3C2A.PDF); also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",24
-Toshiba/Kioxia,Toshiba; Kioxia,Toshiba Kioxia,yes,third party,"Google search for the TC58NV series, and alldatasheet.com; one part from a datasheet found through a Google search (datasheets/TC58DVM92A3TA00.pdf); one from a scanned datasheet provided by the user, read by OCR (datasheets/Toshiba-TC58V64FT(CR,H)-datasheet.pdf); also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",80
+Toshiba/Kioxia,Toshiba; Kioxia,Toshiba Kioxia,yes,third party,"Google search for the TC58NV series, and alldatasheet.com; one part from a datasheet found through a Google search (datasheets/TC58DVM92A3TA00.pdf); one from a scanned datasheet provided by the user, read by OCR (datasheets/Toshiba-TC58V64FT(CR,H)-datasheet.pdf); Kioxia product list (brochure pages, via Arrow.com, provided by the user; Kioxia/kioxia-product-list.pdf) for the serial HRAIJ parts; also NAND Flash Support List (third party, 2007; Samsung/ourdev_600104JXGI2K.pdf)",82
 Winbond,Winbond,Winbond,yes,official website,winbond.com,300
 XTX,XTX,XTX,yes,,Excel files (official website),48

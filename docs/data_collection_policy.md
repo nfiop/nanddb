@@ -1958,6 +1958,30 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **New files from the user (5.12.2026).**
+  - **Kioxia's product list:** two pages of a Kioxia brochure ("SPECIFICATIONS, Product
+    List", downloaded from Arrow.com), now a source (`Kioxia/kioxia-product-list.pdf`,
+    `build_database.py`: `kioxia_product_list()`).
+    - **Already known:** its SLC NAND and BENAND parts all are, from the
+      Toshiba/Kioxia sources, or are among the parts removed for having no datasheet.
+    - **New:** its SERIAL NAND table adds the 8 HRAIJ parts. The source reads density,
+      page + spare and package from it.
+    - **Left out:** e-MMC and UFS, which are managed storage, not raw NAND.
+    - **With a datasheet (added):** `TC58CVG2S0HRAIJ` (the user's new datasheet) and
+      `TC58CYG1S3HRAIJ` (`datasheets/TC58CYG1S3HRAIJ.PDF`, already in the collection).
+      Their datasheets fill the rest, and their IDs (`98 ED 51`, `98 DB 40`).
+    - **Without a datasheet (removed, like the catalog parts above):**
+      `TC58CVG0S3HRAIJ`, `TC58CVG1S3HRAIJ`, `TC58CYG0S3HRAIJ`, `TC58CYG2S0HRAIJ`,
+      `TH58CVG3S0HRAIJ`, `TH58CYG3S0HRAIJ`. The `…HRAIG` datasheets in the collection
+      name only HRAIG.
+  - **Winbond `W25N01GV` Rev R (2023):** the matcher now takes it, the newest revision,
+    for the `W25N01GV` parts instead of Rev O. No value changed.
+  - **Not added: `W35T51NW`.** It is an octal NOR flash: its datasheet never mentions
+    NAND, and its commands are NOR's.
+  - **Caught before commit:** removing an assumed SLC from the new Kioxia source also
+    removed the Longsys source's SLC (the same line of code), which its datasheets do
+    state ("Serial SLC NAND"). It was put back.
+  - **Result:** 1,153 parts; no existing value changed.
 - **Hynix and Toshiba/Kioxia part numbers decoded (5.12.2026).** The user provided the
   vendors' own decoders (`part_numbers/README.md` lists them):
   - **Hynix's `HY27` chart:** 2005, repeated in the 2007 change notice with codes `K`

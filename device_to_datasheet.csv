@@ -285,6 +285,8 @@ ISSI,IS38SML04G8B,datasheets/IS38SML04G8B.pdf,,part number named in the datashee
 ISSI,IS38SMW01G8B,datasheets/ISSI__ISSI-S-A0026511710-1__d68897.pdf,,part number named in the datasheet
 ISSI,IS38SMW02G8B,datasheets/ISSI__ISSI-S-A0026511710-1__d68897.pdf,,part number named in the datasheet
 ISSI,IS38SMW04G8B,datasheets/IS38SMW04G8B.pdf,,part number named in the datasheet
+Kioxia,TC58CVG2S0HRAIJ,datasheets/TC58CVG2S0HRAIJ_datasheet_en_20191001-1892160.pdf,,part number named in the datasheet
+Kioxia,TC58CYG1S3HRAIJ,datasheets/TC58CYG1S3HRAIJ.PDF,,part number named in the datasheet
 Kioxia,TC58NVG0S3HBAI4,Toshiba Kioxia/TC58NVG0S3HBAI4.PDF,2019-10-01C,source datasheet (vendor folder)
 Kioxia,TC58NVG0S3HBAI6,Toshiba Kioxia/TC58NVG0S3HBAI6.PDF,2019-10-01C,source datasheet (vendor folder)
 Kioxia,TC58NVG0S3HTA00,Toshiba Kioxia/TC58NVG0S3HTA00-2.PDF,2019-10-01C,source datasheet (vendor folder)
@@ -802,24 +804,24 @@ Toshiba,TH58NVG5S0FTA20,datasheets/Kioxia__TH58NVG5S0FTA20__6b2c80.pdf,,part num
 Toshiba,TH58NYG2S3HBAI4,datasheets/toshiba_10142015_TH58NYG2S3HBAI4_Rev0 10_E130910C-1220967.pdf,,part number named in the datasheet
 Toshiba,TH58NYG3S0HBAI4,datasheets/KIOXIA_TH58NYG3S0HBAI4_Rev2.00_E191001C.pdf,,part number named in the datasheet
 Toshiba,TH58NYG3S0HBAI6,datasheets/TH58NYG3S0HBAI6.PDF,,part number named in the datasheet
-Winbond,W25N01GVSFIG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVSFIGG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVSFIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVSFIT,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVSFITG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVSFIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVTBIG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVTBIGG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVTBIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVTBIT,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVTBITG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVTBIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVZEIG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVZEIGG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVZEIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVZEIR,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVZEIRG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVZEIR: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVZEIT,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVZEITG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVZEIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVZEJG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVZEJGG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVZEJG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
-Winbond,W25N01GVZEJR,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,part number named in the datasheet
-Winbond,W25N01GVZEJRG,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,,datasheet of W25N01GVZEJR: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVSFIG,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVSFIGG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVSFIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVSFIT,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVSFITG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVSFIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVTBIG,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVTBIGG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVTBIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVTBIT,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVTBITG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVTBIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVZEIG,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVZEIGG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVZEIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVZEIR,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVZEIRG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVZEIR: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVZEIT,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVZEITG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVZEIT: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVZEJG,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVZEJGG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVZEJG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
+Winbond,W25N01GVZEJR,datasheets/W25N01GV Rev R 070323.pdf,,part number named in the datasheet
+Winbond,W25N01GVZEJRG,datasheets/W25N01GV Rev R 070323.pdf,,datasheet of W25N01GVZEJR: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
 Winbond,W25N01GWZEIG,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,part number named in the datasheet
 Winbond,W25N01GWZEIGG,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,datasheet of W25N01GWZEIG: the 13th code G only marks renewable-energy manufacturing (Winbond product selection guide)
 Winbond,W25N01GWZEIT,datasheets/Winbond__W25N01GW_Rev_G_051721__2b84e1.pdf,,part number named in the datasheet
