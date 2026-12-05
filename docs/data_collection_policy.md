@@ -1958,6 +1958,32 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **More ID bytes from the text: other maker codes and two layouts (5.12.2026).** Many
+  datasheets thought to lack an ID in their text did have one:
+  - **Other maker codes.** Dosilicon's FMND parts use `F8h` (Fidelix's code); Eon's
+    `C8h`; some older ESMT parts `92h`. The readers now try these too (the ID check
+    accepts them).
+  - **Samsung's Read ID figures** ("Device Code(2nd Cycle) 3rd Cycle … K9K8G08U0M D3h 51h
+    95h 58h"):
+    - **Which row:** the part's row, with the figure's maker code.
+    - **"Same as":** a row "Same as K9K8G08U0M" takes that part's row.
+    - **Skipped cycles:** where the header skips a cycle (3rd byte "don't care"), only
+      the bytes up to it are taken.
+  - **ISSI's tables with a column per width** ("Description X8 X16 … Device Code (3.3V)
+    63h A3h Device Code (1.8V) 53h 93h"): the part's width and voltage. These ISSI parts
+    get their width and voltage from the part-number step, so the reader also runs after
+    it.
+    - **The ID check skips ISSI's own codes:** ISSI's `9Dh` device codes follow its own
+      definition (2nd byte = density, voltage, interface bits; `A3h` is x16 3.3 V 8 Gb).
+      The ID check now checks only their maker code; the classic table had flagged 2
+      parts.
+  - **Tested:** the two new readers agree with all 42 stored Samsung IDs they overlap.
+  - **Result:**
+    - 50 ID cells filled: Dosilicon 27, Samsung 11, ISSI 8, Eon 3, ESMT 1.
+    - 11 Samsung IDs from the support list had two bytes; the datasheet's are longer and
+      replace them.
+    - From the new IDs: 33 LUN counts, 36 plane counts and 4 cell types.
+    - Parts without ID bytes: 218 → 168; parts with all core columns: 837 → 886 (77.0%).
 - **Macronix SPI orderables with their own device IDs (user's decision, 5.12.2026).**
   Macronix's product pages list base part numbers (`MX35UF4G24AD`). Their datasheets'
   Read ID tables give the device ID per orderable number ("MX35UF4G24AD-Z4I … B5h",

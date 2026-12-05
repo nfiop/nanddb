@@ -18,7 +18,8 @@ with the part's stored columns:
 These rules were first checked on the database itself: where they apply, they agreed
 with every stored value. A conflict therefore means one of the two values is probably
 wrong, and is worth a look at the datasheet. SPI parts are checked only for the maker
-code (their device codes aren't standardised).
+code (their device codes aren't standardised), and so are makers with their own device
+codes (ISSI's 9Dh).
 
   python3 utils/check_ids.py              report conflicts (exit status 1 if any)
   python3 utils/check_ids.py --csv out.csv  also write them as CSV
@@ -34,12 +35,18 @@ ROOT = Path(__file__).resolve().parent.parent
 # JEDEC maker codes of each vendor (several where a vendor's parts carry more than one,
 # e.g. Fidelix parts compatible with Hynix's).
 MAKERS = {
-    "Alliance Memory": {"52"}, "Cypress": {"01"}, "Dosilicon": {"E5"}, "ESMT": {"C8", "8C"},
-    "Etron Technology": {"D5"}, "Fidelix": {"AD", "F8"}, "GigaDevice": {"C8"}, "Hynix": {"AD"},
+    "Alliance Memory": {"52"}, "Cypress": {"01"}, "Dosilicon": {"E5", "F8"}, "ESMT": {"C8", "8C", "92"},
+    "Eon": {"92", "C8"}, "Etron Technology": {"D5"}, "Fidelix": {"AD", "F8"}, "GigaDevice": {"C8"}, "Hynix": {"AD"},
     "ISSI": {"C8", "9D"}, "Kioxia": {"98"}, "Longsys": {"CD"}, "Macronix": {"C2"}, "Micron": {"2C"},
     "Numonyx": {"20"}, "STMicroelectronics": {"20"}, "Samsung": {"EC"}, "SkyHigh": {"01"},
     "Spansion": {"01"}, "Toshiba": {"98"}, "Winbond": {"EF"}, "XTX": {"0B"},
 }
+
+# Maker codes whose device codes follow the maker's own definition, not the classic one:
+# ISSI's 9Dh parts define the 2nd ID byte as density, voltage and interface bits (A3h is
+# an x16 3.3 V 8 Gb part there, a 1.8 V x8 code in the classic table). Only the maker
+# code is checked for them.
+OWN_CODES = {"9D"}
 
 # Classic device codes: low nibble -> MiB per chip enable; high nibble -> voltage, width.
 _SIZE = {0x2: 64, 0x1: 128, 0xA: 256, 0xC: 512, 0x3: 1024, 0x5: 2048, 0x7: 4096, 0xE: 8192}
@@ -74,7 +81,7 @@ def check(r):
     makers = MAKERS.get(r["vendor"])
     if makers and ids[0].upper() not in makers:
         out.append(("maker code", f"{ids[0]} isn't a maker code of {r['vendor']} ({', '.join(sorted(makers))})"))
-    if r.get("interface") != "parallel" or len(b) < 2:
+    if r.get("interface") != "parallel" or len(b) < 2 or ids[0].upper() in OWN_CODES:
         return out
 
     width = r.get("bus_width") if r.get("bus_width") in ("x8", "x16") else None
