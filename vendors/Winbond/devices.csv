@@ -23,18 +23,18 @@ Winbond,W25N01GWZEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 21,n/a,2
 Winbond,W25N01GWZEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,104,yes,1,512,
 Winbond,W25N01GWZEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,104,yes,1,512,
 Winbond,W25N01GWZEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,104,yes,1,512,
-Winbond,W25N01JWTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWTBIT,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWTBITG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWTBJG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWTBJGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
-Winbond,W25N01JWZEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,
+Winbond,W25N01JWTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWTBIT,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWTBITG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWTBJG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWTBJGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
+Winbond,W25N01JWZEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BC 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,
 Winbond,W25N01KVZEIE,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF AE 21,n/a,2048,96,64,1024,1,1,1,134217728,140509184,1Gb,n/a,n/a,n/a,25;60,380,2,104,yes,4,,
 Winbond,W25N01KVZEIEG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF AE 21,n/a,2048,96,64,1024,1,1,1,134217728,140509184,1Gb,n/a,n/a,n/a,25;60,380,2,104,yes,4,,
 Winbond,W25N01KWZEIE,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BE 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,2.5,104,yes,4,512,
@@ -65,14 +65,14 @@ Winbond,W25N01KWZPJE,SPI,x1/x2/x4,SLC,SON 5x6 mm,1.7,1.95,n/a,n/a,EF BE 21,n/a,2
 Winbond,W25N01KWZPJEG,SPI,x1/x2/x4,SLC,SON 5x6 mm,1.7,1.95,n/a,n/a,EF BE 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,2.5,104,yes,4,512,
 Winbond,W25N01KWZPJG,SPI,x1/x2/x4,SLC,SON 5x6 mm,1.7,1.95,n/a,n/a,EF BE 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,2.5,104,yes,4,512,
 Winbond,W25N01KWZPJGG,SPI,x1/x2/x4,SLC,SON 5x6 mm,1.7,1.95,n/a,n/a,EF BE 21,n/a,2048,64,64,1024,1,1,1,134217728,138412032,1Gb,n/a,n/a,n/a,25;60,,2.5,104,yes,4,512,
-Winbond,W25N02JWTBIF,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWTBIFG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWTBJF,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWTBJFG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWZEIF,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWZEIFG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWZEJF,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N02JWZEJFG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,,,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWTBIF,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWTBIFG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWTBJF,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWTBJFG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWZEIF,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWZEIFG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWZEJF,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N02JWZEJFG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BF 22,n/a,2048,64,64,2048,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;60,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N02KVTBIR,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF AA 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,250,2,104,yes,8,,
 Winbond,W25N02KVTBIRG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF AA 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,250,2,104,yes,8,,
 Winbond,W25N02KVTBIU,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF AA 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,250,2,104,yes,8,,
@@ -93,14 +93,14 @@ Winbond,W25N02KWZEIU,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,,,2048,128,64,
 Winbond,W25N02KWZEIUG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,yes,8,,
 Winbond,W25N02KWZEJR,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,yes,8,,
 Winbond,W25N02KWZEJRG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,,,2048,128,64,2048,,,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,104,yes,8,,
-Winbond,W25N02LVCBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N02LVCEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,,,,133,yes,8,512,
+Winbond,W25N02LVCBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
+Winbond,W25N02LVCEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8A 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,133,yes,8,512,
 Winbond,W25N02LWCBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF 12 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,104,yes,8,512,
 Winbond,W25N02LWCBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF 12 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,104,yes,8,512,
 Winbond,W25N02LWCEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF 12 22,n/a,2048,128,64,2048,1,1,1,268435456,285212672,2Gb,n/a,n/a,n/a,25;60,,3,104,yes,8,512,
@@ -129,12 +129,12 @@ Winbond,W25N04KWZEIU,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 23,n/a,2
 Winbond,W25N04KWZEIUG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 23,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;65,250,2,104,yes,8,,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N04KWZEJR,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 23,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;65,250,2,104,yes,8,,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N04KWZEJRG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF BA 23,n/a,2048,128,64,4096,1,2,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;65,250,2,104,yes,8,,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N04LVCBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N04LVCBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N04LVCEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N04LVCEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N04LVCEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
-Winbond,W25N04LVCEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,,,,133,yes,8,512,
+Winbond,W25N04LVCBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
+Winbond,W25N04LVCBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
+Winbond,W25N04LVCEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
+Winbond,W25N04LVCEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
+Winbond,W25N04LVCEIT,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
+Winbond,W25N04LVCEITG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8B 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,
 Winbond,W25N04LWTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
 Winbond,W25N04LWTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
 Winbond,W25N04LWTBJG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
@@ -143,10 +143,10 @@ Winbond,W25N04LWZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4
 Winbond,W25N04LWZEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
 Winbond,W25N04LWZEJG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
 Winbond,W25N04LWZEJGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF B2 23,n/a,4096,256,64,2048,1,1,1,536870912,570425344,4Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,
-Winbond,W25N08LVTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,,,,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N08LVTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,,,,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N08LVZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,,,,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
-Winbond,W25N08LVZEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,,,,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N08LVTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N08LVTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N08LVZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W25N08LVZEIGG,SPI,x1/x2/x4,SLC,SON 8x6 mm,2.7,3.6,n/a,n/a,EF 8C 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,133,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N08LWTBIG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF B3 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N08LWTBIGG,SPI,x1/x2/x4,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,n/a,n/a,EF B3 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
 Winbond,W25N08LWZEIG,SPI,x1/x2/x4,SLC,SON 8x6 mm,1.7,1.95,n/a,n/a,EF B3 24,n/a,4096,256,64,4096,1,2,1,1073741824,1140850688,8Gb,n/a,n/a,n/a,25;100,,3,104,yes,8,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
@@ -283,19 +283,19 @@ Winbond,W29N08LZBIBG,parallel,x8,SLC,VFBGA 9x11 mm,1.7,1.95,n/a,n/a,EF A3 01 A6 
 Winbond,W29N08LZBIBGG,parallel,x8,SLC,VFBGA 9x11 mm,1.7,1.95,n/a,n/a,EF A3 01 A6 63,1.0,4096,256,64,4096,2,2,1,1073741824,1140850688,8Gb,4,25,25,25,400,3,n/a,no,8,512,
 Winbond,W29N08LZBJBG,parallel,x8,SLC,VFBGA 9x11 mm,1.7,1.95,n/a,n/a,EF A3 01 A6 63,1.0,4096,256,64,4096,2,2,1,1073741824,1140850688,8Gb,4,25,25,25,400,3,n/a,no,8,512,
 Winbond,W29N08LZBJBGG,parallel,x8,SLC,VFBGA 9x11 mm,1.7,1.95,n/a,n/a,EF A3 01 A6 63,1.0,4096,256,64,4096,2,2,1,1073741824,1140850688,8Gb,4,25,25,25,400,3,n/a,no,8,512,
-Winbond,W35N02JWTBAC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBACG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBAF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBAFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBKC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBKCG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBKF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N02JWTBKFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,,,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBAC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBACG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBAF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBAFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBKC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBKCG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBKF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
-Winbond,W35N04JWTBKFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,,,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,,,166,yes,1,512,
+Winbond,W35N02JWTBAC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBACG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBAF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBAFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBKC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBKCG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBKF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N02JWTBKFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 22,n/a,4096,128,64,1024,1,2,1,268435456,276824064,2Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"2 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBAC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBACG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBAF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBAFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBKC,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBKCG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBKF,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"
+Winbond,W35N04JWTBKFG,SPI (octal),x8,SLC,TFBGA (5x5) 6x8 mm,1.7,1.95,,,EF DF 23,n/a,4096,128,64,2048,1,4,1,536870912,553648128,4Gb,n/a,n/a,n/a,25;50,250,2,166,yes,1,512,"4 dies share one CS# line: the host selects the die with a command, not with a chip select"

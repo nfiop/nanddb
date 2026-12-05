@@ -1975,6 +1975,62 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Timings and internal layout (user's request, 5.12.2026).** More readers, and fixes
+  found on the way.
+  - **Fixes to how datasheets are read:**
+    - **Vendor-folder datasheets:** 56 parts have their datasheet in a vendor folder
+      (ST, Toshiba/Kioxia, Numonyx, Samsung, Fidelix, Cypress). `device_to_datasheet.csv`
+      names them without `vendors/`, so the fill stage had read them as empty texts.
+      They are now read.
+    - **Symbol-font characters:** PDFs set in the Symbol font extract µ, +, =, minus,
+      ×, the dash, ±, ≤ and ≥ as private-use characters; these are mapped back
+      ("25 µs", "(2048 + 128)"). Wingdings bullets, which share the code points, are left
+      alone.
+    - **The ONFI `n/a` rule** searched for "ONFI" ignoring case, which matches
+      "c-onfi-rm": a datasheet that says "confirm" counted as mentioning ONFI. It now
+      looks for the word ONFI.
+  - **Timings read now:**
+    - a timing-table row with a label or a "STR/DTR" column between the symbol and the
+      numbers ("tPP STR/DTR 250 700 us", "tWC Write Cycle Time 25 ns"), an em dash for a
+      blank, and the `tBERASE` symbol;
+    - read times with on-chip ECC off and on where the ECC-on row is given per supply
+      voltage (Micron: "tR_ECC 45 70 µs" for 3.3 V, "55 80 µs" for 1.8 V), or where the
+      table has a column per voltage under each of min, typ and max (Dosilicon). A plain
+      tR row beside a tR_ECC symbol is the ECC-off time, whatever its split label says.
+    - AC tables with a column per voltage ("1.8 Volt 2.7 Volt 3.0 Volt"; "3.3V 1.8V Min
+      Max Min Max"): the part's voltage's column.
+    - the "only value the datasheet gives" rule (4.12.2026) no longer takes a feature
+      line's read time when the part's own row of a product table states another (ST's
+      1 Gb 1.8 V parts: 15 µs in their row, "Random access: 12µs" in the features).
+  - **Layout read now:**
+    - a parameter-page field that every printed copy of the page gives with the same
+      value holds for each of the datasheet's devices (Winbond W35N: byte 113, one plane);
+    - where the copies differ only in the LUN count, the count whose geometry is the
+      part's density (LUNs x chip enables x blocks x pages x page);
+    - stated plane counts: per die ("2 planes/die", the extended parameter page's
+      "Planes per lun"), and for the whole part ("Number of Planes: 1", "(2 planes, 1024
+      blocks per plane)" checked against the block count, "2Gb : 2 plane per device")
+      only for a part with one die;
+    - stated LUN counts: the extended parameter page's "Luns per target", and "split
+      into 2 die" over the part's chip enables.
+  - **Caught before commit:**
+    - **IDs:** an ID read only in part no longer replaces a longer one it begins (Kioxia
+      `98 F1` against `98 F1 80 15 72`), and an ID table's byte given as alternatives
+      ("00h or 80h") ends the ID. A table's classic device code isn't taken for a part of
+      the other width (Toshiba's `DAh` is an x8 code; the datasheet also covers the x16
+      `TC58NVG1S8BFT00`).
+    - **Width:** a list of widths ("×16 ×8 ×8 ×16", a pin assignment's column heads) isn't
+      a product-list row.
+    - **Pages per block:** a stated value the part's density, page size and block count
+      rule out isn't taken (Fidelix's datasheet also describes an 8K-page device with 256
+      pages per block).
+  - **Result:** filled 133 `t_r_us`, 49 `t_prog_us`, 79 `t_bers_ms`, 113 `t_wc_ns`, 12
+    `t_rc_ns`, 35 `planes_per_lun`, 41 `luns_per_ce` and a few more. ONFI fields: 239
+    `onfi_version` and 235 `onfi_timing_mode` set to `n/a`; 26 `n/a` (ONFI, VccQ) taken
+    back where the newly read datasheets do mention them. Changed: SkyHigh `S34ML0xG3`
+    `t_rc_ns` 25 → 20 (the datasheet's AC table; the vendor list's 25 was replaced). Still
+    empty: `t_r_us` 200, `t_prog_us` 177, `t_bers_ms` 121, `t_wc_ns` 195, `planes_per_lun`
+    473, `luns_per_ce` 224.
 - **Package codes in part numbers (user's request, 5.12.2026).** The numbering
   tables (`part_numbers/`) now read the package code where the scheme's chart defines
   one: 65 codes in 16 schemes (Winbond, Samsung, Toshiba/Kioxia, Micron, Macronix
