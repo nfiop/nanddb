@@ -23,6 +23,7 @@ which loads these files, written here beside it:
 
 and these documents, rendered from Markdown (the package markdown-it-py):
 
+  why.html           docs/why_nanddb.md
   structure.html     docs/database_structure.md
   policy.html        docs/data_collection_policy.md
   part-numbers.html  part_numbers/README.md
@@ -53,6 +54,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "site"
 DOCS = {  # source (relative to ROOT) -> page, in the order of the navigation
+    "docs/why_nanddb.md": ("why.html", "Why"),
     "docs/database_structure.md": ("structure.html", "Structure"),
     "docs/data_collection_policy.md": ("policy.html", "Policy"),
     "part_numbers/README.md": ("part-numbers.html", "Part numbers"),

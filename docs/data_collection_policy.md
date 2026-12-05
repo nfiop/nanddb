@@ -1975,6 +1975,9 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **"Why nanddb" (user's request, 6.12.2026).** `docs/why_nanddb.md`, also the
+  website's "Why" page: what the database is for, who could use it, what it gives
+  nfiop, and its license in short with examples (`LICENSE.md` remains what counts).
 - **Kernel patches from the drafts (user's request, 6.12.2026).** The SPI drafts were
   turned into ten Linux patches, each entry checked against its datasheet; they are kept
   outside the repository (not sent). Checking them found errors in the drafts, which
