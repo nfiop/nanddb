@@ -1975,6 +1975,31 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **The consistency warnings checked (user's request, 6.12.2026).**
+  `check_consistency.py` warned for 44 parts whose ONFI timing mode allows a shorter read
+  cycle than their `t_rc_ns`. Each was checked in its datasheet:
+  - **ESMT `F59D4G81XB(2X)`, `F59D8G81XA(2Y)` (2): the database was wrong.** Their
+    `t_rc_ns` of 45 ns came from ESMT's website list; both datasheets state 30 ns (AC
+    table, and "tRC/tWC: 30ns" in the features), which fits their timing mode 3. Two
+    reader gaps had kept the datasheet value out, and are fixed:
+    - **Split AC symbol:** the AC row extracts with the symbol split around its label
+      ("t Read Cycle Time RC 30 - ns"), which the table reader now reads.
+    - **Features line not replacing:** the features-line reader ("tRC/tWC: 30ns") only
+      filled empty cells; as the datasheet wins over a vendor list, it now replaces
+      them.
+  - **The other 42: the datasheets contradict themselves.** In each, the parameter page
+    (bytes 129-130) claims a timing mode that the datasheet's own AC table does not
+    meet. The AC table's minimum tRC is what the part is specified to; the parameter
+    page's claim appears carried over from a faster sibling. The database keeps both
+    values as stated, so the warning stays.
+    - **Winbond `W29N02GW/Z`, `W29N02KW/Z`, `W29N04GW/Z`, `W29N04KZ`, `W29N08GW/Z`
+      (1.8 V, 37 parts):** modes 0-4 claimed (`1Fh`, tRC ≥ 25 ns); the 1.8 V AC table
+      gives tRC 35 ns (mode 2).
+    - **ESMT `F59L2G81XA(2B)`, `F59L4G81XB(2X)`, `F59L8G81XA(2Y)` (3.3 V, 3 parts):**
+      modes 0-5 claimed (`3Fh`, 20 ns); the AC table and features give 25 ns (mode 4).
+    - **Micron `MT29F8G08ABBCAH4-IT:C` (1.8 V):** the parameter-page row labelled with the
+      1.8 V part number claims modes 0-4 (`1Fh`); the AC table and features give 30 ns at
+      1.8 V (mode 3).
 - **ID lookup on the website (user's request, 5.12.2026).** The parts page has an
   "Identify a chip by its ID bytes" panel: it lists every part whose ID matches the bytes
   typed (in full, or as far as the shorter goes), with the part's status in the Linux

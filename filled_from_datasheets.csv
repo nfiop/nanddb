@@ -2369,7 +2369,8 @@ ESMT,F59D4G81XB(2X),onfi_timing_mode,3,,datasheets/F59D4G81XB.pdf,,25,"ONFI para
 ESMT,F59D4G81XB(2X),vcc_min_v,1.7,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D4G81XB(2X),vcc_max_v,1.95,,datasheets/F59D4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D4G81XB(2X),ce_count,1,,datasheets/F59D4G81XB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
-ESMT,F59D4G81XB(2X),t_wc_ns,30,,datasheets/F59D4G81XB.pdf,,1,"features: tRC/tWC line, the part's voltage"
+ESMT,F59D4G81XB(2X),t_rc_ns,30,45,datasheets/F59D4G81XB.pdf,,72,AC table: read cycle time (min)
+ESMT,F59D4G81XB(2X),t_wc_ns,30,,datasheets/F59D4G81XB.pdf,,71,AC table: write cycle time (min)
 ESMT,F59D4G81XB(2X),pe_cycles,100000,,datasheets/F59D4G81XB.pdf,,1,stated endurance (P/E cycles)
 ESMT,F59D4G81XB(2X),nop,4,,datasheets/F59D4G81XB.pdf,,73,stated partial programs per page (NOP)
 ESMT,F59D4G81XB(2X),on_chip_ecc,yes,,datasheets/F59D4G81XB.pdf,,1,describes an on-chip ECC
@@ -2407,6 +2408,7 @@ ESMT,F59D8G81XA(2Y),onfi_timing_mode,3,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,25,"
 ESMT,F59D8G81XA(2Y),vcc_min_v,1.7,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D8G81XA(2Y),vcc_max_v,1.95,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,1,supply voltage range (the only one stated)
 ESMT,F59D8G81XA(2Y),block_count,4096,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,1,stated number of blocks matching the geometry
+ESMT,F59D8G81XA(2Y),t_rc_ns,30,45,datasheets/ESMT-F59D8G81XA(2Y).pdf,,85,AC table: read cycle time (min)
 ESMT,F59D8G81XA(2Y),pe_cycles,60000,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,1,stated endurance (P/E cycles)
 ESMT,F59D8G81XA(2Y),nop,4,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,86,stated partial programs per page (NOP)
 ESMT,F59D8G81XA(2Y),min_valid_blocks,4016,,datasheets/ESMT-F59D8G81XA(2Y).pdf,,81,"valid blocks stated (minimum, for the part's block count)"
@@ -2601,6 +2603,7 @@ ESMT,F59L4G81XB(2X),onfi_timing_mode,5,,datasheets/F59L4G81XB.pdf,,25,"ONFI para
 ESMT,F59L4G81XB(2X),vcc_min_v,2.7,,datasheets/F59L4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59L4G81XB(2X),vcc_max_v,3.6,,datasheets/F59L4G81XB.pdf,,1,supply voltage range (the only one stated)
 ESMT,F59L4G81XB(2X),ce_count,1,,datasheets/F59L4G81XB.pdf,,,"pin list: one chip enable (CE#), no second one in the datasheet"
+ESMT,F59L4G81XB(2X),t_wc_ns,25,,datasheets/F59L4G81XB.pdf,,70,AC table: write cycle time (min)
 ESMT,F59L4G81XB(2X),pe_cycles,100000,,datasheets/F59L4G81XB.pdf,,1,stated endurance (P/E cycles)
 ESMT,F59L4G81XB(2X),nop,4,,datasheets/F59L4G81XB.pdf,,72,stated partial programs per page (NOP)
 ESMT,F59L4G81XB(2X),on_chip_ecc,yes,,datasheets/F59L4G81XB.pdf,,1,describes an on-chip ECC
