@@ -1975,6 +1975,23 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Package codes in part numbers (user's request, 5.12.2026).** The numbering
+  tables (`part_numbers/`) now read the package code where the scheme's chart defines
+  one: 65 codes in 16 schemes (Winbond, Samsung, Toshiba/Kioxia, Micron, Macronix
+  `MX35`, XTX, SkyHigh/Spansion, Longsys, Etron, Alliance `AS5F`, ST/Numonyx). Each code
+  is written as its chart describes the package; a code the chart gives two meanings
+  is left out (Samsung `D`, ST `ZA`/`ZB`).
+  - **Checked:** 557 parts carry a code the tables define. `decode_part.py --check`
+    compares each with the part's package, by family, pins and body size where both
+    state them: all agree. Two kinds of wording count as agreeing: land-grid arrays of
+    different thickness classes (Samsung's decoder says ULGA where its datasheets say
+    TLGA), and a size in mm against one in mil (Micron's "16-pin SO 10.3mm x 10.3mm",
+    stored as "16-pin SOP (300 mils)").
+  - **Filled:** only empty package cells, 10: three Micron `…WP` parts (48-pin TSOP I)
+    and seven Toshiba parts (`TSOP` or `BGA`, as far as Toshiba's decoder names them).
+    The other 39 parts without a package are base part numbers, with no package code.
+  - **The package merge** (`ic_packages.csv`, still open) isn't settled by this: the
+    charts mostly confirm what the sources already say, in their own wording.
 - **ECC columns (user's request, 5.12.2026).** Three new columns (described in
   `database_structure.md`, "ECC"): `on_chip_ecc`, `ecc_bits`, `ecc_step_b`.
   - **What is read:** statements of an ECC strength, "N bit(s) per/for each S bytes" in

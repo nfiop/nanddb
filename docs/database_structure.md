@@ -75,7 +75,7 @@ every column as a key, in the CSV's column order:
 | Column | Type | Values |
 |---|---|---|
 | `cell_type` | string | `SLC`, `MLC`, `TLC` or `QLC`. |
-| `package` | string | The package as the source writes it, with dimensions where given (`SON 8x6 mm`, `48-pin TSOP I 12x20mm`). The spelling varies between sources. |
+| `package` | string | The package as the source writes it, with dimensions where given (`SON 8x6 mm`, `48-pin TSOP I 12x20mm`). The spelling varies between sources. Where no source names it, the package code in the part number may (as the vendor's numbering chart describes the code). |
 
 ### Supply voltages
 

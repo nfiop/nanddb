@@ -4,25 +4,25 @@ ISSI,IS37/38 SPI,IS(?P<family>3[78])(?P<technology>SM)(?P<vdd>[LW])(?P<density>\
 GigaDevice,GD9 parallel,GD(?P<type>9[AF])(?P<supply>[US])(?P<density>1G|2G|4G|8G|AG)(?P<organization>[86])(?P<nand_type>[FED])(?P<function>\d),datasheets/GigaDevice__DS-00550-GD9Ax2GxF3A-Rev1.1__0a7664.pdf,73
 Etron Technology,EM7 SPI,EM7(?P<supply>[38])(?P<density>[CDEF])(?P<width>04)(?P<configuration>4)(?P<package>VC),datasheets/EM73C044VCG-SPI-NAND-Flash_Rev-1.3.pdf,2
 Dosilicon|Fidelix,FMND/DSND parallel,(?:FM|DS)ND(?P<density>1G|2G|4G|8G|6G|28|56|12)(?P<organization>08|16)(?P<voltage>[USL])(?P<classification>[1-4]),datasheets/1692081930715871.pdf,4
-STMicroelectronics|Numonyx,NAND A/B/F,NAND(?P<density>128|256|512|01G|02G|04G|08G|16G|32G)(?P<voltage>[RW])(?P<width>[34])(?P<family>[ABF]),datasheets/NAND128-A.PDF,53
-STMicroelectronics|Numonyx,NAND C,NAND(?P<density>04G|08G|16G)(?P<vddq>[AW])(?P<width>[34])(?P<family>C),datasheets/NAND04GA3C2A.PDF,49
-SkyHigh|Spansion|Cypress,S34 parallel,S34(?P<family>ML|MS)(?P<density>01G|02G|04G|08G|16G)(?P<technology>[123])(?P<width>0[0-5])?,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,16
-Micron,MT29F parallel (2004-2007),MT29F(?P<density>\d+G)(?P<width>08|16)(?P<classification>[ABDF])(?P<voltage>A)(?P<generation>[ABC])(?=WP|WA|WG|WC|$),datasheets/MT29F4G08ABADAWP-AATX_D.pdf,2
-Micron,MT29F parallel (level),MT29F(?P<density>\d+G)(?P<width>08|16)(?P<level>A)(?P<classification>[BEFJKMU])(?P<voltage>[AC])(?P<interface>[AB])(?P<generation>[A-Z]),datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,2
+STMicroelectronics|Numonyx,NAND A/B/F,NAND(?P<density>128|256|512|01G|02G|04G|08G|16G|32G)(?P<voltage>[RW])(?P<width>[34])(?P<family>[ABF])(?:(?P<options>[0-9])(?P<version>[A-Z])(?P<package>[NV])?)?,datasheets/NAND128-A.PDF,53
+STMicroelectronics|Numonyx,NAND C,NAND(?P<density>04G|08G|16G)(?P<vddq>[AW])(?P<width>[34])(?P<family>C)(?:(?P<options>[0-9])(?P<version>[A-Z])(?P<package>N)?)?,datasheets/NAND04GA3C2A.PDF,49
+SkyHigh|Spansion|Cypress,S34 parallel,S34(?P<family>ML|MS)(?P<density>01G|02G|04G|08G|16G)(?P<technology>[123])(?P<width>0[0-5])?(?P<package>[BT])?,datasheets/SkyHigh ONFI_S34ML16G2_Page_2KB_001_98528.pdf,16
+Micron,MT29F parallel (2004-2007),MT29F(?P<density>\d+G)(?P<width>08|16)(?P<classification>[ABDF])(?P<voltage>A)(?P<generation>[ABC])(?:(?P<package>WP|WA|WG)|(?=WC|$)),datasheets/MT29F4G08ABADAWP-AATX_D.pdf,2
+Micron,MT29F parallel (level),MT29F(?P<density>\d+G)(?P<width>08|16)(?P<level>A)(?P<classification>[BEFJKMU])(?P<voltage>[AC])(?P<interface>[AB])(?P<generation>[A-Z])(?P<package>C5|H1|H2|H3|J1|J2|J3|WP)?,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,2
 Eon,EN27LN parallel,EN(?P<family>27LN)(?P<density>512|1G|2G|4G)(?P<width>08),datasheets/Eon_EN27LN4G08.pdf,6
 Alliance Memory,AS9F ordering table,(?P<part>AS9F[13][1248]G08SA),datasheets/Alliance__AllianceMemory_AS9Fxx_Series_1Gb_2Gb_4Gb_8Gb_x8bits_SLC_Parallel_NAND_Fl__f46812.pdf,4
 Macronix,MX30 parallel,MX30(?P<voltage>[LU])(?P<classification>F)(?P<density>\d+G)(?P<option>18A|16A|28A|E8A),datasheets/Macronix__MX30LF1G18AC_3V_1Gb_v1.2__34c9db.pdf,7
 Macronix,MX60 parallel,MX60(?P<voltage>[LU])(?P<classification>F)(?P<density>\d+G)(?P<option>18A),datasheets/Macronix__MX60LF8G18AC_3V_8Gb_v1.1__54317f.pdf,8
-Macronix,MX35 SPI,MX35(?P<voltage>[LU])(?P<classification>F)(?P<density>\d+G),datasheets/Macronix__MX35LF1GE4ABZ4IG3V1Gbv10__a3d9e6.pdf,7
-Winbond,W25N SPI,W25N(?P<density>512G|0[1248][GJKL])(?P<voltage>[VW]),datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,68
-Winbond,W29N parallel,W29N(?P<density>0[1248])(?P<version>[A-Z])(?P<supply>[VWZ]),datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,55
-XTX,XT26G SPI,XT(?P<family>26G)(?P<density>\d\d),datasheets/247a953defc670c3468f210479d597a8.pdf,54
-XTX,XT26Q SPI,XT(?P<family>26Q)(?P<density>\d\d),datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,55
-Longsys,F35 SPI,F(?P<type>35)(?P<voltage>[SU])(?P<io>Q)(?P<version>[A-Z])(?P<density>\d{3}G),datasheets/683ac21ad617a68c297413a806a3f69b.pdf,7
+Macronix,MX35 SPI,MX35(?P<voltage>[LU])(?P<classification>F)(?P<density>\d+G)(?:(?P<option>[0-9A-Z]{3})(?P<generation>[A-Z])-?(?P<package>Z4)?)?,datasheets/Macronix__MX35LF1GE4ABZ4IG3V1Gbv10__a3d9e6.pdf,7
+Winbond,W25N SPI,W25N(?P<density>512G|0[1248][GJKL])(?P<voltage>[VW])(?P<package>SF|ZE|TB|TC)?,datasheets/Winbond__W25N01GV_Rev_O_092619__fc2e0f.pdf,68
+Winbond,W29N parallel,W29N(?P<density>0[1248])(?P<version>[A-Z])(?P<supply>[VWZ])(?P<package>[SDB])?,datasheets/Winbond__W29N01HZWxxNF_RevH__fda843.pdf,55
+XTX,XT26G SPI,XT(?P<family>26G)(?P<density>\d\d)(?:(?P<generation>[A-Z])(?P<package>WS)?)?,datasheets/247a953defc670c3468f210479d597a8.pdf,54
+XTX,XT26Q SPI,XT(?P<family>26Q)(?P<density>\d\d)(?:(?P<generation>[A-Z])(?P<package>WS|BG)?)?,datasheets/6bc7c4a9da189ba770c67b8f400e4864.pdf,55
+Longsys,F35 SPI,F(?P<type>35)(?P<voltage>[SU])(?P<io>Q)(?P<version>[A-Z])(?P<density>\d{3}G)(?:-(?P<package>W))?,datasheets/683ac21ad617a68c297413a806a3f69b.pdf,7
 GigaDevice,GD5F SPI,GD(?P<family>5F)(?P<density>\d+G)(?P<series>[A-Z]\d)(?P<voltage>[UR]),datasheets/DS-01326-GD5F4GM7UE-Rev1.1.pdf,76
 Dosilicon,DS35 SPI,DS(?P<family>35)(?P<organization>[QM])(?P<density>12|1G|2G|4G),datasheets/DS35X1GAXXX_rev09.pdf,7
-Alliance Memory,AS5F SPI,AS5F(?P<supply>[13])(?P<density>[1248])G(?P<width>0[124])(?P<cell>[SM])ND,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,3
-Micron,MT29F SPI,MT29F(?P<density>\d+G)(?P<width>01)(?P<level>A)(?P<classification>[BD])(?P<voltage>[ABC])(?P<generation>[A-Z])(?P<interface>D),datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,2
-Samsung,K9 NAND,K9(?P<classification>[0-9A-Z])(?P<density>[0-9A-Z]{2})(?P<technology>[01CDMNPTZ])(?P<organization>[086])(?P<vcc>[A-Z0])(?P<mode>[0-9AL])(?P<generation>[A-Z]),datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,1
+Alliance Memory,AS5F SPI,AS5F(?P<supply>[13])(?P<density>[1248])G(?P<width>0[124])(?P<cell>[SM])ND(?P<revision>[A-C])?(?:-(?:08|10)(?P<package>L))?,datasheets/AllianceMemory_3V3_AS5F_QSPI_NAND_Flash_1Gb_2Gb_4Gb_8Gb_C_die_Ver1.0_Feb2026.pdf,3
+Micron,MT29F SPI,MT29F(?P<density>\d+G)(?P<width>01)(?P<level>A)(?P<classification>[BD])(?P<voltage>[ABC])(?P<generation>[A-Z])(?P<interface>D)(?P<package>SF|WB|W9|12|WP|HC|H4)?,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,2
+Samsung,K9 NAND,K9(?P<classification>[0-9A-Z])(?P<density>[0-9A-Z]{2})(?P<technology>[01CDMNPTZ])(?P<organization>[086])(?P<vcc>[A-Z0])(?P<mode>[0-9AL])(?P<generation>[A-Z])(?:-(?P<package>[0-9A-Z]))?,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,1
 Hynix,HY27 NAND,HY27(?P<supply>[ULS])(?P<classification>[SABFGHKTUVW])(?P<organization>08|16|32)(?P<density>64|28|56|12|1G|2G|4G|8G|AG|BG|CG|DG)(?P<mode>[0-9A-Z])(?P<version>[MABC12]),datasheets/hynix-nand-flash-part-number-decoding-2007.pdf,3
 Toshiba|Kioxia,TC58/TH58 raw NAND,(?P<chips>T[CH]58)(?P<interface>[NDT])(?P<voltage>[VYABD])(?P<density>M[89]|G[0-9A-F]|T[01])(?P<cell>[SHDETU])(?P<organization>[0-9])(?P<rule>[A-H])(?P<package>FT|TG|TA|XB|XG|BA|XL|LA)(?P<mode>[0-9A-Z]),datasheets/Nand_Toshiba_NEW.pdf,4

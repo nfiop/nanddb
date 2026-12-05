@@ -14,7 +14,9 @@ and so on. The charts are written down as two tables in part_numbers/:
 Besides database columns, codes may give values used only for checking: `density`
 (e.g. 4Gb, compared with total_size_b), `vcc_nominal_v` (a nominal supply such as 3.3,
 which must lie in the part's Vcc range; nominal voltages are never turned into ranges)
-and `dies` (compared with luns_per_ce x ce_count). A scheme shared by several vendors
+and `dies` (compared with luns_per_ce x ce_count). A `package` code is compared with the
+part's package by family, pin count and body size, each where both state it (all
+land-grid arrays count as one family, and sizes are compared only in mm). A scheme shared by several vendors
 names them all, separated by "|".
 
   python3 utils/decode_part.py W29N01HVSINA          decode one part number
@@ -32,9 +34,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TABLES = ROOT / "part_numbers"
+sys.path.insert(0, str(ROOT))
+from build import package_name, package_names  # noqa: E402  (one way of naming packages)
 CHECK_ONLY = {"density", "vcc_nominal_v", "dies"}
 COLUMNS = {"bus_width", "cell_type", "vcc_min_v", "vcc_max_v", "vccq_min_v", "vccq_max_v",
-           "interface", "ce_count", "luns_per_ce", "page_size_b", "pages_per_block"} | CHECK_ONLY
+           "interface", "ce_count", "luns_per_ce", "page_size_b", "pages_per_block", "package"} | CHECK_ONLY
 
 
 def _read(name):
@@ -118,6 +122,30 @@ def _same(a, b):
         return a.strip().lower() == b.strip().lower()
 
 
+def _package_parts(name):
+    """(family, pins, size in mm) of a package name as build.package_name() writes it
+    ("TSOP-48 12x20mm", "BGA-63 9x11mm", "16-pin 10.3x10.3mm"); None where not stated.
+    Land-grid arrays (LGA, TLGA, ULGA, VLGA, WLGA) are one family: vendors name the
+    same package by different thickness classes."""
+    m = re.match(r"^([A-Za-z]+)?-?(\d+)?(?:-pin)?(?: stacked)?(?: (\S+))?$", name or "")
+    if not m:
+        return None, None, None
+    fam, pins, size = m.groups()
+    if fam and fam.endswith("LGA"):
+        fam = "LGA"
+    return fam, pins, size if size and size.endswith("mm") else None
+
+
+def package_agrees(decoded, stored):
+    """Whether a decoded package fits one of the packages a stored package cell lists."""
+    d = _package_parts(package_name(decoded))
+    for have in package_names(stored):
+        h = _package_parts(have)
+        if all(a is None or b is None or a == b for a, b in zip(d, h)):
+            return True
+    return False
+
+
 def conflicts(row, dec):
     """(column, stored, decoded, how) for each decoded value the row disagrees with."""
     out = []
@@ -134,6 +162,9 @@ def conflicts(row, dec):
             lo, hi = row.get("vcc_min_v"), row.get("vcc_max_v")
             if lo and hi and not float(lo) <= float(val) <= float(hi):
                 out.append(("vcc", f"{lo}-{hi}", f"nominal {val} V", how))
+        elif col == "package":
+            if row.get("package") and not package_agrees(val, row["package"]):
+                out.append(("package", row["package"], val, how))
         elif row.get(col) and not _same(row[col], val):
             out.append((col, row[col], val, how))
     return out

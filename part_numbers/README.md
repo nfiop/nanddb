@@ -19,7 +19,8 @@ tables write those charts down, so that a part number can be decoded
   listed under more than one name (`SkyHigh|Spansion|Cypress`).
 - **`column`** is a database column (`bus_width`, `cell_type`, `vcc_min_v`, `vcc_max_v`,
   `vccq_min_v`, `vccq_max_v` (only where the chart gives a separate I/O supply),
-  `interface`, `ce_count`, `luns_per_ce`) or a value used only for checking:
+  `interface`, `ce_count`, `luns_per_ce`, `page_size_b`, `pages_per_block`, `package`)
+  or a value used only for checking:
   - `density`, compared with `total_size_b`;
   - `vcc_nominal_v`, which must lie in the part's Vcc range. Where a chart gives only a
     nominal voltage ("3.3V"), or different charts of the vendor give different ranges
@@ -29,6 +30,27 @@ tables write those charts down, so that a part number can be decoded
 Only what the chart itself states is entered. A chart that says "Serial NAND Flash"
 without "SLC" gives no cell type, and a code's meaning is copied as the chart gives it,
 not inferred from the vendor's other families.
+
+## Package codes
+
+Where a chart gives the package codes, the pattern reads the code (a group named
+`package`) and `codes.csv` gives the package as the chart describes it ("8-pad WSON
+8x6mm", "48-pin TSOP I", "BGA"). The families with package codes: Winbond `W25N`
+and `W29N`, Samsung `K9`, Toshiba/Kioxia, Micron (all three schemes), Macronix `MX35`,
+XTX, SkyHigh/Spansion `S34`, Longsys `F35`, Etron, Alliance `AS5F`, and ST/Numonyx.
+
+- **Only the chart's codes:** a code the scheme's chart doesn't list isn't decoded,
+  even where another datasheet of the family defines it.
+- **Left out:** a code the chart gives two meanings: Samsung's `D` ("Daisychain
+  Sample" and "63-TBGA"), and ST's `ZA` and `ZB`, which are VFBGA55/TFBGA55 or
+  VFBGA63/TFBGA63 depending on the density.
+- **Checking:** `decode_part.py --check` compares the decoded package with the part's
+  package, both named as `ic_packages.csv` names them (`build.py`): family, pin count and
+  body size must agree where both state them. All land-grid arrays count as one family
+  (Samsung's decoder says ULGA where its datasheets say TLGA), and sizes are compared
+  only in mm (a "16-pin SO 10.3mm x 10.3mm" is the "16-pin SOP 300 mils").
+- **Filling:** the build fills only an empty package cell from the code. Most parts
+  without a package are base part numbers, which carry no package code.
 
 ## How the database uses them
 

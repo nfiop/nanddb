@@ -479,3 +479,68 @@ Toshiba|Kioxia,TC58/TH58 raw NAND,mode,A,ce_count,6
 Toshiba|Kioxia,TC58/TH58 raw NAND,mode,U,ce_count,6
 Toshiba|Kioxia,TC58/TH58 raw NAND,mode,B,ce_count,8
 Toshiba|Kioxia,TC58/TH58 raw NAND,mode,V,ce_count,8
+Winbond,W25N SPI,package,SF,package,16-pin SOIC 300-mil
+Winbond,W25N SPI,package,ZE,package,8-pad WSON 8x6mm
+Winbond,W25N SPI,package,TB,package,24-ball TFBGA 8x6-mm (5x5 ball array)
+Winbond,W25N SPI,package,TC,package,24-ball TFBGA 8x6-mm (6x4 ball array)
+Winbond,W29N parallel,package,S,package,TSOP-48
+Winbond,W29N parallel,package,D,package,VFBGA-48
+Winbond,W29N parallel,package,B,package,VFBGA-63
+Samsung,K9 NAND,package,8,package,TSOP1
+Samsung,K9 NAND,package,9,package,56TSOP1
+Samsung,K9 NAND,package,B,package,FBGA
+Samsung,K9 NAND,package,E,package,ISM
+Samsung,K9 NAND,package,F,package,WSOP
+Samsung,K9 NAND,package,G,package,FBGA
+Samsung,K9 NAND,package,H,package,BGA
+Samsung,K9 NAND,package,I,package,ULGA (12x17)
+Samsung,K9 NAND,package,J,package,FBGA
+Samsung,K9 NAND,package,K,package,ULGA (12x17)
+Samsung,K9 NAND,package,L,package,ULGA (14x18)
+Samsung,K9 NAND,package,M,package,52-ULGA (13x18)
+Samsung,K9 NAND,package,P,package,TSOP1
+Samsung,K9 NAND,package,Q,package,TSOP2
+Samsung,K9 NAND,package,R,package,56-TSOP1
+Samsung,K9 NAND,package,S,package,TSOP1
+Samsung,K9 NAND,package,T,package,WSOP
+Samsung,K9 NAND,package,V,package,WSOP
+Samsung,K9 NAND,package,Y,package,TSOP1
+Samsung,K9 NAND,package,Z,package,WELP
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,FT,package,TSOP
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,TG,package,TSOP
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,TA,package,TSOP
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,XB,package,BGA
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,XG,package,BGA
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,BA,package,BGA
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,XL,package,LGA
+Toshiba|Kioxia,TC58/TH58 raw NAND,package,LA,package,LGA
+Micron,MT29F parallel (level),package,C5,package,52-pad VLGA 14mm x 18mm x 1.0mm
+Micron,MT29F parallel (level),package,H1,package,100-ball VBGA 12mm x 18mm x 1.0mm
+Micron,MT29F parallel (level),package,H2,package,100-ball TBGA 12mm x 18mm x 1.2mm
+Micron,MT29F parallel (level),package,H3,package,100-ball LBGA 12mm x 18mm x 1.4mm
+Micron,MT29F parallel (level),package,J1,package,132-ball VBGA 12mm x 18mm x 1.0mm
+Micron,MT29F parallel (level),package,J2,package,132-ball TBGA 12mm x 18mm x 1.2mm
+Micron,MT29F parallel (level),package,J3,package,132-ball LBGA 12mm x 18mm x 1.4mm
+Micron,MT29F parallel (level),package,WP,package,48-pin TSOP1 (CPL)
+Micron,MT29F SPI,package,SF,package,16-pin SO (10.3mm x 10.3mm x 2.65mm)
+Micron,MT29F SPI,package,WB,package,8-pin U-PDFN (8mm x 6mm x 0.65mm)
+Micron,MT29F SPI,package,W9,package,8-pin W-PDFN (8mm x 6mm)
+Micron,MT29F SPI,package,12,package,24-ball TBGA (6mm x 8mm x 1.2mm)
+Micron,MT29F SPI,package,WP,package,48-pin TSOP Type 1
+Micron,MT29F SPI,package,HC,package,63-ball VFBGA (10.5mm x 13mm x 1.0mm)
+Micron,MT29F SPI,package,H4,package,63-ball VFBGA (9mm x 11mm x 1.0mm)
+Micron,MT29F parallel (2004-2007),package,WP,package,48-pin TSOP I
+Micron,MT29F parallel (2004-2007),package,WA,package,48-pin TSOP I
+Micron,MT29F parallel (2004-2007),package,WG,package,48-pin TSOP I
+Macronix,MX35 SPI,package,Z4,package,"8-WSON (8x6mm, E.P.= 3.4x4.3mm)"
+XTX,XT26G SPI,package,WS,package,WSON8 (8x6mm)
+XTX,XT26Q SPI,package,WS,package,WSON8 (8x6mm)
+XTX,XT26Q SPI,package,BG,package,BGA24 (8x6mm)
+SkyHigh|Spansion|Cypress,S34 parallel,package,B,package,BGA
+SkyHigh|Spansion|Cypress,S34 parallel,package,T,package,TSOP
+Longsys,F35 SPI,package,W,package,8-WSON
+Etron Technology,EM7 SPI,package,VC,package,LGA-8
+Alliance Memory,AS5F SPI,package,L,package,LGA-8 Package (8 x 6 x 0.8mm)
+STMicroelectronics|Numonyx,NAND A/B/F,package,N,package,TSOP48 12 x 20mm
+STMicroelectronics|Numonyx,NAND A/B/F,package,V,package,USOP48 12 x 17 x 0.65mm
+STMicroelectronics|Numonyx,NAND C,package,N,package,TSOP48 12 x 20mm

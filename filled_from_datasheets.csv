@@ -13422,6 +13422,7 @@ Micron,MT29F2G01ABBGDSF,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd5
 Micron,MT29F2G01ABBGDWB-IT:G,ce_count,1,,datasheets/Micron__MICT-S-A0015861608-1__bd545a.pdf,Rev. G 04/22,2,part number: MT29F SPI numbering chart
 Micron,MT29F2G08AAB,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Micron,MT29F2G08AACWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F2G08AACWP,package,48-pin TSOP I,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Micron,MT29F32G08ABAAAWP-ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F32G08ABAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F32G08ABCABH1-10ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
@@ -13430,6 +13431,7 @@ Micron,MT29F32G08ABCABH1-10ITZ:A,vccq_min_v,1.7,,datasheets/Micron__MT29F256G08A
 Micron,MT29F32G08ABCABH1-10ITZ:A,vccq_max_v,1.95,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F4G08AAA,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Micron,MT29F4G08BABWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F4G08BABWP,package,48-pin TSOP I,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Micron,MT29F64G08AECABH1-10ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F64G08AECABH1-10ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F64G08AECABH1-10ITZ:A,vccq_min_v,1.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
@@ -13437,6 +13439,7 @@ Micron,MT29F64G08AECABH1-10ITZ:A,vccq_max_v,1.95,,datasheets/Micron__MT29F256G08
 Micron,MT29F64G08AFAAAWP-ITZ:A,vcc_min_v,2.7,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F64G08AFAAAWP-ITZ:A,vcc_max_v,3.6,,datasheets/Micron__MT29F256G08AUCABH3__ee0cfa.pdf,Rev. H 2/14 (M73A),2,part number: MT29F parallel (level) numbering chart
 Micron,MT29F8G08FABWP,bus_width,x8,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
+Micron,MT29F8G08FABWP,package,48-pin TSOP I,,datasheets/MT29F4G08ABADAWP-AATX_D.pdf,,2,part number: MT29F parallel (2004-2007) numbering chart
 Samsung,K9F1208D0A-P,cell_type,SLC,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0A-P,ce_count,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: K9 NAND numbering chart
 Samsung,K9F1208D0A-P,luns_per_ce,1,,datasheets/K9F2G08U0B-PIB0-name-decoder.pdf,Rev 1.2 (Oct. 14th 2003),1,part number: dies / chip enables
@@ -13749,6 +13752,7 @@ Toshiba,TC58NVG0S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,
 Toshiba,TC58NVG1S3BFT00,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S3BFT00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2012-09-01C,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG1S3ETAI0,package,TSOP,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S3ETAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
@@ -13756,14 +13760,18 @@ Toshiba,TC58NVG1S3HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part numb
 Toshiba,TC58NVG1S3HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S8BFT00,cell_type,SLC,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG1S8BFT00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2003-10-30A,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0FBAI4,package,BGA,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S0FTA00,package,TSOP,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S0HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S0HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S0HTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVG2S3EBAI5,package,BGA,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG2S3ETA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2012-09-01,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG3S0FTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVG3S0FTAI0,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NVM9S3EBAI4,package,BGA,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NVM9S3EBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG0S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG0S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
@@ -13772,10 +13780,12 @@ Toshiba,TC58NYG1S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,2011-03-01C,
 Toshiba,TC58NYG1S3HBAI4,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG1S3HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG1S3HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S0FBAI4,package,BGA,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG2S0HBAI4,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG2S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG2S0HBAI6,pages_per_block,64,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG2S0HBAI6,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
+Toshiba,TC58NYG2S3EBAI5,package,BGA,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TC58NYG2S3EBAI5,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TH58NVG3S0HBAI4,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
 Toshiba,TH58NVG3S0HTA00,ce_count,1,,datasheets/Nand_Toshiba_NEW.pdf,,4,part number: TC58/TH58 raw NAND numbering chart
