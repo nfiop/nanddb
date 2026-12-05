@@ -1975,6 +1975,27 @@ datasheet (the one in `device_to_datasheet.csv`) and fills empty cells.
         where they don't apply.
   - `total_size_with_oob_b`: calculated (principle 4) once density, page and spare sizes
     are all known.
+- **Reliability columns: valid blocks, endurance, partial programs (user's request,
+  5.12.2026).** Three new columns (`database_structure.md`, "Reliability").
+  - **`min_valid_blocks`:** a valid-block statement whose maximum is the part's block
+    count ("Valid Block Number NVB 1004 - 1024 Blocks", ST's table per density); the
+    minimum must be 90 % or more of the blocks. Where the text has none: the parameter
+    page's bad blocks maximum per LUN (bytes 103-104), as blocks less that times the
+    part's LUNs.
+  - **`pe_cycles`:** "100,000 Program / Erase cycles", "100K P/E cycles", or the parameter
+    page's block endurance (bytes 105-106: a value and a power of ten). Block 0's
+    guarantee ("valid up to 1K program/erase cycles", bytes 107-109) is skipped.
+  - **`nop`:** "Number of Partial Program Cycles in the Same Page ... 4", "(NOP) ... must
+    not exceed 4", or the parameter page's programs per page (byte 110).
+  - **The text and the parameter page together:** they must agree; where a datasheet
+    states two values they go to stage 2 (138 questions). Most are real double statements:
+    Winbond's features give 100,000 cycles where the parameter page gives 60,000
+    (`06h, 04h`); Hynix gives a NOP for the main and the spare array.
+  - **Result:** filled `min_valid_blocks` for 609 parts, `pe_cycles` for 875, `nop` for
+    924; no other value changed. `check_consistency.py` checks them (valid blocks 90-100 %
+    of the blocks, 1000 to 10^7 cycles, NOP 1 to 16).
+  - **The Linux drafts** now take the maximum bad blocks per LUN from the part's
+    `min_valid_blocks` (blocks less valid blocks, per LUN) where it is known.
 - **Parallel NAND without ONFI, against Linux's ID table (user's request, 5.12.2026).**
   `utils/linux_raw_nand_report.py` writes `docs/linux_parallel_nand_missing.md`, the
   parallel counterpart of the SPI report. A parallel chip without a parameter page is

@@ -8,13 +8,13 @@ those tables from a kernel tree, finds the database's SPI parts whose ID bytes m
 entry, and writes a draft entry for each distinct ID:
 
   - from the database: the ID bytes, NAND_MEMORG() (bits per cell, page, spare, pages
-    per block, blocks per LUN, planes per LUN, LUNs per target, targets) and
-    NAND_ECCREQ() (ecc_bits, ecc_step_b);
+    per block, blocks per LUN, the maximum bad blocks per LUN from min_valid_blocks,
+    planes per LUN, LUNs per target, targets) and NAND_ECCREQ() (ecc_bits, ecc_step_b);
   - not in the database, so marked for checking: the read-ID method (the one the
     driver's entries use), the operation variants, flags and ECC info (copied from the
     most similar entry of the same driver), and the maximum number of bad blocks per
-    LUN (taken from that entry only when it has the same number of blocks; otherwise
-    left as TODO).
+    LUN where the database has no min_valid_blocks (then taken from that entry only
+    when it has the same number of blocks; otherwise left as TODO).
 
 The drafts are a starting point for a kernel patch, not a patch: every TODO, and every
 value copied from another entry, has to be checked against the part's datasheet.
@@ -161,7 +161,10 @@ def draft(group, entries):
         return ((o[1] == page) * 4 + (e["eccreq"] == ecc) * 3 + (o[6] == planes) * 2 + (o[4] == bpl)
                 + (len(e["ids"]) == len(dev)) + (e["ids"][:1] == dev[:1]))
     ref = max(mine, key=score) if mine else None
-    if ref and ref["memorg"][4] == bpl:
+    mvb = num(r.get("min_valid_blocks"))
+    if mvb is not None and blocks and (blocks - mvb) % ((luns or 1) * ces) == 0:
+        maxbad = str((blocks - mvb) // ((luns or 1) * ces))     # the datasheet's valid blocks
+    elif ref and ref["memorg"][4] == bpl:
         maxbad = f"{ref['memorg'][5]} /* as {ref['name']}: check */"
     else:
         maxbad = "TODO /* max bad blocks per LUN: from the datasheet */"
@@ -236,11 +239,12 @@ def main():
          "[the Linux SPI NAND report](linux_spi_nand_missing.md)). They are a starting point for a kernel patch, "
          "not a patch:", "",
          "- **From the database:** the ID bytes after the maker code, `NAND_MEMORG()` and `NAND_ECCREQ()`. "
-         "Blocks per LUN are the part's blocks over its LUNs; the spare is the physical one, as Linux counts it.",
+         "Blocks per LUN are the part's blocks over its LUNs; the spare is the physical one, as Linux counts it; "
+         "the maximum bad blocks per LUN are the part's blocks less its minimum valid blocks, per LUN.",
          "- **To check against the datasheet:** the read-ID method (the one the driver's entries use), the "
          "operation variants, flags and ECC info (copied from the most similar entry of the same driver, named "
-         "in the comment above each draft), and the maximum number of bad blocks per LUN (copied only where "
-         "that entry has the same number of blocks).",
+         "in the comment above each draft), and, where the database has no minimum valid blocks, the maximum "
+         "number of bad blocks per LUN (copied only where that entry has the same number of blocks).",
          "- **`TODO`:** a value the database doesn't have yet.",
          "- **The name** is the part numbers' common prefix, cut to the length of the similar entry's name "
          "(Linux names entries by base part number).", ""]

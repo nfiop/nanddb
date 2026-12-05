@@ -46,6 +46,7 @@ NUMBER_COLUMNS = {
     "pages_per_block", "block_count", "planes_per_lun", "luns_per_ce", "ce_count",
     "total_size_b", "total_size_with_oob_b", "onfi_timing_mode", "t_rc_ns", "t_wc_ns",
     "t_r_us", "t_prog_us", "t_bers_ms", "spi_max_clock_mhz", "ecc_bits", "ecc_step_b",
+    "min_valid_blocks", "pe_cycles", "nop",
 }
 
 

@@ -18,6 +18,8 @@ Errors (exit status 1): values that can't all be right.
   ecc            ecc_bits is a whole number from 1 to 72; ecc_step_b is 256 to 4096
                  bytes, a power of two, and given only with ecc_bits; on_chip_ecc is
                  yes or no
+  reliability    min_valid_blocks is 90 % to 100 % of block_count; pe_cycles is 1000
+                 to 10^7; nop is 1 to 16
 
 Warnings (reported, not an error): values that disagree in the vendors' own
 datasheets.
@@ -105,6 +107,13 @@ def check(r):
         err("ecc", f"ecc_step_b is {r['ecc_step_b']}" + ("" if bits is not None else " without ecc_bits"))
     if r.get("on_chip_ecc") not in (None, "", "yes", "no"):
         err("ecc", f"on_chip_ecc is {r['on_chip_ecc']}")
+    mvb, pe, nop = num(r.get("min_valid_blocks")), num(r.get("pe_cycles")), num(r.get("nop"))
+    if mvb is not None and blk and not blk * 0.9 <= mvb <= blk:
+        err("reliability", f"min_valid_blocks {mvb:.0f} of {blk:.0f} blocks")
+    if pe is not None and not 1000 <= pe <= 10 ** 7:
+        err("reliability", f"pe_cycles is {r['pe_cycles']}")
+    if nop is not None and not (nop == int(nop) and 1 <= nop <= 16):
+        err("reliability", f"nop is {r['nop']}")
     if g["onfi_timing_mode"] is not None and g["t_rc_ns"]:
         lim = MODE_TRC.get(int(g["onfi_timing_mode"]))
         if lim and g["t_rc_ns"] > lim:

@@ -4,8 +4,8 @@
 
 Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows and Linux doesn't (the parts are those listed under "Missing, ID known" in [the Linux SPI NAND report](linux_spi_nand_missing.md)). They are a starting point for a kernel patch, not a patch:
 
-- **From the database:** the ID bytes after the maker code, `NAND_MEMORG()` and `NAND_ECCREQ()`. Blocks per LUN are the part's blocks over its LUNs; the spare is the physical one, as Linux counts it.
-- **To check against the datasheet:** the read-ID method (the one the driver's entries use), the operation variants, flags and ECC info (copied from the most similar entry of the same driver, named in the comment above each draft), and the maximum number of bad blocks per LUN (copied only where that entry has the same number of blocks).
+- **From the database:** the ID bytes after the maker code, `NAND_MEMORG()` and `NAND_ECCREQ()`. Blocks per LUN are the part's blocks over its LUNs; the spare is the physical one, as Linux counts it; the maximum bad blocks per LUN are the part's blocks less its minimum valid blocks, per LUN.
+- **To check against the datasheet:** the read-ID method (the one the driver's entries use), the operation variants, flags and ECC info (copied from the most similar entry of the same driver, named in the comment above each draft), and, where the database has no minimum valid blocks, the maximum number of bad blocks per LUN (copied only where that entry has the same number of blocks).
 - **`TODO`:** a value the database doesn't have yet.
 - **The name** is the part numbers' common prefix, cut to the length of the similar entry's name (Linux names entries by base part number).
 
@@ -591,7 +591,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35M2GA",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x22),
-		     NAND_MEMORG(1, 2048, 64, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 64, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(4, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -603,7 +603,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35M2GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x62),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -615,7 +615,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35Q2GA",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x72),
-		     NAND_MEMORG(1, 2048, 64, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 64, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(4, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -627,7 +627,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35M1GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xa1),
-		     NAND_MEMORG(1, 2048, 128, 64, 1024, 20 /* as DS35Q1GA: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 1024, 20, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -639,7 +639,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35M2GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xa2),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -651,7 +651,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35M12B",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xa5),
-		     NAND_MEMORG(1, 2048, 128, 64, 512, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 512, 10, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -663,7 +663,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35Q2GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xb2),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -675,7 +675,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35Q1GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xf1),
-		     NAND_MEMORG(1, 2048, 128, 64, 1024, 20 /* as DS35Q1GA: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 1024, 20, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -687,7 +687,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35Q2GB",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xf2),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -699,7 +699,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("DS35Q12B",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xf5),
-		     NAND_MEMORG(1, 2048, 128, 64, 512, TODO /* max bad blocks per LUN: from the datasheet */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 512, 10, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     SPINAND_HAS_QE_BIT,
@@ -767,7 +767,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N02LW",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x12, 0x22),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40 /* as W25N02KV: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,
@@ -779,7 +779,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N02LV",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x8a, 0x22),
-		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40 /* as W25N02KV: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 128, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,
@@ -791,7 +791,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N04LV",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x8b, 0x23),
-		     NAND_MEMORG(1, 4096, 256, 64, 2048, 40 /* as W25N04LW: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 4096, 256, 64, 2048, 40, 1, 1, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,
@@ -803,7 +803,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N08LV",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0x8c, 0x24),
-		     NAND_MEMORG(1, 4096, 256, 64, 2048, 40 /* as W25N04LW: check */, 1, 2, 1),
+		     NAND_MEMORG(1, 4096, 256, 64, 2048, 40, 1, 2, 1),
 		     NAND_ECCREQ(8, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,
@@ -815,7 +815,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N512GV",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xaa, 0x20),
-		     NAND_MEMORG(1, 2048, 64, 64, 512, 10 /* as W25N512GW: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 64, 64, 512, 10, 1, 1, 1),
 		     NAND_ECCREQ(1, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,
@@ -828,7 +828,7 @@ Each draft is a `SPINAND_INFO()` entry for one SPI NAND ID the database knows an
 	 */
 	SPINAND_INFO("W25N01KW",
 		     SPINAND_ID(SPINAND_READID_METHOD_OPCODE_DUMMY, 0xbe, 0x21),
-		     NAND_MEMORG(1, 2048, 64, 64, 1024, 20 /* as W25N01KV: check */, 1, 1, 1),
+		     NAND_MEMORG(1, 2048, 64, 64, 1024, 20, 1, 1, 1),
 		     NAND_ECCREQ(4, 512),
 		     SPINAND_INFO_OP_VARIANTS(&read_cache_variants, &write_cache_variants, &update_cache_variants),
 		     0,

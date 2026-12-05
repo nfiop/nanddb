@@ -1,7 +1,7 @@
-vendor,device_name,interface,bus_width,cell_type,package,vcc_min_v,vcc_max_v,vccq_min_v,vccq_max_v,id_bytes,onfi_version,page_size_b,oob_size_b,pages_per_block,block_count,planes_per_lun,luns_per_ce,ce_count,total_size_b,total_size_with_oob_b,datasheet_capacity,onfi_timing_mode,t_rc_ns,t_wc_ns,t_r_us,t_prog_us,t_bers_ms,spi_max_clock_mhz,on_chip_ecc,ecc_bits,ecc_step_b,notes
-Kioxia,TC58CVG2S0HRAIJ,SPI,,SLC,8WSON 6x8,2.7,3.6,n/a,n/a,98 ED 51,,4096,128,64,2048,,1,1,536870912,553648128,4Gbit,n/a,n/a,n/a,,,2,133,yes,8,512,
-Kioxia,TC58CYG1S3HRAIJ,SPI,,SLC,8WSON 6x8,1.7,1.95,n/a,n/a,98 DB 40,,2048,64,64,2048,,1,1,268435456,276824064,2Gbit,n/a,n/a,n/a,,,2.7,133,yes,8,512,
-Kioxia,TC58NVG0S3HBAI4,parallel,x8,SLC,P-TFBGA63-0911-0.80CZ,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,
-Kioxia,TC58NVG0S3HBAI6,parallel,x8,SLC,P-VFBGA67-0608-0.80-001,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,
-Kioxia,TC58NVG0S3HTA00,parallel,x8,SLC,TSOP I 48-P-1220-0.50,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,
-Kioxia,TC58NVG0S3HTAI0,parallel,x8,SLC,TSOP I 48-P-1220-0.50,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,
+vendor,device_name,interface,bus_width,cell_type,package,vcc_min_v,vcc_max_v,vccq_min_v,vccq_max_v,id_bytes,onfi_version,page_size_b,oob_size_b,pages_per_block,block_count,planes_per_lun,luns_per_ce,ce_count,total_size_b,total_size_with_oob_b,datasheet_capacity,onfi_timing_mode,t_rc_ns,t_wc_ns,t_r_us,t_prog_us,t_bers_ms,spi_max_clock_mhz,on_chip_ecc,ecc_bits,ecc_step_b,min_valid_blocks,pe_cycles,nop,notes
+Kioxia,TC58CVG2S0HRAIJ,SPI,,SLC,8WSON 6x8,2.7,3.6,n/a,n/a,98 ED 51,,4096,128,64,2048,,1,1,536870912,553648128,4Gbit,n/a,n/a,n/a,,,2,133,yes,8,512,2008,100000,4,
+Kioxia,TC58CYG1S3HRAIJ,SPI,,SLC,8WSON 6x8,1.7,1.95,n/a,n/a,98 DB 40,,2048,64,64,2048,,1,1,268435456,276824064,2Gbit,n/a,n/a,n/a,,,2.7,133,yes,8,512,2008,100000,4,
+Kioxia,TC58NVG0S3HBAI4,parallel,x8,SLC,P-TFBGA63-0911-0.80CZ,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,1004,,,
+Kioxia,TC58NVG0S3HBAI6,parallel,x8,SLC,P-VFBGA67-0608-0.80-001,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,1004,,,
+Kioxia,TC58NVG0S3HTA00,parallel,x8,SLC,TSOP I 48-P-1220-0.50,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,1004,,,
+Kioxia,TC58NVG0S3HTAI0,parallel,x8,SLC,TSOP I 48-P-1220-0.50,2.7,3.6,n/a,n/a,98 F1 80 15 72,n/a,2048,128,64,1024,,1,1,134217728,142606336,1Gbit,n/a,25,25,25,300,2.5,n/a,no,8,512,1004,,,

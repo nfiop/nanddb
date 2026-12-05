@@ -149,6 +149,14 @@ here. In C, with QCBOR, the value's type is `QCBOR_TYPE_ARRAY` for a pair; see
 | `ecc_bits` | number | The ECC strength the datasheet states for the part's data: bits corrected per `ecc_step_b` bytes. The host's minimum requirement, or for a part with on-chip ECC, the strength of that ECC (`8`). |
 | `ecc_step_b` | number | The data bytes `ecc_bits` applies to (`512`). A sector stated with its spare bytes ("4bit/528Byte", "per 540 bytes") counts its data bytes only: 528 = 512 + 16. Empty where the datasheet gives a strength without a size ("On chip 8-Bit ECC"). |
 
+### Reliability
+
+| Column | Type | Meaning |
+|---|---|---|
+| `min_valid_blocks` | number | The fewest good blocks the part is guaranteed to have, over the whole part (the datasheet's N<sub>VB</sub> minimum, or its blocks less the parameter page's bad blocks maximum per LUN times the LUNs). |
+| `pe_cycles` | number | Endurance: program/erase cycles per block, as the datasheet states it (usually with the ECC it requires). |
+| `nop` | number | Partial programs allowed per page (NOP). |
+
 ### Other
 
 | Column | Type | Meaning |
