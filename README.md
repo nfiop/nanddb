@@ -123,11 +123,11 @@ policy above, and anything uncertain is left for a person to check.
 
 ## License
 
-This is NOT a fully open-source project per the OSI, as it's a custom license that
+This is NOT a fully open-source project per the OSI, as it has a custom license that
 does restrict commerical usage somewhat.
 
 Currently, this is the only exception in nfiop project, as all other projects are
-licensed under an OSI-approved license.
+licensed under an OSI-approved licenses.
 
 For more details, please see [LICENSE.md](LICENSE.md).
 
