@@ -66,7 +66,7 @@ ESMT,F50L2G41KA(2V),misdetected,GD5F1GQ5RExxG
 ESMT,F50L2G41XA(2B),missing-noid,
 ESMT,F50L2G41XA(2BE),missing-noid,
 ESMT,F50L4G41XB(2X),missing-noid,
-Etron Technology,EM73C044VCF-H,missing-id,
+Etron Technology,EM73C044VCF-H,supported,EM73C044VCF
 Etron Technology,EM73C044VCG-H,missing-noid,
 Etron Technology,EM73C044VCH-H,missing-id,
 Etron Technology,EM73D044VCO-H,missing-id,
@@ -95,7 +95,7 @@ GigaDevice,GD5F1GM7UE,supported,GD5F1GM7UExxG GD5F1GM9UExxG
 GigaDevice,GD5F2GM7RE,supported,GD5F2GM7RExxG
 GigaDevice,GD5F2GM7UE,supported,GD5F2GM7UExxG
 GigaDevice,GD5F4GM7RE,missing-id,
-GigaDevice,GD5F4GM7UE,missing-id,
+GigaDevice,GD5F4GM7UE,supported,GD5F4GM7UExxG
 ISSI,IS37SML01G1,supported,GD5F1GQ5RExxH
 ISSI,IS37SML01G8B,missing-noid,
 ISSI,IS37SML02G8B,missing-noid,
@@ -130,12 +130,12 @@ Longsys,F35UQA001G-WWR,missing-noid,
 Longsys,F35UQA001G-WWT,missing-noid,
 Longsys,F35UQA002G-WAT,missing-id,
 Longsys,F35UQA002G-WWT,missing-id,
-Longsys,F35UQA512M-VAT,missing-noid,
-Longsys,F35UQA512M-VWR,missing-noid,
-Longsys,F35UQA512M-VWT,missing-noid,
-Longsys,F35UQA512M-WAT,missing-noid,
-Longsys,F35UQA512M-WWR,missing-noid,
-Longsys,F35UQA512M-WWT,missing-noid,
+Longsys,F35UQA512M-VAT,name-only,F35UQA512M
+Longsys,F35UQA512M-VWR,name-only,F35UQA512M
+Longsys,F35UQA512M-VWT,name-only,F35UQA512M
+Longsys,F35UQA512M-WAT,name-only,F35UQA512M
+Longsys,F35UQA512M-WWR,name-only,F35UQA512M
+Longsys,F35UQA512M-WWT,name-only,F35UQA512M
 Macronix,MX35LF1G24AD,supported,MX35LF1G24AD
 Macronix,MX35LF1GE4AB,name-only,MX35LF1GE4AB
 Macronix,MX35LF1GE4AB Z4IG,supported,MX35LF1GE4AB
@@ -282,20 +282,20 @@ Winbond,W25N02KWZEIU,name-only,W25N02KW
 Winbond,W25N02KWZEIUG,name-only,W25N02KW
 Winbond,W25N02KWZEJR,name-only,W25N02KW
 Winbond,W25N02KWZEJRG,name-only,W25N02KW
-Winbond,W25N02LVCBIG,missing-id,
-Winbond,W25N02LVCBIGG,missing-id,
-Winbond,W25N02LVCEIG,missing-id,
-Winbond,W25N02LVCEIGG,missing-id,
-Winbond,W25N02LVCEIT,missing-id,
-Winbond,W25N02LVCEITG,missing-id,
-Winbond,W25N02LVCEJG,missing-id,
-Winbond,W25N02LVCEJGG,missing-id,
-Winbond,W25N02LWCBIG,missing-id,
-Winbond,W25N02LWCBIGG,missing-id,
-Winbond,W25N02LWCEIG,missing-id,
-Winbond,W25N02LWCEIGG,missing-id,
-Winbond,W25N02LWCEJG,missing-id,
-Winbond,W25N02LWCEJGG,missing-id,
+Winbond,W25N02LVCBIG,supported,W25N02LV
+Winbond,W25N02LVCBIGG,supported,W25N02LV
+Winbond,W25N02LVCEIG,supported,W25N02LV
+Winbond,W25N02LVCEIGG,supported,W25N02LV
+Winbond,W25N02LVCEIT,supported,W25N02LV
+Winbond,W25N02LVCEITG,supported,W25N02LV
+Winbond,W25N02LVCEJG,supported,W25N02LV
+Winbond,W25N02LVCEJGG,supported,W25N02LV
+Winbond,W25N02LWCBIG,supported,W25N02LW
+Winbond,W25N02LWCBIGG,supported,W25N02LW
+Winbond,W25N02LWCEIG,supported,W25N02LW
+Winbond,W25N02LWCEIGG,supported,W25N02LW
+Winbond,W25N02LWCEJG,supported,W25N02LW
+Winbond,W25N02LWCEJGG,supported,W25N02LW
 Winbond,W25N04KVTBIR,supported,W25N04KV
 Winbond,W25N04KVTBIRG,supported,W25N04KV
 Winbond,W25N04KVTBIU,supported,W25N04KV
@@ -318,12 +318,12 @@ Winbond,W25N04KWZEIU,supported,W25N04KW
 Winbond,W25N04KWZEIUG,supported,W25N04KW
 Winbond,W25N04KWZEJR,supported,W25N04KW
 Winbond,W25N04KWZEJRG,supported,W25N04KW
-Winbond,W25N04LVCBIG,missing-id,
-Winbond,W25N04LVCBIGG,missing-id,
-Winbond,W25N04LVCEIG,missing-id,
-Winbond,W25N04LVCEIGG,missing-id,
-Winbond,W25N04LVCEIT,missing-id,
-Winbond,W25N04LVCEITG,missing-id,
+Winbond,W25N04LVCBIG,supported,W25N04LV
+Winbond,W25N04LVCBIGG,supported,W25N04LV
+Winbond,W25N04LVCEIG,supported,W25N04LV
+Winbond,W25N04LVCEIGG,supported,W25N04LV
+Winbond,W25N04LVCEIT,supported,W25N04LV
+Winbond,W25N04LVCEITG,supported,W25N04LV
 Winbond,W25N04LWTBIG,supported,W25N04LW
 Winbond,W25N04LWTBIGG,supported,W25N04LW
 Winbond,W25N04LWTBJG,supported,W25N04LW
@@ -376,8 +376,8 @@ XTX,XT26G02DBGIGA,supported,XT26G02D
 XTX,XT26G02DLAIGA,supported,XT26G02D
 XTX,XT26G02DWSIGA,supported,XT26G02D
 XTX,XT26G02ELGIGA,missing-noid,
-XTX,XT26G04CWSIGA,missing-id,
-XTX,XT26G04CWSIGA-B,missing-id,
+XTX,XT26G04CWSIGA,supported,XT26G04C
+XTX,XT26G04CWSIGA-B,supported,XT26G04C
 XTX,XT26G04DWSIGA,supported,XT26G04D
 XTX,XT26G04DWSIGA-B,supported,XT26G04D
 XTX,XT26G08DWSIGA,missing-id,
