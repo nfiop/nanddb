@@ -240,10 +240,10 @@ Toshiba,TC58NVG0S3ETA00,detected,"NAND 128MiB 3,3V 8-bit; or, if the remaining I
 Toshiba,TC58NVG1S3BFT00,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
 Toshiba,TC58NVG1S3ETA00,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
 Toshiba,TC58NVG1S3ETAI0,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
-Toshiba,TC58NVG1S3HBAI4,detected,TC58NVG1S3H 2G 3.3V 8-bit
-Toshiba,TC58NVG1S3HBAI6,detected,TC58NVG1S3H 2G 3.3V 8-bit
-Toshiba,TC58NVG1S3HTA00,detected,TC58NVG1S3H 2G 3.3V 8-bit
-Toshiba,TC58NVG1S3HTAI0,detected,TC58NVG1S3H 2G 3.3V 8-bit
+Toshiba,TC58NVG1S3HBAI4,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
+Toshiba,TC58NVG1S3HBAI6,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
+Toshiba,TC58NVG1S3HTA00,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
+Toshiba,TC58NVG1S3HTAI0,detected,"NAND 256MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG1S3H 2G 3.3V 8-bit"
 Toshiba,TC58NVG2S0FBAI4,detected,"NAND 512MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG2S0F 4G 3.3V 8-bit / TC58NVG2S0H 4G 3.3V 8-bit / TH58NVG2S3HBAI4 4G 3.3V 8-bit"
 Toshiba,TC58NVG2S0FTA00,detected,"NAND 512MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG2S0F 4G 3.3V 8-bit / TC58NVG2S0H 4G 3.3V 8-bit / TH58NVG2S3HBAI4 4G 3.3V 8-bit"
 Toshiba,TC58NVG2S0HBAI4,detected,"NAND 512MiB 3,3V 8-bit; or, if the remaining ID bytes match, TC58NVG2S0F 4G 3.3V 8-bit / TC58NVG2S0H 4G 3.3V 8-bit"
